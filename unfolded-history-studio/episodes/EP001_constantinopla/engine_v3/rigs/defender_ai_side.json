@@ -1,0 +1,13 @@
+{
+ "source": "../../batch_01/005.jpg", "key": "auto", "crop": [0.54, 0.0, 0.72, 1.0],
+ "parts": [
+  {"name": "thigh_f", "role": "thigh_f", "parent": "body", "z": 2, "pivot": [0.633, 0.648],
+   "poly": [[0.597,0.642],[0.674,0.642],[0.670,0.70],[0.668,0.768],[0.598,0.768],[0.594,0.72]]},
+  {"name": "shin_f", "role": "shin_f", "parent": "thigh_f", "z": 2.5, "pivot": [0.632, 0.766],
+   "poly": [[0.598,0.762],[0.668,0.762],[0.664,0.80],[0.660,0.875],[0.690,0.915],[0.694,0.957],[0.626,0.958],[0.628,0.81],[0.612,0.80],[0.600,0.79]]},
+  {"name": "thigh_b", "copy_of": "thigh_f", "role": "thigh_b", "parent": "body", "z": 0, "shade": 0.8},
+  {"name": "shin_b", "copy_of": "shin_f", "role": "shin_b", "parent": "thigh_b", "z": 0.5, "shade": 0.8},
+  {"name": "body", "role": "body", "rest": true, "exclude": [[0.592, 0.646, 0.72, 1.0]], "pivot": [0.633, 0.648], "z": 3}
+ ],
+ "anim": {"type": "walk", "steps": 1.8, "hip": 20, "knee": 32, "bob": 0.012, "sway": 1.2}
+}

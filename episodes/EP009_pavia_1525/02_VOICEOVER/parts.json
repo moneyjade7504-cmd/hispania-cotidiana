@@ -1,0 +1,110 @@
+[
+ {
+  "id": "P0",
+  "title": "Gancho: el rey cae en la niebla",
+  "lines": [
+   1,
+   8
+  ],
+  "start": 0.0,
+  "end": 44.48,
+  "dur": 44.48,
+  "heading_line": null
+ },
+ {
+  "id": "P1",
+  "title": "Dos reyes jóvenes y un solo premio: Italia",
+  "lines": [
+   9,
+   22
+  ],
+  "start": 44.48,
+  "end": 139.7,
+  "dur": 95.22,
+  "heading_line": 9
+ },
+ {
+  "id": "P2",
+  "title": "Una ciudad que no se rinde",
+  "lines": [
+   23,
+   35
+  ],
+  "start": 139.7,
+  "end": 218.59,
+  "dur": 78.89,
+  "heading_line": 23
+ },
+ {
+  "id": "P3",
+  "title": "Llega el ejército de socorro",
+  "lines": [
+   36,
+   45
+  ],
+  "start": 218.59,
+  "end": 293.39,
+  "dur": 74.8,
+  "heading_line": 36
+ },
+ {
+  "id": "P4",
+  "title": "La noche del 23 al 24 de febrero",
+  "lines": [
+   46,
+   56
+  ],
+  "start": 293.39,
+  "end": 350.7,
+  "dur": 57.31,
+  "heading_line": 46
+ },
+ {
+  "id": "P5",
+  "title": "La batalla: la carga del rey y los arcabuces",
+  "lines": [
+   57,
+   70
+  ],
+  "start": 350.7,
+  "end": 441.51,
+  "dur": 90.81,
+  "heading_line": 57
+ },
+ {
+  "id": "P6",
+  "title": "La captura del rey",
+  "lines": [
+   71,
+   83
+  ],
+  "start": 441.51,
+  "end": 508.56,
+  "dur": 67.05,
+  "heading_line": 71
+ },
+ {
+  "id": "P7",
+  "title": "Prisionero en Madrid",
+  "lines": [
+   84,
+   99
+  ],
+  "start": 508.56,
+  "end": 605.28,
+  "dur": 96.72,
+  "heading_line": 84
+ },
+ {
+  "id": "P8",
+  "title": "El nacimiento de una leyenda",
+  "lines": [
+   100,
+   115
+  ],
+  "start": 605.28,
+  "end": 690.94,
+  "dur": 85.66,
+  "heading_line": 100
+ }
+]

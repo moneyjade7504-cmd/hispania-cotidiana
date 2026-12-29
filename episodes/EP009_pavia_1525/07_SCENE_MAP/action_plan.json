@@ -1,0 +1,1493 @@
+[
+ {
+  "acts": [],
+  "roles": [],
+  "light": "dawn",
+  "settings": [],
+  "line": 1,
+  "start": 0.0,
+  "end": 5.37,
+  "text": "Amanece el 24 de febrero de 1525, en el norte de Italia."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": "fog",
+  "settings": [],
+  "line": 2,
+  "start": 5.37,
+  "end": 8.83,
+  "text": "Entre la niebla, un caballo blanco cae al suelo."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 3,
+  "start": 8.83,
+  "end": 13.07,
+  "text": "Su jinete lleva una armadura dorada y una capa con lirios de oro."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 4,
+  "start": 13.07,
+  "end": 17.26,
+  "text": "A su alrededor, varios soldados españoles levantan sus armas."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 5,
+  "start": 17.26,
+  "end": 20.64,
+  "text": "No saben todavía a quién acaban de derribar."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 6,
+  "start": 20.64,
+  "end": 27.62,
+  "text": "Ese hombre es Francisco primero, rey de Francia, uno de los monarcas más poderosos de Europa."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 7,
+  "start": 27.62,
+  "end": 33.1,
+  "text": "Y en unos minutos se convertirá en prisionero de unos simples soldados españoles."
+ },
+ {
+  "acts": [
+   {
+    "act": "strike",
+    "weapon": "gladius"
+   }
+  ],
+  "roles": [],
+  "light": "morning",
+  "settings": [],
+  "line": 8,
+  "start": 33.1,
+  "end": 44.48,
+  "text": "Hoy vamos a contar cómo ocurrió la batalla de Pavía, el día en que los españoles capturaron al rey de Francia, y por qué aquella mañana nació la leyenda de la infantería española."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 9,
+  "start": 44.48,
+  "end": 47.34,
+  "text": "Dos reyes jóvenes y un solo premio: Italia"
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 10,
+  "start": 47.34,
+  "end": 52.63,
+  "text": "Para entender esta historia, hay que conocer a sus dos protagonistas."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 11,
+  "start": 52.63,
+  "end": 62.52,
+  "text": "De un lado, Carlos primero de España y quinto de Alemania: rey de Castilla y de Aragón, señor de los Países Bajos y emperador del Sacro Imperio."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 12,
+  "start": 62.52,
+  "end": 69.85,
+  "text": "Del otro, Francisco primero de Francia: elegante, valiente, amante del arte y de la guerra."
+ },
+ {
+  "acts": [
+   {
+    "act": "strike",
+    "weapon": "gladius"
+   }
+  ],
+  "roles": [
+   "pastor",
+   "guerrero_c"
+  ],
+  "light": null,
+  "settings": [
+   "land_costa"
+  ],
+  "line": 13,
+  "start": 69.85,
+  "end": 82.11,
+  "text": "Diez años antes, en 1515, Francisco había ganado en Marignano una gran batalla en Italia, y desde entonces se veía a sí mismo como un rey guerrero, un caballero invencible."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 14,
+  "start": 82.11,
+  "end": 88.34,
+  "text": "Los dos eran jóvenes y ambiciosos, y los dos querían lo mismo: Italia."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 15,
+  "start": 88.34,
+  "end": 95.95,
+  "text": "En aquella época, Italia estaba dividida en pequeños estados ricos, con ciudades como Milán, Génova o Nápoles."
+ },
+ {
+  "acts": [
+   {
+    "act": "eat"
+   }
+  ],
+  "roles": [
+   "mercader"
+  ],
+  "light": null,
+  "settings": [],
+  "line": 16,
+  "start": 95.95,
+  "end": 100.48,
+  "text": "Quien dominara Italia dominaría el comercio y el prestigio de Europa."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 17,
+  "start": 100.48,
+  "end": 107.03,
+  "text": "Durante años, franceses y españoles se disputaron aquellas tierras en las llamadas Guerras de Italia."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 18,
+  "start": 107.03,
+  "end": 112.09,
+  "text": "En el otoño de 1524, Francisco decidió dar el golpe definitivo."
+ },
+ {
+  "acts": [
+   {
+    "act": "go"
+   }
+  ],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 19,
+  "start": 112.09,
+  "end": 121.13,
+  "text": "Cruzó los Alpes con un gran ejército, entró en Milán casi sin resistencia y puso sus ojos en la siguiente ciudad: Pavía."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 20,
+  "start": 121.13,
+  "end": 128.85,
+  "text": "Antes de seguir, una cosa. Este vídeo forma parte de nuestra serie sobre los Tercios, la infantería que dominó Europa."
+ },
+ {
+  "acts": [
+   {
+    "act": "surrender"
+   }
+  ],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 21,
+  "start": 128.85,
+  "end": 137.55,
+  "text": "Si te gusta descubrir cómo se vivió de verdad nuestra historia, suscríbete a Hispania Cotidiana y activa la campanita, así no te perderás el próximo capítulo."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 22,
+  "start": 137.55,
+  "end": 139.7,
+  "text": "Y ahora sí, vamos a Pavía."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 23,
+  "start": 139.7,
+  "end": 142.52,
+  "text": "Una ciudad que no se rinde"
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [
+   "river"
+  ],
+  "line": 24,
+  "start": 142.52,
+  "end": 148.04,
+  "text": "Pavía era una ciudad amurallada, junto al río Tesino, a unos treinta kilómetros de Milán."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 25,
+  "start": 148.04,
+  "end": 153.96,
+  "text": "Dentro había una pequeña guarnición de soldados españoles y alemanes, unos seis mil hombres."
+ },
+ {
+  "acts": [],
+  "roles": [
+   "noble_c"
+  ],
+  "light": null,
+  "settings": [],
+  "line": 26,
+  "start": 153.96,
+  "end": 158.62,
+  "text": "Su jefe era un veterano de las guerras de Italia llamado Antonio de Leyva."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 27,
+  "start": 158.62,
+  "end": 161.92,
+  "text": "Leyva tenía un problema serio: el dinero."
+ },
+ {
+  "acts": [
+   {
+    "act": "strike",
+    "weapon": "gladius"
+   }
+  ],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 28,
+  "start": 161.92,
+  "end": 168.73,
+  "text": "Sus soldados eran, en gran parte, mercenarios alemanes, y un mercenario sin paga deja de luchar."
+ },
+ {
+  "acts": [
+   {
+    "act": "go"
+   }
+  ],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 29,
+  "start": 168.73,
+  "end": 175.82,
+  "text": "Para mantenerlos, Leyva llegó a fundir objetos de plata de las iglesias y de su propia casa, y convertirlos en monedas."
+ },
+ {
+  "acts": [
+   {
+    "act": "weak"
+   },
+   {
+    "act": "shout"
+   }
+  ],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 30,
+  "start": 175.82,
+  "end": 180.62,
+  "text": "Además, estaba enfermo de gota y a veces tenía que dar órdenes desde una silla."
+ },
+ {
+  "acts": [
+   {
+    "act": "block",
+    "shield": "scutum"
+   },
+   {
+    "act": "charge",
+    "weapon": "spear"
+   }
+  ],
+  "roles": [],
+  "light": null,
+  "settings": [
+   "snow",
+   "river"
+  ],
+  "line": 31,
+  "start": 180.62,
+  "end": 192.23,
+  "text": "Aun así, resistió. Durante el otoño y el invierno, los franceses bombardearon las murallas, intentaron asaltos y hasta trataron de desviar el río para dejar la ciudad sin defensa."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 32,
+  "start": 192.23,
+  "end": 197.51,
+  "text": "Nada funcionó. Pavía aguantaba, mes tras mes."
+ },
+ {
+  "acts": [
+   {
+    "act": "guard",
+    "weapon": "spear"
+   },
+   {
+    "act": "weak"
+   },
+   {
+    "act": "hammer"
+   }
+  ],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 33,
+  "start": 197.51,
+  "end": 201.83,
+  "text": "El rey Francisco decidió entonces esperar a que el hambre hiciera el trabajo."
+ },
+ {
+  "acts": [
+   {
+    "act": "look_far"
+   }
+  ],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 34,
+  "start": 201.83,
+  "end": 213.93,
+  "text": "Instaló a su ejército alrededor de la ciudad y, sobre todo, en un lugar muy especial: el parque de Mirabello, un enorme coto de caza rodeado por un muro de varios kilómetros, al norte de Pavía."
+ },
+ {
+  "acts": [
+   {
+    "act": "block",
+    "shield": "scutum"
+   }
+  ],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 35,
+  "start": 213.93,
+  "end": 218.59,
+  "text": "Allí, protegido por las paredes, el rey francés se sentía seguro."
+ },
+ {
+  "acts": [
+   {
+    "act": "go"
+   }
+  ],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 36,
+  "start": 218.59,
+  "end": 221.17,
+  "text": "Llega el ejército de socorro"
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 37,
+  "start": 221.17,
+  "end": 225.45,
+  "text": "Mientras tanto, el emperador Carlos estaba en España, lejos del frente."
+ },
+ {
+  "acts": [],
+  "roles": [
+   "hastatus"
+  ],
+  "light": null,
+  "settings": [],
+  "line": 38,
+  "start": 225.45,
+  "end": 229.57,
+  "text": "Pero sus generales en Italia reunieron un ejército para salvar Pavía."
+ },
+ {
+  "acts": [
+   {
+    "act": "shout"
+   }
+  ],
+  "roles": [
+   "noble_c"
+  ],
+  "light": null,
+  "settings": [
+   "land_costa"
+  ],
+  "line": 39,
+  "start": 229.57,
+  "end": 247.1,
+  "text": "Al mando estaban el virrey de Nápoles, Carlos de Lannoy; un noble francés que había traicionado a su rey y se había pasado al bando imperial, el duque de Borbón; y, sobre todo, un brillante militar nacido en Nápoles, de familia española: Fernando de Ávalos, marqués de Pescara."
+ },
+ {
+  "acts": [
+   {
+    "act": "go"
+   },
+   {
+    "act": "shout"
+   }
+  ],
+  "roles": [],
+  "light": null,
+  "settings": [
+   "land_costa",
+   "fire"
+  ],
+  "line": 40,
+  "start": 247.1,
+  "end": 268.8,
+  "text": "Con ellos marchaban miles de lansquenetes alemanes, piqueros famosos por su disciplina, al mando de Georg von Frundsberg, un veterano al que sus hombres llamaban «el padre de los lansquenetes», y la infantería española, con un arma que iba a cambiar la guerra: el arcabuz, un arma de fuego pesada pero capaz de atravesar armaduras a corta distancia."
+ },
+ {
+  "acts": [
+   {
+    "act": "go"
+   }
+  ],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 41,
+  "start": 268.8,
+  "end": 274.13,
+  "text": "A finales de enero de 1525, el ejército imperial llegó frente a Pavía."
+ },
+ {
+  "acts": [
+   {
+    "act": "look_far"
+   },
+   {
+    "act": "charge",
+    "weapon": "spear"
+   }
+  ],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 42,
+  "start": 274.13,
+  "end": 281.52,
+  "text": "Pero los franceses estaban bien atrincherados, y durante semanas los dos ejércitos se observaron sin atreverse a atacar."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 43,
+  "start": 281.52,
+  "end": 285.21,
+  "text": "Cada día que pasaba, el dinero de los imperiales se acababa."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 44,
+  "start": 285.21,
+  "end": 289.77,
+  "text": "Pronto no podrían pagar a sus soldados, y el ejército se desharía solo."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 45,
+  "start": 289.77,
+  "end": 293.39,
+  "text": "Había que hacer algo. Y había que hacerlo ya."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": "night",
+  "settings": [],
+  "line": 46,
+  "start": 293.39,
+  "end": 296.056,
+  "text": "La noche del 23 al 24 de febrero"
+ },
+ {
+  "acts": [
+   {
+    "act": "charge",
+    "weapon": "spear"
+   },
+   {
+    "act": "guard",
+    "weapon": "spear"
+   },
+   {
+    "act": "look_far"
+   }
+  ],
+  "roles": [
+   "hastatus"
+  ],
+  "light": "night",
+  "settings": [],
+  "line": 47,
+  "start": 296.056,
+  "end": 306.06,
+  "text": "Los generales imperiales tomaron una decisión arriesgada: atacar de noche, entrando por donde nadie lo esperaba, a través del muro del parque de Mirabello."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": "night",
+  "settings": [],
+  "line": 48,
+  "start": 306.06,
+  "end": 312.12,
+  "text": "En la oscuridad del 23 de febrero, grupos de zapadores se acercaron al muro con picos y arietes."
+ },
+ {
+  "acts": [
+   {
+    "act": "hammer"
+   }
+  ],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 49,
+  "start": 312.12,
+  "end": 316.69,
+  "text": "Trabajaron en silencio durante horas, abriendo varias brechas en la pared."
+ },
+ {
+  "acts": [
+   {
+    "act": "throw",
+    "weapon": "pilum"
+   }
+  ],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 50,
+  "start": 316.69,
+  "end": 323.89,
+  "text": "Para engañar a los franceses, otras tropas hacían ruido y disparaban en otra parte, como si prepararan un ataque distinto."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 51,
+  "start": 323.89,
+  "end": 326.36,
+  "text": "Y había un detalle curioso en la fecha."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 52,
+  "start": 326.36,
+  "end": 330.33,
+  "text": "El 24 de febrero era el cumpleaños del emperador Carlos."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 53,
+  "start": 330.33,
+  "end": 332.86,
+  "text": "Ese día cumplía veinticinco años."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 54,
+  "start": 332.86,
+  "end": 338.03,
+  "text": "Él no lo sabía, pero estaba a punto de recibir el regalo más increíble de su vida."
+ },
+ {
+  "acts": [
+   {
+    "act": "go"
+   }
+  ],
+  "roles": [],
+  "light": "dawn",
+  "settings": [],
+  "line": 55,
+  "start": 338.03,
+  "end": 345.3,
+  "text": "Antes del amanecer, miles de soldados imperiales empezaron a entrar por las brechas, en medio de una niebla espesa."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 56,
+  "start": 345.3,
+  "end": 350.7,
+  "text": "Los franceses tardaron en darse cuenta de lo que estaba ocurriendo dentro de su propio campamento."
+ },
+ {
+  "acts": [
+   {
+    "act": "strike",
+    "weapon": "gladius"
+   },
+   {
+    "act": "charge",
+    "weapon": "spear"
+   }
+  ],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 57,
+  "start": 350.7,
+  "end": 354.56,
+  "text": "La batalla: la carga del rey y los arcabuces"
+ },
+ {
+  "acts": [
+   {
+    "act": "lift_stone"
+   }
+  ],
+  "roles": [],
+  "light": "fog",
+  "settings": [
+   "fire"
+  ],
+  "line": 58,
+  "start": 354.56,
+  "end": 361.43,
+  "text": "Cuando la niebla empezó a levantarse, la artillería francesa abrió fuego y causó muchas bajas entre los imperiales."
+ },
+ {
+  "acts": [
+   {
+    "act": "strike",
+    "weapon": "gladius"
+   },
+   {
+    "act": "cheer"
+   }
+  ],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 59,
+  "start": 361.43,
+  "end": 365.43,
+  "text": "Por un momento, parecía que la batalla iba a ser una victoria francesa."
+ },
+ {
+  "acts": [
+   {
+    "act": "guard",
+    "weapon": "spear"
+   },
+   {
+    "act": "charge",
+    "weapon": "spear"
+   }
+  ],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 60,
+  "start": 365.43,
+  "end": 378.44,
+  "text": "Entonces el rey Francisco hizo lo que se esperaba de un rey caballero: se puso al frente de su caballería pesada, los famosos gendarmes, jinetes cubiertos de acero de pies a cabeza, y cargó contra el enemigo."
+ },
+ {
+  "acts": [
+   {
+    "act": "charge",
+    "weapon": "spear"
+   }
+  ],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 61,
+  "start": 378.44,
+  "end": 383.14,
+  "text": "La carga fue espectacular y rompió las primeras líneas imperiales."
+ },
+ {
+  "acts": [
+   {
+    "act": "go"
+   },
+   {
+    "act": "throw",
+    "weapon": "pilum"
+   }
+  ],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 62,
+  "start": 383.14,
+  "end": 391.79,
+  "text": "Pero tuvo un efecto inesperado: al avanzar, los jinetes franceses se pusieron delante de sus propios cañones, que tuvieron que dejar de disparar."
+ },
+ {
+  "acts": [
+   {
+    "act": "go"
+   }
+  ],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 63,
+  "start": 391.79,
+  "end": 395.83,
+  "text": "Y en ese momento entraron en acción los arcabuceros españoles."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [
+   "land_costa"
+  ],
+  "line": 64,
+  "start": 395.83,
+  "end": 401.22,
+  "text": "El marqués de Pescara los había dispuesto en pequeños grupos, entre los árboles y los setos del parque."
+ },
+ {
+  "acts": [
+   {
+    "act": "throw",
+    "weapon": "pilum"
+   }
+  ],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 65,
+  "start": 401.22,
+  "end": 406.54,
+  "text": "Desde allí disparaban, se retiraban, recargaban y volvían a disparar."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 66,
+  "start": 406.54,
+  "end": 412.93,
+  "text": "Los caballeros franceses, hundidos en el barro y atrapados entre la vegetación, no podían alcanzarlos."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 67,
+  "start": 412.93,
+  "end": 416.25,
+  "text": "Uno tras otro, caballos y jinetes caían."
+ },
+ {
+  "acts": [
+   {
+    "act": "lift_stone"
+   }
+  ],
+  "roles": [],
+  "light": "storm",
+  "settings": [
+   "snow"
+  ],
+  "line": 68,
+  "start": 416.25,
+  "end": 426.55,
+  "text": "El terreno, empapado por las lluvias del invierno, se convirtió en una trampa: un caballero caído, con más de veinte kilos de armadura, apenas podía levantarse."
+ },
+ {
+  "acts": [
+   {
+    "act": "charge",
+    "weapon": "spear"
+   }
+  ],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 69,
+  "start": 426.55,
+  "end": 437.26,
+  "text": "Al mismo tiempo, los lansquenetes imperiales derrotaban a la infantería mercenaria del rey francés, y la guarnición de Antonio de Leyva salía por fin de Pavía para atacar por la espalda."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 70,
+  "start": 437.26,
+  "end": 441.51,
+  "text": "En unas cuatro horas, el gran ejército de Francia se había hundido."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 71,
+  "start": 441.51,
+  "end": 443.69,
+  "text": "La captura del rey"
+ },
+ {
+  "acts": [
+   {
+    "act": "strike",
+    "weapon": "gladius"
+   }
+  ],
+  "roles": [
+   "noble_c"
+  ],
+  "light": null,
+  "settings": [],
+  "line": 72,
+  "start": 443.69,
+  "end": 450.45,
+  "text": "En medio del caos, el rey Francisco seguía luchando, rodeado de los pocos nobles que quedaban a su lado."
+ },
+ {
+  "acts": [
+   {
+    "act": "collapse"
+   },
+   {
+    "act": "strike",
+    "weapon": "gladius"
+   }
+  ],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 73,
+  "start": 450.45,
+  "end": 454.5,
+  "text": "Muchos de los grandes señores de Francia ya habían muerto en el combate."
+ },
+ {
+  "acts": [
+   {
+    "act": "collapse"
+   }
+  ],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 74,
+  "start": 454.5,
+  "end": 459.48,
+  "text": "Su caballo cayó herido y el rey quedó en el suelo, con su pesada armadura."
+ },
+ {
+  "acts": [
+   {
+    "act": "throw",
+    "weapon": "pilum"
+   }
+  ],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 75,
+  "start": 459.48,
+  "end": 461.9,
+  "text": "Varios soldados se lanzaron sobre él."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 76,
+  "start": 461.9,
+  "end": 473.01,
+  "text": "La tradición recuerda los nombres de algunos de ellos: un vasco de Hernani llamado Juan de Urbieta, un granadino llamado Diego Dávila y un gallego, Alonso Pita da Veiga."
+ },
+ {
+  "acts": [],
+  "roles": [
+   "noble_c"
+  ],
+  "light": null,
+  "settings": [],
+  "line": 77,
+  "start": 473.01,
+  "end": 477.48,
+  "text": "Hombres de armas sin título de nobleza, frente al rey de Francia."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 78,
+  "start": 477.48,
+  "end": 480.7,
+  "text": "Según se cuenta, al principio no sabían quién era."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 79,
+  "start": 480.7,
+  "end": 485.25,
+  "text": "Pero la armadura, las joyas y la capa con lirios lo delataban."
+ },
+ {
+  "acts": [
+   {
+    "act": "write"
+   }
+  ],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 80,
+  "start": 485.25,
+  "end": 489.5,
+  "text": "Según las crónicas, Diego Dávila le quitó la manopla y el estoque."
+ },
+ {
+  "acts": [
+   {
+    "act": "surrender"
+   }
+  ],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 81,
+  "start": 489.5,
+  "end": 494.57,
+  "text": "Después, el rey se rindió formalmente ante el virrey Carlos de Lannoy."
+ },
+ {
+  "acts": [
+   {
+    "act": "write"
+   }
+  ],
+  "roles": [
+   "mujer"
+  ],
+  "light": "night",
+  "settings": [],
+  "line": 82,
+  "start": 494.57,
+  "end": 499.11,
+  "text": "Esa misma noche, ya prisionero, el rey escribió una carta a su madre."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 83,
+  "start": 499.11,
+  "end": 508.56,
+  "text": "De ella viene una frase que se haría famosa, aunque la versión popular es más corta que la original: «Todo se ha perdido, menos el honor»."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 84,
+  "start": 508.56,
+  "end": 510.7,
+  "text": "Prisionero en Madrid"
+ },
+ {
+  "acts": [
+   {
+    "act": "go"
+   }
+  ],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 85,
+  "start": 510.7,
+  "end": 513.54,
+  "text": "La noticia tardó días en llegar a España."
+ },
+ {
+  "acts": [
+   {
+    "act": "talk"
+   },
+   {
+    "act": "cheer"
+   }
+  ],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 86,
+  "start": 513.54,
+  "end": 520.3,
+  "text": "Cuando el emperador Carlos se enteró, en Madrid, la tradición dice que no celebró la victoria con grandes fiestas."
+ },
+ {
+  "acts": [
+   {
+    "act": "pray"
+   }
+  ],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 87,
+  "start": 520.3,
+  "end": 526.46,
+  "text": "Se retiró a rezar y pidió moderación, porque se había vencido a otro rey cristiano."
+ },
+ {
+  "acts": [
+   {
+    "act": "go"
+   }
+  ],
+  "roles": [],
+  "light": null,
+  "settings": [
+   "land_costa"
+  ],
+  "line": 88,
+  "start": 526.46,
+  "end": 532.31,
+  "text": "Francisco fue llevado a España por mar y llegó a Madrid en agosto de 1525."
+ },
+ {
+  "acts": [
+   {
+    "act": "talk"
+   }
+  ],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 89,
+  "start": 532.31,
+  "end": 543.42,
+  "text": "La tradición popular dice que estuvo preso en la torre de los Lujanes, en la actual plaza de la Villa, aunque muchos historiadores creen que en realidad se alojó en el antiguo alcázar de la ciudad."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 90,
+  "start": 543.42,
+  "end": 546.8,
+  "text": "En total, su cautiverio duró más de un año."
+ },
+ {
+  "acts": [
+   {
+    "act": "weak"
+   },
+   {
+    "act": "go"
+   },
+   {
+    "act": "argue"
+   }
+  ],
+  "roles": [],
+  "light": null,
+  "settings": [
+   "land_costa"
+  ],
+  "line": 91,
+  "start": 546.8,
+  "end": 553.78,
+  "text": "Allí enfermó gravemente, y su hermana Margarita viajó desde Francia para visitarlo y negociar su libertad."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 92,
+  "start": 553.78,
+  "end": 557.91,
+  "text": "En enero de 1526 firmó el Tratado de Madrid."
+ },
+ {
+  "acts": [
+   {
+    "act": "surrender"
+   }
+  ],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 93,
+  "start": 557.91,
+  "end": 562.42,
+  "text": "Francisco renunciaba a Italia y entregaba a Carlos el ducado de Borgoña."
+ },
+ {
+  "acts": [],
+  "roles": [
+   "nino"
+  ],
+  "light": null,
+  "settings": [],
+  "line": 94,
+  "start": 562.42,
+  "end": 567.76,
+  "text": "Para garantizar el acuerdo, sus dos hijos pequeños tuvieron que venir a España como rehenes."
+ },
+ {
+  "acts": [
+   {
+    "act": "go"
+   }
+  ],
+  "roles": [
+   "nino"
+  ],
+  "light": null,
+  "settings": [
+   "river"
+  ],
+  "line": 95,
+  "start": 567.76,
+  "end": 575.21,
+  "text": "El intercambio se hizo en medio del río Bidasoa, en la frontera: el rey cruzó hacia Francia y sus hijos hacia España."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 96,
+  "start": 575.21,
+  "end": 581.78,
+  "text": "Pero en cuanto pisó su tierra, Francisco declaró que había firmado obligado y que no pensaba cumplir el tratado."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 97,
+  "start": 581.78,
+  "end": 586.08,
+  "text": "La guerra entre los dos reyes continuaría durante muchos años más."
+ },
+ {
+  "acts": [],
+  "roles": [
+   "nino"
+  ],
+  "light": null,
+  "settings": [],
+  "line": 98,
+  "start": 586.08,
+  "end": 589.68,
+  "text": "Quienes más pagaron aquella promesa rota fueron sus hijos."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 99,
+  "start": 589.68,
+  "end": 605.28,
+  "text": "Los dos príncipes, de ocho y siete años, pasaron cerca de cuatro años en España, lejos de su familia, hasta que un nuevo acuerdo de paz, firmado en 1529, permitió por fin su regreso a Francia a cambio de un enorme rescate."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 100,
+  "start": 605.28,
+  "end": 607.98,
+  "text": "El nacimiento de una leyenda"
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 101,
+  "start": 607.98,
+  "end": 610.37,
+  "text": "¿Por qué es tan importante Pavía?"
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 102,
+  "start": 610.37,
+  "end": 613.19,
+  "text": "Porque fue mucho más que la captura de un rey."
+ },
+ {
+  "acts": [
+   {
+    "act": "hoe"
+   },
+   {
+    "act": "strike",
+    "weapon": "gladius"
+   }
+  ],
+  "roles": [],
+  "light": "morning",
+  "settings": [
+   "land_meseta",
+   "fire"
+  ],
+  "line": 103,
+  "start": 613.19,
+  "end": 625.39,
+  "text": "Aquella mañana se vio algo nuevo en los campos de batalla de Europa: la caballería pesada, que había dominado la guerra durante siglos, había sido derrotada por soldados de a pie con armas de fuego."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 104,
+  "start": 625.39,
+  "end": 632.77,
+  "text": "La combinación de picas y arcabuces, bien organizada y disciplinada, se convirtió en la base de la infantería española."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 105,
+  "start": 632.77,
+  "end": 638.69,
+  "text": "En Pavía, los soldados españoles todavía se organizaban en unidades llamadas coronelías."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 106,
+  "start": 638.69,
+  "end": 650.16,
+  "text": "Pero pocos años después, en la década de 1530, esas unidades se reorganizaron y recibieron un nombre que haría temblar a Europa durante más de un siglo: los Tercios."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [
+   "fire"
+  ],
+  "line": 107,
+  "start": 650.16,
+  "end": 654.33,
+  "text": "Pavía fue, en cierto modo, su bautismo de fuego."
+ },
+ {
+  "acts": [
+   {
+    "act": "look_far"
+   }
+  ],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 108,
+  "start": 654.33,
+  "end": 661.43,
+  "text": "Hoy, en las afueras de Pavía, todavía se puede pasear por lo que queda del parque de Mirabello y ver restos de sus muros."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 109,
+  "start": 661.43,
+  "end": 667.49,
+  "text": "Y en Madrid sigue en pie la torre de los Lujanes, que la leyenda asocia con el rey prisionero."
+ },
+ {
+  "acts": [
+   {
+    "act": "strike",
+    "weapon": "gladius"
+   }
+  ],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 110,
+  "start": 667.49,
+  "end": 671.82,
+  "text": "Y ahora cuéntanos tú: ¿conocías la historia de la batalla de Pavía?"
+ },
+ {
+  "acts": [
+   {
+    "act": "talk"
+   }
+  ],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 111,
+  "start": 671.82,
+  "end": 675.0,
+  "text": "¿Habías oído hablar de los soldados que capturaron al rey?"
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 112,
+  "start": 675.0,
+  "end": 676.88,
+  "text": "Te leemos en los comentarios."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 113,
+  "start": 676.88,
+  "end": 679.86,
+  "text": "Si te ha gustado, suscríbete a Hispania Cotidiana."
+ },
+ {
+  "acts": [
+   {
+    "act": "surrender"
+   },
+   {
+    "act": "go"
+   },
+   {
+    "act": "strike",
+    "weapon": "gladius"
+   }
+  ],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 114,
+  "start": 679.86,
+  "end": 690.02,
+  "text": "En el próximo capítulo de nuestra serie sobre los Tercios viajaremos a Rocroi, en 1643, la batalla que, según se dice, puso fin a su leyenda."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 115,
+  "start": 690.02,
+  "end": 690.94,
+  "text": "Nos vemos allí."
+ }
+]

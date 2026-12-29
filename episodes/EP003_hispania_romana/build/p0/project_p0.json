@@ -1,0 +1,1516 @@
+{
+ "width": 1920,
+ "height": 1080,
+ "fps": 25,
+ "language": "es",
+ "audio": "mix_p0.wav",
+ "lip": "rms",
+ "subtitles": "subs_p0.srt",
+ "scenes": [
+  {
+   "id": "S001",
+   "start": 0,
+   "end": 2.45,
+   "background": "../../maps/galia.png",
+   "zoom_start": 1.0,
+   "zoom": 1.05,
+   "layers": [
+    {
+     "text": "58 antes de Cristo",
+     "x": 0.5,
+     "y": 0.14,
+     "size": 0.085,
+     "box": "#2b201add",
+     "color": "#f5ecd2",
+     "pop": true
+    }
+   ]
+  },
+  {
+   "id": "S002",
+   "start": 2.45,
+   "end": 5.43,
+   "background": "../../maps/galia.png",
+   "zoom_start": 1.05,
+   "zoom": 1.08,
+   "layers": [
+    {
+     "text": "58 antes de Cristo",
+     "x": 0.5,
+     "y": 0.14,
+     "size": 0.085,
+     "box": "#2b201add",
+     "color": "#f5ecd2"
+    },
+    {
+     "line": [
+      [
+       0.6367,
+       0.8632
+      ],
+      [
+       0.6,
+       0.66
+      ],
+      [
+       0.5828,
+       0.4821
+      ]
+     ],
+     "color": "#a8322b",
+     "outline": "#2b201a",
+     "width": 0.009,
+     "draw": 1.2
+    },
+    {
+     "line": [
+      [
+       0.6367,
+       0.8632
+      ],
+      [
+       0.66,
+       0.62
+      ],
+      [
+       0.6014,
+       0.4168
+      ]
+     ],
+     "color": "#a8322b",
+     "outline": "#2b201a",
+     "width": 0.009,
+     "draw": 1.5,
+     "appear": 0.4
+    },
+    {
+     "line": [
+      [
+       0.6367,
+       0.8632
+      ],
+      [
+       0.55,
+       0.55
+      ],
+      [
+       0.5142,
+       0.3
+      ],
+      [
+       0.5609,
+       0.1158
+      ]
+     ],
+     "color": "#a8322b",
+     "outline": "#2b201a",
+     "width": 0.009,
+     "draw": 1.8,
+     "appear": 0.8
+    }
+   ]
+  },
+  {
+   "id": "S003",
+   "start": 5.43,
+   "end": 8.75,
+   "background": "../../maps/galia.png",
+   "zoom_start": 1.08,
+   "zoom": 1.0,
+   "layers": [
+    {
+     "image": "../../maps/galia_roma.png",
+     "full": true,
+     "wipe": "up",
+     "wipe_time": 2.2
+    },
+    {
+     "counter": [
+      58,
+      50
+     ],
+     "fmt": "{} antes de Cristo",
+     "count": [
+      0,
+      2.4
+     ],
+     "x": 0.5,
+     "y": 0.14,
+     "size": 0.085,
+     "box": "#2b201add",
+     "color": "#f5ecd2"
+    },
+    {
+     "text": "ROMANA",
+     "x": 0.5,
+     "y": 0.5,
+     "size": 0.13,
+     "box": "#a8322bee",
+     "color": "#f5ecd2",
+     "appear": 2.3,
+     "pop": true,
+     "rotate": 8
+    }
+   ]
+  },
+  {
+   "id": "S004",
+   "start": 8.75,
+   "end": 10.96,
+   "background": "../../maps/iberia_clean.png",
+   "zoom_start": 1.15,
+   "zoom": 1.0,
+   "layers": [
+    {
+     "text": "H I S P A N I A",
+     "x": 0.5,
+     "y": 0.5,
+     "size": 0.1,
+     "box": null,
+     "color": "#2b201a",
+     "fade": 0.6,
+     "stroke": "#f5ecd2"
+    }
+   ]
+  },
+  {
+   "id": "S005",
+   "start": 10.96,
+   "end": 15.12,
+   "background": "../../maps/iberia_clean.png",
+   "zoom_start": 1.0,
+   "zoom": 1.18,
+   "focus_x": 0.82,
+   "focus_y": 0.25,
+   "layers": [
+    {
+     "line": [
+      [
+       0.99,
+       0.3
+      ],
+      [
+       0.88,
+       0.27
+      ],
+      [
+       0.7971,
+       0.2407
+      ]
+     ],
+     "color": "#a8322b",
+     "outline": "#2b201a",
+     "width": 0.009,
+     "draw": 1.6,
+     "dash": [
+      0.02,
+      0.01
+     ]
+    },
+    {
+     "text": "218 antes de Cristo",
+     "x": 0.22,
+     "y": 0.14,
+     "size": 0.085,
+     "box": "#2b201add",
+     "color": "#f5ecd2",
+     "appear": 0.3,
+     "pop": true
+    },
+    {
+     "text": "•",
+     "x": 0.7971,
+     "y": 0.2527,
+     "size": 0.09,
+     "color": "#a8322b",
+     "box": null,
+     "appear": 1.7,
+     "pop": true,
+     "world": true
+    }
+   ]
+  },
+  {
+   "id": "S006",
+   "start": 15.12,
+   "end": 19.19,
+   "background": "../../maps/iberia_clean.png",
+   "zoom_start": 1.0,
+   "zoom": 1.03,
+   "layers": [
+    {
+     "image": "../../maps/hisp_st1.png",
+     "full": true,
+     "appear": 0,
+     "fade": 0.45,
+     "disappear": 1.5
+    },
+    {
+     "image": "../../maps/hisp_st2.png",
+     "full": true,
+     "appear": 1.0,
+     "fade": 0.45,
+     "disappear": 2.5
+    },
+    {
+     "image": "../../maps/hisp_st3.png",
+     "full": true,
+     "appear": 2.0,
+     "fade": 0.45,
+     "disappear": 3.5
+    },
+    {
+     "image": "../../maps/hisp_st4.png",
+     "full": true,
+     "appear": 3.0,
+     "fade": 0.45
+    },
+    {
+     "counter": [
+      218,
+      19
+     ],
+     "fmt": "{} antes de Cristo",
+     "count": [
+      0,
+      3.7
+     ],
+     "x": 0.5,
+     "y": 0.12,
+     "size": 0.085,
+     "box": "#2b201add",
+     "color": "#f5ecd2"
+    }
+   ]
+  },
+  {
+   "id": "S007",
+   "start": 19.19,
+   "end": 21.14,
+   "background": "../../maps/iberia_clean.png",
+   "zoom_start": 1.03,
+   "zoom": 1.07,
+   "layers": [
+    {
+     "image": "../../maps/hisp_st4.png",
+     "full": true,
+     "appear": 0,
+     "fade": 0.45
+    },
+    {
+     "image": "../../gfx/dark.png",
+     "full": true,
+     "fade": 0.3
+    },
+    {
+     "text": "≈ 200 AÑOS",
+     "x": 0.5,
+     "y": 0.5,
+     "size": 0.15,
+     "box": "#a8322bee",
+     "color": "#f5ecd2",
+     "pop": true
+    }
+   ]
+  },
+  {
+   "id": "S008",
+   "start": 21.14,
+   "end": 23.63,
+   "background": "paint:../../paint/meseta_march.json",
+   "zoom_start": 1.0,
+   "zoom": 1.04,
+   "fx": [
+    {
+     "type": "motes",
+     "box": [
+      0,
+      0.6,
+      1,
+      1
+     ],
+     "count": 20,
+     "size": 0.003,
+     "color": "#e8d9b0",
+     "alpha": 0.4,
+     "front": true
+    }
+   ],
+   "layers": [
+    {
+     "puppet": {
+      "vector": "defender",
+      "palette": {
+       "headgear": "montefortino",
+       "prop": "scutum",
+       "footwear": "caligae",
+       "tunic": "#9a9890",
+       "quilt": "#6f6d66",
+       "trousers": "#dca27c",
+       "belt": "#7a2a20",
+       "boot": "#6b4a2f"
+      }
+     },
+     "anim": {
+      "type": "walk",
+      "steps": 2.0,
+      "hip": 22,
+      "knee": 34,
+      "arm": 16,
+      "arm_f": 0.25
+     },
+     "height": 0.19,
+     "path": [
+      [
+       -0.5,
+       0.8
+      ],
+      [
+       0.050000000000000044,
+       0.8
+      ]
+     ],
+     "move_ease": "linear",
+     "phase": 1
+    },
+    {
+     "puppet": {
+      "vector": "defender",
+      "palette": {
+       "headgear": "montefortino",
+       "prop": "scutum",
+       "footwear": "caligae",
+       "tunic": "#9a9890",
+       "quilt": "#6f6d66",
+       "trousers": "#dca27c",
+       "belt": "#7a2a20",
+       "boot": "#6b4a2f"
+      }
+     },
+     "anim": {
+      "type": "walk",
+      "steps": 2.0,
+      "hip": 22,
+      "knee": 34,
+      "arm": 16,
+      "arm_f": 0.25
+     },
+     "height": 0.19,
+     "path": [
+      [
+       -0.41000000000000003,
+       0.8
+      ],
+      [
+       0.14,
+       0.8
+      ]
+     ],
+     "move_ease": "linear",
+     "phase": 2
+    },
+    {
+     "puppet": {
+      "vector": "defender",
+      "palette": {
+       "headgear": "montefortino",
+       "prop": "scutum",
+       "footwear": "caligae",
+       "tunic": "#9a9890",
+       "quilt": "#6f6d66",
+       "trousers": "#dca27c",
+       "belt": "#7a2a20",
+       "boot": "#6b4a2f"
+      }
+     },
+     "anim": {
+      "type": "walk",
+      "steps": 2.0,
+      "hip": 22,
+      "knee": 34,
+      "arm": 16,
+      "arm_f": 0.25
+     },
+     "height": 0.19,
+     "path": [
+      [
+       -0.32,
+       0.8
+      ],
+      [
+       0.23000000000000004,
+       0.8
+      ]
+     ],
+     "move_ease": "linear",
+     "phase": 0
+    },
+    {
+     "puppet": {
+      "vector": "defender",
+      "palette": {
+       "headgear": "montefortino",
+       "prop": "scutum",
+       "footwear": "caligae",
+       "tunic": "#9a9890",
+       "quilt": "#6f6d66",
+       "trousers": "#dca27c",
+       "belt": "#7a2a20",
+       "boot": "#6b4a2f"
+      }
+     },
+     "anim": {
+      "type": "walk",
+      "steps": 2.0,
+      "hip": 22,
+      "knee": 34,
+      "arm": 16,
+      "arm_f": 0.25
+     },
+     "height": 0.19,
+     "path": [
+      [
+       -0.22999999999999998,
+       0.8
+      ],
+      [
+       0.32000000000000006,
+       0.8
+      ]
+     ],
+     "move_ease": "linear",
+     "phase": 1
+    },
+    {
+     "puppet": {
+      "vector": "defender",
+      "palette": {
+       "headgear": "montefortino",
+       "prop": "scutum",
+       "footwear": "caligae",
+       "tunic": "#9a9890",
+       "quilt": "#6f6d66",
+       "trousers": "#dca27c",
+       "belt": "#7a2a20",
+       "boot": "#6b4a2f"
+      }
+     },
+     "anim": {
+      "type": "walk",
+      "steps": 2.0,
+      "hip": 22,
+      "knee": 34,
+      "arm": 16,
+      "arm_f": 0.25
+     },
+     "height": 0.19,
+     "path": [
+      [
+       -0.14,
+       0.8
+      ],
+      [
+       0.41000000000000003,
+       0.8
+      ]
+     ],
+     "move_ease": "linear",
+     "phase": 2
+    },
+    {
+     "puppet": {
+      "vector": "defender",
+      "palette": {
+       "headgear": "montefortino",
+       "prop": "scutum",
+       "footwear": "caligae",
+       "tunic": "#9a9890",
+       "quilt": "#6f6d66",
+       "trousers": "#dca27c",
+       "belt": "#7a2a20",
+       "boot": "#6b4a2f"
+      }
+     },
+     "anim": {
+      "type": "walk",
+      "steps": 2.0,
+      "hip": 22,
+      "knee": 34,
+      "arm": 16,
+      "arm_f": 0.25
+     },
+     "height": 0.19,
+     "path": [
+      [
+       -0.050000000000000044,
+       0.8
+      ],
+      [
+       0.5,
+       0.8
+      ]
+     ],
+     "move_ease": "linear",
+     "phase": 0
+    },
+    {
+     "puppet": {
+      "vector": "defender",
+      "palette": {
+       "headgear": "montefortino",
+       "prop": "scutum",
+       "footwear": "caligae",
+       "tunic": "#9a9890",
+       "quilt": "#6f6d66",
+       "trousers": "#dca27c",
+       "belt": "#7a2a20",
+       "boot": "#6b4a2f"
+      }
+     },
+     "anim": {
+      "type": "walk",
+      "steps": 2.0,
+      "hip": 22,
+      "knee": 34,
+      "arm": 16,
+      "arm_f": 0.25
+     },
+     "height": 0.19,
+     "path": [
+      [
+       0.040000000000000036,
+       0.8
+      ],
+      [
+       0.5900000000000001,
+       0.8
+      ]
+     ],
+     "move_ease": "linear",
+     "phase": 1
+    },
+    {
+     "puppet": {
+      "vector": "defender",
+      "palette": {
+       "headgear": "montefortino",
+       "prop": "scutum",
+       "footwear": "caligae",
+       "tunic": "#9a9890",
+       "quilt": "#6f6d66",
+       "trousers": "#dca27c",
+       "belt": "#7a2a20",
+       "boot": "#6b4a2f"
+      }
+     },
+     "anim": {
+      "type": "walk",
+      "steps": 2.0,
+      "hip": 22,
+      "knee": 34,
+      "arm": 16,
+      "arm_f": 0.25
+     },
+     "height": 0.19,
+     "path": [
+      [
+       0.13,
+       0.8
+      ],
+      [
+       0.68,
+       0.8
+      ]
+     ],
+     "move_ease": "linear",
+     "phase": 2
+    },
+    {
+     "puppet": {
+      "vector": "defender",
+      "palette": {
+       "headgear": "montefortino",
+       "prop": "scutum",
+       "footwear": "caligae",
+       "tunic": "#9a9890",
+       "quilt": "#6f6d66",
+       "trousers": "#dca27c",
+       "belt": "#7a2a20",
+       "boot": "#6b4a2f"
+      }
+     },
+     "anim": {
+      "type": "walk",
+      "steps": 2.0,
+      "hip": 22,
+      "knee": 34,
+      "arm": 16,
+      "arm_f": 0.25
+     },
+     "height": 0.19,
+     "path": [
+      [
+       0.21999999999999997,
+       0.8
+      ],
+      [
+       0.77,
+       0.8
+      ]
+     ],
+     "move_ease": "linear",
+     "phase": 0
+    },
+    {
+     "puppet": {
+      "vector": "defender",
+      "palette": {
+       "headgear": "montefortino",
+       "prop": "scutum",
+       "footwear": "caligae",
+       "tunic": "#9a9890",
+       "quilt": "#6f6d66",
+       "trousers": "#dca27c",
+       "belt": "#7a2a20",
+       "boot": "#6b4a2f"
+      }
+     },
+     "anim": {
+      "type": "walk",
+      "steps": 2.0,
+      "hip": 22,
+      "knee": 34,
+      "arm": 16,
+      "arm_f": 0.25
+     },
+     "height": 0.19,
+     "path": [
+      [
+       0.30999999999999994,
+       0.8
+      ],
+      [
+       0.86,
+       0.8
+      ]
+     ],
+     "move_ease": "linear",
+     "phase": 1
+    },
+    {
+     "puppet": {
+      "vector": "defender",
+      "palette": {
+       "headgear": "montefortino",
+       "prop": "scutum",
+       "footwear": "caligae",
+       "tunic": "#9a9890",
+       "quilt": "#6f6d66",
+       "trousers": "#dca27c",
+       "belt": "#7a2a20",
+       "boot": "#6b4a2f"
+      }
+     },
+     "anim": {
+      "type": "walk",
+      "steps": 2.0,
+      "hip": 22,
+      "knee": 34,
+      "arm": 16,
+      "arm_f": 0.25
+     },
+     "height": 0.19,
+     "path": [
+      [
+       0.3999999999999999,
+       0.8
+      ],
+      [
+       0.95,
+       0.8
+      ]
+     ],
+     "move_ease": "linear",
+     "phase": 2
+    },
+    {
+     "puppet": {
+      "vector": "defender",
+      "palette": {
+       "headgear": "montefortino",
+       "prop": "scutum",
+       "footwear": "caligae",
+       "tunic": "#9a9890",
+       "quilt": "#6f6d66",
+       "trousers": "#dca27c",
+       "belt": "#7a2a20",
+       "boot": "#6b4a2f"
+      }
+     },
+     "anim": {
+      "type": "walk",
+      "steps": 2.0,
+      "hip": 22,
+      "knee": 34,
+      "arm": 16,
+      "arm_f": 0.25
+     },
+     "height": 0.27,
+     "path": [
+      [
+       -0.55,
+       0.87
+      ],
+      [
+       0.0,
+       0.87
+      ]
+     ],
+     "move_ease": "linear",
+     "phase": 0
+    },
+    {
+     "puppet": {
+      "vector": "defender",
+      "palette": {
+       "headgear": "montefortino",
+       "prop": "scutum",
+       "footwear": "caligae",
+       "tunic": "#9a9890",
+       "quilt": "#6f6d66",
+       "trousers": "#dca27c",
+       "belt": "#7a2a20",
+       "boot": "#6b4a2f"
+      }
+     },
+     "anim": {
+      "type": "walk",
+      "steps": 2.0,
+      "hip": 22,
+      "knee": 34,
+      "arm": 16,
+      "arm_f": 0.25
+     },
+     "height": 0.27,
+     "path": [
+      [
+       -0.44000000000000006,
+       0.87
+      ],
+      [
+       0.10999999999999999,
+       0.87
+      ]
+     ],
+     "move_ease": "linear",
+     "phase": 1
+    },
+    {
+     "puppet": {
+      "vector": "defender",
+      "palette": {
+       "headgear": "montefortino",
+       "prop": "scutum",
+       "footwear": "caligae",
+       "tunic": "#9a9890",
+       "quilt": "#6f6d66",
+       "trousers": "#dca27c",
+       "belt": "#7a2a20",
+       "boot": "#6b4a2f"
+      }
+     },
+     "anim": {
+      "type": "walk",
+      "steps": 2.0,
+      "hip": 22,
+      "knee": 34,
+      "arm": 16,
+      "arm_f": 0.25
+     },
+     "height": 0.27,
+     "path": [
+      [
+       -0.33000000000000007,
+       0.87
+      ],
+      [
+       0.21999999999999997,
+       0.87
+      ]
+     ],
+     "move_ease": "linear",
+     "phase": 2
+    },
+    {
+     "puppet": {
+      "vector": "defender",
+      "palette": {
+       "headgear": "montefortino",
+       "prop": "scutum",
+       "footwear": "caligae",
+       "tunic": "#9a9890",
+       "quilt": "#6f6d66",
+       "trousers": "#dca27c",
+       "belt": "#7a2a20",
+       "boot": "#6b4a2f"
+      }
+     },
+     "anim": {
+      "type": "walk",
+      "steps": 2.0,
+      "hip": 22,
+      "knee": 34,
+      "arm": 16,
+      "arm_f": 0.25
+     },
+     "height": 0.27,
+     "path": [
+      [
+       -0.22000000000000003,
+       0.87
+      ],
+      [
+       0.33,
+       0.87
+      ]
+     ],
+     "move_ease": "linear",
+     "phase": 0
+    },
+    {
+     "puppet": {
+      "vector": "defender",
+      "palette": {
+       "headgear": "montefortino",
+       "prop": "scutum",
+       "footwear": "caligae",
+       "tunic": "#9a9890",
+       "quilt": "#6f6d66",
+       "trousers": "#dca27c",
+       "belt": "#7a2a20",
+       "boot": "#6b4a2f"
+      }
+     },
+     "anim": {
+      "type": "walk",
+      "steps": 2.0,
+      "hip": 22,
+      "knee": 34,
+      "arm": 16,
+      "arm_f": 0.25
+     },
+     "height": 0.27,
+     "path": [
+      [
+       -0.11000000000000004,
+       0.87
+      ],
+      [
+       0.44,
+       0.87
+      ]
+     ],
+     "move_ease": "linear",
+     "phase": 1
+    },
+    {
+     "puppet": {
+      "vector": "defender",
+      "palette": {
+       "headgear": "montefortino",
+       "prop": "scutum",
+       "footwear": "caligae",
+       "tunic": "#9a9890",
+       "quilt": "#6f6d66",
+       "trousers": "#dca27c",
+       "belt": "#7a2a20",
+       "boot": "#6b4a2f"
+      }
+     },
+     "anim": {
+      "type": "walk",
+      "steps": 2.0,
+      "hip": 22,
+      "knee": 34,
+      "arm": 16,
+      "arm_f": 0.25
+     },
+     "height": 0.27,
+     "path": [
+      [
+       0.0,
+       0.87
+      ],
+      [
+       0.55,
+       0.87
+      ]
+     ],
+     "move_ease": "linear",
+     "phase": 2
+    },
+    {
+     "puppet": {
+      "vector": "defender",
+      "palette": {
+       "headgear": "montefortino",
+       "prop": "scutum",
+       "footwear": "caligae",
+       "tunic": "#9a9890",
+       "quilt": "#6f6d66",
+       "trousers": "#dca27c",
+       "belt": "#7a2a20",
+       "boot": "#6b4a2f"
+      }
+     },
+     "anim": {
+      "type": "walk",
+      "steps": 2.0,
+      "hip": 22,
+      "knee": 34,
+      "arm": 16,
+      "arm_f": 0.25
+     },
+     "height": 0.27,
+     "path": [
+      [
+       0.10999999999999999,
+       0.87
+      ],
+      [
+       0.66,
+       0.87
+      ]
+     ],
+     "move_ease": "linear",
+     "phase": 0
+    },
+    {
+     "puppet": {
+      "vector": "defender",
+      "palette": {
+       "headgear": "montefortino",
+       "prop": "scutum",
+       "footwear": "caligae",
+       "tunic": "#9a9890",
+       "quilt": "#6f6d66",
+       "trousers": "#dca27c",
+       "belt": "#7a2a20",
+       "boot": "#6b4a2f"
+      }
+     },
+     "anim": {
+      "type": "walk",
+      "steps": 2.0,
+      "hip": 22,
+      "knee": 34,
+      "arm": 16,
+      "arm_f": 0.25
+     },
+     "height": 0.27,
+     "path": [
+      [
+       0.21999999999999997,
+       0.87
+      ],
+      [
+       0.77,
+       0.87
+      ]
+     ],
+     "move_ease": "linear",
+     "phase": 1
+    },
+    {
+     "puppet": {
+      "vector": "defender",
+      "palette": {
+       "headgear": "montefortino",
+       "prop": "scutum",
+       "footwear": "caligae",
+       "tunic": "#9a9890",
+       "quilt": "#6f6d66",
+       "trousers": "#dca27c",
+       "belt": "#7a2a20",
+       "boot": "#6b4a2f"
+      }
+     },
+     "anim": {
+      "type": "walk",
+      "steps": 2.0,
+      "hip": 22,
+      "knee": 34,
+      "arm": 16,
+      "arm_f": 0.25
+     },
+     "height": 0.27,
+     "path": [
+      [
+       0.32999999999999996,
+       0.87
+      ],
+      [
+       0.88,
+       0.87
+      ]
+     ],
+     "move_ease": "linear",
+     "phase": 2
+    },
+    {
+     "puppet": {
+      "vector": "defender",
+      "palette": {
+       "headgear": "montefortino",
+       "prop": "scutum",
+       "footwear": "caligae",
+       "tunic": "#9a9890",
+       "quilt": "#6f6d66",
+       "trousers": "#dca27c",
+       "belt": "#7a2a20",
+       "boot": "#6b4a2f"
+      }
+     },
+     "anim": {
+      "type": "walk",
+      "steps": 2.0,
+      "hip": 22,
+      "knee": 34,
+      "arm": 16,
+      "arm_f": 0.25
+     },
+     "height": 0.27,
+     "path": [
+      [
+       0.43999999999999995,
+       0.87
+      ],
+      [
+       0.99,
+       0.87
+      ]
+     ],
+     "move_ease": "linear",
+     "phase": 0
+    },
+    {
+     "text": "+6 generaciones",
+     "x": 0.5,
+     "y": 0.13,
+     "size": 0.07,
+     "box": "#2b201add",
+     "color": "#f5ecd2",
+     "appear": 0.4,
+     "pop": true
+    }
+   ]
+  },
+  {
+   "id": "S009a",
+   "start": 23.63,
+   "end": 27.6,
+   "background": "../../maps/mediterraneo.png",
+   "zoom_start": 1.0,
+   "zoom": 1.04,
+   "layers": [
+    {
+     "image": "../../maps/med_italia.png",
+     "full": true,
+     "appear": 0,
+     "fade": 0.4
+    },
+    {
+     "image": "../../maps/med_cartago.png",
+     "full": true,
+     "appear": 0.7,
+     "fade": 0.4
+    },
+    {
+     "image": "../../maps/med_grecia.png",
+     "full": true,
+     "appear": 1.6,
+     "fade": 0.4
+    },
+    {
+     "image": "../../maps/med_egipto.png",
+     "full": true,
+     "appear": 2.6,
+     "fade": 0.4
+    }
+   ]
+  },
+  {
+   "id": "S009b",
+   "start": 27.6,
+   "end": 31.93,
+   "background": "../../maps/mediterraneo.png",
+   "zoom_start": 1.04,
+   "zoom": 1.35,
+   "focus_x": 0.0,
+   "focus_y": 0.45,
+   "layers": [
+    {
+     "image": "../../maps/med_italia.png",
+     "full": true,
+     "appear": 0,
+     "fade": 0
+    },
+    {
+     "image": "../../maps/med_cartago.png",
+     "full": true,
+     "appear": 0,
+     "fade": 0
+    },
+    {
+     "image": "../../maps/med_grecia.png",
+     "full": true,
+     "appear": 0,
+     "fade": 0
+    },
+    {
+     "image": "../../maps/med_egipto.png",
+     "full": true,
+     "appear": 0,
+     "fade": 0
+    },
+    {
+     "image": "../../maps/med_hispania.png",
+     "full": true,
+     "appear": 0.2,
+     "fade": 1.4
+    }
+   ]
+  },
+  {
+   "id": "S010a",
+   "start": 31.93,
+   "end": 35.3,
+   "background": "../../gfx/bg_blur.png",
+   "zoom_start": 1.0,
+   "zoom": 1.05,
+   "layers": [
+    {
+     "image": "../../gfx/calendar.png",
+     "x": 0.5,
+     "ground": 0.93,
+     "height": 0.76,
+     "pop": true
+    },
+    {
+     "image": "../../gfx/cloth.png",
+     "x": 0.5,
+     "ground": 0.955,
+     "height": 0.87,
+     "pop": true,
+     "appear": 0.05
+    }
+   ]
+  },
+  {
+   "id": "S010b",
+   "start": 35.3,
+   "end": 38.648,
+   "background": "../../maps/iberia_clean.png",
+   "zoom_start": 1.0,
+   "zoom": 1.25,
+   "focus_x": 0.56,
+   "focus_y": 0.33,
+   "layers": [
+    {
+     "image": "../../maps/celtiberos.png",
+     "full": true,
+     "fade": 0.5
+    },
+    {
+     "text": "?",
+     "x": 0.5627,
+     "y": 0.3349,
+     "size": 0.12,
+     "color": "#f5ecd2",
+     "box": "#a8322bee",
+     "appear": 1.0,
+     "pop": true,
+     "world": true
+    },
+    {
+     "text": "una ciudad celtíbera",
+     "x": 0.5,
+     "y": 0.13,
+     "size": 0.055,
+     "box": "#2b201add",
+     "color": "#f5ecd2",
+     "appear": 1.4,
+     "fade": 0.3
+    }
+   ]
+  },
+  {
+   "id": "S011",
+   "start": 38.648,
+   "end": 41.51,
+   "background": "../../gfx/bg_blur.png",
+   "zoom_start": 1.05,
+   "zoom": 1.1,
+   "layers": [
+    {
+     "image": "../../gfx/calendar.png",
+     "x": 0.5,
+     "ground": 0.93,
+     "height": 0.76
+    },
+    {
+     "image": "../../gfx/cloth.png",
+     "x": 0.5,
+     "ground": 0.955,
+     "height": 0.87,
+     "path": [
+      [
+       0.5,
+       0.95
+      ],
+      [
+       0.5,
+       -0.05
+      ]
+     ],
+     "appear": 0,
+     "disappear": 2.0,
+     "move_ease": "smooth"
+    }
+   ]
+  },
+  {
+   "id": "S012",
+   "start": 41.51,
+   "end": 44.9,
+   "background": "../../gfx/bg_blur.png",
+   "zoom_start": 1.1,
+   "zoom": 1.0,
+   "layers": [
+    {
+     "image": "../../gfx/calendar.png",
+     "x": 0.5,
+     "ground": 0.93,
+     "height": 0.76
+    },
+    {
+     "image": "../../gfx/cloth.png",
+     "x": 0.5,
+     "ground": 0.955,
+     "height": 0.87,
+     "path": [
+      [
+       0.5,
+       -0.05
+      ],
+      [
+       0.5,
+       0.95
+      ]
+     ],
+     "appear": 1.2,
+     "disappear": 3.4
+    },
+    {
+     "text": "Al final del vídeo",
+     "x": 0.5,
+     "y": 0.12,
+     "size": 0.06,
+     "box": "#2b201add",
+     "color": "#f5ecd2",
+     "appear": 1.8,
+     "pop": true
+    }
+   ]
+  },
+  {
+   "id": "S013",
+   "start": 44.9,
+   "end": 47.21,
+   "background": "../../maps/iberia_clean.png",
+   "zoom_start": 1.0,
+   "zoom": 1.06,
+   "layers": [
+    {
+     "image": "../../gfx/dark.png",
+     "full": true
+    },
+    {
+     "text": "¿POR QUÉ?",
+     "x": 0.5,
+     "y": 0.5,
+     "size": 0.16,
+     "box": "#a8322bee",
+     "color": "#f5ecd2",
+     "pop": true
+    }
+   ]
+  },
+  {
+   "id": "S014",
+   "start": 47.21,
+   "end": 49.4,
+   "background": "../../maps/iberia_clean.png",
+   "zoom_start": 1.06,
+   "zoom": 1.06,
+   "layers": [
+    {
+     "image": "../../gfx/dark.png",
+     "full": true
+    },
+    {
+     "image": "../../gfx/seal_I.png",
+     "x": 0.5,
+     "ground": 0.72,
+     "height": 0.42,
+     "appear": 0,
+     "pop": true,
+     "wobble": 4,
+     "bob_speed": 7
+    },
+    {
+     "text": "¿una sola razón?",
+     "x": 0.5,
+     "y": 0.14,
+     "size": 0.06,
+     "box": "#2b201add",
+     "color": "#f5ecd2",
+     "appear": 0.3
+    }
+   ]
+  },
+  {
+   "id": "S015",
+   "start": 49.4,
+   "end": 51.18,
+   "background": "../../maps/iberia_clean.png",
+   "zoom_start": 1.06,
+   "zoom": 1.0,
+   "layers": [
+    {
+     "image": "../../gfx/dark.png",
+     "full": true
+    },
+    {
+     "image": "../../gfx/seal_I.png",
+     "x": 0.18,
+     "ground": 0.66,
+     "height": 0.26,
+     "appear": 0.0,
+     "pop": true
+    },
+    {
+     "image": "../../gfx/seal_II.png",
+     "x": 0.34,
+     "ground": 0.66,
+     "height": 0.26,
+     "appear": 0.18,
+     "pop": true
+    },
+    {
+     "image": "../../gfx/seal_III.png",
+     "x": 0.5,
+     "ground": 0.66,
+     "height": 0.26,
+     "appear": 0.36,
+     "pop": true
+    },
+    {
+     "image": "../../gfx/seal_IV.png",
+     "x": 0.66,
+     "ground": 0.66,
+     "height": 0.26,
+     "appear": 0.54,
+     "pop": true
+    },
+    {
+     "image": "../../gfx/seal_V.png",
+     "x": 0.82,
+     "ground": 0.66,
+     "height": 0.26,
+     "appear": 0.72,
+     "pop": true
+    },
+    {
+     "text": "5 RAZONES",
+     "x": 0.5,
+     "y": 0.16,
+     "size": 0.09,
+     "box": "#2b201add",
+     "color": "#f5ecd2",
+     "appear": 1.0,
+     "pop": true
+    }
+   ]
+  },
+  {
+   "id": "S016",
+   "start": 51.18,
+   "end": 55.31,
+   "background": "../../maps/iberia_clean.png",
+   "zoom_start": 1.0,
+   "zoom": 1.0,
+   "layers": [
+    {
+     "image": "../../gfx/dark.png",
+     "full": true
+    },
+    {
+     "image": "../../gfx/seal_I.png",
+     "x": 0.14,
+     "ground": 0.4,
+     "height": 0.16
+    },
+    {
+     "image": "../../gfx/seal_II.png",
+     "x": 0.3,
+     "ground": 0.4,
+     "height": 0.16
+    },
+    {
+     "image": "../../gfx/seal_III.png",
+     "x": 0.7,
+     "ground": 0.4,
+     "height": 0.16
+    },
+    {
+     "image": "../../gfx/seal_IV.png",
+     "x": 0.86,
+     "ground": 0.4,
+     "height": 0.16
+    },
+    {
+     "image": "../../gfx/seal_V.png",
+     "x": 0.5,
+     "ground": 0.78,
+     "height": 0.5,
+     "appear": 0.1,
+     "pop": true,
+     "warps": [
+      {
+       "type": "shake",
+       "box": [
+        0,
+        0,
+        1,
+        1
+       ],
+       "amp": 0.008,
+       "feather": 0.05
+      }
+     ]
+    },
+    {
+     "text": "Roma contra Roma",
+     "x": 0.5,
+     "y": 0.14,
+     "size": 0.07,
+     "box": "#a8322bee",
+     "color": "#f5ecd2",
+     "appear": 1.2,
+     "pop": true
+    }
+   ]
+  }
+ ]
+}

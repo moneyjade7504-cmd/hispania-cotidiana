@@ -1,0 +1,1598 @@
+{
+ "total": 752.2,
+ "lines": [
+  {
+   "line": 1,
+   "text": "Año 58 antes de Cristo.",
+   "voStart": 0.04,
+   "voEnd": 2.14,
+   "expected": 2.35,
+   "start": 0.0,
+   "end": 2.45
+  },
+  {
+   "line": 2,
+   "text": "Julio César entra en la Galia con sus legiones.",
+   "voStart": 2.57,
+   "voEnd": 5.01,
+   "expected": 2.79,
+   "start": 2.45,
+   "end": 5.43
+  },
+  {
+   "line": 3,
+   "text": "Ocho años después, toda la Galia es romana.",
+   "voStart": 5.55,
+   "voEnd": 8.2,
+   "expected": 2.9,
+   "start": 5.43,
+   "end": 8.75
+  },
+  {
+   "line": 4,
+   "text": "Ahora mira la península en la que vives.",
+   "voStart": 8.87,
+   "voEnd": 10.65,
+   "expected": 2.46,
+   "start": 8.75,
+   "end": 10.96
+  },
+  {
+   "line": 5,
+   "text": "Roma desembarcó aquí en el año 218 antes de Cristo.",
+   "voStart": 11.08,
+   "voEnd": 14.88,
+   "expected": 3.94,
+   "start": 10.96,
+   "end": 15.12
+  },
+  {
+   "line": 6,
+   "text": "Y no terminó de conquistarla hasta el año 19 antes de Cristo.",
+   "voStart": 15.24,
+   "voEnd": 18.84,
+   "expected": 4.04,
+   "start": 15.12,
+   "end": 19.19
+  },
+  {
+   "line": 7,
+   "text": "Casi doscientos años.",
+   "voStart": 19.31,
+   "voEnd": 20.86,
+   "expected": 1.69,
+   "start": 19.19,
+   "end": 21.14
+  },
+  {
+   "line": 8,
+   "text": "Más de seis generaciones de soldados.",
+   "voStart": 21.26,
+   "voEnd": 23.27,
+   "expected": 2.41,
+   "start": 21.14,
+   "end": 23.63
+  },
+  {
+   "line": 9,
+   "text": "La misma Roma que derrotó a Cartago, que se hizo con Grecia y con Egipto, tardó en Hispania más que en casi ningún otro rincón de su imperio.",
+   "voStart": 23.75,
+   "voEnd": 31.37,
+   "expected": 7.43,
+   "start": 23.63,
+   "end": 31.93
+  },
+  {
+   "line": 10,
+   "text": "Y de aquella guerra tan larga nos ha quedado algo que usas cada año sin saberlo: por culpa de una ciudad celtíbera, Roma cambió el día en que empezaba su año político.",
+   "voStart": 32.05,
+   "voEnd": 38.48,
+   "expected": 8.64,
+   "start": 31.93,
+   "end": 38.648
+  },
+  {
+   "line": 11,
+   "text": "Y esa fecha te sonará: el 1 de enero.",
+   "voStart": 38.76,
+   "voEnd": 41.22,
+   "expected": 2.84,
+   "start": 38.648,
+   "end": 41.51
+  },
+  {
+   "line": 12,
+   "text": "Te lo cuento antes de que acabe este vídeo.",
+   "voStart": 41.63,
+   "voEnd": 44.45,
+   "expected": 2.57,
+   "start": 41.51,
+   "end": 44.9
+  },
+  {
+   "line": 13,
+   "text": "¿Por qué Hispania fue tan difícil?",
+   "voStart": 45.02,
+   "voEnd": 46.66,
+   "expected": 2.19,
+   "start": 44.9,
+   "end": 47.21
+  },
+  {
+   "line": 14,
+   "text": "No hubo una sola razón.",
+   "voStart": 47.33,
+   "voEnd": 49.02,
+   "expected": 1.69,
+   "start": 47.21,
+   "end": 49.4
+  },
+  {
+   "line": 15,
+   "text": "Hubo cinco.",
+   "voStart": 49.52,
+   "voEnd": 50.85,
+   "expected": 1.2,
+   "start": 49.4,
+   "end": 51.18
+  },
+  {
+   "line": 16,
+   "text": "Y la última tiene que ver con los propios romanos.",
+   "voStart": 51.3,
+   "voEnd": 54.94,
+   "expected": 2.9,
+   "start": 51.18,
+   "end": 55.31
+  },
+  {
+   "line": 17,
+   "text": "Bienvenido a Hispania Cotidiana.",
+   "voStart": 55.43,
+   "voEnd": 57.32,
+   "expected": 2.24,
+   "start": 55.31,
+   "end": 57.73
+  },
+  {
+   "line": 18,
+   "text": "Hoy viajamos a la Hispania de hace más de dos mil años.",
+   "voStart": 57.85,
+   "voEnd": 61.12,
+   "expected": 3.06,
+   "start": 57.73,
+   "end": 61.55
+  },
+  {
+   "line": 19,
+   "text": "Otoño del año 218 antes de Cristo.",
+   "voStart": 61.67,
+   "voEnd": 64.59,
+   "expected": 3.17,
+   "start": 61.55,
+   "end": 65.04
+  },
+  {
+   "line": 20,
+   "text": "En la costa de lo que hoy es Girona, en el puerto griego de Emporion, la actual Ampurias, desembarcan dos legiones romanas.",
+   "voStart": 65.16,
+   "voEnd": 72.78,
+   "expected": 7.05,
+   "start": 65.04,
+   "end": 73.1
+  },
+  {
+   "line": 21,
+   "text": "Las manda Cneo Cornelio Escipión.",
+   "voStart": 73.22,
+   "voEnd": 75.19,
+   "expected": 2.24,
+   "start": 73.1,
+   "end": 75.78
+  },
+  {
+   "line": 22,
+   "text": "Y aquí está la primera sorpresa: aquellos soldados no venían a conquistar Hispania.",
+   "voStart": 75.9,
+   "voEnd": 80.56,
+   "expected": 4.81,
+   "start": 75.78,
+   "end": 80.94
+  },
+  {
+   "line": 23,
+   "text": "Venían a cortar el paso a un hombre.",
+   "voStart": 81.06,
+   "voEnd": 83.11,
+   "expected": 2.24,
+   "start": 80.94,
+   "end": 83.52
+  },
+  {
+   "line": 24,
+   "text": "Aníbal.",
+   "voStart": 83.64,
+   "voEnd": 84.04,
+   "expected": 1.04,
+   "start": 83.52,
+   "end": 84.74
+  },
+  {
+   "line": 25,
+   "text": "Cartago, la gran rival de Roma, llevaba años instalada en el sur y el este de la península.",
+   "voStart": 84.86,
+   "voEnd": 90.3,
+   "expected": 5.25,
+   "start": 84.74,
+   "end": 90.64
+  },
+  {
+   "line": 26,
+   "text": "Tenía minas de plata, puertos y una capital nueva, Cartago Nova, la actual Cartagena.",
+   "voStart": 90.76,
+   "voEnd": 96.25,
+   "expected": 5.41,
+   "start": 90.64,
+   "end": 96.72
+  },
+  {
+   "line": 27,
+   "text": "Desde aquí había salido Aníbal con sus elefantes rumbo a Italia.",
+   "voStart": 96.84,
+   "voEnd": 100.09,
+   "expected": 3.61,
+   "start": 96.72,
+   "end": 100.51
+  },
+  {
+   "line": 28,
+   "text": "Roma quería quitarle su base, su dinero y sus soldados.",
+   "voStart": 100.63,
+   "voEnd": 104.07,
+   "expected": 3.44,
+   "start": 100.51,
+   "end": 104.48
+  },
+  {
+   "line": 29,
+   "text": "Hispania era, al principio, solo un frente de esa guerra.",
+   "voStart": 104.6,
+   "voEnd": 108.01,
+   "expected": 3.83,
+   "start": 104.48,
+   "end": 108.53
+  },
+  {
+   "line": 30,
+   "text": "La guerra contra Cartago la terminó en Hispania otro Escipión, el joven Publio, al que la historia llamaría el Africano.",
+   "voStart": 108.65,
+   "voEnd": 115.56,
+   "expected": 6.72,
+   "start": 108.53,
+   "end": 115.9
+  },
+  {
+   "line": 31,
+   "text": "En el 209 antes de Cristo tomó Cartago Nova en un ataque por sorpresa.",
+   "voStart": 116.02,
+   "voEnd": 120.25,
+   "expected": 4.76,
+   "start": 115.9,
+   "end": 120.72
+  },
+  {
+   "line": 32,
+   "text": "En el 206 venció en Ilipa, cerca de Sevilla, y los cartagineses dejaron la península para siempre.",
+   "voStart": 120.84,
+   "voEnd": 126.94,
+   "expected": 6.67,
+   "start": 120.72,
+   "end": 127.74
+  },
+  {
+   "line": 33,
+   "text": "Ese mismo año, Escipión dejó a sus soldados heridos en un lugar junto al Guadalquivir.",
+   "voStart": 127.86,
+   "voEnd": 132.1,
+   "expected": 4.86,
+   "start": 127.74,
+   "end": 132.47
+  },
+  {
+   "line": 34,
+   "text": "Lo llamaron Itálica.",
+   "voStart": 132.59,
+   "voEnd": 133.92,
+   "expected": 1.64,
+   "start": 132.47,
+   "end": 134.42
+  },
+  {
+   "line": 35,
+   "text": "Acuérdate de este nombre, porque volverá al final de la historia.",
+   "voStart": 134.54,
+   "voEnd": 137.47,
+   "expected": 3.94,
+   "start": 134.42,
+   "end": 138.37
+  },
+  {
+   "line": 36,
+   "text": "Cartago se había ido.",
+   "voStart": 138.49,
+   "voEnd": 139.82,
+   "expected": 1.64,
+   "start": 138.37,
+   "end": 140.42
+  },
+  {
+   "line": 37,
+   "text": "Pero Roma no se fue.",
+   "voStart": 140.54,
+   "voEnd": 141.92,
+   "expected": 1.53,
+   "start": 140.42,
+   "end": 142.59
+  },
+  {
+   "line": 38,
+   "text": "En el 197 antes de Cristo dividió lo que controlaba en dos provincias: Hispania Citerior, la más cercana, e Hispania Ulterior, la más lejana.",
+   "voStart": 142.71,
+   "voEnd": 151.99,
+   "expected": 9.18,
+   "start": 142.59,
+   "end": 152.51
+  },
+  {
+   "line": 39,
+   "text": "Cada año, dos gobernadores.",
+   "voStart": 152.63,
+   "voEnd": 154.41,
+   "expected": 2.24,
+   "start": 152.51,
+   "end": 154.66
+  },
+  {
+   "line": 40,
+   "text": "Cada año, impuestos y soldados que entregar.",
+   "voStart": 154.78,
+   "voEnd": 157.36,
+   "expected": 3.01,
+   "start": 154.66,
+   "end": 158.05
+  },
+  {
+   "line": 41,
+   "text": "Y aquí empieza el problema.",
+   "voStart": 158.17,
+   "voEnd": 159.72,
+   "expected": 1.91,
+   "start": 158.05,
+   "end": 160.23
+  },
+  {
+   "line": 42,
+   "text": "Porque lo que Roma tenía era la costa y algunos valles.",
+   "voStart": 160.35,
+   "voEnd": 163.37,
+   "expected": 3.12,
+   "start": 160.23,
+   "end": 163.74
+  },
+  {
+   "line": 43,
+   "text": "El resto de la península, más de la mitad, seguía siendo libre.",
+   "voStart": 163.86,
+   "voEnd": 167.33,
+   "expected": 4.04,
+   "start": 163.74,
+   "end": 167.88
+  },
+  {
+   "line": 44,
+   "text": "Y no tenía ninguna intención de dejar de serlo.",
+   "voStart": 168.0,
+   "voEnd": 170.62,
+   "expected": 2.79,
+   "start": 167.88,
+   "end": 171.59
+  },
+  {
+   "line": 45,
+   "text": "La primera razón está bajo tus pies.",
+   "voStart": 171.71,
+   "voEnd": 173.67,
+   "expected": 2.3,
+   "start": 171.59,
+   "end": 174.2
+  },
+  {
+   "line": 46,
+   "text": "La península es una de las tierras más montañosas de Europa.",
+   "voStart": 174.32,
+   "voEnd": 177.45,
+   "expected": 3.39,
+   "start": 174.2,
+   "end": 177.82
+  },
+  {
+   "line": 47,
+   "text": "En el centro, una meseta alta, fría en invierno y abrasadora en verano.",
+   "voStart": 177.94,
+   "voEnd": 182.82,
+   "expected": 4.43,
+   "start": 177.82,
+   "end": 183.2
+  },
+  {
+   "line": 48,
+   "text": "Alrededor, cordilleras: los Pirineos, el Sistema Ibérico, los montes de Cantabria, Sierra Morena.",
+   "voStart": 183.32,
+   "voEnd": 190.17,
+   "expected": 6.67,
+   "start": 183.2,
+   "end": 190.55
+  },
+  {
+   "line": 49,
+   "text": "Una legión romana era una máquina perfecta en terreno llano.",
+   "voStart": 190.67,
+   "voEnd": 193.96,
+   "expected": 3.44,
+   "start": 190.55,
+   "end": 194.39
+  },
+  {
+   "line": 50,
+   "text": "En un valle estrecho, entre bosques y riscos, era una columna larga y lenta.",
+   "voStart": 194.51,
+   "voEnd": 199.47,
+   "expected": 4.65,
+   "start": 194.39,
+   "end": 199.92
+  },
+  {
+   "line": 51,
+   "text": "Y quien conocía el monte decidía dónde y cuándo se luchaba.",
+   "voStart": 200.04,
+   "voEnd": 203.61,
+   "expected": 3.33,
+   "start": 199.92,
+   "end": 204.36
+  },
+  {
+   "line": 52,
+   "text": "La segunda razón es todavía más importante.",
+   "voStart": 204.48,
+   "voEnd": 207.05,
+   "expected": 2.68,
+   "start": 204.36,
+   "end": 207.53
+  },
+  {
+   "line": 53,
+   "text": "En Hispania no había un rey.",
+   "voStart": 207.65,
+   "voEnd": 209.5,
+   "expected": 1.91,
+   "start": 207.53,
+   "end": 210.14
+  },
+  {
+   "line": 54,
+   "text": "Cuando Roma venció al rey de Macedonia, el reino entero cayó con él.",
+   "voStart": 210.26,
+   "voEnd": 213.93,
+   "expected": 3.99,
+   "start": 210.14,
+   "end": 214.41
+  },
+  {
+   "line": 55,
+   "text": "Cuando cayó Cartago, cayó todo lo que Cartago gobernaba.",
+   "voStart": 214.53,
+   "voEnd": 217.86,
+   "expected": 3.55,
+   "start": 214.41,
+   "end": 218.31
+  },
+  {
+   "line": 56,
+   "text": "En Hispania eso no existía.",
+   "voStart": 218.43,
+   "voEnd": 220.31,
+   "expected": 1.91,
+   "start": 218.31,
+   "end": 220.79
+  },
+  {
+   "line": 57,
+   "text": "Había íberos en la costa, celtíberos en el interior, lusitanos al oeste, vacceos en el Duero, cántabros y astures en el norte.",
+   "voStart": 220.91,
+   "voEnd": 229.32,
+   "expected": 7.49,
+   "start": 220.79,
+   "end": 229.72
+  },
+  {
+   "line": 58,
+   "text": "Decenas de pueblos y cientos de ciudades, cada una con sus jefes y sus alianzas.",
+   "voStart": 229.84,
+   "voEnd": 235.14,
+   "expected": 4.54,
+   "start": 229.72,
+   "end": 235.49
+  },
+  {
+   "line": 59,
+   "text": "Un tratado con una ciudad no obligaba a la de al lado.",
+   "voStart": 235.61,
+   "voEnd": 238.4,
+   "expected": 3.01,
+   "start": 235.49,
+   "end": 238.76
+  },
+  {
+   "line": 60,
+   "text": "Una victoria en el valle del Ebro no decía nada a los pueblos del Tajo.",
+   "voStart": 238.88,
+   "voEnd": 242.54,
+   "expected": 3.77,
+   "start": 238.76,
+   "end": 242.93
+  },
+  {
+   "line": 61,
+   "text": "Roma no tenía que ganar una guerra.",
+   "voStart": 243.05,
+   "voEnd": 244.87,
+   "expected": 2.24,
+   "start": 242.93,
+   "end": 245.23
+  },
+  {
+   "line": 62,
+   "text": "Tenía que ganar cien.",
+   "voStart": 245.35,
+   "voEnd": 246.67,
+   "expected": 1.64,
+   "start": 245.23,
+   "end": 247.21
+  },
+  {
+   "line": 63,
+   "text": "Algunos romanos lo entendieron a su manera.",
+   "voStart": 247.33,
+   "voEnd": 249.27,
+   "expected": 2.68,
+   "start": 247.21,
+   "end": 249.7
+  },
+  {
+   "line": 64,
+   "text": "En el 195 antes de Cristo, el cónsul Catón, según cuenta Tito Livio, mandó cartas a muchas ciudades con una orden: derribar sus murallas el mismo día.",
+   "voStart": 249.82,
+   "voEnd": 259.85,
+   "expected": 9.51,
+   "start": 249.7,
+   "end": 260.18
+  },
+  {
+   "line": 65,
+   "text": "Así ninguna podría esperar a ver qué hacía la vecina.",
+   "voStart": 260.3,
+   "voEnd": 263.13,
+   "expected": 3.06,
+   "start": 260.18,
+   "end": 263.64
+  },
+  {
+   "line": 66,
+   "text": "Otros lo entendieron mejor.",
+   "voStart": 263.76,
+   "voEnd": 265.09,
+   "expected": 1.97,
+   "start": 263.64,
+   "end": 265.39
+  },
+  {
+   "line": 67,
+   "text": "En el 179, Tiberio Sempronio Graco firmó tratados con los celtíberos: tierras para los que no tenían, reglas claras y respeto a lo pactado.",
+   "voStart": 265.51,
+   "voEnd": 274.33,
+   "expected": 8.8,
+   "start": 265.39,
+   "end": 274.78
+  },
+  {
+   "line": 68,
+   "text": "Funcionó.",
+   "voStart": 274.9,
+   "voEnd": 275.32,
+   "expected": 1.15,
+   "start": 274.78,
+   "end": 275.59
+  },
+  {
+   "line": 69,
+   "text": "Hubo casi veinticinco años de paz.",
+   "voStart": 275.71,
+   "voEnd": 277.73,
+   "expected": 2.24,
+   "start": 275.59,
+   "end": 278.09
+  },
+  {
+   "line": 70,
+   "text": "Roma acababa de descubrir que en Hispania la palabra dada valía tanto como una legión.",
+   "voStart": 278.21,
+   "voEnd": 283.34,
+   "expected": 4.59,
+   "start": 278.09,
+   "end": 283.79
+  },
+  {
+   "line": 71,
+   "text": "Y en los años siguientes, iba a olvidarlo.",
+   "voStart": 283.91,
+   "voEnd": 286.08,
+   "expected": 2.84,
+   "start": 283.79,
+   "end": 286.98
+  },
+  {
+   "line": 72,
+   "text": "La tercera razón es incómoda para Roma.",
+   "voStart": 287.1,
+   "voEnd": 289.45,
+   "expected": 2.46,
+   "start": 286.98,
+   "end": 289.84
+  },
+  {
+   "line": 73,
+   "text": "Sus gobernadores cambiaban cada año.",
+   "voStart": 289.96,
+   "voEnd": 292.0,
+   "expected": 2.41,
+   "start": 289.84,
+   "end": 292.34
+  },
+  {
+   "line": 74,
+   "text": "Y cada uno tenía un año para volver a casa con gloria, botín y un desfile triunfal.",
+   "voStart": 292.46,
+   "voEnd": 297.48,
+   "expected": 4.59,
+   "start": 292.34,
+   "end": 297.83
+  },
+  {
+   "line": 75,
+   "text": "A muchos les convenía más una guerra que una paz.",
+   "voStart": 297.95,
+   "voEnd": 300.66,
+   "expected": 2.84,
+   "start": 297.83,
+   "end": 301.51
+  },
+  {
+   "line": 76,
+   "text": "En el 151 antes de Cristo, el gobernador Lúculo atacó a los vacceos sin que el Senado se lo pidiera.",
+   "voStart": 301.63,
+   "voEnd": 308.0,
+   "expected": 6.34,
+   "start": 301.51,
+   "end": 308.51
+  },
+  {
+   "line": 77,
+   "text": "Llegó a Cauca, la actual Coca, en Segovia.",
+   "voStart": 308.63,
+   "voEnd": 311.12,
+   "expected": 3.12,
+   "start": 308.51,
+   "end": 311.63
+  },
+  {
+   "line": 78,
+   "text": "La ciudad se rindió, pagó y dejó entrar a la guarnición romana.",
+   "voStart": 311.75,
+   "voEnd": 315.38,
+   "expected": 3.77,
+   "start": 311.63,
+   "end": 315.94
+  },
+  {
+   "line": 79,
+   "text": "Según el historiador Apiano, entonces Lúculo dio la orden de atacar a sus habitantes.",
+   "voStart": 316.06,
+   "voEnd": 320.77,
+   "expected": 4.86,
+   "start": 315.94,
+   "end": 321.65
+  },
+  {
+   "line": 80,
+   "text": "Un año después, en Lusitania, el gobernador Galba prometió tierras a los lusitanos que dejaran las armas.",
+   "voStart": 321.77,
+   "voEnd": 327.67,
+   "expected": 6.07,
+   "start": 321.65,
+   "end": 328.11
+  },
+  {
+   "line": 81,
+   "text": "Los repartió en tres grupos, les quitó las armas y lanzó a sus soldados contra ellos.",
+   "voStart": 328.23,
+   "voEnd": 332.76,
+   "expected": 4.76,
+   "start": 328.11,
+   "end": 333.19
+  },
+  {
+   "line": 82,
+   "text": "Miles murieron.",
+   "voStart": 333.31,
+   "voEnd": 334.17,
+   "expected": 1.42,
+   "start": 333.19,
+   "end": 334.76
+  },
+  {
+   "line": 83,
+   "text": "En Roma lo juzgaron, y salió absuelto.",
+   "voStart": 334.88,
+   "voEnd": 337.09,
+   "expected": 2.68,
+   "start": 334.76,
+   "end": 337.71
+  },
+  {
+   "line": 84,
+   "text": "Entre los pocos que escaparon había un pastor de las montañas.",
+   "voStart": 337.83,
+   "voEnd": 340.87,
+   "expected": 3.5,
+   "start": 337.71,
+   "end": 341.15
+  },
+  {
+   "line": 85,
+   "text": "Se llamaba Viriato.",
+   "voStart": 341.27,
+   "voEnd": 342.43,
+   "expected": 1.59,
+   "start": 341.15,
+   "end": 343.23
+  },
+  {
+   "line": 86,
+   "text": "Y aquí llega la cuarta razón: una forma de luchar que Roma no sabía combatir.",
+   "voStart": 343.35,
+   "voEnd": 348.35,
+   "expected": 4.37,
+   "start": 343.23,
+   "end": 349.04
+  },
+  {
+   "line": 87,
+   "text": "Viriato no buscaba grandes batallas.",
+   "voStart": 349.16,
+   "voEnd": 351.09,
+   "expected": 2.41,
+   "start": 349.04,
+   "end": 351.3
+  },
+  {
+   "line": 88,
+   "text": "Atacaba y desaparecía.",
+   "voStart": 351.42,
+   "voEnd": 352.98,
+   "expected": 1.75,
+   "start": 351.3,
+   "end": 353.5
+  },
+  {
+   "line": 89,
+   "text": "Fingía huir para que los romanos lo persiguieran hasta un desfiladero.",
+   "voStart": 353.62,
+   "voEnd": 356.87,
+   "expected": 3.94,
+   "start": 353.5,
+   "end": 357.19
+  },
+  {
+   "line": 90,
+   "text": "Golpeaba sus caravanas de comida.",
+   "voStart": 357.31,
+   "voEnd": 358.99,
+   "expected": 2.24,
+   "start": 357.19,
+   "end": 359.36
+  },
+  {
+   "line": 91,
+   "text": "Conocía cada camino y cada río.",
+   "voStart": 359.48,
+   "voEnd": 361.97,
+   "expected": 2.08,
+   "start": 359.36,
+   "end": 362.36
+  },
+  {
+   "line": 92,
+   "text": "Durante ocho años, del 147 al 139 antes de Cristo, derrotó a un gobernador romano tras otro.",
+   "voStart": 362.48,
+   "voEnd": 369.93,
+   "expected": 7.32,
+   "start": 362.36,
+   "end": 370.41
+  },
+  {
+   "line": 93,
+   "text": "En el 140 llegó a tener rodeado a todo un ejército romano.",
+   "voStart": 370.53,
+   "voEnd": 374.33,
+   "expected": 4.21,
+   "start": 370.41,
+   "end": 374.7
+  },
+  {
+   "line": 94,
+   "text": "Y en lugar de destruirlo, ofreció la paz.",
+   "voStart": 374.82,
+   "voEnd": 377.2,
+   "expected": 2.79,
+   "start": 374.7,
+   "end": 377.66
+  },
+  {
+   "line": 95,
+   "text": "Roma la aceptó y lo reconoció como \"amigo del pueblo romano\".",
+   "voStart": 377.78,
+   "voEnd": 381.59,
+   "expected": 3.33,
+   "start": 377.66,
+   "end": 382.1
+  },
+  {
+   "line": 96,
+   "text": "La paz duró poco.",
+   "voStart": 382.22,
+   "voEnd": 383.21,
+   "expected": 1.42,
+   "start": 382.1,
+   "end": 383.48
+  },
+  {
+   "line": 97,
+   "text": "El nuevo gobernador, Servilio Cepión, la rompió.",
+   "voStart": 383.6,
+   "voEnd": 386.49,
+   "expected": 3.5,
+   "start": 383.48,
+   "end": 386.99
+  },
+  {
+   "line": 98,
+   "text": "No pudo vencer a Viriato en el campo, así que compró a tres de sus hombres de confianza: Audax, Ditalcón y Minuro.",
+   "voStart": 387.11,
+   "voEnd": 393.96,
+   "expected": 6.56,
+   "start": 386.99,
+   "end": 394.52
+  },
+  {
+   "line": 99,
+   "text": "Una noche de 139 antes de Cristo, lo mataron mientras dormía.",
+   "voStart": 394.64,
+   "voEnd": 398.63,
+   "expected": 4.7,
+   "start": 394.52,
+   "end": 399.15
+  },
+  {
+   "line": 100,
+   "text": "Cuenta la tradición que, cuando fueron a cobrar, Roma les respondió: \"Roma no paga a traidores\".",
+   "voStart": 399.27,
+   "voEnd": 405.59,
+   "expected": 5.79,
+   "start": 399.15,
+   "end": 406.1
+  },
+  {
+   "line": 101,
+   "text": "Seguramente es una leyenda.",
+   "voStart": 406.22,
+   "voEnd": 407.52,
+   "expected": 1.97,
+   "start": 406.1,
+   "end": 407.82
+  },
+  {
+   "line": 102,
+   "text": "Pero resume bien la época: cada promesa rota creaba un enemigo nuevo.",
+   "voStart": 407.94,
+   "voEnd": 412.54,
+   "expected": 4.1,
+   "start": 407.82,
+   "end": 412.94
+  },
+  {
+   "line": 103,
+   "text": "Y Hispania nunca se quedaba sin ellos.",
+   "voStart": 413.06,
+   "voEnd": 415.4,
+   "expected": 2.41,
+   "start": 412.94,
+   "end": 416.1
+  },
+  {
+   "line": 104,
+   "text": "Mientras tanto, en el interior ardía otra guerra, que había empezado incluso antes que la de Viriato.",
+   "voStart": 416.22,
+   "voEnd": 421.56,
+   "expected": 5.85,
+   "start": 416.1,
+   "end": 421.92
+  },
+  {
+   "line": 105,
+   "text": "En el 154 antes de Cristo, la ciudad celtíbera de Segeda, cerca de la actual Calatayud, empezó a ampliar sus murallas.",
+   "voStart": 422.04,
+   "voEnd": 429.81,
+   "expected": 7.82,
+   "start": 421.92,
+   "end": 430.32
+  },
+  {
+   "line": 106,
+   "text": "Para Roma, eso rompía los tratados de Graco.",
+   "voStart": 430.44,
+   "voEnd": 433.1,
+   "expected": 2.95,
+   "start": 430.32,
+   "end": 433.5
+  },
+  {
+   "line": 107,
+   "text": "Y declaró la guerra.",
+   "voStart": 433.62,
+   "voEnd": 434.68,
+   "expected": 1.59,
+   "start": 433.5,
+   "end": 435.46
+  },
+  {
+   "line": 108,
+   "text": "Aquí está la historia que te prometí.",
+   "voStart": 435.58,
+   "voEnd": 437.18,
+   "expected": 2.35,
+   "start": 435.46,
+   "end": 437.88
+  },
+  {
+   "line": 109,
+   "text": "Hasta entonces, los cónsules romanos empezaban su mandato en primavera.",
+   "voStart": 438.0,
+   "voEnd": 441.65,
+   "expected": 4.32,
+   "start": 437.88,
+   "end": 442.11
+  },
+  {
+   "line": 110,
+   "text": "Pero Roma tenía prisa por enviar un ejército a Hispania.",
+   "voStart": 442.23,
+   "voEnd": 444.85,
+   "expected": 3.23,
+   "start": 442.11,
+   "end": 445.23
+  },
+  {
+   "line": 111,
+   "text": "Así que, desde el 153 antes de Cristo, los cónsules tomaron posesión el 1 de enero.",
+   "voStart": 445.35,
+   "voEnd": 451.39,
+   "expected": 6.23,
+   "start": 445.23,
+   "end": 451.91
+  },
+  {
+   "line": 112,
+   "text": "Desde entonces, el año político de Roma empezó ese día.",
+   "voStart": 452.03,
+   "voEnd": 455.46,
+   "expected": 3.44,
+   "start": 451.91,
+   "end": 456.07
+  },
+  {
+   "line": 113,
+   "text": "Mucha gente dice que por eso celebramos hoy el Año Nuevo el 1 de enero.",
+   "voStart": 456.19,
+   "voEnd": 459.86,
+   "expected": 4.1,
+   "start": 456.07,
+   "end": 460.39
+  },
+  {
+   "line": 114,
+   "text": "Los historiadores lo matizan: enero ya era el primer mes del calendario desde mucho antes.",
+   "voStart": 460.51,
+   "voEnd": 465.43,
+   "expected": 5.08,
+   "start": 460.39,
+   "end": 465.78
+  },
+  {
+   "line": 115,
+   "text": "Pero esto sí es seguro: una guerra en Hispania movió el calendario de Roma.",
+   "voStart": 465.9,
+   "voEnd": 470.4,
+   "expected": 4.32,
+   "start": 465.78,
+   "end": 471.26
+  },
+  {
+   "line": 116,
+   "text": "Los celtíberos se refugiaron en Numancia, sobre un cerro junto al Duero, cerca de Soria.",
+   "voStart": 471.38,
+   "voEnd": 475.91,
+   "expected": 5.25,
+   "start": 471.26,
+   "end": 476.3
+  },
+  {
+   "line": 117,
+   "text": "Unos pocos miles de defensores.",
+   "voStart": 476.42,
+   "voEnd": 478.07,
+   "expected": 2.13,
+   "start": 476.3,
+   "end": 478.53
+  },
+  {
+   "line": 118,
+   "text": "Enfrente, ejército romano tras ejército romano.",
+   "voStart": 478.65,
+   "voEnd": 481.85,
+   "expected": 3.23,
+   "start": 478.53,
+   "end": 482.24
+  },
+  {
+   "line": 119,
+   "text": "El historiador griego Polibio llamó a aquella lucha \"la guerra de fuego\": un incendio que se apagaba en un sitio y volvía a prender en otro.",
+   "voStart": 482.36,
+   "voEnd": 490.51,
+   "expected": 7.11,
+   "start": 482.24,
+   "end": 491.06
+  },
+  {
+   "line": 120,
+   "text": "En Roma, en el 151 antes de Cristo, muchos jóvenes se negaron a alistarse para ir a Hispania.",
+   "voStart": 491.18,
+   "voEnd": 497.31,
+   "expected": 6.34,
+   "start": 491.06,
+   "end": 497.79
+  },
+  {
+   "line": 121,
+   "text": "Hasta los oficiales buscaban excusas.",
+   "voStart": 497.91,
+   "voEnd": 499.85,
+   "expected": 2.46,
+   "start": 497.79,
+   "end": 500.25
+  },
+  {
+   "line": 122,
+   "text": "Ir a Hispania se había convertido en un castigo.",
+   "voStart": 500.37,
+   "voEnd": 502.62,
+   "expected": 2.84,
+   "start": 500.25,
+   "end": 503.47
+  },
+  {
+   "line": 123,
+   "text": "El peor momento llegó en el 137.",
+   "voStart": 503.59,
+   "voEnd": 506.02,
+   "expected": 3.06,
+   "start": 503.47,
+   "end": 506.49
+  },
+  {
+   "line": 124,
+   "text": "El cónsul Hostilio Mancino quedó rodeado y tuvo que rendirse con unos veinte mil hombres ante una ciudad mucho más pequeña.",
+   "voStart": 506.61,
+   "voEnd": 513.35,
+   "expected": 6.29,
+   "start": 506.49,
+   "end": 513.96
+  },
+  {
+   "line": 125,
+   "text": "El Senado rechazó el pacto y entregó a Mancino, atado, a los numantinos.",
+   "voStart": 514.08,
+   "voEnd": 518.58,
+   "expected": 4.48,
+   "start": 513.96,
+   "end": 519.04
+  },
+  {
+   "line": 126,
+   "text": "Ellos no lo aceptaron.",
+   "voStart": 519.16,
+   "voEnd": 520.54,
+   "expected": 1.69,
+   "start": 519.04,
+   "end": 521.37
+  },
+  {
+   "line": 127,
+   "text": "Al final, Roma mandó a su mejor general: Escipión Emiliano, nieto adoptivo del Africano.",
+   "voStart": 521.49,
+   "voEnd": 527.3,
+   "expected": 5.58,
+   "start": 521.37,
+   "end": 527.9
+  },
+  {
+   "line": 128,
+   "text": "No buscó la batalla.",
+   "voStart": 528.02,
+   "voEnd": 528.93,
+   "expected": 1.59,
+   "start": 527.9,
+   "end": 529.35
+  },
+  {
+   "line": 129,
+   "text": "Primero devolvió la disciplina a un ejército hundido.",
+   "voStart": 529.47,
+   "voEnd": 532.14,
+   "expected": 3.17,
+   "start": 529.35,
+   "end": 532.57
+  },
+  {
+   "line": 130,
+   "text": "Después rodeó Numancia con una muralla de unos nueve kilómetros, siete campamentos y torres de vigilancia.",
+   "voStart": 532.69,
+   "voEnd": 538.95,
+   "expected": 5.9,
+   "start": 532.57,
+   "end": 539.43
+  },
+  {
+   "line": 131,
+   "text": "Bloqueó hasta el río.",
+   "voStart": 539.55,
+   "voEnd": 540.73,
+   "expected": 1.64,
+   "start": 539.43,
+   "end": 541.29
+  },
+  {
+   "line": 132,
+   "text": "Y esperó.",
+   "voStart": 541.41,
+   "voEnd": 541.91,
+   "expected": 1.09,
+   "start": 541.29,
+   "end": 542.31
+  },
+  {
+   "line": 133,
+   "text": "En el verano del 133 antes de Cristo, tras casi un año de asedio y hambre, Numancia se rindió.",
+   "voStart": 542.43,
+   "voEnd": 549.01,
+   "expected": 6.34,
+   "start": 542.31,
+   "end": 549.57
+  },
+  {
+   "line": 134,
+   "text": "Muchos prefirieron morir antes que ser esclavos.",
+   "voStart": 549.69,
+   "voEnd": 552.22,
+   "expected": 2.95,
+   "start": 549.57,
+   "end": 552.6
+  },
+  {
+   "line": 135,
+   "text": "La ciudad fue arrasada.",
+   "voStart": 552.72,
+   "voEnd": 554.26,
+   "expected": 1.75,
+   "start": 552.6,
+   "end": 555.06
+  },
+  {
+   "line": 136,
+   "text": "La historia completa de Numancia merece su propio vídeo, y lo tendrás muy pronto en este canal.",
+   "voStart": 555.18,
+   "voEnd": 560.12,
+   "expected": 5.25,
+   "start": 555.06,
+   "end": 560.59
+  },
+  {
+   "line": 137,
+   "text": "Pero fíjate en el dato: una sola ciudad había resistido a Roma durante veinte años.",
+   "voStart": 560.71,
+   "voEnd": 566.75,
+   "expected": 4.7,
+   "start": 560.59,
+   "end": 567.55
+  },
+  {
+   "line": 138,
+   "text": "La quinta razón es la más sorprendente.",
+   "voStart": 567.67,
+   "voEnd": 569.96,
+   "expected": 2.46,
+   "start": 567.55,
+   "end": 570.48
+  },
+  {
+   "line": 139,
+   "text": "Durante buena parte de este tiempo, el mayor enemigo de Roma en Hispania fue la propia Roma.",
+   "voStart": 570.6,
+   "voEnd": 576.12,
+   "expected": 5.08,
+   "start": 570.48,
+   "end": 576.73
+  },
+  {
+   "line": 140,
+   "text": "En el siglo I antes de Cristo, Roma se rompió en guerras civiles.",
+   "voStart": 576.85,
+   "voEnd": 580.65,
+   "expected": 3.83,
+   "start": 576.73,
+   "end": 580.97
+  },
+  {
+   "line": 141,
+   "text": "Y Hispania se convirtió en su campo de batalla.",
+   "voStart": 581.09,
+   "voEnd": 583.48,
+   "expected": 2.79,
+   "start": 580.97,
+   "end": 584.08
+  },
+  {
+   "line": 142,
+   "text": "Un general romano rebelde, Quinto Sertorio, se hizo fuerte aquí durante casi diez años, del 82 al 72 antes de Cristo.",
+   "voStart": 584.2,
+   "voEnd": 592.44,
+   "expected": 8.09,
+   "start": 584.08,
+   "end": 592.97
+  },
+  {
+   "line": 143,
+   "text": "Se ganó a lusitanos y celtíberos, creó su propio senado y abrió en Osca, la actual Huesca, una escuela para los hijos de los jefes locales.",
+   "voStart": 593.09,
+   "voEnd": 601.8,
+   "expected": 7.71,
+   "start": 592.97,
+   "end": 602.16
+  },
+  {
+   "line": 144,
+   "text": "Al final no lo venció Roma: lo asesinó uno de sus propios oficiales.",
+   "voStart": 602.28,
+   "voEnd": 606.65,
+   "expected": 3.99,
+   "start": 602.16,
+   "end": 607.55
+  },
+  {
+   "line": 145,
+   "text": "Pocos años después, Julio César y los partidarios de Pompeyo volvieron a enfrentarse en la península: en Ilerda, la actual Lérida, en el 49 antes de Cristo, y en Munda, en Andalucía, en el 45.",
+   "voStart": 607.67,
+   "voEnd": 620.7,
+   "expected": 12.52,
+   "start": 607.55,
+   "end": 621.5
+  },
+  {
+   "line": 146,
+   "text": "Mientras los romanos luchaban entre ellos, el norte de Hispania seguía sin conquistar.",
+   "voStart": 621.62,
+   "voEnd": 626.06,
+   "expected": 4.97,
+   "start": 621.5,
+   "end": 627.07
+  },
+  {
+   "line": 147,
+   "text": "En el 29 antes de Cristo, Roma ya era casi dueña del Mediterráneo.",
+   "voStart": 627.19,
+   "voEnd": 631.18,
+   "expected": 4.54,
+   "start": 627.07,
+   "end": 631.65
+  },
+  {
+   "line": 148,
+   "text": "Pero en las montañas del norte, cántabros y astures seguían libres.",
+   "voStart": 631.77,
+   "voEnd": 635.47,
+   "expected": 4.04,
+   "start": 631.65,
+   "end": 636.14
+  },
+  {
+   "line": 149,
+   "text": "La guerra fue tan dura que el propio emperador Augusto vino en persona en el 26 antes de Cristo.",
+   "voStart": 636.26,
+   "voEnd": 641.77,
+   "expected": 5.58,
+   "start": 636.14,
+   "end": 642.29
+  },
+  {
+   "line": 150,
+   "text": "Enfermó y tuvo que retirarse a Tarraco, la actual Tarragona.",
+   "voStart": 642.41,
+   "voEnd": 645.79,
+   "expected": 3.72,
+   "start": 642.29,
+   "end": 646.45
+  },
+  {
+   "line": 151,
+   "text": "Hicieron falta varias legiones, ataques por tierra y por mar y diez años de lucha.",
+   "voStart": 646.57,
+   "voEnd": 651.77,
+   "expected": 4.65,
+   "start": 646.45,
+   "end": 652.34
+  },
+  {
+   "line": 152,
+   "text": "Su general Agripa terminó la guerra en el 19 antes de Cristo.",
+   "voStart": 652.46,
+   "voEnd": 656.19,
+   "expected": 4.04,
+   "start": 652.34,
+   "end": 657.07
+  },
+  {
+   "line": 153,
+   "text": "Roma no se fió.",
+   "voStart": 657.19,
+   "voEnd": 658.46,
+   "expected": 1.31,
+   "start": 657.07,
+   "end": 658.79
+  },
+  {
+   "line": 154,
+   "text": "Dejó legiones vigilando el norte durante siglos.",
+   "voStart": 658.91,
+   "voEnd": 661.54,
+   "expected": 2.95,
+   "start": 658.79,
+   "end": 661.85
+  },
+  {
+   "line": 155,
+   "text": "Una de ellas, la Séptima Gemina, se instaló en un campamento que acabó dando nombre a una ciudad: León, de la palabra latina legio, legión.",
+   "voStart": 661.97,
+   "voEnd": 671.28,
+   "expected": 8.31,
+   "start": 661.85,
+   "end": 671.95
+  },
+  {
+   "line": 156,
+   "text": "Así que, ¿por qué Roma tardó doscientos años?",
+   "voStart": 672.07,
+   "voEnd": 675.24,
+   "expected": 2.95,
+   "start": 671.95,
+   "end": 675.79
+  },
+  {
+   "line": 157,
+   "text": "Por una tierra difícil.",
+   "voStart": 675.91,
+   "voEnd": 677.06,
+   "expected": 1.75,
+   "start": 675.79,
+   "end": 677.51
+  },
+  {
+   "line": 158,
+   "text": "Por un mosaico de pueblos sin un rey al que vencer.",
+   "voStart": 677.63,
+   "voEnd": 680.18,
+   "expected": 2.9,
+   "start": 677.51,
+   "end": 680.56
+  },
+  {
+   "line": 159,
+   "text": "Por gobernadores que buscaban gloria en un solo año.",
+   "voStart": 680.68,
+   "voEnd": 683.34,
+   "expected": 3.06,
+   "start": 680.56,
+   "end": 683.67
+  },
+  {
+   "line": 160,
+   "text": "Por una forma de luchar que Roma no entendía.",
+   "voStart": 683.79,
+   "voEnd": 686.21,
+   "expected": 2.68,
+   "start": 683.67,
+   "end": 686.63
+  },
+  {
+   "line": 161,
+   "text": "Y porque Roma, muchas veces, estaba demasiado ocupada luchándose a sí misma.",
+   "voStart": 686.75,
+   "voEnd": 691.58,
+   "expected": 4.76,
+   "start": 686.63,
+   "end": 692.29
+  },
+  {
+   "line": 162,
+   "text": "Ojo: no fueron doscientos años de guerra sin parar.",
+   "voStart": 692.41,
+   "voEnd": 695.22,
+   "expected": 3.28,
+   "start": 692.29,
+   "end": 695.51
+  },
+  {
+   "line": 163,
+   "text": "Hubo décadas de paz, como la de Graco.",
+   "voStart": 695.63,
+   "voEnd": 697.79,
+   "expected": 2.62,
+   "start": 695.51,
+   "end": 698.17
+  },
+  {
+   "line": 164,
+   "text": "Pero nunca hubo un día en que toda la península estuviera tranquila a la vez.",
+   "voStart": 698.29,
+   "voEnd": 702.35,
+   "expected": 4.1,
+   "start": 698.17,
+   "end": 703.1
+  },
+  {
+   "line": 165,
+   "text": "Y lo más curioso es lo que vino después.",
+   "voStart": 703.22,
+   "voEnd": 705.31,
+   "expected": 2.41,
+   "start": 703.1,
+   "end": 705.82
+  },
+  {
+   "line": 166,
+   "text": "Los veteranos de las guerras cántabras recibieron tierras en una ciudad nueva: Emerita Augusta, la actual Mérida.",
+   "voStart": 705.94,
+   "voEnd": 712.7,
+   "expected": 6.5,
+   "start": 705.82,
+   "end": 713.12
+  },
+  {
+   "line": 167,
+   "text": "La tierra que más le costó a Roma acabó siendo una de las más romanas del imperio.",
+   "voStart": 713.24,
+   "voEnd": 717.72,
+   "expected": 4.26,
+   "start": 713.12,
+   "end": 718.14
+  },
+  {
+   "line": 168,
+   "text": "Del latín que se habló aquí nació el castellano que estás escuchando.",
+   "voStart": 718.26,
+   "voEnd": 721.59,
+   "expected": 3.83,
+   "start": 718.14,
+   "end": 721.95
+  },
+  {
+   "line": 169,
+   "text": "¿Y te acuerdas de Itálica, el lugar donde Escipión dejó a sus heridos en el 206?",
+   "voStart": 722.07,
+   "voEnd": 726.56,
+   "expected": 5.41,
+   "start": 721.95,
+   "end": 727.05
+  },
+  {
+   "line": 170,
+   "text": "Allí nació, casi tres siglos después, un hombre llamado Trajano.",
+   "voStart": 727.17,
+   "voEnd": 731.19,
+   "expected": 4.21,
+   "start": 727.05,
+   "end": 731.64
+  },
+  {
+   "line": 171,
+   "text": "El primer emperador de Roma nacido fuera de Italia.",
+   "voStart": 731.76,
+   "voEnd": 734.61,
+   "expected": 3.01,
+   "start": 731.64,
+   "end": 734.96
+  },
+  {
+   "line": 172,
+   "text": "Un hispano.",
+   "voStart": 735.08,
+   "voEnd": 735.7,
+   "expected": 1.2,
+   "start": 734.96,
+   "end": 736.14
+  },
+  {
+   "line": 173,
+   "text": "Esa historia, la de Trajano y Adriano, te la contaré en otro vídeo.",
+   "voStart": 736.26,
+   "voEnd": 739.9,
+   "expected": 4.21,
+   "start": 736.14,
+   "end": 740.25
+  },
+  {
+   "line": 174,
+   "text": "Y antes, la de Numancia.",
+   "voStart": 740.37,
+   "voEnd": 741.82,
+   "expected": 2.02,
+   "start": 740.25,
+   "end": 742.18
+  },
+  {
+   "line": 175,
+   "text": "Si te ha gustado, suscríbete para no perdértelos.",
+   "voStart": 742.3,
+   "voEnd": 744.85,
+   "expected": 3.23,
+   "start": 742.18,
+   "end": 745.06
+  },
+  {
+   "line": 176,
+   "text": "Y cuéntame en los comentarios: ¿qué pueblo vivía en tu tierra antes de que llegaran los romanos?",
+   "voStart": 745.18,
+   "voEnd": 749.87,
+   "expected": 5.25,
+   "start": 745.06,
+   "end": 750.22
+  },
+  {
+   "line": 177,
+   "text": "Nos vemos en el próximo viaje.",
+   "voStart": 750.34,
+   "voEnd": 752.03,
+   "expected": 2.02,
+   "start": 750.22,
+   "end": 752.2
+  }
+ ]
+}

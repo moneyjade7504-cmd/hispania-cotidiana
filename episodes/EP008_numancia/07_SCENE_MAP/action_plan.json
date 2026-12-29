@@ -1,0 +1,1910 @@
+[
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 1,
+  "start": 0.0,
+  "end": 2.42,
+  "text": "Roma había vencido a Cartago."
+ },
+ {
+  "acts": [],
+  "roles": [
+   "hastatus"
+  ],
+  "light": null,
+  "settings": [],
+  "line": 2,
+  "start": 2.42,
+  "end": 9.47,
+  "text": "Dominaba el Mediterráneo, tenía las legiones más temidas del mundo y generales que habían derrotado a reyes."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 3,
+  "start": 9.47,
+  "end": 18.09,
+  "text": "Y, sin embargo, durante veinte años no pudo con una pequeña ciudad en lo alto de un cerro, en lo que hoy es la provincia de Soria."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 4,
+  "start": 18.09,
+  "end": 22.51,
+  "text": "Sus habitantes no tenían grandes ejércitos ni enormes murallas de piedra."
+ },
+ {
+  "acts": [
+   {
+    "act": "argue"
+   }
+  ],
+  "roles": [
+   "hastatus"
+  ],
+  "light": null,
+  "settings": [],
+  "line": 5,
+  "start": 22.51,
+  "end": 30.45,
+  "text": "Pero derrotaron a cónsul tras cónsul, humillaron a Roma ante el mundo y obligaron al Senado a enviar a su mejor general."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 6,
+  "start": 30.45,
+  "end": 33.19,
+  "text": "Esa ciudad se llamaba Numancia."
+ },
+ {
+  "acts": [
+   {
+    "act": "block",
+    "shield": "scutum"
+   }
+  ],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 7,
+  "start": 33.19,
+  "end": 42.32,
+  "text": "Y hoy vamos a contar por qué Roma tardó veinte años en vencerla, y por qué su nombre todavía significa resistir hasta el final."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 8,
+  "start": 42.32,
+  "end": 45.36,
+  "text": "Para entender esta historia, primero hay que situarse."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 9,
+  "start": 45.36,
+  "end": 48.19,
+  "text": "Estamos en el siglo segundo antes de Cristo."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [
+   "land_costa",
+   "land_meseta"
+  ],
+  "line": 10,
+  "start": 48.19,
+  "end": 57.56,
+  "text": "Roma ya controla la costa mediterránea de la península y gran parte del sur, pero el interior, la meseta, sigue siendo un territorio de pueblos libres."
+ },
+ {
+  "acts": [],
+  "roles": [
+   "guerrero_c"
+  ],
+  "light": null,
+  "settings": [],
+  "line": 11,
+  "start": 57.56,
+  "end": 59.95,
+  "text": "Uno de ellos son los celtíberos."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 12,
+  "start": 59.95,
+  "end": 68.36,
+  "text": "Y una de sus ciudades más fuertes es Numancia, levantada sobre el cerro de la Muela, junto al actual pueblo de Garray, a pocos kilómetros de Soria."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [
+   "river"
+  ],
+  "line": 13,
+  "start": 68.36,
+  "end": 71.15,
+  "text": "Allí se juntan el río Duero y el Merdancho."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [
+   "land_meseta"
+  ],
+  "line": 14,
+  "start": 71.15,
+  "end": 74.2,
+  "text": "Desde lo alto se domina toda la llanura."
+ },
+ {
+  "acts": [
+   {
+    "act": "strike",
+    "weapon": "gladius"
+   }
+  ],
+  "roles": [
+   "guerrero_c"
+  ],
+  "light": null,
+  "settings": [],
+  "line": 15,
+  "start": 74.2,
+  "end": 77.5,
+  "text": "No era la primera vez que Roma y los celtíberos se enfrentaban."
+ },
+ {
+  "acts": [],
+  "roles": [
+   "hastatus"
+  ],
+  "light": null,
+  "settings": [],
+  "line": 16,
+  "start": 77.5,
+  "end": 88.13,
+  "text": "Unos veinticinco años antes, hacia el año 179 antes de Cristo, un gobernador romano llamado Tiberio Sempronio Graco había firmado con ellos una serie de tratados."
+ },
+ {
+  "acts": [],
+  "roles": [
+   "guerrero_c"
+  ],
+  "light": null,
+  "settings": [],
+  "line": 17,
+  "start": 88.13,
+  "end": 93.88,
+  "text": "Los celtíberos aceptaban pagar tributos y enviar soldados, y a cambio Roma los dejaba en paz."
+ },
+ {
+  "acts": [
+   {
+    "act": "lift_stone"
+   }
+  ],
+  "roles": [
+   "guerrero_c"
+  ],
+  "light": null,
+  "settings": [],
+  "line": 18,
+  "start": 93.88,
+  "end": 101.26,
+  "text": "Uno de esos acuerdos tenía una condición muy concreta: las ciudades celtíberas no podían construir nuevas murallas."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 19,
+  "start": 101.26,
+  "end": 103.86,
+  "text": "Durante una generación, la paz aguantó."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 20,
+  "start": 103.86,
+  "end": 110.54,
+  "text": "Pero esa pequeña cláusula iba a desencadenar una de las guerras más largas de la historia de Roma."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 21,
+  "start": 110.54,
+  "end": 112.36,
+  "text": "Antes de seguir, una cosa."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 22,
+  "start": 112.36,
+  "end": 115.98,
+  "text": "Este vídeo forma parte de nuestra serie sobre la Hispania romana."
+ },
+ {
+  "acts": [
+   {
+    "act": "surrender"
+   }
+  ],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 23,
+  "start": 115.98,
+  "end": 125.4,
+  "text": "Si te gusta descubrir cómo se vivió de verdad nuestra historia, suscríbete a Hispania Cotidiana y activa la campanita, así no te perderás el próximo capítulo."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 24,
+  "start": 125.4,
+  "end": 128.95,
+  "text": "Y ahora sí, subamos al cerro de Numancia."
+ },
+ {
+  "acts": [],
+  "roles": [
+   "guerrero_c"
+  ],
+  "light": null,
+  "settings": [],
+  "line": 25,
+  "start": 128.95,
+  "end": 131.39,
+  "text": "¿Y quiénes eran los numantinos?"
+ },
+ {
+  "acts": [],
+  "roles": [
+   "hastatus",
+   "guerrero_c"
+  ],
+  "light": null,
+  "settings": [],
+  "line": 26,
+  "start": 131.39,
+  "end": 140.01,
+  "text": "Los romanos los llamaban celtíberos: una mezcla de pueblos de origen celta y de influencia íbera que vivían en el interior de la península."
+ },
+ {
+  "acts": [],
+  "roles": [
+   "guerrero_c"
+  ],
+  "light": null,
+  "settings": [
+   "land_meseta"
+  ],
+  "line": 27,
+  "start": 140.01,
+  "end": 146.07,
+  "text": "Los numantinos pertenecían a la tribu de los arévacos, una de las más poderosas de la meseta."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 28,
+  "start": 146.07,
+  "end": 148.04,
+  "text": "Numancia no era una aldea."
+ },
+ {
+  "acts": [
+   {
+    "act": "lift_stone"
+   }
+  ],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 29,
+  "start": 148.04,
+  "end": 154.5,
+  "text": "Tenía calles organizadas, casas rectangulares construidas en hilera y una muralla que rodeaba el cerro."
+ },
+ {
+  "acts": [
+   {
+    "act": "hammer"
+   }
+  ],
+  "roles": [
+   "pastor"
+  ],
+  "light": null,
+  "settings": [],
+  "line": 30,
+  "start": 154.5,
+  "end": 158.83,
+  "text": "Su gente vivía del ganado, del cereal y del trabajo del hierro."
+ },
+ {
+  "acts": [
+   {
+    "act": "hammer"
+   },
+   {
+    "act": "strike",
+    "weapon": "gladius"
+   }
+  ],
+  "roles": [
+   "herrero",
+   "guerrero_c",
+   "hastatus"
+  ],
+  "light": null,
+  "settings": [],
+  "line": 31,
+  "start": 158.83,
+  "end": 166.53,
+  "text": "Los herreros celtíberos tenían fama: sus espadas eran tan buenas que los propios romanos acabarían copiando su modelo."
+ },
+ {
+  "acts": [],
+  "roles": [
+   "anciano"
+  ],
+  "light": null,
+  "settings": [],
+  "line": 32,
+  "start": 166.53,
+  "end": 173.35,
+  "text": "Su sociedad estaba organizada en clanes y familias, con un consejo de ancianos que tomaba las decisiones importantes."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 33,
+  "start": 173.35,
+  "end": 185.79,
+  "text": "Entre ciudades y familias se firmaban pactos de hospitalidad: se grababan en pequeñas piezas de bronce, a veces con forma de animal o de manos entrelazadas, que garantizaban acogida y protección."
+ },
+ {
+  "acts": [
+   {
+    "act": "talk"
+   }
+  ],
+  "roles": [
+   "guerrero_c"
+  ],
+  "light": null,
+  "settings": [],
+  "line": 34,
+  "start": 185.79,
+  "end": 193.9,
+  "text": "Para los celtíberos, la palabra dada y la lealtad eran sagradas, y eso explica muchas cosas de lo que vendrá después."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 35,
+  "start": 193.9,
+  "end": 196.78,
+  "text": "También eran grandes artesanos de la cerámica."
+ },
+ {
+  "acts": [
+   {
+    "act": "hoe"
+   }
+  ],
+  "roles": [
+   "guerrero_c"
+  ],
+  "light": null,
+  "settings": [],
+  "line": 36,
+  "start": 196.78,
+  "end": 209.67,
+  "text": "En las excavaciones han aparecido vasos pintados con caballos, guerreros y figuras simbólicas, e incluso trompas de barro que, según se cree, se usaban en la guerra para dar señales y asustar al enemigo."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 37,
+  "start": 209.67,
+  "end": 214.01,
+  "text": "Y había algo más importante que todo eso: el clima."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [
+   "land_meseta",
+   "snow"
+  ],
+  "line": 38,
+  "start": 214.01,
+  "end": 217.82,
+  "text": "En la meseta soriana, el invierno es largo y muy frío."
+ },
+ {
+  "acts": [],
+  "roles": [
+   "guerrero_c"
+  ],
+  "light": null,
+  "settings": [],
+  "line": 39,
+  "start": 217.82,
+  "end": 220.05,
+  "text": "Los numantinos estaban acostumbrados."
+ },
+ {
+  "acts": [],
+  "roles": [
+   "hastatus"
+  ],
+  "light": null,
+  "settings": [],
+  "line": 40,
+  "start": 220.05,
+  "end": 223.89,
+  "text": "Los soldados romanos, venidos de Italia, no."
+ },
+ {
+  "acts": [],
+  "roles": [
+   "guerrero_c"
+  ],
+  "light": null,
+  "settings": [],
+  "line": 41,
+  "start": 223.89,
+  "end": 228.47,
+  "text": "Todo empezó, en realidad, en otra ciudad celtíbera: Segeda."
+ },
+ {
+  "acts": [
+   {
+    "act": "lift_stone"
+   }
+  ],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 42,
+  "start": 228.47,
+  "end": 234.39,
+  "text": "Hacia el año 154 antes de Cristo, sus habitantes decidieron ampliar sus murallas."
+ },
+ {
+  "acts": [
+   {
+    "act": "shout"
+   }
+  ],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 43,
+  "start": 234.39,
+  "end": 240.11,
+  "text": "Roma lo consideró una violación de los tratados firmados años atrás y exigió que pararan."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 44,
+  "start": 240.11,
+  "end": 241.81,
+  "text": "Segeda se negó."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 45,
+  "start": 241.81,
+  "end": 244.27,
+  "text": "Para Roma, aquello era un desafío."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 46,
+  "start": 244.27,
+  "end": 248.95,
+  "text": "Y la respuesta fue tan urgente que ocurrió algo que todavía nos afecta hoy."
+ },
+ {
+  "acts": [
+   {
+    "act": "shout"
+   }
+  ],
+  "roles": [
+   "hastatus"
+  ],
+  "light": null,
+  "settings": [],
+  "line": 47,
+  "start": 248.95,
+  "end": 253.04,
+  "text": "Hasta entonces, los cónsules romanos empezaban su mandato en primavera."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 48,
+  "start": 253.04,
+  "end": 262.79,
+  "text": "Pero en el año 153 antes de Cristo, para poder enviar un ejército a Hispania cuanto antes, el inicio del año oficial se adelantó al uno de enero."
+ },
+ {
+  "acts": [],
+  "roles": [
+   "guerrero_c"
+  ],
+  "light": null,
+  "settings": [],
+  "line": 49,
+  "start": 262.79,
+  "end": 266.57,
+  "text": "Muchos historiadores relacionan ese cambio con la guerra en Celtiberia."
+ },
+ {
+  "acts": [
+   {
+    "act": "cheer"
+   }
+  ],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 50,
+  "start": 266.57,
+  "end": 274.0,
+  "text": "Así que, de algún modo, cada vez que celebramos el Año Nuevo el uno de enero, hay un pequeño eco de esta historia."
+ },
+ {
+  "acts": [
+   {
+    "act": "go",
+    "run": true
+   }
+  ],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 51,
+  "start": 274.0,
+  "end": 278.62,
+  "text": "Los habitantes de Segeda huyeron y se refugiaron en Numancia, que los acogió."
+ },
+ {
+  "acts": [
+   {
+    "act": "go"
+   }
+  ],
+  "roles": [
+   "hastatus"
+  ],
+  "light": null,
+  "settings": [
+   "land_costa"
+  ],
+  "line": 52,
+  "start": 278.62,
+  "end": 287.32,
+  "text": "El cónsul Quinto Fulvio Nobilior marchó contra la ciudad con un gran ejército e incluso con elefantes de guerra enviados por un rey africano aliado."
+ },
+ {
+  "acts": [
+   {
+    "act": "collapse"
+   }
+  ],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 53,
+  "start": 287.32,
+  "end": 294.43,
+  "text": "Pero frente a las murallas, uno de los elefantes fue herido, se asustó y se volvió contra las propias filas romanas."
+ },
+ {
+  "acts": [
+   {
+    "act": "throw",
+    "weapon": "pilum"
+   }
+  ],
+  "roles": [
+   "guerrero_c"
+  ],
+  "light": null,
+  "settings": [],
+  "line": 54,
+  "start": 294.43,
+  "end": 298.97,
+  "text": "El pánico se extendió y los numantinos aprovecharon para lanzarse al ataque."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 55,
+  "start": 298.97,
+  "end": 301.48,
+  "text": "Fue una derrota terrible para Roma."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 56,
+  "start": 301.48,
+  "end": 303.33,
+  "text": "Y era solo el principio."
+ },
+ {
+  "acts": [
+   {
+    "act": "talk"
+   },
+   {
+    "act": "strike",
+    "weapon": "gladius"
+   }
+  ],
+  "roles": [
+   "hastatus"
+  ],
+  "light": null,
+  "settings": [
+   "land_costa"
+  ],
+  "line": 57,
+  "start": 303.33,
+  "end": 309.29,
+  "text": "Al año siguiente, otro cónsul, Marco Claudio Marcelo, prefirió hablar antes que luchar."
+ },
+ {
+  "acts": [
+   {
+    "act": "argue"
+   }
+  ],
+  "roles": [
+   "guerrero_c"
+  ],
+  "light": null,
+  "settings": [],
+  "line": 58,
+  "start": 309.29,
+  "end": 313.7,
+  "text": "Negoció con los celtíberos y consiguió una paz que duró casi diez años."
+ },
+ {
+  "acts": [
+   {
+    "act": "argue"
+   },
+   {
+    "act": "weak"
+   },
+   {
+    "act": "talk"
+   }
+  ],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 59,
+  "start": 313.7,
+  "end": 324.43,
+  "text": "Pero en Roma muchos senadores la veían como una debilidad, y cuando la guerra volvió a estallar, hacia el año 143 antes de Cristo, ya nadie quiso oír hablar de acuerdos."
+ },
+ {
+  "acts": [],
+  "roles": [
+   "hastatus"
+  ],
+  "light": null,
+  "settings": [],
+  "line": 60,
+  "start": 324.43,
+  "end": 328.83,
+  "text": "Durante los años siguientes, Roma envió a Hispania a un general tras otro."
+ },
+ {
+  "acts": [
+   {
+    "act": "charge",
+    "weapon": "spear"
+   },
+   {
+    "act": "surrender"
+   },
+   {
+    "act": "weak"
+   }
+  ],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 61,
+  "start": 328.83,
+  "end": 333.86,
+  "text": "Algunos firmaron treguas; otros intentaron asaltar la ciudad o rendirla por hambre."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 62,
+  "start": 333.86,
+  "end": 335.75,
+  "text": "Ninguno lo consiguió."
+ },
+ {
+  "acts": [
+   {
+    "act": "go"
+   }
+  ],
+  "roles": [
+   "guerrero_c"
+  ],
+  "light": null,
+  "settings": [
+   "river"
+  ],
+  "line": 63,
+  "start": 335.75,
+  "end": 340.64,
+  "text": "Los numantinos conocían cada barranco, cada camino y cada vado del río."
+ },
+ {
+  "acts": [
+   {
+    "act": "charge",
+    "weapon": "spear"
+   }
+  ],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 64,
+  "start": 340.64,
+  "end": 343.3,
+  "text": "Atacaban por sorpresa y desaparecían."
+ },
+ {
+  "acts": [],
+  "roles": [
+   "hastatus"
+  ],
+  "light": null,
+  "settings": [
+   "river"
+  ],
+  "line": 65,
+  "start": 343.3,
+  "end": 351.43,
+  "text": "Uno de esos generales, Quinto Pompeyo, intentó incluso desviar el curso de un río para dejar a la ciudad sin agua y sin víveres."
+ },
+ {
+  "acts": [
+   {
+    "act": "hammer"
+   },
+   {
+    "act": "charge",
+    "weapon": "spear"
+   },
+   {
+    "act": "sleep"
+   }
+  ],
+  "roles": [
+   "guerrero_c"
+  ],
+  "light": null,
+  "settings": [],
+  "line": 66,
+  "start": 351.43,
+  "end": 357.75,
+  "text": "Sus soldados trabajaban mientras los numantinos los atacaban sin descanso, y el plan fracasó."
+ },
+ {
+  "acts": [
+   {
+    "act": "argue"
+   }
+  ],
+  "roles": [
+   "guerrero_c"
+  ],
+  "light": null,
+  "settings": [],
+  "line": 67,
+  "start": 357.75,
+  "end": 366.0,
+  "text": "Al final, Pompeyo negoció en secreto una paz con los numantinos... y luego, ante el Senado, negó haberla firmado."
+ },
+ {
+  "acts": [
+   {
+    "act": "strike",
+    "weapon": "gladius"
+   }
+  ],
+  "roles": [
+   "pastor",
+   "hastatus"
+  ],
+  "light": null,
+  "settings": [],
+  "line": 68,
+  "start": 366.0,
+  "end": 376.1,
+  "text": "Mientras tanto, Roma luchaba también en el oeste de la península contra los lusitanos de Viriato, un antiguo pastor que se había convertido en una pesadilla para las legiones."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 69,
+  "start": 376.1,
+  "end": 381.29,
+  "text": "Hispania se había convertido en un agujero sin fondo de dinero y de soldados."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 70,
+  "start": 381.29,
+  "end": 385.31,
+  "text": "En Roma, servir en Hispania empezó a tener muy mala fama."
+ },
+ {
+  "acts": [
+   {
+    "act": "surrender"
+   }
+  ],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 71,
+  "start": 385.31,
+  "end": 393.61,
+  "text": "Muchos jóvenes intentaban librarse de ser enviados a esta guerra lejana, fría y sin botín, contra un enemigo que no se rendía."
+ },
+ {
+  "acts": [
+   {
+    "act": "go"
+   }
+  ],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 72,
+  "start": 393.61,
+  "end": 397.95,
+  "text": "El peor momento llegó en el año 137 antes de Cristo."
+ },
+ {
+  "acts": [
+   {
+    "act": "collapse"
+   }
+  ],
+  "roles": [
+   "hastatus"
+  ],
+  "light": null,
+  "settings": [],
+  "line": 73,
+  "start": 397.95,
+  "end": 404.26,
+  "text": "El cónsul Cayo Hostilio Mancino quedó atrapado con todo su ejército, unos veinte mil hombres."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 74,
+  "start": 404.26,
+  "end": 407.55,
+  "text": "Para salvarlos, tuvo que firmar la paz con Numancia."
+ },
+ {
+  "acts": [
+   {
+    "act": "argue"
+   }
+  ],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 75,
+  "start": 407.55,
+  "end": 415.95,
+  "text": "Quien negoció el acuerdo fue un joven oficial llamado Tiberio Graco, que años después sería uno de los políticos más famosos de Roma."
+ },
+ {
+  "acts": [
+   {
+    "act": "argue"
+   }
+  ],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 76,
+  "start": 415.95,
+  "end": 418.37,
+  "text": "Pero el Senado no aceptó aquella paz."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 77,
+  "start": 418.37,
+  "end": 420.42,
+  "text": "Le parecía una humillación."
+ },
+ {
+  "acts": [
+   {
+    "act": "surrender"
+   }
+  ],
+  "roles": [
+   "guerrero_c"
+  ],
+  "light": null,
+  "settings": [],
+  "line": 78,
+  "start": 420.42,
+  "end": 429.55,
+  "text": "Así que decidió algo muy simbólico: entregar a Mancino a los numantinos, desarmado y atado, para que hicieran con él lo que quisieran."
+ },
+ {
+  "acts": [],
+  "roles": [
+   "guerrero_c"
+  ],
+  "light": null,
+  "settings": [],
+  "line": 79,
+  "start": 429.55,
+  "end": 432.43,
+  "text": "Y los numantinos... lo rechazaron."
+ },
+ {
+  "acts": [],
+  "roles": [
+   "hastatus"
+  ],
+  "light": null,
+  "settings": [],
+  "line": 80,
+  "start": 432.43,
+  "end": 436.71,
+  "text": "No querían al general: querían que Roma cumpliera su palabra."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 81,
+  "start": 436.71,
+  "end": 440.97,
+  "text": "Mancino tuvo que volver a Roma, y la guerra continuó."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 82,
+  "start": 440.97,
+  "end": 445.45,
+  "text": "Después de casi veinte años, Roma decidió que ya era suficiente."
+ },
+ {
+  "acts": [],
+  "roles": [
+   "hastatus"
+  ],
+  "light": null,
+  "settings": [],
+  "line": 83,
+  "start": 445.45,
+  "end": 457.42,
+  "text": "En el año 134 antes de Cristo eligió cónsul a su general más prestigioso: Publio Cornelio Escipión Emiliano, el hombre que doce años antes había destruido Cartago."
+ },
+ {
+  "acts": [],
+  "roles": [
+   "hastatus"
+  ],
+  "light": null,
+  "settings": [],
+  "line": 84,
+  "start": 457.42,
+  "end": 464.58,
+  "text": "Era nieto adoptivo de Escipión el Africano, el vencedor de Aníbal, y uno de los romanos más cultos de su época."
+ },
+ {
+  "acts": [
+   {
+    "act": "collapse"
+   }
+  ],
+  "roles": [
+   "hastatus"
+  ],
+  "light": null,
+  "settings": [
+   "land_costa"
+  ],
+  "line": 85,
+  "start": 464.58,
+  "end": 483.33,
+  "text": "Le acompañaban amigos y oficiales que harían historia: entre ellos estaba el historiador griego Polibio, y también dos jóvenes que entonces nadie conocía: Cayo Mario, que años después sería siete veces cónsul de Roma, y Yugurta, un príncipe africano que acabaría convertido en enemigo de Roma."
+ },
+ {
+  "acts": [
+   {
+    "act": "go"
+   }
+  ],
+  "roles": [
+   "hastatus"
+  ],
+  "light": null,
+  "settings": [],
+  "line": 86,
+  "start": 483.33,
+  "end": 488.21,
+  "text": "Cuando Escipión llegó a Hispania, encontró un ejército desmoralizado y sin disciplina."
+ },
+ {
+  "acts": [
+   {
+    "act": "eat"
+   }
+  ],
+  "roles": [
+   "mercader"
+  ],
+  "light": null,
+  "settings": [
+   "land_costa"
+  ],
+  "line": 87,
+  "start": 488.21,
+  "end": 494.38,
+  "text": "Los campamentos estaban llenos de comerciantes, adivinos y gente que vivía a costa de los soldados."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 88,
+  "start": 494.38,
+  "end": 497.19,
+  "text": "Lo primero que hizo fue echarlos a todos."
+ },
+ {
+  "acts": [
+   {
+    "act": "go"
+   },
+   {
+    "act": "hoe"
+   },
+   {
+    "act": "lift_stone"
+   }
+  ],
+  "roles": [],
+  "light": null,
+  "settings": [
+   "land_costa"
+  ],
+  "line": 89,
+  "start": 497.19,
+  "end": 504.51,
+  "text": "Después puso a sus hombres a marchar, cavar y construir día tras día, hasta convertirlos de nuevo en un ejército."
+ },
+ {
+  "acts": [
+   {
+    "act": "thrust",
+    "weapon": "spear"
+   },
+   {
+    "act": "charge",
+    "weapon": "spear"
+   }
+  ],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 90,
+  "start": 504.51,
+  "end": 508.98,
+  "text": "Y tomó una decisión clave: no iba a atacar Numancia de frente."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 91,
+  "start": 508.98,
+  "end": 511.35,
+  "text": "Había visto demasiadas derrotas."
+ },
+ {
+  "acts": [
+   {
+    "act": "guard",
+    "weapon": "spear"
+   }
+  ],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 92,
+  "start": 511.35,
+  "end": 517.56,
+  "text": "Iba a hacer algo más lento, pero más seguro: rodearla por completo y esperar."
+ },
+ {
+  "acts": [],
+  "roles": [
+   "hastatus"
+  ],
+  "light": null,
+  "settings": [],
+  "line": 93,
+  "start": 517.56,
+  "end": 524.0,
+  "text": "Escipión reunió un ejército enorme, que según las fuentes antiguas rondaba los sesenta mil hombres."
+ },
+ {
+  "acts": [],
+  "roles": [
+   "guerrero_c"
+  ],
+  "light": null,
+  "settings": [],
+  "line": 94,
+  "start": 524.0,
+  "end": 527.89,
+  "text": "Dentro de Numancia, los defensores eran apenas unos pocos miles."
+ },
+ {
+  "acts": [
+   {
+    "act": "lift_stone"
+   }
+  ],
+  "roles": [
+   "hastatus"
+  ],
+  "light": null,
+  "settings": [],
+  "line": 95,
+  "start": 527.89,
+  "end": 534.92,
+  "text": "Alrededor de la ciudad, los romanos levantaron un muro de unos nueve kilómetros, con torres y siete campamentos."
+ },
+ {
+  "acts": [
+   {
+    "act": "hoe"
+   }
+  ],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 96,
+  "start": 534.92,
+  "end": 537.0,
+  "text": "Delante cavaron fosos."
+ },
+ {
+  "acts": [],
+  "roles": [
+   "guerrero_c",
+   "hastatus"
+  ],
+  "light": null,
+  "settings": [
+   "river"
+  ],
+  "line": 97,
+  "start": 537.0,
+  "end": 548.47,
+  "text": "Y como los numantinos usaban el río para recibir víveres, Escipión cerró también el Duero con grandes vigas llenas de puntas y cuchillas, para que nadie pudiera pasar ni nadando ni en barca."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 98,
+  "start": 548.47,
+  "end": 551.63,
+  "text": "Numancia quedó completamente aislada."
+ },
+ {
+  "acts": [
+   {
+    "act": "strike",
+    "weapon": "gladius"
+   }
+  ],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 99,
+  "start": 551.63,
+  "end": 553.25,
+  "text": "Ya no había batallas."
+ },
+ {
+  "acts": [
+   {
+    "act": "guard",
+    "weapon": "spear"
+   }
+  ],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 100,
+  "start": 553.25,
+  "end": 556.75,
+  "text": "Solo una espera larga y silenciosa."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 101,
+  "start": 556.75,
+  "end": 559.17,
+  "text": "El cerco funcionaba como un reloj."
+ },
+ {
+  "acts": [
+   {
+    "act": "guard",
+    "weapon": "spear"
+   }
+  ],
+  "roles": [],
+  "light": "night",
+  "settings": [
+   "fire"
+  ],
+  "line": 102,
+  "start": 559.17,
+  "end": 564.52,
+  "text": "De día, los centinelas se comunicaban con banderas rojas; de noche, con fuego."
+ },
+ {
+  "acts": [
+   {
+    "act": "charge",
+    "weapon": "spear"
+   },
+   {
+    "act": "go"
+   }
+  ],
+  "roles": [
+   "guerrero_c"
+  ],
+  "light": null,
+  "settings": [],
+  "line": 103,
+  "start": 564.52,
+  "end": 570.76,
+  "text": "Si los numantinos atacaban un punto del muro, en pocos minutos llegaban refuerzos desde los campamentos vecinos."
+ },
+ {
+  "acts": [],
+  "roles": [
+   "guerrero_c"
+  ],
+  "light": null,
+  "settings": [],
+  "line": 104,
+  "start": 570.76,
+  "end": 577.78,
+  "text": "Los defensores salían una y otra vez a probar suerte, siempre por sorpresa, siempre por un lugar distinto."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 105,
+  "start": 577.78,
+  "end": 581.38,
+  "text": "Y una y otra vez tenían que volver atrás."
+ },
+ {
+  "acts": [
+   {
+    "act": "guard",
+    "weapon": "spear"
+   }
+  ],
+  "roles": [
+   "hastatus"
+  ],
+  "light": null,
+  "settings": [
+   "snow",
+   "land_meseta"
+  ],
+  "line": 106,
+  "start": 581.38,
+  "end": 591.05,
+  "text": "Mientras tanto, los soldados romanos pasaban el invierno en la meseta, con frío, viento y nieve, vigilando un muro que parecía no terminar nunca."
+ },
+ {
+  "acts": [
+   {
+    "act": "strike",
+    "weapon": "gladius"
+   }
+  ],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 107,
+  "start": 591.05,
+  "end": 597.18,
+  "text": "Para muchos de ellos, Numancia fue la guerra más dura de su vida, aunque apenas hubo batallas."
+ },
+ {
+  "acts": [],
+  "roles": [
+   "guerrero_c"
+  ],
+  "light": null,
+  "settings": [],
+  "line": 108,
+  "start": 597.18,
+  "end": 599.79,
+  "text": "Los numantinos intentaron romper el cerco."
+ },
+ {
+  "acts": [
+   {
+    "act": "go"
+   }
+  ],
+  "roles": [
+   "guerrero_c"
+  ],
+  "light": "night",
+  "settings": [],
+  "line": 109,
+  "start": 599.79,
+  "end": 608.42,
+  "text": "Una noche, un guerrero llamado Retógenes logró cruzar las líneas romanas con unos pocos compañeros y recorrió las ciudades vecinas pidiendo ayuda."
+ },
+ {
+  "acts": [
+   {
+    "act": "go"
+   }
+  ],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 110,
+  "start": 608.42,
+  "end": 613.82,
+  "text": "Pero el miedo a Roma era ya demasiado grande, y la ayuda nunca llegó."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 111,
+  "start": 613.82,
+  "end": 617.72,
+  "text": "Dentro de la ciudad, los meses pasaban y la comida se acababa."
+ },
+ {
+  "acts": [
+   {
+    "act": "argue"
+   },
+   {
+    "act": "surrender"
+   }
+  ],
+  "roles": [
+   "guerrero_c"
+  ],
+  "light": null,
+  "settings": [],
+  "line": 112,
+  "start": 617.72,
+  "end": 621.69,
+  "text": "Los numantinos enviaron mensajeros para negociar una rendición digna."
+ },
+ {
+  "acts": [
+   {
+    "act": "surrender"
+   }
+  ],
+  "roles": [
+   "hastatus"
+  ],
+  "light": null,
+  "settings": [],
+  "line": 113,
+  "start": 621.69,
+  "end": 625.8,
+  "text": "Escipión solo aceptaba una cosa: la rendición total."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 114,
+  "start": 625.8,
+  "end": 634.14,
+  "text": "Después de unos trece meses de cerco, en el verano del año 133 antes de Cristo, Numancia ya no podía más."
+ },
+ {
+  "acts": [
+   {
+    "act": "surrender"
+   }
+  ],
+  "roles": [
+   "guerrero_c"
+  ],
+  "light": null,
+  "settings": [
+   "fire"
+  ],
+  "line": 115,
+  "start": 634.14,
+  "end": 643.47,
+  "text": "Según los historiadores antiguos, muchos de sus habitantes prefirieron morir antes que entregarse, y la ciudad fue incendiada por sus propios defensores."
+ },
+ {
+  "acts": [
+   {
+    "act": "go"
+   }
+  ],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 116,
+  "start": 643.47,
+  "end": 646.98,
+  "text": "Los pocos supervivientes salieron por fin de la ciudad."
+ },
+ {
+  "acts": [
+   {
+    "act": "cheer"
+   }
+  ],
+  "roles": [
+   "hastatus"
+  ],
+  "light": null,
+  "settings": [],
+  "line": 117,
+  "start": 646.98,
+  "end": 652.72,
+  "text": "Escipión eligió a cincuenta de ellos para llevarlos a Roma y exhibirlos en su desfile triunfal."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 118,
+  "start": 652.72,
+  "end": 655.69,
+  "text": "Los demás fueron vendidos como esclavos."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 119,
+  "start": 655.69,
+  "end": 658.5,
+  "text": "Numancia fue arrasada."
+ },
+ {
+  "acts": [
+   {
+    "act": "write"
+   }
+  ],
+  "roles": [
+   "hastatus"
+  ],
+  "light": null,
+  "settings": [],
+  "line": 120,
+  "start": 658.5,
+  "end": 668.62,
+  "text": "Conviene recordar que casi todo lo que sabemos de este final lo contaron autores romanos y griegos, como Apiano, escribiendo mucho después y desde el lado del vencedor."
+ },
+ {
+  "acts": [],
+  "roles": [
+   "guerrero_c"
+  ],
+  "light": null,
+  "settings": [],
+  "line": 121,
+  "start": 668.62,
+  "end": 671.62,
+  "text": "Los numantinos no dejaron su propia versión."
+ },
+ {
+  "acts": [],
+  "roles": [
+   "hastatus"
+  ],
+  "light": null,
+  "settings": [],
+  "line": 122,
+  "start": 671.62,
+  "end": 675.51,
+  "text": "Pero incluso los romanos reconocieron el valor de aquella ciudad."
+ },
+ {
+  "acts": [],
+  "roles": [
+   "pastor"
+  ],
+  "light": null,
+  "settings": [],
+  "line": 123,
+  "start": 675.51,
+  "end": 677.52,
+  "text": "Roma había ganado."
+ },
+ {
+  "acts": [],
+  "roles": [
+   "hastatus",
+   "guerrero_c"
+  ],
+  "light": null,
+  "settings": [],
+  "line": 124,
+  "start": 677.52,
+  "end": 681.77,
+  "text": "Escipión recibió un nuevo sobrenombre: el Numantino."
+ },
+ {
+  "acts": [
+   {
+    "act": "cheer"
+   }
+  ],
+  "roles": [],
+  "light": null,
+  "settings": [
+   "land_costa"
+  ],
+  "line": 125,
+  "start": 681.77,
+  "end": 688.36,
+  "text": "Pero la victoria había costado veinte años, miles de vidas y una enorme humillación."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 126,
+  "start": 688.36,
+  "end": 691.98,
+  "text": "Y el nombre de aquella pequeña ciudad nunca se olvidó."
+ },
+ {
+  "acts": [
+   {
+    "act": "lift_stone"
+   }
+  ],
+  "roles": [
+   "hastatus"
+  ],
+  "light": null,
+  "settings": [],
+  "line": 127,
+  "start": 691.98,
+  "end": 696.64,
+  "text": "Siglos después, los romanos construyeron una nueva ciudad sobre las ruinas."
+ },
+ {
+  "acts": [],
+  "roles": [
+   "hastatus"
+  ],
+  "light": null,
+  "settings": [],
+  "line": 128,
+  "start": 696.64,
+  "end": 707.36,
+  "text": "Y hoy, en el cerro de la Muela, junto a Garray, se puede visitar el yacimiento arqueológico, con calles, casas reconstruidas y restos de los campamentos de Escipión."
+ },
+ {
+  "acts": [],
+  "roles": [
+   "guerrero_c"
+  ],
+  "light": null,
+  "settings": [],
+  "line": 129,
+  "start": 707.36,
+  "end": 712.46,
+  "text": "Muchos de los objetos encontrados se conservan en el Museo Numantino de Soria."
+ },
+ {
+  "acts": [
+   {
+    "act": "hoe"
+   }
+  ],
+  "roles": [
+   "hastatus"
+  ],
+  "light": null,
+  "settings": [],
+  "line": 130,
+  "start": 712.46,
+  "end": 722.47,
+  "text": "Fue a principios del siglo veinte cuando un arqueólogo alemán, Adolf Schulten, excavó la zona y encontró los restos de los campamentos romanos que rodeaban la ciudad."
+ },
+ {
+  "acts": [
+   {
+    "act": "hoe"
+   }
+  ],
+  "roles": [
+   "hastatus"
+  ],
+  "light": null,
+  "settings": [],
+  "line": 131,
+  "start": 722.47,
+  "end": 729.05,
+  "text": "Gracias a esas excavaciones sabemos hoy, con bastante detalle, cómo fue el cerco de Escipión."
+ },
+ {
+  "acts": [],
+  "roles": [
+   "hastatus"
+  ],
+  "light": null,
+  "settings": [],
+  "line": 132,
+  "start": 729.05,
+  "end": 733.92,
+  "text": "Es uno de los conjuntos de campamentos romanos mejor estudiados de Europa."
+ },
+ {
+  "acts": [
+   {
+    "act": "go"
+   }
+  ],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 133,
+  "start": 733.92,
+  "end": 736.67,
+  "text": "Numancia también entró en la literatura."
+ },
+ {
+  "acts": [
+   {
+    "act": "write"
+   }
+  ],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 134,
+  "start": 736.67,
+  "end": 743.67,
+  "text": "Miguel de Cervantes, el autor del Quijote, escribió una obra de teatro sobre el cerco: «El cerco de Numancia»."
+ },
+ {
+  "acts": [
+   {
+    "act": "surrender"
+   }
+  ],
+  "roles": [
+   "guerrero_c"
+  ],
+  "light": null,
+  "settings": [],
+  "line": 135,
+  "start": 743.67,
+  "end": 752.74,
+  "text": "Y en nuestro idioma la ciudad dejó una expresión: cuando alguien resiste sin rendirse, decimos que mantiene una «resistencia numantina»."
+ },
+ {
+  "acts": [
+   {
+    "act": "guard",
+    "weapon": "spear"
+   }
+  ],
+  "roles": [],
+  "light": null,
+  "settings": [
+   "river"
+  ],
+  "line": 136,
+  "start": 752.74,
+  "end": 767.58,
+  "text": "La próxima vez que pases por Soria y veas ese cerro sobre el Duero, piensa en esto: allí, hace más de dos mil años, unos pocos miles de personas hicieron esperar al imperio más poderoso de su tiempo durante veinte años."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 137,
+  "start": 767.58,
+  "end": 770.63,
+  "text": "Y ahora cuéntanos tú: ¿has visitado Numancia?"
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 138,
+  "start": 770.63,
+  "end": 772.71,
+  "text": "¿Conocías la historia de su cerco?"
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 139,
+  "start": 772.71,
+  "end": 775.0,
+  "text": "Te leemos en los comentarios."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 140,
+  "start": 775.0,
+  "end": 777.81,
+  "text": "Si te ha gustado, suscríbete a Hispania Cotidiana."
+ },
+ {
+  "acts": [
+   {
+    "act": "surrender"
+   }
+  ],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 141,
+  "start": 777.81,
+  "end": 785.86,
+  "text": "En el próximo capítulo de nuestra serie sobre la Hispania romana conoceremos a Trajano, el hispano que llevó a Roma a su máxima grandeza."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 142,
+  "start": 785.86,
+  "end": 786.8,
+  "text": "Nos vemos allí."
+ }
+]

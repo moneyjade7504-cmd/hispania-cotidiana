@@ -1,0 +1,4 @@
+{"bbox": [8.0, 34.8, 30.0, 46.2], "relief": 0.85, "rivers": ["Po","Danube"],
+ "labels": [{"text": "IMPERIO OTOMANO", "lon": 24.6, "lat": 42.3, "size": 30, "style": "region"}, {"text": "REINO DE NÁPOLES", "lon": 14.9, "lat": 41.75, "size": 17, "style": "region"}, {"text": "Mar Adriático", "lon": 15.9, "lat": 43.1, "size": 20, "style": "sea"}, {"text": "Mar Jónico", "lon": 18.6, "lat": 37.6, "size": 24, "style": "sea"}],
+ "places": [{"name": "Venecia", "lon": 12.33, "lat": 45.44, "kind": "port"}, {"name": "Roma", "lon": 12.49, "lat": 41.90, "kind": "city"}, {"name": "Castelnuovo", "lon": 18.54, "lat": 42.45, "kind": "battle"}, {"name": "Bríndisi", "lon": 17.94, "lat": 40.63, "kind": "port"}, {"name": "Préveza", "lon": 20.75, "lat": 38.96, "kind": "battle"}, {"name": "Mesina", "lon": 15.55, "lat": 38.19, "kind": "port"}, {"name": "Constantinopla", "lon": 28.98, "lat": 41.01, "kind": "city"}],
+ "title": ["El Adriático", "1538–1540"], "compass": true}

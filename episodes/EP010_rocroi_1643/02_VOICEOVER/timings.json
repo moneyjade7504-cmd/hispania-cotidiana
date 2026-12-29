@@ -1,0 +1,1724 @@
+{
+ "total": 927.42,
+ "lines": [
+  {
+   "line": 1,
+   "text": "Diecinueve de mayo de 1643. Nueve de la mañana.",
+   "voStart": 0.05,
+   "voEnd": 4.25,
+   "expected": 4.62,
+   "start": 0.0,
+   "end": 4.79
+  },
+  {
+   "line": 2,
+   "text": "En una llanura del norte de Francia, junto a una pequeña plaza fuerte llamada Rocroi, varios miles de soldados españoles forman un cuadro.",
+   "voStart": 4.91,
+   "voEnd": 12.6,
+   "expected": 7.5,
+   "start": 4.79,
+   "end": 13.2
+  },
+  {
+   "line": 3,
+   "text": "Las picas hacia fuera. Los mosquetes en las esquinas.",
+   "voStart": 13.32,
+   "voEnd": 16.76,
+   "expected": 3.53,
+   "start": 13.2,
+   "end": 17.21
+  },
+  {
+   "line": 4,
+   "text": "Y alrededor, solo enemigos.",
+   "voStart": 17.33,
+   "voEnd": 19.5,
+   "expected": 2.23,
+   "start": 17.21,
+   "end": 20.08
+  },
+  {
+   "line": 5,
+   "text": "La caballería que debía protegerlos ha sido derrotada.",
+   "voStart": 20.2,
+   "voEnd": 22.96,
+   "expected": 3.21,
+   "start": 20.08,
+   "end": 23.37
+  },
+  {
+   "line": 6,
+   "text": "Los artilleros han huido. Muchos de los alemanes y valones que formaban detrás también.",
+   "voStart": 23.49,
+   "voEnd": 28.54,
+   "expected": 5.11,
+   "start": 23.37,
+   "end": 29.25
+  },
+  {
+   "line": 7,
+   "text": "Su viejo comandante, el conde de Fontaine, está en medio del cuadro sentado en una silla, porque la enfermedad ya no le deja montar a caballo.",
+   "voStart": 29.37,
+   "voEnd": 36.95,
+   "expected": 7.83,
+   "start": 29.25,
+   "end": 37.55
+  },
+  {
+   "line": 8,
+   "text": "Y aun así, aguantan. Una carga.",
+   "voStart": 37.67,
+   "voEnd": 40.61,
+   "expected": 2.77,
+   "start": 37.55,
+   "end": 41.12
+  },
+  {
+   "line": 9,
+   "text": "Otra. Y otra más.",
+   "voStart": 41.24,
+   "voEnd": 43.01,
+   "expected": 1.85,
+   "start": 41.12,
+   "end": 43.72
+  },
+  {
+   "line": 10,
+   "text": "Durante más de un siglo, la infantería española había sido la más temida de Europa.",
+   "voStart": 43.84,
+   "voEnd": 48.38,
+   "expected": 4.68,
+   "start": 43.72,
+   "end": 48.84
+  },
+  {
+   "line": 11,
+   "text": "Había ganado en Pavía, en San Quintín, en Mühlberg, en Nördlingen.",
+   "voStart": 48.96,
+   "voEnd": 53.42,
+   "expected": 4.51,
+   "start": 48.84,
+   "end": 54.0
+  },
+  {
+   "line": 12,
+   "text": "Aquella mañana, en Rocroi, esa leyenda iba a caer.",
+   "voStart": 54.12,
+   "voEnd": 57.87,
+   "expected": 3.48,
+   "start": 54.0,
+   "end": 58.43
+  },
+  {
+   "line": 13,
+   "text": "O, al menos, eso es lo que nos han contado durante casi cuatrocientos años.",
+   "voStart": 58.55,
+   "voEnd": 63.74,
+   "expected": 4.57,
+   "start": 58.43,
+   "end": 64.05
+  },
+  {
+   "line": 14,
+   "text": "Porque un tercio no era solo una unidad militar.",
+   "voStart": 64.17,
+   "voEnd": 66.84,
+   "expected": 2.83,
+   "start": 64.05,
+   "end": 67.23
+  },
+  {
+   "line": 15,
+   "text": "Era una forma de vida. Soldados profesionales que pasaban años, a veces décadas, lejos de casa, en Flandes o en Italia.",
+   "voStart": 67.35,
+   "voEnd": 75.11,
+   "expected": 7.28,
+   "start": 67.23,
+   "end": 75.53
+  },
+  {
+   "line": 16,
+   "text": "Piqueros y mosqueteros que se conocían entre sí, que habían marchado juntos cientos de kilómetros y que sabían exactamente qué hacer cuando todo se torcía.",
+   "voStart": 75.65,
+   "voEnd": 84.2,
+   "expected": 8.05,
+   "start": 75.53,
+   "end": 84.74
+  },
+  {
+   "line": 17,
+   "text": "Esa experiencia era su gran ventaja.",
+   "voStart": 84.86,
+   "voEnd": 87.06,
+   "expected": 2.34,
+   "start": 84.74,
+   "end": 87.46
+  },
+  {
+   "line": 18,
+   "text": "Y en Rocroi iba a ponerse a prueba como nunca.",
+   "voStart": 87.58,
+   "voEnd": 90.29,
+   "expected": 2.66,
+   "start": 87.46,
+   "end": 91.05
+  },
+  {
+   "line": 19,
+   "text": "En este vídeo vamos a ver qué pasó de verdad en Rocroi.",
+   "voStart": 91.17,
+   "voEnd": 94.07,
+   "expected": 3.04,
+   "start": 91.05,
+   "end": 94.48
+  },
+  {
+   "line": 20,
+   "text": "Cómo un general francés de veintiún años derrotó al ejército más prestigioso de su tiempo.",
+   "voStart": 94.6,
+   "voEnd": 99.3,
+   "expected": 4.78,
+   "start": 94.48,
+   "end": 99.78
+  },
+  {
+   "line": 21,
+   "text": "Por qué los tercios siguieron luchando cuando ya todo estaba perdido.",
+   "voStart": 99.9,
+   "voEnd": 103.47,
+   "expected": 3.86,
+   "start": 99.78,
+   "end": 103.91
+  },
+  {
+   "line": 22,
+   "text": "Qué dicen realmente las cifras.",
+   "voStart": 104.03,
+   "voEnd": 105.59,
+   "expected": 2.12,
+   "start": 103.91,
+   "end": 105.97
+  },
+  {
+   "line": 23,
+   "text": "Y por qué muchos historiadores creen hoy que Rocroi no fue el final de los tercios, sino el principio de su mito.",
+   "voStart": 106.09,
+   "voEnd": 112.45,
+   "expected": 5.93,
+   "start": 105.97,
+   "end": 113.28
+  },
+  {
+   "line": 24,
+   "text": "Antes de empezar, una cosa rápida.",
+   "voStart": 113.4,
+   "voEnd": 115.0,
+   "expected": 2.5,
+   "start": 113.28,
+   "end": 115.3
+  },
+  {
+   "line": 25,
+   "text": "Bienvenido a Hispania Cotidiana.",
+   "voStart": 115.42,
+   "voEnd": 116.84,
+   "expected": 2.23,
+   "start": 115.3,
+   "end": 117.09
+  },
+  {
+   "line": 26,
+   "text": "Aquí contamos la historia de España con fuentes, con mapas y sin prisas.",
+   "voStart": 117.21,
+   "voEnd": 121.02,
+   "expected": 4.19,
+   "start": 117.09,
+   "end": 121.33
+  },
+  {
+   "line": 27,
+   "text": "Si viste nuestro vídeo sobre el Camino Español, esta historia es su continuación.",
+   "voStart": 121.45,
+   "voEnd": 125.52,
+   "expected": 4.68,
+   "start": 121.33,
+   "end": 125.98
+  },
+  {
+   "line": 28,
+   "text": "Y si te gusta este tipo de historia, suscríbete y activa la campanita, porque subimos vídeos nuevos cada semana, y es la mejor forma de ayudar a que este canal siga creciendo.",
+   "voStart": 126.1,
+   "voEnd": 135.33,
+   "expected": 9.3,
+   "start": 125.98,
+   "end": 135.8
+  },
+  {
+   "line": 29,
+   "text": "Y ahora sí, vamos a Flandes.",
+   "voStart": 135.92,
+   "voEnd": 137.77,
+   "expected": 2.17,
+   "start": 135.8,
+   "end": 138.6
+  },
+  {
+   "line": 30,
+   "text": "Capítulo uno. Un imperio en apuros",
+   "voStart": 138.72,
+   "voEnd": 141.76,
+   "expected": 2.23,
+   "start": 138.6,
+   "end": 142.62
+  },
+  {
+   "line": 31,
+   "text": "Para entender Rocroi hay que retroceder ocho años.",
+   "voStart": 142.74,
+   "voEnd": 145.64,
+   "expected": 2.99,
+   "start": 142.62,
+   "end": 146.07
+  },
+  {
+   "line": 32,
+   "text": "En 1635, Francia declara la guerra a la Monarquía Hispánica.",
+   "voStart": 146.19,
+   "voEnd": 150.59,
+   "expected": 5.11,
+   "start": 146.07,
+   "end": 151.05
+  },
+  {
+   "line": 33,
+   "text": "Es un capítulo más de la Guerra de los Treinta Años, que lleva desde 1618 desangrando Europa.",
+   "voStart": 151.17,
+   "voEnd": 156.95,
+   "expected": 6.52,
+   "start": 151.05,
+   "end": 157.49
+  },
+  {
+   "line": 34,
+   "text": "Pero ahora el enemigo está justo al lado.",
+   "voStart": 157.61,
+   "voEnd": 159.99,
+   "expected": 2.5,
+   "start": 157.49,
+   "end": 160.78
+  },
+  {
+   "line": 35,
+   "text": "Como vimos en el vídeo del Camino Español, ese mismo año Francia cortó las rutas por las que los tercios llegaban desde Italia hasta Flandes.",
+   "voStart": 160.9,
+   "voEnd": 168.25,
+   "expected": 7.28,
+   "start": 160.78,
+   "end": 168.69
+  },
+  {
+   "line": 36,
+   "text": "Desde entonces, cada soldado, cada paga y cada barril de pólvora llegaban con más dificultad.",
+   "voStart": 168.81,
+   "voEnd": 174.61,
+   "expected": 5.49,
+   "start": 168.69,
+   "end": 175.36
+  },
+  {
+   "line": 37,
+   "text": "Y en 1640 llegó lo peor. Se sublevaron Cataluña y Portugal.",
+   "voStart": 175.48,
+   "voEnd": 180.34,
+   "expected": 5.16,
+   "start": 175.36,
+   "end": 180.77
+  },
+  {
+   "line": 38,
+   "text": "La Monarquía tenía que luchar en Flandes, en Italia, en la frontera catalana y en la portuguesa al mismo tiempo.",
+   "voStart": 180.89,
+   "voEnd": 187.37,
+   "expected": 6.25,
+   "start": 180.77,
+   "end": 187.82
+  },
+  {
+   "line": 39,
+   "text": "Demasiados frentes para un solo rey: Felipe cuarto.",
+   "voStart": 187.94,
+   "voEnd": 191.04,
+   "expected": 3.32,
+   "start": 187.82,
+   "end": 191.92
+  },
+  {
+   "line": 40,
+   "text": "En Flandes, el mando estaba en manos de un hombre curioso: Francisco de Melo.",
+   "voStart": 192.04,
+   "voEnd": 196.38,
+   "expected": 4.68,
+   "start": 191.92,
+   "end": 196.89
+  },
+  {
+   "line": 41,
+   "text": "Era portugués, nacido en Estremoz, y servía al rey de España justo cuando su propio país se había rebelado contra él.",
+   "voStart": 197.01,
+   "voEnd": 203.59,
+   "expected": 6.47,
+   "start": 196.89,
+   "end": 204.17
+  },
+  {
+   "line": 42,
+   "text": "Gobernaba de forma interina los Países Bajos españoles.",
+   "voStart": 204.29,
+   "voEnd": 207.12,
+   "expected": 3.26,
+   "start": 204.17,
+   "end": 207.58
+  },
+  {
+   "line": 43,
+   "text": "Y en mayo de 1642 había conseguido una victoria importante contra los franceses en Honnecourt.",
+   "voStart": 207.7,
+   "voEnd": 213.7,
+   "expected": 6.42,
+   "start": 207.58,
+   "end": 214.26
+  },
+  {
+   "line": 44,
+   "text": "Así que, en la primavera de 1643, Melo decide pasar al ataque.",
+   "voStart": 214.38,
+   "voEnd": 219.42,
+   "expected": 5.38,
+   "start": 214.26,
+   "end": 220.02
+  },
+  {
+   "line": 45,
+   "text": "Cruza la frontera francesa por las Ardenas y pone sitio a Rocroi, una plaza fuerte pequeña pero bien situada.",
+   "voStart": 220.14,
+   "voEnd": 226.65,
+   "expected": 5.87,
+   "start": 220.02,
+   "end": 227.23
+  },
+  {
+   "line": 46,
+   "text": "El momento parecía perfecto. El 14 de mayo de 1643 muere el rey de Francia, Luis trece.",
+   "voStart": 227.35,
+   "voEnd": 234.71,
+   "expected": 7.28,
+   "start": 227.23,
+   "end": 235.23
+  },
+  {
+   "line": 47,
+   "text": "Su heredero, Luis catorce, tiene cuatro años.",
+   "voStart": 235.35,
+   "voEnd": 238.27,
+   "expected": 3.32,
+   "start": 235.23,
+   "end": 238.78
+  },
+  {
+   "line": 48,
+   "text": "Francia está en manos de una regente y de un cardenal italiano, Mazarino.",
+   "voStart": 238.9,
+   "voEnd": 243.16,
+   "expected": 4.24,
+   "start": 238.78,
+   "end": 243.54
+  },
+  {
+   "line": 49,
+   "text": "Un reino con un niño en el trono, y un ejército español a las puertas.",
+   "voStart": 243.66,
+   "voEnd": 247.82,
+   "expected": 3.97,
+   "start": 243.54,
+   "end": 248.68
+  },
+  {
+   "line": 50,
+   "text": "Capítulo dos. Un general de veintiún años",
+   "voStart": 248.8,
+   "voEnd": 251.82,
+   "expected": 2.56,
+   "start": 248.68,
+   "end": 252.59
+  },
+  {
+   "line": 51,
+   "text": "Para frenar a Melo, Francia envía a un joven que todavía no ha ganado ninguna gran batalla: Luis de Borbón, duque de Enghien.",
+   "voStart": 252.71,
+   "voEnd": 260.44,
+   "expected": 7.07,
+   "start": 252.59,
+   "end": 261.02
+  },
+  {
+   "line": 52,
+   "text": "Había nacido en París en septiembre de 1621.",
+   "voStart": 261.14,
+   "voEnd": 264.23,
+   "expected": 4.08,
+   "start": 261.02,
+   "end": 264.64
+  },
+  {
+   "line": 53,
+   "text": "Tenía veintiún años. Con el tiempo, Europa lo conocería con otro nombre: el Gran Condé.",
+   "voStart": 264.76,
+   "voEnd": 270.69,
+   "expected": 5.6,
+   "start": 264.64,
+   "end": 271.37
+  },
+  {
+   "line": 54,
+   "text": "Enghien era impulsivo, pero no estaba solo.",
+   "voStart": 271.49,
+   "voEnd": 274.05,
+   "expected": 2.94,
+   "start": 271.37,
+   "end": 274.43
+  },
+  {
+   "line": 55,
+   "text": "A su lado iba un oficial veterano y agresivo, Jean de Gassion, experto en caballería.",
+   "voStart": 274.55,
+   "voEnd": 279.98,
+   "expected": 5.06,
+   "start": 274.43,
+   "end": 280.63
+  },
+  {
+   "line": 56,
+   "text": "Los dos ejércitos eran parecidos en tamaño.",
+   "voStart": 280.75,
+   "voEnd": 282.92,
+   "expected": 2.66,
+   "start": 280.63,
+   "end": 283.28
+  },
+  {
+   "line": 57,
+   "text": "Los historiadores dan cifras distintas, pero cada uno rondaba los veintitantos mil hombres.",
+   "voStart": 283.4,
+   "voEnd": 288.08,
+   "expected": 5.22,
+   "start": 283.28,
+   "end": 288.57
+  },
+  {
+   "line": 58,
+   "text": "La diferencia estaba en la composición.",
+   "voStart": 288.69,
+   "voEnd": 290.68,
+   "expected": 2.5,
+   "start": 288.57,
+   "end": 291.27
+  },
+  {
+   "line": 59,
+   "text": "En el centro del ejército de Melo estaban los tercios: veteranos españoles en primera línea, italianos cerca, y detrás, alemanes y valones.",
+   "voStart": 291.39,
+   "voEnd": 300.41,
+   "expected": 8.15,
+   "start": 291.27,
+   "end": 300.97
+  },
+  {
+   "line": 60,
+   "text": "Enghien tenía además una prisa enorme.",
+   "voStart": 301.09,
+   "voEnd": 303.57,
+   "expected": 2.45,
+   "start": 300.97,
+   "end": 303.89
+  },
+  {
+   "line": 61,
+   "text": "Un desertor le contó que venían refuerzos españoles al mando del general Jean de Beck.",
+   "voStart": 304.01,
+   "voEnd": 308.7,
+   "expected": 4.57,
+   "start": 303.89,
+   "end": 309.21
+  },
+  {
+   "line": 62,
+   "text": "Si llegaban a tiempo, la batalla estaría perdida antes de empezar.",
+   "voStart": 309.33,
+   "voEnd": 312.86,
+   "expected": 3.97,
+   "start": 309.21,
+   "end": 313.37
+  },
+  {
+   "line": 63,
+   "text": "Así que el 18 de mayo, el joven duque hizo algo arriesgado: metió a su ejército por un paso estrecho entre bosques y pantanos, justo delante de los españoles.",
+   "voStart": 313.49,
+   "voEnd": 323.44,
+   "expected": 9.19,
+   "start": 313.37,
+   "end": 323.85
+  },
+  {
+   "line": 64,
+   "text": "Y Melo, en lugar de impedírselo, lo dejó pasar.",
+   "voStart": 323.97,
+   "voEnd": 326.83,
+   "expected": 3.32,
+   "start": 323.85,
+   "end": 327.38
+  },
+  {
+   "line": 65,
+   "text": "Quería una batalla en campo abierto.",
+   "voStart": 327.5,
+   "voEnd": 329.43,
+   "expected": 2.34,
+   "start": 327.38,
+   "end": 329.82
+  },
+  {
+   "line": 66,
+   "text": "Estaba convencido de que, en una batalla así, sus tercios no podían perder.",
+   "voStart": 329.94,
+   "voEnd": 334.42,
+   "expected": 4.62,
+   "start": 329.82,
+   "end": 335.19
+  },
+  {
+   "line": 67,
+   "text": "Esa noche, los españoles escondieron varios cientos de mosqueteros en un bosque, en el flanco de los franceses.",
+   "voStart": 335.31,
+   "voEnd": 341.03,
+   "expected": 6.31,
+   "start": 335.19,
+   "end": 341.41
+  },
+  {
+   "line": 68,
+   "text": "La idea era sorprender a la caballería enemiga al amanecer.",
+   "voStart": 341.53,
+   "voEnd": 344.76,
+   "expected": 3.37,
+   "start": 341.41,
+   "end": 345.23
+  },
+  {
+   "line": 69,
+   "text": "Pero los franceses se enteraron.",
+   "voStart": 345.35,
+   "voEnd": 346.7,
+   "expected": 2.17,
+   "start": 345.23,
+   "end": 347.06
+  },
+  {
+   "line": 70,
+   "text": "De madrugada, atacaron el bosque y deshicieron la emboscada antes de que pudiera disparar.",
+   "voStart": 347.18,
+   "voEnd": 351.98,
+   "expected": 5.11,
+   "start": 347.06,
+   "end": 352.5
+  },
+  {
+   "line": 71,
+   "text": "La batalla todavía no había empezado.",
+   "voStart": 352.62,
+   "voEnd": 354.9,
+   "expected": 2.39,
+   "start": 352.5,
+   "end": 355.38
+  },
+  {
+   "line": 72,
+   "text": "Y ya había salido mal la primera jugada.",
+   "voStart": 355.5,
+   "voEnd": 357.5,
+   "expected": 2.45,
+   "start": 355.38,
+   "end": 358.76
+  },
+  {
+   "line": 73,
+   "text": "Capítulo tres. Amanecer en Rocroi",
+   "voStart": 358.88,
+   "voEnd": 361.58,
+   "expected": 2.23,
+   "start": 358.76,
+   "end": 362.42
+  },
+  {
+   "line": 74,
+   "text": "Hacia las cuatro de la mañana del 19 de mayo empezaron a hablar los cañones.",
+   "voStart": 362.54,
+   "voEnd": 366.84,
+   "expected": 4.68,
+   "start": 362.42,
+   "end": 367.41
+  },
+  {
+   "line": 75,
+   "text": "Los dos ejércitos estaban formados igual: infantería en el centro, caballería en las alas.",
+   "voStart": 367.53,
+   "voEnd": 372.82,
+   "expected": 5.38,
+   "start": 367.41,
+   "end": 373.32
+  },
+  {
+   "line": 76,
+   "text": "Y durante las primeras horas, fueron los españoles quienes ganaban.",
+   "voStart": 373.44,
+   "voEnd": 376.61,
+   "expected": 4.08,
+   "start": 373.32,
+   "end": 377.33
+  },
+  {
+   "line": 77,
+   "text": "En el ala izquierda francesa, uno de los generales de Enghien, el marqués de La Ferté, cargó sin esperar órdenes.",
+   "voStart": 377.45,
+   "voEnd": 383.93,
+   "expected": 6.58,
+   "start": 377.33,
+   "end": 384.36
+  },
+  {
+   "line": 78,
+   "text": "Sus jinetes se metieron en terreno pantanoso y llegaron desordenados.",
+   "voStart": 384.48,
+   "voEnd": 388.09,
+   "expected": 3.91,
+   "start": 384.36,
+   "end": 388.61
+  },
+  {
+   "line": 79,
+   "text": "Enfrente los esperaba la caballería alemana del ejército español, al mando del conde de Isenburg.",
+   "voStart": 388.73,
+   "voEnd": 394.05,
+   "expected": 5.44,
+   "start": 388.61,
+   "end": 394.76
+  },
+  {
+   "line": 80,
+   "text": "La carga de Isenburg destrozó el ala izquierda francesa.",
+   "voStart": 394.88,
+   "voEnd": 398.0,
+   "expected": 3.26,
+   "start": 394.76,
+   "end": 398.44
+  },
+  {
+   "line": 81,
+   "text": "La Ferté cayó herido y prisionero.",
+   "voStart": 398.56,
+   "voEnd": 400.55,
+   "expected": 2.23,
+   "start": 398.44,
+   "end": 401.06
+  },
+  {
+   "line": 82,
+   "text": "Los españoles llegaron incluso a capturar los cañones franceses.",
+   "voStart": 401.18,
+   "voEnd": 404.38,
+   "expected": 3.7,
+   "start": 401.06,
+   "end": 405.22
+  },
+  {
+   "line": 83,
+   "text": "Si la batalla hubiera terminado ahí, hoy hablaríamos de una gran victoria española.",
+   "voStart": 405.34,
+   "voEnd": 409.73,
+   "expected": 4.78,
+   "start": 405.22,
+   "end": 410.27
+  },
+  {
+   "line": 84,
+   "text": "Pero en el otro extremo del campo pasaba algo muy distinto.",
+   "voStart": 410.39,
+   "voEnd": 413.78,
+   "expected": 3.32,
+   "start": 410.27,
+   "end": 414.16
+  },
+  {
+   "line": 85,
+   "text": "En el ala derecha francesa, Enghien y Gassion cargaron contra la caballería española del ala izquierda, la que mandaba el duque de Alburquerque.",
+   "voStart": 414.28,
+   "voEnd": 421.63,
+   "expected": 7.83,
+   "start": 414.16,
+   "end": 421.97
+  },
+  {
+   "line": 86,
+   "text": "Y la deshicieron.",
+   "voStart": 422.09,
+   "voEnd": 423.04,
+   "expected": 1.47,
+   "start": 421.97,
+   "end": 423.45
+  },
+  {
+   "line": 87,
+   "text": "Entonces Enghien tomó la decisión que ganó la batalla.",
+   "voStart": 423.57,
+   "voEnd": 426.4,
+   "expected": 3.15,
+   "start": 423.45,
+   "end": 426.75
+  },
+  {
+   "line": 88,
+   "text": "En lugar de perseguir a los jinetes que huían, reagrupó a los suyos y cabalgó por detrás de las líneas españolas, de un extremo al otro del campo.",
+   "voStart": 426.87,
+   "voEnd": 434.71,
+   "expected": 7.67,
+   "start": 426.75,
+   "end": 435.11
+  },
+  {
+   "line": 89,
+   "text": "Hacia las siete de la mañana cayó por la espalda sobre la caballería de Isenburg, que seguía luchando contra los restos del ala izquierda francesa.",
+   "voStart": 435.23,
+   "voEnd": 442.26,
+   "expected": 7.61,
+   "start": 435.11,
+   "end": 442.66
+  },
+  {
+   "line": 90,
+   "text": "Atacados por delante y por detrás, los jinetes de Isenburg se hundieron.",
+   "voStart": 442.78,
+   "voEnd": 446.65,
+   "expected": 4.24,
+   "start": 442.66,
+   "end": 447.05
+  },
+  {
+   "line": 91,
+   "text": "El propio Isenburg resultó herido.",
+   "voStart": 447.17,
+   "voEnd": 448.83,
+   "expected": 2.28,
+   "start": 447.05,
+   "end": 449.24
+  },
+  {
+   "line": 92,
+   "text": "En unas pocas horas, el ejército español se había quedado sin caballería.",
+   "voStart": 449.36,
+   "voEnd": 453.17,
+   "expected": 4.29,
+   "start": 449.24,
+   "end": 453.57
+  },
+  {
+   "line": 93,
+   "text": "Y en el centro del campo, solos, quedaban los tercios.",
+   "voStart": 453.69,
+   "voEnd": 457.09,
+   "expected": 3.64,
+   "start": 453.57,
+   "end": 458.03
+  },
+  {
+   "line": 94,
+   "text": "Capítulo cuatro. El cuadro",
+   "voStart": 458.15,
+   "voEnd": 460.24,
+   "expected": 1.9,
+   "start": 458.03,
+   "end": 460.97
+  },
+  {
+   "line": 95,
+   "text": "Lo que vino después es la parte de Rocroi que todo el mundo recuerda.",
+   "voStart": 461.09,
+   "voEnd": 464.6,
+   "expected": 3.7,
+   "start": 460.97,
+   "end": 464.97
+  },
+  {
+   "line": 96,
+   "text": "Los artilleros españoles abandonaron sus piezas.",
+   "voStart": 465.09,
+   "voEnd": 467.68,
+   "expected": 2.99,
+   "start": 464.97,
+   "end": 468.0
+  },
+  {
+   "line": 97,
+   "text": "Muchos de los alemanes y valones de la retaguardia se retiraron.",
+   "voStart": 468.12,
+   "voEnd": 471.17,
+   "expected": 3.59,
+   "start": 468.0,
+   "end": 471.6
+  },
+  {
+   "line": 98,
+   "text": "Los tercios italianos se fueron replegando con cierto orden.",
+   "voStart": 471.72,
+   "voEnd": 474.63,
+   "expected": 3.48,
+   "start": 471.6,
+   "end": 475.1
+  },
+  {
+   "line": 99,
+   "text": "Y el propio Melo, según algunos relatos, llegó a decir que quería morir junto a sus soldados italianos, antes de lograr escapar.",
+   "voStart": 475.22,
+   "voEnd": 481.98,
+   "expected": 7.28,
+   "start": 475.1,
+   "end": 482.83
+  },
+  {
+   "line": 100,
+   "text": "Pero los tercios españoles no se movieron.",
+   "voStart": 482.95,
+   "voEnd": 485.44,
+   "expected": 2.61,
+   "start": 482.83,
+   "end": 486.12
+  },
+  {
+   "line": 101,
+   "text": "Hombres de los tercios de Velandia, de Villalba, de Garcíez y de otros, veteranos de muchas campañas, cerraron filas y formaron un gran cuadro.",
+   "voStart": 486.24,
+   "voEnd": 494.91,
+   "expected": 8.26,
+   "start": 486.12,
+   "end": 495.46
+  },
+  {
+   "line": 102,
+   "text": "Un cuadro de picas era muy difícil de romper con caballería.",
+   "voStart": 495.58,
+   "voEnd": 498.66,
+   "expected": 3.37,
+   "start": 495.46,
+   "end": 498.98
+  },
+  {
+   "line": 103,
+   "text": "Los caballos no cargan contra un muro de puntas de acero.",
+   "voStart": 499.1,
+   "voEnd": 501.71,
+   "expected": 3.21,
+   "start": 498.98,
+   "end": 502.27
+  },
+  {
+   "line": 104,
+   "text": "Y desde las esquinas, los mosqueteros disparaban sobre cualquiera que se acercara.",
+   "voStart": 502.39,
+   "voEnd": 506.35,
+   "expected": 4.78,
+   "start": 502.27,
+   "end": 507.15
+  },
+  {
+   "line": 105,
+   "text": "En medio estaba el conde de Fontaine, el comandante de la infantería, un veterano de más de sesenta años.",
+   "voStart": 507.27,
+   "voEnd": 513.3,
+   "expected": 5.93,
+   "start": 507.15,
+   "end": 513.72
+  },
+  {
+   "line": 106,
+   "text": "Estaba tan enfermo que lo llevaban en una silla.",
+   "voStart": 513.84,
+   "voEnd": 516.18,
+   "expected": 2.83,
+   "start": 513.72,
+   "end": 516.78
+  },
+  {
+   "line": 107,
+   "text": "Dirigiendo el cuadro desde esa silla lo alcanzó el fuego francés, y allí murió.",
+   "voStart": 516.9,
+   "voEnd": 521.59,
+   "expected": 4.51,
+   "start": 516.78,
+   "end": 521.98
+  },
+  {
+   "line": 108,
+   "text": "Enghien, al saberlo, dijo una frase que se ha repetido mucho: que si no hubiera ganado aquel día, le habría gustado morir como él.",
+   "voStart": 522.1,
+   "voEnd": 530.17,
+   "expected": 7.56,
+   "start": 521.98,
+   "end": 531.28
+  },
+  {
+   "line": 109,
+   "text": "Los franceses cargaron una y otra vez.",
+   "voStart": 531.4,
+   "voEnd": 534.03,
+   "expected": 2.39,
+   "start": 531.28,
+   "end": 534.5
+  },
+  {
+   "line": 110,
+   "text": "Primero con infantería. Después con caballería, desde varios lados a la vez.",
+   "voStart": 534.62,
+   "voEnd": 539.08,
+   "expected": 4.89,
+   "start": 534.5,
+   "end": 539.49
+  },
+  {
+   "line": 111,
+   "text": "Y una y otra vez fueron rechazados.",
+   "voStart": 539.61,
+   "voEnd": 542.06,
+   "expected": 2.23,
+   "start": 539.49,
+   "end": 543.04
+  },
+  {
+   "line": 112,
+   "text": "Las fuentes no se ponen de acuerdo en cuántas cargas fueron, pero todas coinciden en algo: el cuadro aguantó más de lo que nadie esperaba.",
+   "voStart": 543.16,
+   "voEnd": 551.37,
+   "expected": 7.39,
+   "start": 543.04,
+   "end": 552.15
+  },
+  {
+   "line": 113,
+   "text": "Pensemos en lo que significaba eso.",
+   "voStart": 552.27,
+   "voEnd": 553.86,
+   "expected": 2.28,
+   "start": 552.15,
+   "end": 554.48
+  },
+  {
+   "line": 114,
+   "text": "Aquellos hombres llevaban en pie desde antes del amanecer.",
+   "voStart": 554.6,
+   "voEnd": 557.52,
+   "expected": 3.37,
+   "start": 554.48,
+   "end": 557.96
+  },
+  {
+   "line": 115,
+   "text": "Habían visto huir a su caballería y a sus artilleros.",
+   "voStart": 558.08,
+   "voEnd": 560.73,
+   "expected": 3.04,
+   "start": 557.96,
+   "end": 561.18
+  },
+  {
+   "line": 116,
+   "text": "Los refuerzos de Beck, que estaban a pocas horas de marcha, nunca llegaron a entrar en combate.",
+   "voStart": 561.3,
+   "voEnd": 565.91,
+   "expected": 5.49,
+   "start": 561.18,
+   "end": 566.48
+  },
+  {
+   "line": 117,
+   "text": "Y aun así mantenían la formación, recargaban los mosquetes y volvían a bajar las picas cada vez que los jinetes se acercaban.",
+   "voStart": 566.6,
+   "voEnd": 573.78,
+   "expected": 6.58,
+   "start": 566.48,
+   "end": 574.6
+  },
+  {
+   "line": 118,
+   "text": "Entonces Enghien cambió de método.",
+   "voStart": 574.72,
+   "voEnd": 576.66,
+   "expected": 2.28,
+   "start": 574.6,
+   "end": 576.99
+  },
+  {
+   "line": 119,
+   "text": "Juntó su artillería, y también los cañones españoles que acababa de capturar, y empezó a disparar contra el cuadro.",
+   "voStart": 577.11,
+   "voEnd": 583.34,
+   "expected": 6.47,
+   "start": 576.99,
+   "end": 583.77
+  },
+  {
+   "line": 120,
+   "text": "Cada disparo abría huecos en las filas.",
+   "voStart": 583.89,
+   "voEnd": 586.28,
+   "expected": 2.45,
+   "start": 583.77,
+   "end": 586.62
+  },
+  {
+   "line": 121,
+   "text": "Y los huecos ya no se podían cerrar.",
+   "voStart": 586.74,
+   "voEnd": 588.99,
+   "expected": 2.23,
+   "start": 586.62,
+   "end": 589.92
+  },
+  {
+   "line": 122,
+   "text": "Capítulo cinco. La rendición",
+   "voStart": 590.04,
+   "voEnd": 592.25,
+   "expected": 2.01,
+   "start": 589.92,
+   "end": 593.06
+  },
+  {
+   "line": 123,
+   "text": "Hacia las nueve y media de la mañana, los oficiales españoles pidieron parlamentar.",
+   "voStart": 593.18,
+   "voEnd": 597.34,
+   "expected": 4.78,
+   "start": 593.06,
+   "end": 597.88
+  },
+  {
+   "line": 124,
+   "text": "Enghien estaba dispuesto a ofrecer condiciones.",
+   "voStart": 598.0,
+   "voEnd": 600.38,
+   "expected": 2.94,
+   "start": 597.88,
+   "end": 600.64
+  },
+  {
+   "line": 125,
+   "text": "Y avanzó a caballo para negociar.",
+   "voStart": 600.76,
+   "voEnd": 602.29,
+   "expected": 2.17,
+   "start": 600.64,
+   "end": 602.83
+  },
+  {
+   "line": 126,
+   "text": "Pero en ese momento sonaron disparos.",
+   "voStart": 602.95,
+   "voEnd": 605.17,
+   "expected": 2.39,
+   "start": 602.83,
+   "end": 605.59
+  },
+  {
+   "line": 127,
+   "text": "Algunos soldados españoles, quizá creyendo que era una nueva carga, abrieron fuego contra el grupo del duque.",
+   "voStart": 605.71,
+   "voEnd": 611.39,
+   "expected": 6.25,
+   "start": 605.59,
+   "end": 611.86
+  },
+  {
+   "line": 128,
+   "text": "Los franceses lo tomaron como una traición.",
+   "voStart": 611.98,
+   "voEnd": 614.24,
+   "expected": 2.66,
+   "start": 611.86,
+   "end": 614.6
+  },
+  {
+   "line": 129,
+   "text": "Y lanzaron el ataque final, sin cuartel.",
+   "voStart": 614.72,
+   "voEnd": 617.17,
+   "expected": 2.77,
+   "start": 614.6,
+   "end": 618.18
+  },
+  {
+   "line": 130,
+   "text": "Hasta aquí, la versión más conocida.",
+   "voStart": 618.3,
+   "voEnd": 620.19,
+   "expected": 2.61,
+   "start": 618.18,
+   "end": 620.5
+  },
+  {
+   "line": 131,
+   "text": "Pero las fuentes españolas cuentan algo más.",
+   "voStart": 620.62,
+   "voEnd": 622.86,
+   "expected": 2.72,
+   "start": 620.5,
+   "end": 623.27
+  },
+  {
+   "line": 132,
+   "text": "Según varios estudios, una parte de los tercios llegó a capitular con condiciones honrosas: conservar la vida y la libertad, y volver a casa con las banderas desplegadas y las armas.",
+   "voStart": 623.39,
+   "voEnd": 633.67,
+   "expected": 9.73,
+   "start": 623.27,
+   "end": 633.98
+  },
+  {
+   "line": 133,
+   "text": "El tercio de Garcíez aceptó esas condiciones.",
+   "voStart": 634.1,
+   "voEnd": 636.62,
+   "expected": 2.77,
+   "start": 633.98,
+   "end": 636.94
+  },
+  {
+   "line": 134,
+   "text": "Otros aguantaron un poco más, y también acabaron pactando.",
+   "voStart": 637.06,
+   "voEnd": 640.26,
+   "expected": 3.64,
+   "start": 636.94,
+   "end": 640.78
+  },
+  {
+   "line": 135,
+   "text": "El historiador Julio Albi lo resume en una frase muy citada: aquel tercio se rindió horas después de que todo estuviese perdido, menos su honor.",
+   "voStart": 640.9,
+   "voEnd": 649.69,
+   "expected": 7.72,
+   "start": 640.78,
+   "end": 650.58
+  },
+  {
+   "line": 136,
+   "text": "De Rocroi salió también una de las frases más famosas de la historia militar española.",
+   "voStart": 650.7,
+   "voEnd": 654.87,
+   "expected": 4.57,
+   "start": 650.58,
+   "end": 655.22
+  },
+  {
+   "line": 137,
+   "text": "Se cuenta que un oficial francés preguntó a un prisionero español cuántos eran en su tercio.",
+   "voStart": 655.34,
+   "voEnd": 659.88,
+   "expected": 4.84,
+   "start": 655.22,
+   "end": 660.28
+  },
+  {
+   "line": 138,
+   "text": "Y que este respondió: \"Contad los muertos\".",
+   "voStart": 660.4,
+   "voEnd": 662.97,
+   "expected": 2.83,
+   "start": 660.28,
+   "end": 663.53
+  },
+  {
+   "line": 139,
+   "text": "Es casi seguro una leyenda. Pero dice mucho de cómo se ha recordado esta batalla.",
+   "voStart": 663.65,
+   "voEnd": 668.32,
+   "expected": 4.73,
+   "start": 663.53,
+   "end": 669.83
+  },
+  {
+   "line": 140,
+   "text": "Capítulo seis. Las cifras",
+   "voStart": 669.95,
+   "voEnd": 672.11,
+   "expected": 1.85,
+   "start": 669.83,
+   "end": 672.86
+  },
+  {
+   "line": 141,
+   "text": "Ahora, los números. Y aquí conviene ser prudentes, porque las cifras de Rocroi bailan muchísimo según quién las cuente.",
+   "voStart": 672.98,
+   "voEnd": 679.92,
+   "expected": 7.12,
+   "start": 672.86,
+   "end": 680.7
+  },
+  {
+   "line": 142,
+   "text": "Los franceses perdieron entre dos mil y cuatro mil hombres, según las fuentes.",
+   "voStart": 680.82,
+   "voEnd": 684.84,
+   "expected": 4.51,
+   "start": 680.7,
+   "end": 685.24
+  },
+  {
+   "line": 143,
+   "text": "Las pérdidas españolas fueron mucho mayores.",
+   "voStart": 685.36,
+   "voEnd": 687.75,
+   "expected": 2.77,
+   "start": 685.24,
+   "end": 688.0
+  },
+  {
+   "line": 144,
+   "text": "Las estimaciones de muertos van de cuatro mil a ocho mil.",
+   "voStart": 688.12,
+   "voEnd": 690.93,
+   "expected": 3.21,
+   "start": 688.0,
+   "end": 691.35
+  },
+  {
+   "line": 145,
+   "text": "A eso hay que sumar varios miles de prisioneros.",
+   "voStart": 691.47,
+   "voEnd": 694.27,
+   "expected": 2.83,
+   "start": 691.35,
+   "end": 694.52
+  },
+  {
+   "line": 146,
+   "text": "Según el propio Melo, unos seis mil hombres entre muertos y heridos, y cuatro mil capturados.",
+   "voStart": 694.64,
+   "voEnd": 700.23,
+   "expected": 5.44,
+   "start": 694.52,
+   "end": 700.64
+  },
+  {
+   "line": 147,
+   "text": "Muchos de esos prisioneros fueron canjeados poco tiempo después por los franceses capturados en Honnecourt el año anterior.",
+   "voStart": 700.76,
+   "voEnd": 706.48,
+   "expected": 6.42,
+   "start": 700.64,
+   "end": 707.01
+  },
+  {
+   "line": 148,
+   "text": "El ejército español perdió además toda su artillería y casi doscientas banderas.",
+   "voStart": 707.13,
+   "voEnd": 711.78,
+   "expected": 4.4,
+   "start": 707.01,
+   "end": 712.13
+  },
+  {
+   "line": 149,
+   "text": "Y Melo, según algunos relatos, perdió hasta su bastón de mando durante la huida.",
+   "voStart": 712.25,
+   "voEnd": 716.9,
+   "expected": 4.84,
+   "start": 712.13,
+   "end": 717.49
+  },
+  {
+   "line": 150,
+   "text": "Para hacernos una idea: con las cifras más bajas, cayó o fue capturado aproximadamente uno de cada tres hombres del ejército de Melo.",
+   "voStart": 717.61,
+   "voEnd": 725.62,
+   "expected": 7.23,
+   "start": 717.49,
+   "end": 725.99
+  },
+  {
+   "line": 151,
+   "text": "Con las más altas, más de la mitad.",
+   "voStart": 726.11,
+   "voEnd": 728.22,
+   "expected": 2.45,
+   "start": 725.99,
+   "end": 728.78
+  },
+  {
+   "line": 152,
+   "text": "Fue una derrota grave. Sin ninguna duda.",
+   "voStart": 728.9,
+   "voEnd": 731.63,
+   "expected": 2.94,
+   "start": 728.78,
+   "end": 732.05
+  },
+  {
+   "line": 153,
+   "text": "Pero ¿fue el final de los tercios?",
+   "voStart": 732.17,
+   "voEnd": 734.25,
+   "expected": 2.12,
+   "start": 732.05,
+   "end": 735.54
+  },
+  {
+   "line": 154,
+   "text": "Capítulo siete. ¿El fin de una leyenda?",
+   "voStart": 735.66,
+   "voEnd": 738.33,
+   "expected": 2.83,
+   "start": 735.54,
+   "end": 739.22
+  },
+  {
+   "line": 155,
+   "text": "Lo que pasó después de Rocroi sorprende a mucha gente.",
+   "voStart": 739.34,
+   "voEnd": 741.99,
+   "expected": 3.1,
+   "start": 739.22,
+   "end": 742.39
+  },
+  {
+   "line": 156,
+   "text": "Los franceses levantaron el sitio de Rocroi, pero no invadieron Flandes.",
+   "voStart": 742.51,
+   "voEnd": 746.19,
+   "expected": 4.29,
+   "start": 742.39,
+   "end": 746.43
+  },
+  {
+   "line": 157,
+   "text": "No tenían fuerza suficiente. Enghien se fue a sitiar Thionville, que cayó en agosto.",
+   "voStart": 746.55,
+   "voEnd": 751.15,
+   "expected": 5.22,
+   "start": 746.43,
+   "end": 751.52
+  },
+  {
+   "line": 158,
+   "text": "Mientras tanto, los españoles se reorganizaron muy deprisa.",
+   "voStart": 751.64,
+   "voEnd": 754.86,
+   "expected": 3.75,
+   "start": 751.52,
+   "end": 755.14
+  },
+  {
+   "line": 159,
+   "text": "En diciembre de 1643, el ejército de Flandes volvía a contar con decenas de miles de hombres.",
+   "voStart": 755.26,
+   "voEnd": 761.5,
+   "expected": 6.52,
+   "start": 755.14,
+   "end": 762.06
+  },
+  {
+   "line": 160,
+   "text": "Entonces, ¿de dónde sale la idea de que Rocroi lo cambió todo?",
+   "voStart": 762.18,
+   "voEnd": 765.63,
+   "expected": 3.64,
+   "start": 762.06,
+   "end": 766.49
+  },
+  {
+   "line": 161,
+   "text": "En parte, de la propaganda. En Francia existía un periódico, la Gazette, fundado por Théophraste Renaudot, que convirtió la victoria del joven duque en una gesta nacional.",
+   "voStart": 766.61,
+   "voEnd": 776.54,
+   "expected": 10.06,
+   "start": 766.49,
+   "end": 776.93
+  },
+  {
+   "line": 162,
+   "text": "Era el primer gran triunfo del reinado de Luis catorce, y había que contarlo a lo grande.",
+   "voStart": 777.05,
+   "voEnd": 781.53,
+   "expected": 4.89,
+   "start": 776.93,
+   "end": 781.93
+  },
+  {
+   "line": 163,
+   "text": "Muchos historiadores señalan que el mito de Rocroi nació ahí.",
+   "voStart": 782.05,
+   "voEnd": 785.22,
+   "expected": 3.48,
+   "start": 781.93,
+   "end": 785.98
+  },
+  {
+   "line": 164,
+   "text": "Y en parte, también, de la propia memoria española.",
+   "voStart": 786.1,
+   "voEnd": 788.95,
+   "expected": 3.53,
+   "start": 785.98,
+   "end": 789.27
+  },
+  {
+   "line": 165,
+   "text": "Porque una derrota heroica se recuerda casi como una victoria.",
+   "voStart": 789.39,
+   "voEnd": 792.63,
+   "expected": 3.53,
+   "start": 789.27,
+   "end": 792.96
+  },
+  {
+   "line": 166,
+   "text": "El cuadro que no se rompe, el viejo comandante en su silla, el prisionero que dice \"contad los muertos\".",
+   "voStart": 793.08,
+   "voEnd": 799.1,
+   "expected": 5.76,
+   "start": 792.96,
+   "end": 799.44
+  },
+  {
+   "line": 167,
+   "text": "Todo eso convirtió a Rocroi en un símbolo.",
+   "voStart": 799.56,
+   "voEnd": 802.04,
+   "expected": 2.56,
+   "start": 799.44,
+   "end": 802.47
+  },
+  {
+   "line": 168,
+   "text": "Pero la guerra entre Francia y España duró todavía dieciséis años más.",
+   "voStart": 802.59,
+   "voEnd": 806.89,
+   "expected": 3.86,
+   "start": 802.47,
+   "end": 807.17
+  },
+  {
+   "line": 169,
+   "text": "Y los tercios siguieron ganando batallas.",
+   "voStart": 807.29,
+   "voEnd": 809.48,
+   "expected": 2.61,
+   "start": 807.17,
+   "end": 809.91
+  },
+  {
+   "line": 170,
+   "text": "En 1656, en Valenciennes, un ejército español derrotó a los franceses.",
+   "voStart": 810.03,
+   "voEnd": 815.52,
+   "expected": 5.87,
+   "start": 809.91,
+   "end": 815.88
+  },
+  {
+   "line": 171,
+   "text": "Y aquí viene la mayor ironía de esta historia.",
+   "voStart": 816.0,
+   "voEnd": 818.47,
+   "expected": 2.72,
+   "start": 815.88,
+   "end": 818.91
+  },
+  {
+   "line": 172,
+   "text": "¿Quién luchaba en Valenciennes del lado español?",
+   "voStart": 819.03,
+   "voEnd": 821.13,
+   "expected": 2.88,
+   "start": 818.91,
+   "end": 821.64
+  },
+  {
+   "line": 173,
+   "text": "El mismo hombre que había vencido en Rocroi: el Gran Condé.",
+   "voStart": 821.76,
+   "voEnd": 825.39,
+   "expected": 3.59,
+   "start": 821.64,
+   "end": 825.87
+  },
+  {
+   "line": 174,
+   "text": "Después de perder una guerra civil en Francia, la Fronda, se pasó al servicio del rey de España y mandó tropas españolas durante varios años.",
+   "voStart": 825.99,
+   "voEnd": 833.92,
+   "expected": 7.56,
+   "start": 825.87,
+   "end": 834.41
+  },
+  {
+   "line": 175,
+   "text": "La derrota realmente decisiva llegó más tarde, en 1658, en la batalla de las Dunas, cerca de Dunquerque.",
+   "voStart": 834.53,
+   "voEnd": 842.11,
+   "expected": 7.61,
+   "start": 834.41,
+   "end": 842.65
+  },
+  {
+   "line": 176,
+   "text": "Al año siguiente, en 1659, la Paz de los Pirineos cerró la guerra.",
+   "voStart": 842.77,
+   "voEnd": 847.88,
+   "expected": 5.55,
+   "start": 842.65,
+   "end": 848.32
+  },
+  {
+   "line": 177,
+   "text": "Francia salió de ella como la nueva gran potencia de Europa.",
+   "voStart": 848.44,
+   "voEnd": 851.73,
+   "expected": 3.37,
+   "start": 848.32,
+   "end": 852.12
+  },
+  {
+   "line": 178,
+   "text": "Y los tercios no desaparecieron.",
+   "voStart": 852.24,
+   "voEnd": 854.06,
+   "expected": 2.17,
+   "start": 852.12,
+   "end": 854.48
+  },
+  {
+   "line": 179,
+   "text": "Siguieron combatiendo durante toda la segunda mitad del siglo diecisiete, adaptándose a nuevas armas y nuevas tácticas, hasta que a principios del siglo dieciocho se transformaron en regimientos.",
+   "voStart": 854.6,
+   "voEnd": 865.27,
+   "expected": 10.33,
+   "start": 854.48,
+   "end": 865.79
+  },
+  {
+   "line": 180,
+   "text": "Uno de los tercios de aquella época, conocido como el Tercio Sangriento, tiene todavía hoy un heredero en el ejército español: el Regimiento de Infantería Soria número nueve.",
+   "voStart": 865.91,
+   "voEnd": 876.2,
+   "expected": 9.46,
+   "start": 865.79,
+   "end": 877.11
+  },
+  {
+   "line": 181,
+   "text": "Rocroi fue una derrota dura, y un aviso de que el mundo estaba cambiando.",
+   "voStart": 877.23,
+   "voEnd": 881.42,
+   "expected": 4.19,
+   "start": 877.11,
+   "end": 882.01
+  },
+  {
+   "line": 182,
+   "text": "Pero no fue el día en que desaparecieron los tercios.",
+   "voStart": 882.13,
+   "voEnd": 884.54,
+   "expected": 3.04,
+   "start": 882.01,
+   "end": 884.97
+  },
+  {
+   "line": 183,
+   "text": "Fue, más bien, el día en que nació su leyenda.",
+   "voStart": 885.09,
+   "voEnd": 888.35,
+   "expected": 3.21,
+   "start": 884.97,
+   "end": 889.27
+  },
+  {
+   "line": 184,
+   "text": "Un general de veintiún años ganó la batalla.",
+   "voStart": 889.39,
+   "voEnd": 891.65,
+   "expected": 2.66,
+   "start": 889.27,
+   "end": 892.1
+  },
+  {
+   "line": 185,
+   "text": "Unos miles de veteranos españoles, rodeados en un campo de las Ardenas, ganaron algo que dura más que una batalla: la memoria.",
+   "voStart": 892.22,
+   "voEnd": 899.99,
+   "expected": 7.18,
+   "start": 892.1,
+   "end": 900.88
+  },
+  {
+   "line": 186,
+   "text": "El historiador Julio Albi lo explica así: los ejércitos siempre han guardado sus derrotas gloriosas como un motivo de orgullo.",
+   "voStart": 901.0,
+   "voEnd": 908.72,
+   "expected": 6.74,
+   "start": 900.88,
+   "end": 909.19
+  },
+  {
+   "line": 187,
+   "text": "Y pocas derrotas han sido tan gloriosas como esta.",
+   "voStart": 909.31,
+   "voEnd": 912.45,
+   "expected": 2.94,
+   "start": 909.19,
+   "end": 912.76
+  },
+  {
+   "line": 188,
+   "text": "Ahora te pregunto a ti: ¿crees que Rocroi fue el final de los tercios, o el principio de su mito?",
+   "voStart": 912.88,
+   "voEnd": 918.86,
+   "expected": 5.38,
+   "start": 912.76,
+   "end": 919.3
+  },
+  {
+   "line": 189,
+   "text": "Déjamelo en los comentarios.",
+   "voStart": 919.42,
+   "voEnd": 920.55,
+   "expected": 2.01,
+   "start": 919.3,
+   "end": 920.98
+  },
+  {
+   "line": 190,
+   "text": "Si te ha gustado este vídeo, suscríbete a Hispania Cotidiana, dale a me gusta, y nos vemos en el próximo.",
+   "voStart": 921.1,
+   "voEnd": 926.3,
+   "expected": 6.14,
+   "start": 920.98,
+   "end": 926.54
+  },
+  {
+   "line": 191,
+   "text": "Hasta pronto.",
+   "voStart": 926.66,
+   "voEnd": 927.21,
+   "expected": 1.3,
+   "start": 926.54,
+   "end": 927.42
+  }
+ ]
+}

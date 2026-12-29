@@ -1,0 +1,47 @@
+{
+  "note": "Schema example only; not consumed by current procedural renderer. Coordinates in source pixels.",
+  "actor_id": "CHAR_001",
+  "canvas": [
+    1024,
+    1536
+  ],
+  "parts": [
+    {
+      "id": "upper_arm_L",
+      "file": "upper_arm_L.png",
+      "parent": "torso",
+      "pivot": [
+        0,
+        0
+      ],
+      "anchor_in_parent": [
+        0,
+        0
+      ],
+      "z": 1
+    },
+    {
+      "id": "forearm_L",
+      "file": "forearm_L.png",
+      "parent": "upper_arm_L",
+      "pivot": [
+        0,
+        0
+      ],
+      "anchor_in_parent": [
+        0,
+        0
+      ],
+      "z": 2
+    }
+  ],
+  "prop": {
+    "file": "prop.png",
+    "parent": "hand_L",
+    "grip": [
+      0,
+      0
+    ]
+  },
+  "status": "planned"
+}

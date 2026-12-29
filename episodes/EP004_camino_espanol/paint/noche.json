@@ -1,0 +1,39 @@
+{
+ "seed": 5,
+ "items": [
+  {
+   "type": "sky",
+   "top": "#141c2e",
+   "bottom": "#3a3f52",
+   "clouds": 0
+  },
+  {
+   "type": "hills",
+   "y": 0.6,
+   "amp": 0.08,
+   "color": "#1f2a26",
+   "trees": 40,
+   "seed": 4
+  },
+  {
+   "type": "tents",
+   "x0": 0.05,
+   "x1": 0.95,
+   "y0": 0.62,
+   "y1": 0.74,
+   "n": 9,
+   "colors": [
+    "#6a5a48",
+    "#5a4a3a",
+    "#7a6a52"
+   ]
+  },
+  {
+   "type": "ground",
+   "y": 0.74,
+   "color": "#2e3628",
+   "color2": "#252c20",
+   "seed": 6
+  }
+ ]
+}

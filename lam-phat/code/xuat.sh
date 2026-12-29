@@ -1,0 +1,5 @@
+#!/bin/bash
+# Xuat phim: bash xuat.sh (them "am" de chi ghep lai am thanh)
+set -e; cd "$(dirname "$0")"; mkdir -p tam; node tieng.mjs
+if [ "$1" != am ]; then P=10; S=120; pids=(); for i in $(seq 0 $((P-1))); do node phim.mjs xuat $((i*S)) $(((i+1)*S)) tam/p$i.mp4 & pids+=($!); done; for p in "${pids[@]}"; do wait $p; done; for i in $(seq 0 $((P-1))); do echo "file 'p$i.mp4'"; done > tam/ds.txt; fi
+ffmpeg -v error -y -f concat -safe 0 -i tam/ds.txt -i ../audio/tieng-dong.wav -i ../audio/bgm-quirky-dog.mp3 -i ../audio/loi-dan-dong-thoi-gian.wav -filter_complex "[1:a]aformat=channel_layouts=stereo[n];[2:a]aresample=48000,atrim=0:50,volume='0.26*(1-between(t,21.15,22.65))*(1-0.75*between(t,46.9,47.7))':eval=frame,afade=t=in:d=0.4,afade=t=out:st=48.8:d=1.2[m];[m][n]amix=inputs=2:normalize=0[bed];[3:a]asplit[v][k];[bed][k]sidechaincompress=threshold=0.03:ratio=4:attack=20:release=260[d];[d][v]amix=inputs=2:normalize=0,volume=1.7,alimiter=limit=0.8:level=0,atrim=0:50[a]" -map 0:v -map "[a]" -c:v copy -c:a aac -b:a 192k -movflags +faststart ../output/to-tien-duoi-goi-1080p.mp4

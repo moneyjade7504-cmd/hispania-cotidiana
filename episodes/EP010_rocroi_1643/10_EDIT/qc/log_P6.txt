@@ -1,0 +1,13 @@
+still S156 c6 669.8 3.04
+still S157 prudentes 672.9 7.83
+still S158 perdidas_fr 680.7 4.54
+still S159 perdidas_es 685.2 6.08
+still S160 prisioneros 691.3 3.17
+still S161 segun_melo 694.5 6.12
+still S162 canje 700.6 6.38
+still S163 banderas 707.0 5.12
+still S164 baston 712.1 5.38
+still S165 uno_de_tres 717.5 8.5
+still S166 mas_mitad 726.0 2.79
+still S167 grave 728.8 3.25
+still S168 final_q 732.0 3.5

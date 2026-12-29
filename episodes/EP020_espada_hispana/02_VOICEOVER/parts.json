@@ -1,0 +1,102 @@
+[
+ {
+  "id": "P0",
+  "title": "Los muertos de Filipo",
+  "lines": [
+   1,
+   20
+  ],
+  "start": 0.0,
+  "end": 73.37
+ },
+ {
+  "id": "P1",
+  "title": "La espada que abandonaron",
+  "lines": [
+   21,
+   54
+  ],
+  "start": 73.37,
+  "end": 198.57
+ },
+ {
+  "id": "P2",
+  "title": "Los mejores herreros",
+  "lines": [
+   55,
+   84
+  ],
+  "start": 198.57,
+  "end": 317.91
+ },
+ {
+  "id": "P3",
+  "title": "Cannas",
+  "lines": [
+   85,
+   111
+  ],
+  "start": 317.91,
+  "end": 403.94
+ },
+ {
+  "id": "P4",
+  "title": "La ciudad de las fraguas",
+  "lines": [
+   112,
+   159
+  ],
+  "start": 403.94,
+  "end": 602.0
+ },
+ {
+  "id": "P5",
+  "title": "La espada de verdad",
+  "lines": [
+   160,
+   186
+  ],
+  "start": 602.0,
+  "end": 692.51
+ },
+ {
+  "id": "P6",
+  "title": "Lo que Roma no pudo copiar",
+  "lines": [
+   187,
+   195
+  ],
+  "start": 692.51,
+  "end": 731.55
+ },
+ {
+  "id": "P7",
+  "title": "Una espada que pide sitio",
+  "lines": [
+   196,
+   208
+  ],
+  "start": 731.55,
+  "end": 797.46
+ },
+ {
+  "id": "P8",
+  "title": "Espadas hermanas",
+  "lines": [
+   209,
+   227
+  ],
+  "start": 797.46,
+  "end": 866.71
+ },
+ {
+  "id": "P9",
+  "title": "El nombre",
+  "lines": [
+   228,
+   250
+  ],
+  "start": 866.71,
+  "end": 951.29
+ }
+]

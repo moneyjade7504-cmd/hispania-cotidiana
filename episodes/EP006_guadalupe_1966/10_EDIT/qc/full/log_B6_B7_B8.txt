@@ -1,0 +1,13 @@
+Traceback (most recent call last):
+  File "D:\claude\episodes\EP006_guadalupe_1966\10_EDIT\full.py", line 1420, in main
+    try: rows.append([FUN[i](u * s["D"], s["D"]).resize((480, 270), Image.LANCZOS) for u in (0.15, 0.55, 0.92)])
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\claude\episodes\EP006_guadalupe_1966\10_EDIT\full.py", line 1241, in f
+    img = fn(t, D)
+          ^^^^^^^^
+  File "D:\claude\episodes\EP006_guadalupe_1966\10_EDIT\full.py", line 815, in B67
+    if qu > 0: shout(pen, 1450, 380, "«¡quietecito!»", qu, 48, (1, 1))
+               ^^^^^
+NameError: name 'shout' is not defined. Did you mean: 'shot'?
+ERR B67 NameError("name 'shout' is not defined")
+stills ok 30

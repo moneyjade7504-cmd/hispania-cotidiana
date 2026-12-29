@@ -1,0 +1,7 @@
+﻿asset_id,category,description,era_region,source_url_or_tool,license,attribution,path,version,status,scene_ids,pivot_or_notes
+ENV_PORT,environment,fictional port,fictional,not generated,N/A,N/A,,v001,PLANNED,S001,
+PROP_LETTER,prop,sealed letter,fictional,not generated,N/A,N/A,,v001,PLANNED,S001;S002;S004,
+CHR_COURIER,character,courier,fictional,not generated,N/A,N/A,,v001,PLANNED,S002,
+ENV_COUNCIL,environment,council chamber,fictional,not generated,N/A,N/A,,v001,PLANNED,S003,
+CHR_COUNCIL,character,fictional council group,fictional,not generated,N/A,N/A,,v001,PLANNED,S003,
+PROP_SEAL,prop,seal,fictional,not generated,N/A,N/A,,v001,PLANNED,S004,

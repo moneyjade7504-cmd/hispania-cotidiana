@@ -1,0 +1,132 @@
+{
+  "projects": {
+    "demo01": {
+      "status": "PLANNING_HISTORY_NOT_ASSET_APPROVAL",
+      "scenes": [
+        {
+          "cast_ids": [
+            "C30",
+            "C51"
+          ],
+          "environment_variant": "demo01-E02-S0001",
+          "camera_id": 13
+        },
+        {
+          "cast_ids": [
+            "C093",
+            "C116"
+          ],
+          "environment_variant": "demo01-E02-S0002",
+          "camera_id": 4
+        },
+        {
+          "cast_ids": [
+            "C03"
+          ],
+          "environment_variant": "demo01-E10-S0003",
+          "camera_id": 6
+        },
+        {
+          "cast_ids": [
+            "C098"
+          ],
+          "environment_variant": "demo01-E10-S0004",
+          "camera_id": 8
+        },
+        {
+          "cast_ids": [
+            "C07"
+          ],
+          "environment_variant": "demo01-E07-S0005",
+          "camera_id": 3
+        },
+        {
+          "cast_ids": [
+            "C070"
+          ],
+          "environment_variant": "demo01-E04-S0006",
+          "camera_id": 20
+        },
+        {
+          "cast_ids": [
+            "C107",
+            "C148"
+          ],
+          "environment_variant": "demo01-E15-S0007",
+          "camera_id": 1
+        },
+        {
+          "cast_ids": [
+            "C14"
+          ],
+          "environment_variant": "demo01-E03-S0008",
+          "camera_id": 7
+        }
+      ]
+    },
+    "demo02": {
+      "status": "PLANNING_HISTORY_NOT_ASSET_APPROVAL",
+      "scenes": [
+        {
+          "cast_ids": [
+            "C138",
+            "C140"
+          ],
+          "environment_variant": "demo02-E02-S0001",
+          "camera_id": 13
+        },
+        {
+          "cast_ids": [
+            "C097",
+            "C152"
+          ],
+          "environment_variant": "demo02-E02-S0002",
+          "camera_id": 4
+        },
+        {
+          "cast_ids": [
+            "C03"
+          ],
+          "environment_variant": "demo02-E10-S0003",
+          "camera_id": 6
+        },
+        {
+          "cast_ids": [
+            "C126"
+          ],
+          "environment_variant": "demo02-E10-S0004",
+          "camera_id": 8
+        },
+        {
+          "cast_ids": [
+            "C07"
+          ],
+          "environment_variant": "demo02-E07-S0005",
+          "camera_id": 3
+        },
+        {
+          "cast_ids": [
+            "C43"
+          ],
+          "environment_variant": "demo02-E04-S0006",
+          "camera_id": 20
+        },
+        {
+          "cast_ids": [
+            "C22",
+            "C44"
+          ],
+          "environment_variant": "demo02-E15-S0007",
+          "camera_id": 1
+        },
+        {
+          "cast_ids": [
+            "C14"
+          ],
+          "environment_variant": "demo02-E03-S0008",
+          "camera_id": 7
+        }
+      ]
+    }
+  }
+}

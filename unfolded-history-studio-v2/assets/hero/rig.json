@@ -1,0 +1,71 @@
+{
+  "size": [
+    480,
+    650
+  ],
+  "images": {
+    "mouth_C": "mouth_C.png",
+    "mouth_X": "mouth_X.png",
+    "head": "head.png",
+    "eyes_neutral": "eyes_neutral.png",
+    "mouth_G": "mouth_G.png",
+    "arm_front": "arm_front.png",
+    "arm_back": "arm_back.png",
+    "mouth_F": "mouth_F.png",
+    "mouth_H": "mouth_H.png",
+    "body": "body.png",
+    "eyes_serious": "eyes_serious.png",
+    "mouth_A": "mouth_A.png",
+    "eyes_surprised": "eyes_surprised.png",
+    "mouth_E": "mouth_E.png",
+    "mouth_D": "mouth_D.png",
+    "eyes_closed": "eyes_closed.png",
+    "mouth_B": "mouth_B.png"
+  },
+  "anchors": {
+    "body": [
+      240,
+      230
+    ],
+    "head": [
+      240,
+      233
+    ],
+    "arm_back": [
+      166,
+      260
+    ],
+    "arm_front": [
+      314,
+      260
+    ]
+  },
+  "pivots": {
+    "body": [
+      125,
+      20
+    ],
+    "head": [
+      120,
+      210
+    ],
+    "arm_back": [
+      49,
+      22
+    ],
+    "arm_front": [
+      49,
+      22
+    ]
+  },
+  "face": {
+    "eyes": [
+      57,
+      78
+    ],
+    "mouth": [
+      85,
+      142
+    ]
+  }
+}

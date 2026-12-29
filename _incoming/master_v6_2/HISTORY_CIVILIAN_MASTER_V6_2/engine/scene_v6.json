@@ -1,0 +1,104 @@
+{
+  "duration": 3,
+  "background": "plaza.jpg",
+  "camera_zoom": 0,
+  "camera_anchor_y": 1,
+  "effects": [
+    {
+      "type": "birds",
+      "x": 90,
+      "y": 100
+    },
+    {
+      "type": "dust",
+      "x": 510,
+      "y": 650
+    }
+  ],
+  "vehicles": [
+    {
+      "x": 210,
+      "y": 624,
+      "speed": 33,
+      "scale": 0.7,
+      "kind": "timber"
+    }
+  ],
+  "actors": [
+    {
+      "id": "C081",
+      "x": 135,
+      "y": 698,
+      "scale": 0.92,
+      "action": "heavy_carry",
+      "speed": 26,
+      "phase": 0.2,
+      "expression": "determined"
+    },
+    {
+      "id": "C098",
+      "x": 405,
+      "y": 699,
+      "scale": 0.94,
+      "action": "drink",
+      "expression": "happy"
+    },
+    {
+      "id": "C119",
+      "x": 575,
+      "y": 698,
+      "scale": 0.94,
+      "action": "inspect",
+      "direction": -1,
+      "expression": "confused"
+    },
+    {
+      "id": "C101",
+      "x": 770,
+      "y": 698,
+      "scale": 0.9,
+      "action": "elder_walk",
+      "speed": 18,
+      "phase": 0.6,
+      "expression": "tired"
+    },
+    {
+      "id": "C070",
+      "x": 240,
+      "y": 652,
+      "scale": 0.83,
+      "action": "child_skip",
+      "speed": 54,
+      "phase": 0.3,
+      "expression": "laugh"
+    },
+    {
+      "id": "C133",
+      "x": 960,
+      "y": 645,
+      "scale": 0.7,
+      "action": "brisk_walk",
+      "speed": 32,
+      "direction": -1,
+      "phase": 0.7
+    },
+    {
+      "id": "C127",
+      "x": 610,
+      "y": 617,
+      "scale": 0.62,
+      "action": "beckon",
+      "expression": "happy"
+    },
+    {
+      "id": "C145",
+      "x": 790,
+      "y": 615,
+      "scale": 0.56,
+      "action": "stroll",
+      "direction": -1,
+      "speed": 24,
+      "phase": 0.6
+    }
+  ]
+}

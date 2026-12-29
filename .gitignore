@@ -1,0 +1,42 @@
+# Chỉ lưu mã, kịch bản, giọng đọc MP3, bản đồ và phông chữ.
+# Không lưu video, WAV, ảnh kiểm tra, cảnh dựng tạm, thư viện cài đặt.
+*
+!*/
+!*.py
+!*.js
+!*.mjs
+!*.ts
+!*.sh
+!*.bat
+!*.cmd
+!*.ps1
+!*.md
+!*.txt
+!*.json
+!*.html
+!*.css
+!*.srt
+!*.csv
+!*.toml
+!*.yml
+!*.yaml
+!*.geojson
+!*.ttf
+!*.otf
+!*.mp3
+!.gitignore
+!episodes/**/maps/*.png
+!episodes/**/maps/*.jpg
+**/maps/_old/
+.venv/
+venv/
+node_modules/
+__pycache__/
+.env*
+*.log
+# kho riêng
+/bang-ve-tay/
+# có kho git rỗng bên trong: file được thêm trực tiếp vào chỉ mục
+/unfolded-history-studio/
+# dự án đang làm dở, chưa đưa lên
+/rang-khon/

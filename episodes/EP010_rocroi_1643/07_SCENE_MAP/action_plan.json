@@ -1,0 +1,2425 @@
+[
+ {
+  "acts": [],
+  "roles": [],
+  "light": "morning",
+  "settings": [],
+  "line": 1,
+  "start": 0.0,
+  "end": 4.79,
+  "text": "Diecinueve de mayo de 1643. Nueve de la mañana."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [
+   "land_meseta"
+  ],
+  "line": 2,
+  "start": 4.79,
+  "end": 13.2,
+  "text": "En una llanura del norte de Francia, junto a una pequeña plaza fuerte llamada Rocroi, varios miles de soldados españoles forman un cuadro."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 3,
+  "start": 13.2,
+  "end": 17.21,
+  "text": "Las picas hacia fuera. Los mosquetes en las esquinas."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 4,
+  "start": 17.21,
+  "end": 20.08,
+  "text": "Y alrededor, solo enemigos."
+ },
+ {
+  "acts": [
+   {
+    "act": "block",
+    "shield": "scutum"
+   }
+  ],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 5,
+  "start": 20.08,
+  "end": 23.37,
+  "text": "La caballería que debía protegerlos ha sido derrotada."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 6,
+  "start": 23.37,
+  "end": 29.25,
+  "text": "Los artilleros han huido. Muchos de los alemanes y valones que formaban detrás también."
+ },
+ {
+  "acts": [
+   {
+    "act": "weak"
+   }
+  ],
+  "roles": [
+   "anciano"
+  ],
+  "light": null,
+  "settings": [],
+  "line": 7,
+  "start": 29.25,
+  "end": 37.55,
+  "text": "Su viejo comandante, el conde de Fontaine, está en medio del cuadro sentado en una silla, porque la enfermedad ya no le deja montar a caballo."
+ },
+ {
+  "acts": [
+   {
+    "act": "charge",
+    "weapon": "spear"
+   }
+  ],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 8,
+  "start": 37.55,
+  "end": 41.12,
+  "text": "Y aun así, aguantan. Una carga."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 9,
+  "start": 41.12,
+  "end": 43.72,
+  "text": "Otra. Y otra más."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 10,
+  "start": 43.72,
+  "end": 48.84,
+  "text": "Durante más de un siglo, la infantería española había sido la más temida de Europa."
+ },
+ {
+  "acts": [],
+  "roles": [
+   "pastor"
+  ],
+  "light": null,
+  "settings": [],
+  "line": 11,
+  "start": 48.84,
+  "end": 54.0,
+  "text": "Había ganado en Pavía, en San Quintín, en Mühlberg, en Nördlingen."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": "morning",
+  "settings": [],
+  "line": 12,
+  "start": 54.0,
+  "end": 58.43,
+  "text": "Aquella mañana, en Rocroi, esa leyenda iba a caer."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 13,
+  "start": 58.43,
+  "end": 64.05,
+  "text": "O, al menos, eso es lo que nos han contado durante casi cuatrocientos años."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 14,
+  "start": 64.05,
+  "end": 67.23,
+  "text": "Porque un tercio no era solo una unidad militar."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 15,
+  "start": 67.23,
+  "end": 75.53,
+  "text": "Era una forma de vida. Soldados profesionales que pasaban años, a veces décadas, lejos de casa, en Flandes o en Italia."
+ },
+ {
+  "acts": [
+   {
+    "act": "go"
+   }
+  ],
+  "roles": [],
+  "light": null,
+  "settings": [
+   "land_costa"
+  ],
+  "line": 16,
+  "start": 75.53,
+  "end": 84.74,
+  "text": "Piqueros y mosqueteros que se conocían entre sí, que habían marchado juntos cientos de kilómetros y que sabían exactamente qué hacer cuando todo se torcía."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 17,
+  "start": 84.74,
+  "end": 87.46,
+  "text": "Esa experiencia era su gran ventaja."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 18,
+  "start": 87.46,
+  "end": 91.05,
+  "text": "Y en Rocroi iba a ponerse a prueba como nunca."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 19,
+  "start": 91.05,
+  "end": 94.48,
+  "text": "En este vídeo vamos a ver qué pasó de verdad en Rocroi."
+ },
+ {
+  "acts": [],
+  "roles": [
+   "hastatus"
+  ],
+  "light": null,
+  "settings": [],
+  "line": 20,
+  "start": 94.48,
+  "end": 99.78,
+  "text": "Cómo un general francés de veintiún años derrotó al ejército más prestigioso de su tiempo."
+ },
+ {
+  "acts": [
+   {
+    "act": "strike",
+    "weapon": "gladius"
+   }
+  ],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 21,
+  "start": 99.78,
+  "end": 103.91,
+  "text": "Por qué los tercios siguieron luchando cuando ya todo estaba perdido."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 22,
+  "start": 103.91,
+  "end": 105.97,
+  "text": "Qué dicen realmente las cifras."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 23,
+  "start": 105.97,
+  "end": 113.28,
+  "text": "Y por qué muchos historiadores creen hoy que Rocroi no fue el final de los tercios, sino el principio de su mito."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 24,
+  "start": 113.28,
+  "end": 115.3,
+  "text": "Antes de empezar, una cosa rápida."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 25,
+  "start": 115.3,
+  "end": 117.09,
+  "text": "Bienvenido a Hispania Cotidiana."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 26,
+  "start": 117.09,
+  "end": 121.33,
+  "text": "Aquí contamos la historia de España con fuentes, con mapas y sin prisas."
+ },
+ {
+  "acts": [
+   {
+    "act": "go"
+   }
+  ],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 27,
+  "start": 121.33,
+  "end": 125.98,
+  "text": "Si viste nuestro vídeo sobre el Camino Español, esta historia es su continuación."
+ },
+ {
+  "acts": [
+   {
+    "act": "climb"
+   }
+  ],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 28,
+  "start": 125.98,
+  "end": 135.8,
+  "text": "Y si te gusta este tipo de historia, suscríbete y activa la campanita, porque subimos vídeos nuevos cada semana, y es la mejor forma de ayudar a que este canal siga creciendo."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 29,
+  "start": 135.8,
+  "end": 138.6,
+  "text": "Y ahora sí, vamos a Flandes."
+ },
+ {
+  "acts": [
+   {
+    "act": "surrender"
+   }
+  ],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 30,
+  "start": 138.6,
+  "end": 142.62,
+  "text": "Capítulo uno. Un imperio en apuros"
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 31,
+  "start": 142.62,
+  "end": 146.07,
+  "text": "Para entender Rocroi hay que retroceder ocho años."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 32,
+  "start": 146.07,
+  "end": 151.05,
+  "text": "En 1635, Francia declara la guerra a la Monarquía Hispánica."
+ },
+ {
+  "acts": [
+   {
+    "act": "surrender"
+   }
+  ],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 33,
+  "start": 151.05,
+  "end": 157.49,
+  "text": "Es un capítulo más de la Guerra de los Treinta Años, que lleva desde 1618 desangrando Europa."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 34,
+  "start": 157.49,
+  "end": 160.78,
+  "text": "Pero ahora el enemigo está justo al lado."
+ },
+ {
+  "acts": [
+   {
+    "act": "go"
+   }
+  ],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 35,
+  "start": 160.78,
+  "end": 168.69,
+  "text": "Como vimos en el vídeo del Camino Español, ese mismo año Francia cortó las rutas por las que los tercios llegaban desde Italia hasta Flandes."
+ },
+ {
+  "acts": [
+   {
+    "act": "go"
+   }
+  ],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 36,
+  "start": 168.69,
+  "end": 175.36,
+  "text": "Desde entonces, cada soldado, cada paga y cada barril de pólvora llegaban con más dificultad."
+ },
+ {
+  "acts": [
+   {
+    "act": "go"
+   }
+  ],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 37,
+  "start": 175.36,
+  "end": 180.77,
+  "text": "Y en 1640 llegó lo peor. Se sublevaron Cataluña y Portugal."
+ },
+ {
+  "acts": [
+   {
+    "act": "strike",
+    "weapon": "gladius"
+   }
+  ],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 38,
+  "start": 180.77,
+  "end": 187.82,
+  "text": "La Monarquía tenía que luchar en Flandes, en Italia, en la frontera catalana y en la portuguesa al mismo tiempo."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 39,
+  "start": 187.82,
+  "end": 191.92,
+  "text": "Demasiados frentes para un solo rey: Felipe cuarto."
+ },
+ {
+  "acts": [
+   {
+    "act": "shout"
+   }
+  ],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 40,
+  "start": 191.92,
+  "end": 196.89,
+  "text": "En Flandes, el mando estaba en manos de un hombre curioso: Francisco de Melo."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 41,
+  "start": 196.89,
+  "end": 204.17,
+  "text": "Era portugués, nacido en Estremoz, y servía al rey de España justo cuando su propio país se había rebelado contra él."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 42,
+  "start": 204.17,
+  "end": 207.58,
+  "text": "Gobernaba de forma interina los Países Bajos españoles."
+ },
+ {
+  "acts": [
+   {
+    "act": "cheer"
+   }
+  ],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 43,
+  "start": 207.58,
+  "end": 214.26,
+  "text": "Y en mayo de 1642 había conseguido una victoria importante contra los franceses en Honnecourt."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 44,
+  "start": 214.26,
+  "end": 220.02,
+  "text": "Así que, en la primavera de 1643, Melo decide pasar al ataque."
+ },
+ {
+  "acts": [
+   {
+    "act": "go"
+   }
+  ],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 45,
+  "start": 220.02,
+  "end": 227.23,
+  "text": "Cruza la frontera francesa por las Ardenas y pone sitio a Rocroi, una plaza fuerte pequeña pero bien situada."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 46,
+  "start": 227.23,
+  "end": 235.23,
+  "text": "El momento parecía perfecto. El 14 de mayo de 1643 muere el rey de Francia, Luis trece."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 47,
+  "start": 235.23,
+  "end": 238.78,
+  "text": "Su heredero, Luis catorce, tiene cuatro años."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 48,
+  "start": 238.78,
+  "end": 243.54,
+  "text": "Francia está en manos de una regente y de un cardenal italiano, Mazarino."
+ },
+ {
+  "acts": [],
+  "roles": [
+   "nino"
+  ],
+  "light": null,
+  "settings": [],
+  "line": 49,
+  "start": 243.54,
+  "end": 248.68,
+  "text": "Un reino con un niño en el trono, y un ejército español a las puertas."
+ },
+ {
+  "acts": [
+   {
+    "act": "surrender"
+   }
+  ],
+  "roles": [
+   "hastatus"
+  ],
+  "light": null,
+  "settings": [],
+  "line": 50,
+  "start": 248.68,
+  "end": 252.59,
+  "text": "Capítulo dos. Un general de veintiún años"
+ },
+ {
+  "acts": [
+   {
+    "act": "strike",
+    "weapon": "gladius"
+   }
+  ],
+  "roles": [
+   "pastor"
+  ],
+  "light": null,
+  "settings": [],
+  "line": 51,
+  "start": 252.59,
+  "end": 261.02,
+  "text": "Para frenar a Melo, Francia envía a un joven que todavía no ha ganado ninguna gran batalla: Luis de Borbón, duque de Enghien."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 52,
+  "start": 261.02,
+  "end": 264.64,
+  "text": "Había nacido en París en septiembre de 1621."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 53,
+  "start": 264.64,
+  "end": 271.37,
+  "text": "Tenía veintiún años. Con el tiempo, Europa lo conocería con otro nombre: el Gran Condé."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 54,
+  "start": 271.37,
+  "end": 274.43,
+  "text": "Enghien era impulsivo, pero no estaba solo."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 55,
+  "start": 274.43,
+  "end": 280.63,
+  "text": "A su lado iba un oficial veterano y agresivo, Jean de Gassion, experto en caballería."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 56,
+  "start": 280.63,
+  "end": 283.28,
+  "text": "Los dos ejércitos eran parecidos en tamaño."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 57,
+  "start": 283.28,
+  "end": 288.57,
+  "text": "Los historiadores dan cifras distintas, pero cada uno rondaba los veintitantos mil hombres."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 58,
+  "start": 288.57,
+  "end": 291.27,
+  "text": "La diferencia estaba en la composición."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 59,
+  "start": 291.27,
+  "end": 300.97,
+  "text": "En el centro del ejército de Melo estaban los tercios: veteranos españoles en primera línea, italianos cerca, y detrás, alemanes y valones."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 60,
+  "start": 300.97,
+  "end": 303.89,
+  "text": "Enghien tenía además una prisa enorme."
+ },
+ {
+  "acts": [
+   {
+    "act": "talk"
+   },
+   {
+    "act": "shout"
+   }
+  ],
+  "roles": [
+   "hastatus"
+  ],
+  "light": null,
+  "settings": [],
+  "line": 61,
+  "start": 303.89,
+  "end": 309.21,
+  "text": "Un desertor le contó que venían refuerzos españoles al mando del general Jean de Beck."
+ },
+ {
+  "acts": [
+   {
+    "act": "go"
+   },
+   {
+    "act": "strike",
+    "weapon": "gladius"
+   }
+  ],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 62,
+  "start": 309.21,
+  "end": 313.37,
+  "text": "Si llegaban a tiempo, la batalla estaría perdida antes de empezar."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [
+   "land_bosque"
+  ],
+  "line": 63,
+  "start": 313.37,
+  "end": 323.85,
+  "text": "Así que el 18 de mayo, el joven duque hizo algo arriesgado: metió a su ejército por un paso estrecho entre bosques y pantanos, justo delante de los españoles."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 64,
+  "start": 323.85,
+  "end": 327.38,
+  "text": "Y Melo, en lugar de impedírselo, lo dejó pasar."
+ },
+ {
+  "acts": [
+   {
+    "act": "strike",
+    "weapon": "gladius"
+   },
+   {
+    "act": "hoe"
+   }
+  ],
+  "roles": [],
+  "light": null,
+  "settings": [
+   "land_meseta"
+  ],
+  "line": 65,
+  "start": 327.38,
+  "end": 329.82,
+  "text": "Quería una batalla en campo abierto."
+ },
+ {
+  "acts": [
+   {
+    "act": "strike",
+    "weapon": "gladius"
+   }
+  ],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 66,
+  "start": 329.82,
+  "end": 335.19,
+  "text": "Estaba convencido de que, en una batalla así, sus tercios no podían perder."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": "night",
+  "settings": [
+   "land_bosque"
+  ],
+  "line": 67,
+  "start": 335.19,
+  "end": 341.41,
+  "text": "Esa noche, los españoles escondieron varios cientos de mosqueteros en un bosque, en el flanco de los franceses."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": "dawn",
+  "settings": [],
+  "line": 68,
+  "start": 341.41,
+  "end": 345.23,
+  "text": "La idea era sorprender a la caballería enemiga al amanecer."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 69,
+  "start": 345.23,
+  "end": 347.06,
+  "text": "Pero los franceses se enteraron."
+ },
+ {
+  "acts": [
+   {
+    "act": "charge",
+    "weapon": "spear"
+   },
+   {
+    "act": "throw",
+    "weapon": "pilum"
+   }
+  ],
+  "roles": [],
+  "light": "dawn",
+  "settings": [
+   "land_bosque"
+  ],
+  "line": 70,
+  "start": 347.06,
+  "end": 352.5,
+  "text": "De madrugada, atacaron el bosque y deshicieron la emboscada antes de que pudiera disparar."
+ },
+ {
+  "acts": [
+   {
+    "act": "strike",
+    "weapon": "gladius"
+   }
+  ],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 71,
+  "start": 352.5,
+  "end": 355.38,
+  "text": "La batalla todavía no había empezado."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 72,
+  "start": 355.38,
+  "end": 358.76,
+  "text": "Y ya había salido mal la primera jugada."
+ },
+ {
+  "acts": [
+   {
+    "act": "surrender"
+   }
+  ],
+  "roles": [],
+  "light": "dawn",
+  "settings": [],
+  "line": 73,
+  "start": 358.76,
+  "end": 362.42,
+  "text": "Capítulo tres. Amanecer en Rocroi"
+ },
+ {
+  "acts": [
+   {
+    "act": "talk"
+   }
+  ],
+  "roles": [],
+  "light": "morning",
+  "settings": [],
+  "line": 74,
+  "start": 362.42,
+  "end": 367.41,
+  "text": "Hacia las cuatro de la mañana del 19 de mayo empezaron a hablar los cañones."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 75,
+  "start": 367.41,
+  "end": 373.32,
+  "text": "Los dos ejércitos estaban formados igual: infantería en el centro, caballería en las alas."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 76,
+  "start": 373.32,
+  "end": 377.33,
+  "text": "Y durante las primeras horas, fueron los españoles quienes ganaban."
+ },
+ {
+  "acts": [
+   {
+    "act": "charge",
+    "weapon": "spear"
+   },
+   {
+    "act": "guard",
+    "weapon": "spear"
+   },
+   {
+    "act": "shout"
+   }
+  ],
+  "roles": [
+   "hastatus"
+  ],
+  "light": null,
+  "settings": [
+   "land_costa"
+  ],
+  "line": 77,
+  "start": 377.33,
+  "end": 384.36,
+  "text": "En el ala izquierda francesa, uno de los generales de Enghien, el marqués de La Ferté, cargó sin esperar órdenes."
+ },
+ {
+  "acts": [
+   {
+    "act": "go"
+   }
+  ],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 78,
+  "start": 384.36,
+  "end": 388.61,
+  "text": "Sus jinetes se metieron en terreno pantanoso y llegaron desordenados."
+ },
+ {
+  "acts": [
+   {
+    "act": "strike",
+    "weapon": "gladius"
+   },
+   {
+    "act": "guard",
+    "weapon": "spear"
+   },
+   {
+    "act": "shout"
+   }
+  ],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 79,
+  "start": 388.61,
+  "end": 394.76,
+  "text": "Enfrente los esperaba la caballería alemana del ejército español, al mando del conde de Isenburg."
+ },
+ {
+  "acts": [
+   {
+    "act": "charge",
+    "weapon": "spear"
+   }
+  ],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 80,
+  "start": 394.76,
+  "end": 398.44,
+  "text": "La carga de Isenburg destrozó el ala izquierda francesa."
+ },
+ {
+  "acts": [
+   {
+    "act": "collapse"
+   }
+  ],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 81,
+  "start": 398.44,
+  "end": 401.06,
+  "text": "La Ferté cayó herido y prisionero."
+ },
+ {
+  "acts": [
+   {
+    "act": "go"
+   }
+  ],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 82,
+  "start": 401.06,
+  "end": 405.22,
+  "text": "Los españoles llegaron incluso a capturar los cañones franceses."
+ },
+ {
+  "acts": [
+   {
+    "act": "strike",
+    "weapon": "gladius"
+   },
+   {
+    "act": "talk"
+   },
+   {
+    "act": "cheer"
+   }
+  ],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 83,
+  "start": 405.22,
+  "end": 410.27,
+  "text": "Si la batalla hubiera terminado ahí, hoy hablaríamos de una gran victoria española."
+ },
+ {
+  "acts": [
+   {
+    "act": "hoe"
+   }
+  ],
+  "roles": [],
+  "light": null,
+  "settings": [
+   "land_meseta"
+  ],
+  "line": 84,
+  "start": 410.27,
+  "end": 414.16,
+  "text": "Pero en el otro extremo del campo pasaba algo muy distinto."
+ },
+ {
+  "acts": [
+   {
+    "act": "charge",
+    "weapon": "spear"
+   },
+   {
+    "act": "shout"
+   }
+  ],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 85,
+  "start": 414.16,
+  "end": 421.97,
+  "text": "En el ala derecha francesa, Enghien y Gassion cargaron contra la caballería española del ala izquierda, la que mandaba el duque de Alburquerque."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 86,
+  "start": 421.97,
+  "end": 423.45,
+  "text": "Y la deshicieron."
+ },
+ {
+  "acts": [
+   {
+    "act": "strike",
+    "weapon": "gladius"
+   }
+  ],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 87,
+  "start": 423.45,
+  "end": 426.75,
+  "text": "Entonces Enghien tomó la decisión que ganó la batalla."
+ },
+ {
+  "acts": [
+   {
+    "act": "hoe"
+   }
+  ],
+  "roles": [],
+  "light": null,
+  "settings": [
+   "land_meseta"
+  ],
+  "line": 88,
+  "start": 426.75,
+  "end": 435.11,
+  "text": "En lugar de perseguir a los jinetes que huían, reagrupó a los suyos y cabalgó por detrás de las líneas españolas, de un extremo al otro del campo."
+ },
+ {
+  "acts": [
+   {
+    "act": "collapse"
+   },
+   {
+    "act": "strike",
+    "weapon": "gladius"
+   }
+  ],
+  "roles": [],
+  "light": "morning",
+  "settings": [],
+  "line": 89,
+  "start": 435.11,
+  "end": 442.66,
+  "text": "Hacia las siete de la mañana cayó por la espalda sobre la caballería de Isenburg, que seguía luchando contra los restos del ala izquierda francesa."
+ },
+ {
+  "acts": [
+   {
+    "act": "charge",
+    "weapon": "spear"
+   }
+  ],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 90,
+  "start": 442.66,
+  "end": 447.05,
+  "text": "Atacados por delante y por detrás, los jinetes de Isenburg se hundieron."
+ },
+ {
+  "acts": [
+   {
+    "act": "collapse"
+   }
+  ],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 91,
+  "start": 447.05,
+  "end": 449.24,
+  "text": "El propio Isenburg resultó herido."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 92,
+  "start": 449.24,
+  "end": 453.57,
+  "text": "En unas pocas horas, el ejército español se había quedado sin caballería."
+ },
+ {
+  "acts": [
+   {
+    "act": "hoe"
+   }
+  ],
+  "roles": [],
+  "light": null,
+  "settings": [
+   "land_meseta"
+  ],
+  "line": 93,
+  "start": 453.57,
+  "end": 458.03,
+  "text": "Y en el centro del campo, solos, quedaban los tercios."
+ },
+ {
+  "acts": [
+   {
+    "act": "surrender"
+   }
+  ],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 94,
+  "start": 458.03,
+  "end": 460.97,
+  "text": "Capítulo cuatro. El cuadro"
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 95,
+  "start": 460.97,
+  "end": 464.97,
+  "text": "Lo que vino después es la parte de Rocroi que todo el mundo recuerda."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 96,
+  "start": 464.97,
+  "end": 468.0,
+  "text": "Los artilleros españoles abandonaron sus piezas."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 97,
+  "start": 468.0,
+  "end": 471.6,
+  "text": "Muchos de los alemanes y valones de la retaguardia se retiraron."
+ },
+ {
+  "acts": [
+   {
+    "act": "shout"
+   }
+  ],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 98,
+  "start": 471.6,
+  "end": 475.1,
+  "text": "Los tercios italianos se fueron replegando con cierto orden."
+ },
+ {
+  "acts": [
+   {
+    "act": "write"
+   },
+   {
+    "act": "go"
+   }
+  ],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 99,
+  "start": 475.1,
+  "end": 482.83,
+  "text": "Y el propio Melo, según algunos relatos, llegó a decir que quería morir junto a sus soldados italianos, antes de lograr escapar."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 100,
+  "start": 482.83,
+  "end": 486.12,
+  "text": "Pero los tercios españoles no se movieron."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 101,
+  "start": 486.12,
+  "end": 495.46,
+  "text": "Hombres de los tercios de Velandia, de Villalba, de Garcíez y de otros, veteranos de muchas campañas, cerraron filas y formaron un gran cuadro."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 102,
+  "start": 495.46,
+  "end": 498.98,
+  "text": "Un cuadro de picas era muy difícil de romper con caballería."
+ },
+ {
+  "acts": [
+   {
+    "act": "charge",
+    "weapon": "spear"
+   }
+  ],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 103,
+  "start": 498.98,
+  "end": 502.27,
+  "text": "Los caballos no cargan contra un muro de puntas de acero."
+ },
+ {
+  "acts": [
+   {
+    "act": "throw",
+    "weapon": "pilum"
+   }
+  ],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 104,
+  "start": 502.27,
+  "end": 507.15,
+  "text": "Y desde las esquinas, los mosqueteros disparaban sobre cualquiera que se acercara."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 105,
+  "start": 507.15,
+  "end": 513.72,
+  "text": "En medio estaba el conde de Fontaine, el comandante de la infantería, un veterano de más de sesenta años."
+ },
+ {
+  "acts": [
+   {
+    "act": "weak"
+   }
+  ],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 106,
+  "start": 513.72,
+  "end": 516.78,
+  "text": "Estaba tan enfermo que lo llevaban en una silla."
+ },
+ {
+  "acts": [
+   {
+    "act": "collapse"
+   }
+  ],
+  "roles": [],
+  "light": null,
+  "settings": [
+   "fire"
+  ],
+  "line": 107,
+  "start": 516.78,
+  "end": 521.98,
+  "text": "Dirigiendo el cuadro desde esa silla lo alcanzó el fuego francés, y allí murió."
+ },
+ {
+  "acts": [
+   {
+    "act": "talk"
+   }
+  ],
+  "roles": [
+   "pastor"
+  ],
+  "light": null,
+  "settings": [],
+  "line": 108,
+  "start": 521.98,
+  "end": 531.28,
+  "text": "Enghien, al saberlo, dijo una frase que se ha repetido mucho: que si no hubiera ganado aquel día, le habría gustado morir como él."
+ },
+ {
+  "acts": [
+   {
+    "act": "charge",
+    "weapon": "spear"
+   }
+  ],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 109,
+  "start": 531.28,
+  "end": 534.5,
+  "text": "Los franceses cargaron una y otra vez."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 110,
+  "start": 534.5,
+  "end": 539.49,
+  "text": "Primero con infantería. Después con caballería, desde varios lados a la vez."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 111,
+  "start": 539.49,
+  "end": 543.04,
+  "text": "Y una y otra vez fueron rechazados."
+ },
+ {
+  "acts": [
+   {
+    "act": "charge",
+    "weapon": "spear"
+   },
+   {
+    "act": "guard",
+    "weapon": "spear"
+   }
+  ],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 112,
+  "start": 543.04,
+  "end": 552.15,
+  "text": "Las fuentes no se ponen de acuerdo en cuántas cargas fueron, pero todas coinciden en algo: el cuadro aguantó más de lo que nadie esperaba."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 113,
+  "start": 552.15,
+  "end": 554.48,
+  "text": "Pensemos en lo que significaba eso."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": "dawn",
+  "settings": [],
+  "line": 114,
+  "start": 554.48,
+  "end": 557.96,
+  "text": "Aquellos hombres llevaban en pie desde antes del amanecer."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 115,
+  "start": 557.96,
+  "end": 561.18,
+  "text": "Habían visto huir a su caballería y a sus artilleros."
+ },
+ {
+  "acts": [
+   {
+    "act": "go"
+   },
+   {
+    "act": "strike",
+    "weapon": "gladius"
+   }
+  ],
+  "roles": [],
+  "light": null,
+  "settings": [
+   "land_costa"
+  ],
+  "line": 116,
+  "start": 561.18,
+  "end": 566.48,
+  "text": "Los refuerzos de Beck, que estaban a pocas horas de marcha, nunca llegaron a entrar en combate."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 117,
+  "start": 566.48,
+  "end": 574.6,
+  "text": "Y aun así mantenían la formación, recargaban los mosquetes y volvían a bajar las picas cada vez que los jinetes se acercaban."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 118,
+  "start": 574.6,
+  "end": 576.99,
+  "text": "Entonces Enghien cambió de método."
+ },
+ {
+  "acts": [
+   {
+    "act": "throw",
+    "weapon": "pilum"
+   }
+  ],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 119,
+  "start": 576.99,
+  "end": 583.77,
+  "text": "Juntó su artillería, y también los cañones españoles que acababa de capturar, y empezó a disparar contra el cuadro."
+ },
+ {
+  "acts": [
+   {
+    "act": "throw",
+    "weapon": "pilum"
+   }
+  ],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 120,
+  "start": 583.77,
+  "end": 586.62,
+  "text": "Cada disparo abría huecos en las filas."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 121,
+  "start": 586.62,
+  "end": 589.92,
+  "text": "Y los huecos ya no se podían cerrar."
+ },
+ {
+  "acts": [
+   {
+    "act": "surrender"
+   }
+  ],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 122,
+  "start": 589.92,
+  "end": 593.06,
+  "text": "Capítulo cinco. La rendición"
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": "morning",
+  "settings": [],
+  "line": 123,
+  "start": 593.06,
+  "end": 597.88,
+  "text": "Hacia las nueve y media de la mañana, los oficiales españoles pidieron parlamentar."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 124,
+  "start": 597.88,
+  "end": 600.64,
+  "text": "Enghien estaba dispuesto a ofrecer condiciones."
+ },
+ {
+  "acts": [
+   {
+    "act": "go"
+   },
+   {
+    "act": "argue"
+   }
+  ],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 125,
+  "start": 600.64,
+  "end": 602.83,
+  "text": "Y avanzó a caballo para negociar."
+ },
+ {
+  "acts": [
+   {
+    "act": "throw",
+    "weapon": "pilum"
+   }
+  ],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 126,
+  "start": 602.83,
+  "end": 605.59,
+  "text": "Pero en ese momento sonaron disparos."
+ },
+ {
+  "acts": [
+   {
+    "act": "charge",
+    "weapon": "spear"
+   }
+  ],
+  "roles": [],
+  "light": null,
+  "settings": [
+   "fire"
+  ],
+  "line": 127,
+  "start": 605.59,
+  "end": 611.86,
+  "text": "Algunos soldados españoles, quizá creyendo que era una nueva carga, abrieron fuego contra el grupo del duque."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 128,
+  "start": 611.86,
+  "end": 614.6,
+  "text": "Los franceses lo tomaron como una traición."
+ },
+ {
+  "acts": [
+   {
+    "act": "throw",
+    "weapon": "pilum"
+   }
+  ],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 129,
+  "start": 614.6,
+  "end": 618.18,
+  "text": "Y lanzaron el ataque final, sin cuartel."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 130,
+  "start": 618.18,
+  "end": 620.5,
+  "text": "Hasta aquí, la versión más conocida."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 131,
+  "start": 620.5,
+  "end": 623.27,
+  "text": "Pero las fuentes españolas cuentan algo más."
+ },
+ {
+  "acts": [
+   {
+    "act": "go"
+   },
+   {
+    "act": "surrender"
+   },
+   {
+    "act": "bow"
+   }
+  ],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 132,
+  "start": 623.27,
+  "end": 633.98,
+  "text": "Según varios estudios, una parte de los tercios llegó a capitular con condiciones honrosas: conservar la vida y la libertad, y volver a casa con las banderas desplegadas y las armas."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 133,
+  "start": 633.98,
+  "end": 636.94,
+  "text": "El tercio de Garcíez aceptó esas condiciones."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 134,
+  "start": 636.94,
+  "end": 640.78,
+  "text": "Otros aguantaron un poco más, y también acabaron pactando."
+ },
+ {
+  "acts": [
+   {
+    "act": "surrender"
+   }
+  ],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 135,
+  "start": 640.78,
+  "end": 650.58,
+  "text": "El historiador Julio Albi lo resume en una frase muy citada: aquel tercio se rindió horas después de que todo estuviese perdido, menos su honor."
+ },
+ {
+  "acts": [
+   {
+    "act": "go"
+   }
+  ],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 136,
+  "start": 650.58,
+  "end": 655.22,
+  "text": "De Rocroi salió también una de las frases más famosas de la historia militar española."
+ },
+ {
+  "acts": [
+   {
+    "act": "talk"
+   }
+  ],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 137,
+  "start": 655.22,
+  "end": 660.28,
+  "text": "Se cuenta que un oficial francés preguntó a un prisionero español cuántos eran en su tercio."
+ },
+ {
+  "acts": [
+   {
+    "act": "talk"
+   },
+   {
+    "act": "collapse"
+   }
+  ],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 138,
+  "start": 660.28,
+  "end": 663.53,
+  "text": "Y que este respondió: \"Contad los muertos\"."
+ },
+ {
+  "acts": [
+   {
+    "act": "talk"
+   },
+   {
+    "act": "strike",
+    "weapon": "gladius"
+   }
+  ],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 139,
+  "start": 663.53,
+  "end": 669.83,
+  "text": "Es casi seguro una leyenda. Pero dice mucho de cómo se ha recordado esta batalla."
+ },
+ {
+  "acts": [
+   {
+    "act": "surrender"
+   }
+  ],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 140,
+  "start": 669.83,
+  "end": 672.86,
+  "text": "Capítulo seis. Las cifras"
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 141,
+  "start": 672.86,
+  "end": 680.7,
+  "text": "Ahora, los números. Y aquí conviene ser prudentes, porque las cifras de Rocroi bailan muchísimo según quién las cuente."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 142,
+  "start": 680.7,
+  "end": 685.24,
+  "text": "Los franceses perdieron entre dos mil y cuatro mil hombres, según las fuentes."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 143,
+  "start": 685.24,
+  "end": 688.0,
+  "text": "Las pérdidas españolas fueron mucho mayores."
+ },
+ {
+  "acts": [
+   {
+    "act": "collapse"
+   }
+  ],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 144,
+  "start": 688.0,
+  "end": 691.35,
+  "text": "Las estimaciones de muertos van de cuatro mil a ocho mil."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 145,
+  "start": 691.35,
+  "end": 694.52,
+  "text": "A eso hay que sumar varios miles de prisioneros."
+ },
+ {
+  "acts": [
+   {
+    "act": "collapse"
+   }
+  ],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 146,
+  "start": 694.52,
+  "end": 700.64,
+  "text": "Según el propio Melo, unos seis mil hombres entre muertos y heridos, y cuatro mil capturados."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 147,
+  "start": 700.64,
+  "end": 707.01,
+  "text": "Muchos de esos prisioneros fueron canjeados poco tiempo después por los franceses capturados en Honnecourt el año anterior."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 148,
+  "start": 707.01,
+  "end": 712.13,
+  "text": "El ejército español perdió además toda su artillería y casi doscientas banderas."
+ },
+ {
+  "acts": [
+   {
+    "act": "write"
+   },
+   {
+    "act": "shout"
+   }
+  ],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 149,
+  "start": 712.13,
+  "end": 717.49,
+  "text": "Y Melo, según algunos relatos, perdió hasta su bastón de mando durante la huida."
+ },
+ {
+  "acts": [
+   {
+    "act": "collapse"
+   }
+  ],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 150,
+  "start": 717.49,
+  "end": 725.99,
+  "text": "Para hacernos una idea: con las cifras más bajas, cayó o fue capturado aproximadamente uno de cada tres hombres del ejército de Melo."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 151,
+  "start": 725.99,
+  "end": 728.78,
+  "text": "Con las más altas, más de la mitad."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 152,
+  "start": 728.78,
+  "end": 732.05,
+  "text": "Fue una derrota grave. Sin ninguna duda."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 153,
+  "start": 732.05,
+  "end": 735.54,
+  "text": "Pero ¿fue el final de los tercios?"
+ },
+ {
+  "acts": [
+   {
+    "act": "surrender"
+   }
+  ],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 154,
+  "start": 735.54,
+  "end": 739.22,
+  "text": "Capítulo siete. ¿El fin de una leyenda?"
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 155,
+  "start": 739.22,
+  "end": 742.39,
+  "text": "Lo que pasó después de Rocroi sorprende a mucha gente."
+ },
+ {
+  "acts": [
+   {
+    "act": "lift_stone"
+   }
+  ],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 156,
+  "start": 742.39,
+  "end": 746.43,
+  "text": "Los franceses levantaron el sitio de Rocroi, pero no invadieron Flandes."
+ },
+ {
+  "acts": [
+   {
+    "act": "collapse"
+   }
+  ],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 157,
+  "start": 746.43,
+  "end": 751.52,
+  "text": "No tenían fuerza suficiente. Enghien se fue a sitiar Thionville, que cayó en agosto."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 158,
+  "start": 751.52,
+  "end": 755.14,
+  "text": "Mientras tanto, los españoles se reorganizaron muy deprisa."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 159,
+  "start": 755.14,
+  "end": 762.06,
+  "text": "En diciembre de 1643, el ejército de Flandes volvía a contar con decenas de miles de hombres."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 160,
+  "start": 762.06,
+  "end": 766.49,
+  "text": "Entonces, ¿de dónde sale la idea de que Rocroi lo cambió todo?"
+ },
+ {
+  "acts": [
+   {
+    "act": "cheer"
+   }
+  ],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 161,
+  "start": 766.49,
+  "end": 776.93,
+  "text": "En parte, de la propaganda. En Francia existía un periódico, la Gazette, fundado por Théophraste Renaudot, que convirtió la victoria del joven duque en una gesta nacional."
+ },
+ {
+  "acts": [
+   {
+    "act": "cheer"
+   }
+  ],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 162,
+  "start": 776.93,
+  "end": 781.93,
+  "text": "Era el primer gran triunfo del reinado de Luis catorce, y había que contarlo a lo grande."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 163,
+  "start": 781.93,
+  "end": 785.98,
+  "text": "Muchos historiadores señalan que el mito de Rocroi nació ahí."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 164,
+  "start": 785.98,
+  "end": 789.27,
+  "text": "Y en parte, también, de la propia memoria española."
+ },
+ {
+  "acts": [
+   {
+    "act": "cheer"
+   }
+  ],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 165,
+  "start": 789.27,
+  "end": 792.96,
+  "text": "Porque una derrota heroica se recuerda casi como una victoria."
+ },
+ {
+  "acts": [
+   {
+    "act": "talk"
+   },
+   {
+    "act": "collapse"
+   }
+  ],
+  "roles": [
+   "anciano"
+  ],
+  "light": null,
+  "settings": [],
+  "line": 166,
+  "start": 792.96,
+  "end": 799.44,
+  "text": "El cuadro que no se rompe, el viejo comandante en su silla, el prisionero que dice \"contad los muertos\"."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 167,
+  "start": 799.44,
+  "end": 802.47,
+  "text": "Todo eso convirtió a Rocroi en un símbolo."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 168,
+  "start": 802.47,
+  "end": 807.17,
+  "text": "Pero la guerra entre Francia y España duró todavía dieciséis años más."
+ },
+ {
+  "acts": [
+   {
+    "act": "strike",
+    "weapon": "gladius"
+   }
+  ],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 169,
+  "start": 807.17,
+  "end": 809.91,
+  "text": "Y los tercios siguieron ganando batallas."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 170,
+  "start": 809.91,
+  "end": 815.88,
+  "text": "En 1656, en Valenciennes, un ejército español derrotó a los franceses."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 171,
+  "start": 815.88,
+  "end": 818.91,
+  "text": "Y aquí viene la mayor ironía de esta historia."
+ },
+ {
+  "acts": [
+   {
+    "act": "strike",
+    "weapon": "gladius"
+   }
+  ],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 172,
+  "start": 818.91,
+  "end": 821.64,
+  "text": "¿Quién luchaba en Valenciennes del lado español?"
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 173,
+  "start": 821.64,
+  "end": 825.87,
+  "text": "El mismo hombre que había vencido en Rocroi: el Gran Condé."
+ },
+ {
+  "acts": [
+   {
+    "act": "shout"
+   }
+  ],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 174,
+  "start": 825.87,
+  "end": 834.41,
+  "text": "Después de perder una guerra civil en Francia, la Fronda, se pasó al servicio del rey de España y mandó tropas españolas durante varios años."
+ },
+ {
+  "acts": [
+   {
+    "act": "go"
+   },
+   {
+    "act": "strike",
+    "weapon": "gladius"
+   }
+  ],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 175,
+  "start": 834.41,
+  "end": 842.65,
+  "text": "La derrota realmente decisiva llegó más tarde, en 1658, en la batalla de las Dunas, cerca de Dunquerque."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 176,
+  "start": 842.65,
+  "end": 848.32,
+  "text": "Al año siguiente, en 1659, la Paz de los Pirineos cerró la guerra."
+ },
+ {
+  "acts": [
+   {
+    "act": "go"
+   }
+  ],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 177,
+  "start": 848.32,
+  "end": 852.12,
+  "text": "Francia salió de ella como la nueva gran potencia de Europa."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 178,
+  "start": 852.12,
+  "end": 854.48,
+  "text": "Y los tercios no desaparecieron."
+ },
+ {
+  "acts": [
+   {
+    "act": "strike",
+    "weapon": "gladius"
+   }
+  ],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 179,
+  "start": 854.48,
+  "end": 865.79,
+  "text": "Siguieron combatiendo durante toda la segunda mitad del siglo diecisiete, adaptándose a nuevas armas y nuevas tácticas, hasta que a principios del siglo dieciocho se transformaron en regimientos."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 180,
+  "start": 865.79,
+  "end": 877.11,
+  "text": "Uno de los tercios de aquella época, conocido como el Tercio Sangriento, tiene todavía hoy un heredero en el ejército español: el Regimiento de Infantería Soria número nueve."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 181,
+  "start": 877.11,
+  "end": 882.01,
+  "text": "Rocroi fue una derrota dura, y un aviso de que el mundo estaba cambiando."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 182,
+  "start": 882.01,
+  "end": 884.97,
+  "text": "Pero no fue el día en que desaparecieron los tercios."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 183,
+  "start": 884.97,
+  "end": 889.27,
+  "text": "Fue, más bien, el día en que nació su leyenda."
+ },
+ {
+  "acts": [
+   {
+    "act": "strike",
+    "weapon": "gladius"
+   }
+  ],
+  "roles": [
+   "hastatus"
+  ],
+  "light": null,
+  "settings": [],
+  "line": 184,
+  "start": 889.27,
+  "end": 892.1,
+  "text": "Un general de veintiún años ganó la batalla."
+ },
+ {
+  "acts": [
+   {
+    "act": "hoe"
+   },
+   {
+    "act": "strike",
+    "weapon": "gladius"
+   }
+  ],
+  "roles": [],
+  "light": null,
+  "settings": [
+   "land_meseta"
+  ],
+  "line": 185,
+  "start": 892.1,
+  "end": 900.88,
+  "text": "Unos miles de veteranos españoles, rodeados en un campo de las Ardenas, ganaron algo que dura más que una batalla: la memoria."
+ },
+ {
+  "acts": [
+   {
+    "act": "talk"
+   },
+   {
+    "act": "guard",
+    "weapon": "spear"
+   }
+  ],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 186,
+  "start": 900.88,
+  "end": 909.19,
+  "text": "El historiador Julio Albi lo explica así: los ejércitos siempre han guardado sus derrotas gloriosas como un motivo de orgullo."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 187,
+  "start": 909.19,
+  "end": 912.76,
+  "text": "Y pocas derrotas han sido tan gloriosas como esta."
+ },
+ {
+  "acts": [
+   {
+    "act": "talk"
+   }
+  ],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 188,
+  "start": 912.76,
+  "end": 919.3,
+  "text": "Ahora te pregunto a ti: ¿crees que Rocroi fue el final de los tercios, o el principio de su mito?"
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 189,
+  "start": 919.3,
+  "end": 920.98,
+  "text": "Déjamelo en los comentarios."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 190,
+  "start": 920.98,
+  "end": 926.54,
+  "text": "Si te ha gustado este vídeo, suscríbete a Hispania Cotidiana, dale a me gusta, y nos vemos en el próximo."
+ },
+ {
+  "acts": [],
+  "roles": [],
+  "light": null,
+  "settings": [],
+  "line": 191,
+  "start": 926.54,
+  "end": 927.42,
+  "text": "Hasta pronto."
+ }
+]

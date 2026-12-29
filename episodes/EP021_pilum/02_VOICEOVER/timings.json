@@ -1,0 +1,2642 @@
+{
+ "total": 1032.12,
+ "lines": [
+  {
+   "line": 1,
+   "text": "Tienes una lanza romana clavada en el escudo.",
+   "voStart": 0.07,
+   "voEnd": 2.69,
+   "expected": 2.66,
+   "start": 0.0,
+   "end": 3.23
+  },
+  {
+   "line": 2,
+   "text": "No te ha tocado.",
+   "voStart": 3.35,
+   "voEnd": 4.04,
+   "expected": 1.33,
+   "start": 3.23,
+   "end": 4.33
+  },
+  {
+   "line": 3,
+   "text": "Ni un rasguño.",
+   "voStart": 4.45,
+   "voEnd": 5.31,
+   "expected": 1.28,
+   "start": 4.33,
+   "end": 5.78
+  },
+  {
+   "line": 4,
+   "text": "El escudo ha hecho su trabajo, y por un instante piensas que has tenido suerte.",
+   "voStart": 5.9,
+   "voEnd": 9.82,
+   "expected": 4.36,
+   "start": 5.78,
+   "end": 10.48
+  },
+  {
+   "line": 5,
+   "text": "Entonces intentas mover el brazo.",
+   "voStart": 10.6,
+   "voEnd": 12.52,
+   "expected": 2.18,
+   "start": 10.48,
+   "end": 13.44
+  },
+  {
+   "line": 6,
+   "text": "Y el escudo no responde.",
+   "voStart": 13.56,
+   "voEnd": 14.74,
+   "expected": 1.7,
+   "start": 13.44,
+   "end": 15.2
+  },
+  {
+   "line": 7,
+   "text": "Pesa más que antes.",
+   "voStart": 15.32,
+   "voEnd": 16.43,
+   "expected": 1.49,
+   "start": 15.2,
+   "end": 16.71
+  },
+  {
+   "line": 8,
+   "text": "Se inclina hacia delante.",
+   "voStart": 16.83,
+   "voEnd": 18.02,
+   "expected": 1.81,
+   "start": 16.71,
+   "end": 18.57
+  },
+  {
+   "line": 9,
+   "text": "Del otro lado cuelga un palo largo que choca contra el suelo, contra tus piernas, contra el compañero que tienes al lado.",
+   "voStart": 18.69,
+   "voEnd": 24.62,
+   "expected": 6.49,
+   "start": 18.57,
+   "end": 25.08
+  },
+  {
+   "line": 10,
+   "text": "Haces lo que haría cualquiera: agarras la lanza y tiras.",
+   "voStart": 25.2,
+   "voEnd": 28.28,
+   "expected": 3.4,
+   "start": 25.08,
+   "end": 29.08
+  },
+  {
+   "line": 11,
+   "text": "No sale.",
+   "voStart": 29.2,
+   "voEnd": 29.66,
+   "expected": 1.01,
+   "start": 29.08,
+   "end": 30.17
+  },
+  {
+   "line": 12,
+   "text": "Tiras otra vez.",
+   "voStart": 30.29,
+   "voEnd": 31.04,
+   "expected": 1.33,
+   "start": 30.17,
+   "end": 31.38
+  },
+  {
+   "line": 13,
+   "text": "Y mientras tiras, levantas la vista.",
+   "voStart": 31.5,
+   "voEnd": 33.42,
+   "expected": 2.55,
+   "start": 31.38,
+   "end": 33.8
+  },
+  {
+   "line": 14,
+   "text": "A pocos pasos, un hombre con casco de bronce corre hacia ti.",
+   "voStart": 33.92,
+   "voEnd": 36.92,
+   "expected": 3.51,
+   "start": 33.8,
+   "end": 37.29
+  },
+  {
+   "line": 15,
+   "text": "Ya no lleva lanza.",
+   "voStart": 37.41,
+   "voEnd": 38.26,
+   "expected": 1.44,
+   "start": 37.29,
+   "end": 38.51
+  },
+  {
+   "line": 16,
+   "text": "Lleva una espada corta.",
+   "voStart": 38.63,
+   "voEnd": 39.8,
+   "expected": 1.7,
+   "start": 38.51,
+   "end": 40.21
+  },
+  {
+   "line": 17,
+   "text": "Y tú tienes las dos manos ocupadas.",
+   "voStart": 40.33,
+   "voEnd": 42.52,
+   "expected": 2.18,
+   "start": 40.21,
+   "end": 43.06
+  },
+  {
+   "line": 18,
+   "text": "Hoy vamos a contar por qué arrancar esa lanza podía costarte la vida.",
+   "voStart": 43.18,
+   "voEnd": 46.84,
+   "expected": 3.67,
+   "start": 43.06,
+   "end": 47.2
+  },
+  {
+   "line": 19,
+   "text": "Veremos qué escribió Julio César, qué tenía de especial esa punta de hierro y qué armas muy parecidas se usaban ya en la península ibérica.",
+   "voStart": 47.32,
+   "voEnd": 54.93,
+   "expected": 7.02,
+   "start": 47.2,
+   "end": 55.23
+  },
+  {
+   "line": 20,
+   "text": "Y al final hablaremos de un detalle que casi todo el mundo cuenta mal.",
+   "voStart": 55.35,
+   "voEnd": 59.04,
+   "expected": 3.67,
+   "start": 55.23,
+   "end": 59.54
+  },
+  {
+   "line": 21,
+   "text": "Porque es muy probable que hayas oído que esta lanza se doblaba sola al chocar.",
+   "voStart": 59.66,
+   "voEnd": 64.19,
+   "expected": 4.1,
+   "start": 59.54,
+   "end": 64.89
+  },
+  {
+   "line": 22,
+   "text": "Cuando los investigadores la fabricaron y la lanzaron de verdad, ocurrió otra cosa.",
+   "voStart": 65.01,
+   "voEnd": 69.62,
+   "expected": 4.68,
+   "start": 64.89,
+   "end": 70.1
+  },
+  {
+   "line": 23,
+   "text": "Y esa otra cosa hace que tirar de ella parezca todavía peor idea.",
+   "voStart": 70.22,
+   "voEnd": 74.24,
+   "expected": 3.46,
+   "start": 70.1,
+   "end": 77.1
+  },
+  {
+   "line": 24,
+   "text": "Empecemos por un día de verano, en la Galia.",
+   "voStart": 77.22,
+   "voEnd": 79.65,
+   "expected": 2.82,
+   "start": 77.1,
+   "end": 80.08
+  },
+  {
+   "line": 25,
+   "text": "Es el año cincuenta y ocho antes de Cristo.",
+   "voStart": 80.2,
+   "voEnd": 82.28,
+   "expected": 2.5,
+   "start": 80.08,
+   "end": 82.77
+  },
+  {
+   "line": 26,
+   "text": "Un pueblo entero, los helvecios, ha abandonado sus tierras, en la actual Suiza, y busca un lugar nuevo donde vivir.",
+   "voStart": 82.89,
+   "voEnd": 89.44,
+   "expected": 6.81,
+   "start": 82.77,
+   "end": 89.98
+  },
+  {
+   "line": 27,
+   "text": "Julio César les ha cortado el paso.",
+   "voStart": 90.1,
+   "voEnd": 91.85,
+   "expected": 2.18,
+   "start": 89.98,
+   "end": 92.35
+  },
+  {
+   "line": 28,
+   "text": "Cerca de la ciudad gala de Bibracte, los dos ejércitos se encuentran por fin.",
+   "voStart": 92.47,
+   "voEnd": 96.51,
+   "expected": 4.31,
+   "start": 92.35,
+   "end": 97.18
+  },
+  {
+   "line": 29,
+   "text": "César coloca a sus legiones veteranas en la ladera de una colina.",
+   "voStart": 97.3,
+   "voEnd": 100.66,
+   "expected": 3.51,
+   "start": 97.18,
+   "end": 101.06
+  },
+  {
+   "line": 30,
+   "text": "Y antes de empezar hace un gesto que todos pueden ver: manda retirar su propio caballo.",
+   "voStart": 101.18,
+   "voEnd": 106.45,
+   "expected": 4.73,
+   "start": 101.06,
+   "end": 106.92
+  },
+  {
+   "line": 31,
+   "text": "Después, los de todos los demás.",
+   "voStart": 107.04,
+   "voEnd": 108.84,
+   "expected": 2.34,
+   "start": 106.92,
+   "end": 109.37
+  },
+  {
+   "line": 32,
+   "text": "El mensaje es sencillo.",
+   "voStart": 109.49,
+   "voEnd": 110.58,
+   "expected": 1.7,
+   "start": 109.37,
+   "end": 110.97
+  },
+  {
+   "line": 33,
+   "text": "Hoy no huye nadie.",
+   "voStart": 111.09,
+   "voEnd": 112.41,
+   "expected": 1.44,
+   "start": 110.97,
+   "end": 112.82
+  },
+  {
+   "line": 34,
+   "text": "Todos corren el mismo peligro.",
+   "voStart": 112.94,
+   "voEnd": 114.54,
+   "expected": 2.02,
+   "start": 112.82,
+   "end": 114.96
+  },
+  {
+   "line": 35,
+   "text": "Abajo, los helvecios avanzan muy juntos, hombro con hombro, con los escudos por delante.",
+   "voStart": 115.08,
+   "voEnd": 120.42,
+   "expected": 5.43,
+   "start": 114.96,
+   "end": 120.96
+  },
+  {
+   "line": 36,
+   "text": "Es una formación cerrada, pensada para empujar y para resistir.",
+   "voStart": 121.08,
+   "voEnd": 125.03,
+   "expected": 3.78,
+   "start": 120.96,
+   "end": 125.84
+  },
+  {
+   "line": 37,
+   "text": "Los romanos esperan.",
+   "voStart": 125.96,
+   "voEnd": 127.14,
+   "expected": 1.6,
+   "start": 125.84,
+   "end": 127.77
+  },
+  {
+   "line": 38,
+   "text": "Dejan que se acerquen cuesta arriba.",
+   "voStart": 127.89,
+   "voEnd": 129.65,
+   "expected": 2.29,
+   "start": 127.77,
+   "end": 130.05
+  },
+  {
+   "line": 39,
+   "text": "Y entonces lanzan.",
+   "voStart": 130.17,
+   "voEnd": 131.89,
+   "expected": 1.49,
+   "start": 130.05,
+   "end": 132.57
+  },
+  {
+   "line": 40,
+   "text": "Lo que ocurrió después lo cuenta el propio César, en el primer libro de La guerra de las Galias.",
+   "voStart": 132.69,
+   "voEnd": 137.46,
+   "expected": 5.05,
+   "start": 132.57,
+   "end": 138.25
+  },
+  {
+   "line": 41,
+   "text": "Las lanzas cayeron desde lo alto y rompieron la formación enemiga.",
+   "voStart": 138.37,
+   "voEnd": 142.08,
+   "expected": 3.62,
+   "start": 138.25,
+   "end": 142.55
+  },
+  {
+   "line": 42,
+   "text": "Pero lo que más le llamó la atención fueron los escudos.",
+   "voStart": 142.67,
+   "voEnd": 145.6,
+   "expected": 3.09,
+   "start": 142.55,
+   "end": 146.03
+  },
+  {
+   "line": 43,
+   "text": "Algunas lanzas habían atravesado varios escudos a la vez.",
+   "voStart": 146.15,
+   "voEnd": 149.34,
+   "expected": 3.25,
+   "start": 146.03,
+   "end": 149.69
+  },
+  {
+   "line": 44,
+   "text": "Los habían dejado clavados unos con otros.",
+   "voStart": 149.81,
+   "voEnd": 152.25,
+   "expected": 2.55,
+   "start": 149.69,
+   "end": 152.64
+  },
+  {
+   "line": 45,
+   "text": "El hierro se había doblado, y los galos no podían arrancarlo.",
+   "voStart": 152.76,
+   "voEnd": 156.53,
+   "expected": 3.62,
+   "start": 152.64,
+   "end": 156.96
+  },
+  {
+   "line": 46,
+   "text": "Tampoco podían pelear bien, porque tenían la mano izquierda atrapada.",
+   "voStart": 157.08,
+   "voEnd": 160.24,
+   "expected": 4.1,
+   "start": 156.96,
+   "end": 160.76
+  },
+  {
+   "line": 47,
+   "text": "Imagínalo.",
+   "voStart": 160.88,
+   "voEnd": 161.53,
+   "expected": 1.17,
+   "start": 160.76,
+   "end": 161.89
+  },
+  {
+   "line": 48,
+   "text": "Dos vecinos de fila, unidos por el mismo hierro.",
+   "voStart": 162.01,
+   "voEnd": 165.02,
+   "expected": 3.03,
+   "start": 161.89,
+   "end": 165.46
+  },
+  {
+   "line": 49,
+   "text": "Si uno tira hacia la derecha, arrastra al otro.",
+   "voStart": 165.58,
+   "voEnd": 167.97,
+   "expected": 2.98,
+   "start": 165.46,
+   "end": 168.26
+  },
+  {
+   "line": 50,
+   "text": "Si uno retrocede, el otro se queda sin defensa.",
+   "voStart": 168.38,
+   "voEnd": 171.04,
+   "expected": 2.98,
+   "start": 168.26,
+   "end": 171.43
+  },
+  {
+   "line": 51,
+   "text": "César dice que muchos sacudieron el brazo durante un buen rato.",
+   "voStart": 171.55,
+   "voEnd": 175.11,
+   "expected": 3.46,
+   "start": 171.43,
+   "end": 175.51
+  },
+  {
+   "line": 52,
+   "text": "Y que al final tomaron una decisión desesperada: soltaron el escudo y siguieron luchando con el cuerpo descubierto.",
+   "voStart": 175.63,
+   "voEnd": 182.38,
+   "expected": 6.12,
+   "start": 175.51,
+   "end": 183.09
+  },
+  {
+   "line": 53,
+   "text": "Llevar el escudo encima se había vuelto peor que no tenerlo.",
+   "voStart": 183.21,
+   "voEnd": 186.39,
+   "expected": 3.3,
+   "start": 183.09,
+   "end": 186.89
+  },
+  {
+   "line": 54,
+   "text": "Justo entonces, los romanos sacaron las espadas y cargaron.",
+   "voStart": 187.01,
+   "voEnd": 190.96,
+   "expected": 3.62,
+   "start": 186.89,
+   "end": 191.9
+  },
+  {
+   "line": 55,
+   "text": "¿Qué clase de lanza era capaz de hacer eso?",
+   "voStart": 192.02,
+   "voEnd": 194.27,
+   "expected": 2.45,
+   "start": 191.9,
+   "end": 195.04
+  },
+  {
+   "line": 56,
+   "text": "Los romanos la llamaban pilum.",
+   "voStart": 195.16,
+   "voEnd": 197.12,
+   "expected": 2.02,
+   "start": 195.04,
+   "end": 197.48
+  },
+  {
+   "line": 57,
+   "text": "En plural, pila.",
+   "voStart": 197.6,
+   "voEnd": 198.79,
+   "expected": 1.65,
+   "start": 197.48,
+   "end": 199.56
+  },
+  {
+   "line": 58,
+   "text": "Una lanza normal es un palo largo con una punta corta.",
+   "voStart": 199.68,
+   "voEnd": 202.8,
+   "expected": 2.98,
+   "start": 199.56,
+   "end": 203.34
+  },
+  {
+   "line": 59,
+   "text": "El pilum era distinto.",
+   "voStart": 203.46,
+   "voEnd": 205.1,
+   "expected": 1.65,
+   "start": 203.34,
+   "end": 205.57
+  },
+  {
+   "line": 60,
+   "text": "Tenía un mango de madera y, saliendo de él, una varilla de hierro larguísima y delgada.",
+   "voStart": 205.69,
+   "voEnd": 211.25,
+   "expected": 5.0,
+   "start": 205.57,
+   "end": 211.69
+  },
+  {
+   "line": 61,
+   "text": "Y solo al final de esa varilla, una punta pequeña.",
+   "voStart": 211.81,
+   "voEnd": 214.63,
+   "expected": 3.09,
+   "start": 211.69,
+   "end": 215.48
+  },
+  {
+   "line": 62,
+   "text": "El historiador griego Polibio, que conoció de cerca al ejército romano en el siglo segundo antes de Cristo, dejó una descripción muy cuidadosa.",
+   "voStart": 215.6,
+   "voEnd": 223.43,
+   "expected": 7.61,
+   "start": 215.48,
+   "end": 224.23
+  },
+  {
+   "line": 63,
+   "text": "El mango medía unos tres codos, es decir, alrededor de un metro y treinta centímetros.",
+   "voStart": 224.35,
+   "voEnd": 230.1,
+   "expected": 5.0,
+   "start": 224.23,
+   "end": 230.45
+  },
+  {
+   "line": 64,
+   "text": "Y la pieza de hierro medía lo mismo.",
+   "voStart": 230.57,
+   "voEnd": 232.39,
+   "expected": 2.18,
+   "start": 230.45,
+   "end": 232.83
+  },
+  {
+   "line": 65,
+   "text": "Una parte de ese hierro iba metida en la madera, hasta la mitad del mango, y sujeta con muchos remaches.",
+   "voStart": 232.95,
+   "voEnd": 238.87,
+   "expected": 5.69,
+   "start": 232.83,
+   "end": 239.28
+  },
+  {
+   "line": 66,
+   "text": "En total, sale un arma de unos dos metros.",
+   "voStart": 239.4,
+   "voEnd": 241.91,
+   "expected": 2.71,
+   "start": 239.28,
+   "end": 242.4
+  },
+  {
+   "line": 67,
+   "text": "Polibio añade algo que conviene recordar.",
+   "voStart": 242.52,
+   "voEnd": 244.78,
+   "expected": 2.55,
+   "start": 242.4,
+   "end": 245.17
+  },
+  {
+   "line": 68,
+   "text": "Dice que la unión era tan firme que, en combate, antes se rompía el hierro que soltarse del mango.",
+   "voStart": 245.29,
+   "voEnd": 250.86,
+   "expected": 5.43,
+   "start": 245.17,
+   "end": 251.3
+  },
+  {
+   "line": 69,
+   "text": "Guarda ese dato, porque volverá al final.",
+   "voStart": 251.42,
+   "voEnd": 253.41,
+   "expected": 2.77,
+   "start": 251.3,
+   "end": 253.98
+  },
+  {
+   "line": 70,
+   "text": "Ahora fíjate en la punta.",
+   "voStart": 254.1,
+   "voEnd": 255.46,
+   "expected": 1.76,
+   "start": 253.98,
+   "end": 255.82
+  },
+  {
+   "line": 71,
+   "text": "En muchos ejemplares era una pequeña pirámide, maciza, de cuatro caras.",
+   "voStart": 255.94,
+   "voEnd": 260.18,
+   "expected": 4.42,
+   "start": 255.82,
+   "end": 260.55
+  },
+  {
+   "line": 72,
+   "text": "Y tenía un secreto muy simple: era más ancha que la varilla que venía detrás.",
+   "voStart": 260.67,
+   "voEnd": 265.15,
+   "expected": 4.26,
+   "start": 260.55,
+   "end": 265.55
+  },
+  {
+   "line": 73,
+   "text": "La punta golpea la madera y abre un agujero.",
+   "voStart": 265.67,
+   "voEnd": 268.19,
+   "expected": 2.55,
+   "start": 265.55,
+   "end": 268.55
+  },
+  {
+   "line": 74,
+   "text": "Por ese agujero entra la varilla, que es más fina, y pasa casi sin rozar.",
+   "voStart": 268.67,
+   "voEnd": 272.92,
+   "expected": 4.31,
+   "start": 268.55,
+   "end": 273.35
+  },
+  {
+   "line": 75,
+   "text": "Todo el peso del mango viene detrás, empujando.",
+   "voStart": 273.47,
+   "voEnd": 276.09,
+   "expected": 3.03,
+   "start": 273.35,
+   "end": 276.44
+  },
+  {
+   "line": 76,
+   "text": "El hierro sigue avanzando.",
+   "voStart": 276.56,
+   "voEnd": 278.01,
+   "expected": 1.86,
+   "start": 276.44,
+   "end": 278.41
+  },
+  {
+   "line": 77,
+   "text": "Y si hay un cuerpo cerca del escudo, puede llegar hasta él.",
+   "voStart": 278.53,
+   "voEnd": 281.33,
+   "expected": 3.46,
+   "start": 278.41,
+   "end": 281.75
+  },
+  {
+   "line": 78,
+   "text": "Para eso servía la varilla tan larga.",
+   "voStart": 281.87,
+   "voEnd": 283.87,
+   "expected": 2.29,
+   "start": 281.75,
+   "end": 284.21
+  },
+  {
+   "line": 79,
+   "text": "Un escudo no se lleva pegado al pecho.",
+   "voStart": 284.33,
+   "voEnd": 286.13,
+   "expected": 2.29,
+   "start": 284.21,
+   "end": 286.41
+  },
+  {
+   "line": 80,
+   "text": "Hay un espacio entre la madera y el hombre.",
+   "voStart": 286.53,
+   "voEnd": 288.51,
+   "expected": 2.5,
+   "start": 286.41,
+   "end": 288.92
+  },
+  {
+   "line": 81,
+   "text": "Con una lanza corriente, ese espacio te salvaba.",
+   "voStart": 289.04,
+   "voEnd": 291.74,
+   "expected": 3.09,
+   "start": 288.92,
+   "end": 292.19
+  },
+  {
+   "line": 82,
+   "text": "Con un pilum, quizá no.",
+   "voStart": 292.31,
+   "voEnd": 294.22,
+   "expected": 1.92,
+   "start": 292.19,
+   "end": 294.66
+  },
+  {
+   "line": 83,
+   "text": "Así que la primera intención de esta arma, según muchos especialistas, no era estropearte el escudo.",
+   "voStart": 294.78,
+   "voEnd": 300.2,
+   "expected": 5.69,
+   "start": 294.66,
+   "end": 300.6
+  },
+  {
+   "line": 84,
+   "text": "Era atravesarlo y herirte a ti.",
+   "voStart": 300.72,
+   "voEnd": 302.81,
+   "expected": 2.02,
+   "start": 300.6,
+   "end": 303.51
+  },
+  {
+   "line": 85,
+   "text": "Lo del escudo era el segundo peligro.",
+   "voStart": 303.63,
+   "voEnd": 305.63,
+   "expected": 2.29,
+   "start": 303.51,
+   "end": 306.0
+  },
+  {
+   "line": 86,
+   "text": "El que quedaba cuando creías haberte librado del primero.",
+   "voStart": 306.12,
+   "voEnd": 308.69,
+   "expected": 3.25,
+   "start": 306.0,
+   "end": 310.07
+  },
+  {
+   "line": 87,
+   "text": "Volvamos a nuestro guerrero.",
+   "voStart": 310.19,
+   "voEnd": 311.32,
+   "expected": 1.97,
+   "start": 310.07,
+   "end": 311.68
+  },
+  {
+   "line": 88,
+   "text": "Está vivo, tiene la lanza clavada y quiere sacarla.",
+   "voStart": 311.8,
+   "voEnd": 314.81,
+   "expected": 3.19,
+   "start": 311.68,
+   "end": 315.25
+  },
+  {
+   "line": 89,
+   "text": "¿Por qué no puede?",
+   "voStart": 315.37,
+   "voEnd": 316.15,
+   "expected": 1.38,
+   "start": 315.25,
+   "end": 316.69
+  },
+  {
+   "line": 90,
+   "text": "La primera razón es la propia punta.",
+   "voStart": 316.81,
+   "voEnd": 318.78,
+   "expected": 2.23,
+   "start": 316.69,
+   "end": 319.13
+  },
+  {
+   "line": 91,
+   "text": "Ha entrado abriéndose camino a golpes, pero para salir tiene que recorrer el mismo agujero al revés.",
+   "voStart": 319.25,
+   "voEnd": 324.43,
+   "expected": 5.37,
+   "start": 319.13,
+   "end": 324.8
+  },
+  {
+   "line": 92,
+   "text": "Y ahora la parte ancha tropieza con la madera.",
+   "voStart": 324.92,
+   "voEnd": 327.39,
+   "expected": 2.66,
+   "start": 324.8,
+   "end": 327.83
+  },
+  {
+   "line": 93,
+   "text": "Algunas puntas llevaban además pequeñas barbas, como un anzuelo.",
+   "voStart": 327.95,
+   "voEnd": 331.22,
+   "expected": 3.88,
+   "start": 327.83,
+   "end": 331.82
+  },
+  {
+   "line": 94,
+   "text": "La segunda razón es la madera.",
+   "voStart": 331.94,
+   "voEnd": 333.57,
+   "expected": 1.97,
+   "start": 331.82,
+   "end": 333.99
+  },
+  {
+   "line": 95,
+   "text": "El arqueólogo español Fernando Quesada, uno de los grandes expertos en armas antiguas, recuerda que la madera tiende a cerrarse alrededor del agujero.",
+   "voStart": 334.11,
+   "voEnd": 341.99,
+   "expected": 7.98,
+   "start": 333.99,
+   "end": 342.47
+  },
+  {
+   "line": 96,
+   "text": "El escudo, por así decirlo, muerde el hierro.",
+   "voStart": 342.59,
+   "voEnd": 345.54,
+   "expected": 3.19,
+   "start": 342.47,
+   "end": 345.92
+  },
+  {
+   "line": 97,
+   "text": "La tercera es la postura.",
+   "voStart": 346.04,
+   "voEnd": 347.69,
+   "expected": 1.76,
+   "start": 345.92,
+   "end": 348.28
+  },
+  {
+   "line": 98,
+   "text": "Haz la prueba con la imaginación.",
+   "voStart": 348.4,
+   "voEnd": 349.63,
+   "expected": 2.13,
+   "start": 348.28,
+   "end": 350.22
+  },
+  {
+   "line": 99,
+   "text": "Tu mano izquierda sujeta el escudo por dentro.",
+   "voStart": 350.34,
+   "voEnd": 352.4,
+   "expected": 2.71,
+   "start": 350.22,
+   "end": 352.76
+  },
+  {
+   "line": 100,
+   "text": "La lanza sobresale por fuera, hacia delante.",
+   "voStart": 352.88,
+   "voEnd": 355.09,
+   "expected": 2.93,
+   "start": 352.76,
+   "end": 355.65
+  },
+  {
+   "line": 101,
+   "text": "Para tirar de ella tienes que rodear el escudo con el brazo derecho.",
+   "voStart": 355.77,
+   "voEnd": 358.94,
+   "expected": 3.62,
+   "start": 355.65,
+   "end": 359.42
+  },
+  {
+   "line": 102,
+   "text": "Pero en la mano derecha llevas tu arma.",
+   "voStart": 359.54,
+   "voEnd": 361.26,
+   "expected": 2.34,
+   "start": 359.42,
+   "end": 361.64
+  },
+  {
+   "line": 103,
+   "text": "¿Qué haces con ella?",
+   "voStart": 361.76,
+   "voEnd": 362.51,
+   "expected": 1.49,
+   "start": 361.64,
+   "end": 362.87
+  },
+  {
+   "line": 104,
+   "text": "¿La sueltas?",
+   "voStart": 362.99,
+   "voEnd": 363.58,
+   "expected": 1.17,
+   "start": 362.87,
+   "end": 364.22
+  },
+  {
+   "line": 105,
+   "text": "Y aunque lo consigas, desde ahí apenas tienes fuerza.",
+   "voStart": 364.34,
+   "voEnd": 366.99,
+   "expected": 3.3,
+   "start": 364.22,
+   "end": 367.49
+  },
+  {
+   "line": 106,
+   "text": "Lo mejor sería dejar el escudo en el suelo, pisarlo y tirar con las dos manos.",
+   "voStart": 367.61,
+   "voEnd": 371.61,
+   "expected": 4.26,
+   "start": 367.49,
+   "end": 372.02
+  },
+  {
+   "line": 107,
+   "text": "En un campamento, con calma, seguramente lo lograrías.",
+   "voStart": 372.14,
+   "voEnd": 375.27,
+   "expected": 3.67,
+   "start": 372.02,
+   "end": 375.84
+  },
+  {
+   "line": 108,
+   "text": "Pero no estás en un campamento.",
+   "voStart": 375.96,
+   "voEnd": 377.49,
+   "expected": 2.02,
+   "start": 375.84,
+   "end": 378.11
+  },
+  {
+   "line": 109,
+   "text": "Y eso nos lleva a la cuarta razón, la peor de todas.",
+   "voStart": 378.23,
+   "voEnd": 381.76,
+   "expected": 3.09,
+   "start": 378.11,
+   "end": 382.83
+  },
+  {
+   "line": 110,
+   "text": "El tiempo.",
+   "voStart": 382.95,
+   "voEnd": 383.75,
+   "expected": 1.12,
+   "start": 382.83,
+   "end": 384.41
+  },
+  {
+   "line": 111,
+   "text": "El pilum no se lanzaba desde muy lejos.",
+   "voStart": 384.53,
+   "voEnd": 386.65,
+   "expected": 2.34,
+   "start": 384.41,
+   "end": 386.84
+  },
+  {
+   "line": 112,
+   "text": "Quesada calcula una distancia eficaz de unos veinticinco o treinta metros.",
+   "voStart": 386.96,
+   "voEnd": 390.97,
+   "expected": 4.04,
+   "start": 386.84,
+   "end": 391.2
+  },
+  {
+   "line": 113,
+   "text": "La mitad de una piscina olímpica.",
+   "voStart": 391.32,
+   "voEnd": 392.74,
+   "expected": 2.13,
+   "start": 391.2,
+   "end": 393.23
+  },
+  {
+   "line": 114,
+   "text": "Y los romanos no lanzaban para quedarse mirando.",
+   "voStart": 393.35,
+   "voEnd": 395.69,
+   "expected": 2.82,
+   "start": 393.23,
+   "end": 395.93
+  },
+  {
+   "line": 115,
+   "text": "Lanzaban y corrían.",
+   "voStart": 396.05,
+   "voEnd": 397.35,
+   "expected": 1.54,
+   "start": 395.93,
+   "end": 397.75
+  },
+  {
+   "line": 116,
+   "text": "Entre el golpe en tu escudo y la llegada de la espada pasaban, en palabras del propio Quesada, breves segundos.",
+   "voStart": 397.87,
+   "voEnd": 402.57,
+   "expected": 6.07,
+   "start": 397.75,
+   "end": 402.79
+  },
+  {
+   "line": 117,
+   "text": "Vamos a contarlos.",
+   "voStart": 402.91,
+   "voEnd": 403.97,
+   "expected": 1.49,
+   "start": 402.79,
+   "end": 404.31
+  },
+  {
+   "line": 118,
+   "text": "Uno.",
+   "voStart": 404.43,
+   "voEnd": 405.56,
+   "expected": 0.85,
+   "start": 404.31,
+   "end": 406.0
+  },
+  {
+   "line": 119,
+   "text": "Notas el golpe.",
+   "voStart": 406.12,
+   "voEnd": 407.7,
+   "expected": 1.33,
+   "start": 406.0,
+   "end": 407.874
+  },
+  {
+   "line": 120,
+   "text": "El brazo se te va hacia atrás.",
+   "voStart": 407.99,
+   "voEnd": 409.48,
+   "expected": 1.92,
+   "start": 407.874,
+   "end": 409.83
+  },
+  {
+   "line": 121,
+   "text": "Dos.",
+   "voStart": 409.95,
+   "voEnd": 410.4,
+   "expected": 0.85,
+   "start": 409.83,
+   "end": 410.7
+  },
+  {
+   "line": 122,
+   "text": "Miras el escudo.",
+   "voStart": 410.82,
+   "voEnd": 411.64,
+   "expected": 1.38,
+   "start": 410.7,
+   "end": 411.89
+  },
+  {
+   "line": 123,
+   "text": "Entiendes lo que ha pasado.",
+   "voStart": 412.01,
+   "voEnd": 413.33,
+   "expected": 1.86,
+   "start": 411.89,
+   "end": 413.72
+  },
+  {
+   "line": 124,
+   "text": "Tres.",
+   "voStart": 413.84,
+   "voEnd": 414.25,
+   "expected": 0.9,
+   "start": 413.72,
+   "end": 414.5
+  },
+  {
+   "line": 125,
+   "text": "Agarras el mango.",
+   "voStart": 414.62,
+   "voEnd": 415.55,
+   "expected": 1.44,
+   "start": 414.5,
+   "end": 415.83
+  },
+  {
+   "line": 126,
+   "text": "Tiras.",
+   "voStart": 415.95,
+   "voEnd": 416.42,
+   "expected": 0.96,
+   "start": 415.83,
+   "end": 416.75
+  },
+  {
+   "line": 127,
+   "text": "Cuatro.",
+   "voStart": 416.87,
+   "voEnd": 417.25,
+   "expected": 1.01,
+   "start": 416.75,
+   "end": 417.6
+  },
+  {
+   "line": 128,
+   "text": "No sale.",
+   "voStart": 417.72,
+   "voEnd": 418.21,
+   "expected": 1.01,
+   "start": 417.6,
+   "end": 418.5
+  },
+  {
+   "line": 129,
+   "text": "Vuelves a tirar.",
+   "voStart": 418.62,
+   "voEnd": 419.4,
+   "expected": 1.38,
+   "start": 418.5,
+   "end": 420.35
+  },
+  {
+   "line": 130,
+   "text": "Cinco.",
+   "voStart": 420.47,
+   "voEnd": 420.97,
+   "expected": 0.96,
+   "start": 420.35,
+   "end": 421.35
+  },
+  {
+   "line": 131,
+   "text": "Ya está aquí.",
+   "voStart": 421.47,
+   "voEnd": 422.17,
+   "expected": 1.22,
+   "start": 421.35,
+   "end": 422.68
+  },
+  {
+   "line": 132,
+   "text": "Esa era la trampa.",
+   "voStart": 422.8,
+   "voEnd": 423.83,
+   "expected": 1.44,
+   "start": 422.68,
+   "end": 424.09
+  },
+  {
+   "line": 133,
+   "text": "La lanza te obligaba a elegir, y todas las opciones eran malas.",
+   "voStart": 424.21,
+   "voEnd": 427.79,
+   "expected": 3.67,
+   "start": 424.09,
+   "end": 428.16
+  },
+  {
+   "line": 134,
+   "text": "Si tirabas de ella, tenías las manos ocupadas y la mirada en el sitio equivocado.",
+   "voStart": 428.28,
+   "voEnd": 432.04,
+   "expected": 4.47,
+   "start": 428.16,
+   "end": 432.31
+  },
+  {
+   "line": 135,
+   "text": "Si la dejabas clavada, luchabas con un escudo torpe, que se iba hacia abajo y dejaba al aire el cuello y el hombro.",
+   "voStart": 432.43,
+   "voEnd": 438.17,
+   "expected": 6.12,
+   "start": 432.31,
+   "end": 438.46
+  },
+  {
+   "line": 136,
+   "text": "Y si soltabas el escudo, te quedabas sin nada delante de un legionario que sí conservaba el suyo.",
+   "voStart": 438.58,
+   "voEnd": 443.61,
+   "expected": 5.16,
+   "start": 438.46,
+   "end": 444.36
+  },
+  {
+   "line": 137,
+   "text": "Hay que ser justos con las fuentes.",
+   "voStart": 444.48,
+   "voEnd": 445.97,
+   "expected": 2.18,
+   "start": 444.36,
+   "end": 446.2
+  },
+  {
+   "line": 138,
+   "text": "Ningún autor antiguo de los que hemos consultado retrata a un hombre concreto que muriera tirando de una lanza.",
+   "voStart": 446.32,
+   "voEnd": 451.96,
+   "expected": 5.59,
+   "start": 446.2,
+   "end": 452.34
+  },
+  {
+   "line": 139,
+   "text": "Lo que cuentan es el conjunto: escudos inútiles, brazos atrapados y, enseguida, las espadas.",
+   "voStart": 452.46,
+   "voEnd": 459.85,
+   "expected": 5.91,
+   "start": 452.34,
+   "end": 460.25
+  },
+  {
+   "line": 140,
+   "text": "Y César no es el único.",
+   "voStart": 460.37,
+   "voEnd": 461.54,
+   "expected": 1.6,
+   "start": 460.25,
+   "end": 461.79
+  },
+  {
+   "line": 141,
+   "text": "Tito Livio describe algo parecido en una batalla contra los galos mucho más antigua, del siglo cuarto antes de Cristo.",
+   "voStart": 461.91,
+   "voEnd": 468.5,
+   "expected": 6.17,
+   "start": 461.79,
+   "end": 468.81
+  },
+  {
+   "line": 142,
+   "text": "Allí también los romanos lanzaron desde un terreno más alto.",
+   "voStart": 468.93,
+   "voEnd": 471.76,
+   "expected": 3.35,
+   "start": 468.81,
+   "end": 472.06
+  },
+  {
+   "line": 143,
+   "text": "Unas lanzas atravesaron los cuerpos.",
+   "voStart": 472.18,
+   "voEnd": 474.23,
+   "expected": 2.34,
+   "start": 472.06,
+   "end": 474.47
+  },
+  {
+   "line": 144,
+   "text": "Otras se quedaron clavadas en los escudos y los volvieron tan pesados que arrastraban a quienes los llevaban.",
+   "voStart": 474.59,
+   "voEnd": 480.52,
+   "expected": 5.53,
+   "start": 474.47,
+   "end": 481.53
+  },
+  {
+   "line": 145,
+   "text": "Y ya que hablamos de cosas que se clavan y no se sueltan, un segundo de tregua.",
+   "voStart": 481.65,
+   "voEnd": 485.68,
+   "expected": 4.26,
+   "start": 481.53,
+   "end": 485.96
+  },
+  {
+   "line": 146,
+   "text": "Si esta historia te está enganchando, suscríbete al canal.",
+   "voStart": 486.08,
+   "voEnd": 488.83,
+   "expected": 3.56,
+   "start": 485.96,
+   "end": 489.08
+  },
+  {
+   "line": 147,
+   "text": "Es el único pilum que te vamos a lanzar hoy, no pesa nada y, a diferencia del romano, este se puede quitar cuando uno quiera.",
+   "voStart": 489.2,
+   "voEnd": 495.77,
+   "expected": 6.81,
+   "start": 489.08,
+   "end": 496.03
+  },
+  {
+   "line": 148,
+   "text": "Aunque esperamos que lo dejes clavado.",
+   "voStart": 496.15,
+   "voEnd": 497.97,
+   "expected": 2.39,
+   "start": 496.03,
+   "end": 498.36
+  },
+  {
+   "line": 149,
+   "text": "Y ahora, levanta el escudo, que nos vamos a Hispania.",
+   "voStart": 498.48,
+   "voEnd": 501.43,
+   "expected": 3.51,
+   "start": 498.36,
+   "end": 502.91
+  },
+  {
+   "line": 150,
+   "text": "Porque los romanos no fueron los únicos que tuvieron esta idea.",
+   "voStart": 503.03,
+   "voEnd": 506.17,
+   "expected": 3.46,
+   "start": 502.91,
+   "end": 506.5
+  },
+  {
+   "line": 151,
+   "text": "Estamos en Sagunto, en la costa de la actual Comunidad Valenciana, hacia el año doscientos diecinueve antes de Cristo.",
+   "voStart": 506.62,
+   "voEnd": 513.31,
+   "expected": 6.49,
+   "start": 506.5,
+   "end": 513.99
+  },
+  {
+   "line": 152,
+   "text": "El ejército de Aníbal rodea la ciudad.",
+   "voStart": 514.11,
+   "voEnd": 516.1,
+   "expected": 2.34,
+   "start": 513.99,
+   "end": 516.6
+  },
+  {
+   "line": 153,
+   "text": "Las máquinas de asedio han derribado varias torres y un tramo entero de muralla.",
+   "voStart": 516.72,
+   "voEnd": 520.89,
+   "expected": 4.2,
+   "start": 516.6,
+   "end": 521.43
+  },
+  {
+   "line": 154,
+   "text": "Los cartagineses creen que ya está hecho y se lanzan hacia la brecha.",
+   "voStart": 521.55,
+   "voEnd": 525.14,
+   "expected": 3.67,
+   "start": 521.43,
+   "end": 525.59
+  },
+  {
+   "line": 155,
+   "text": "Los saguntinos salen a cerrarla con sus propios cuerpos.",
+   "voStart": 525.71,
+   "voEnd": 528.83,
+   "expected": 3.19,
+   "start": 525.59,
+   "end": 529.33
+  },
+  {
+   "line": 156,
+   "text": "Y llevan consigo un arma terrible.",
+   "voStart": 529.45,
+   "voEnd": 531.6,
+   "expected": 2.18,
+   "start": 529.33,
+   "end": 531.99
+  },
+  {
+   "line": 157,
+   "text": "Tito Livio la llama falárica.",
+   "voStart": 532.11,
+   "voEnd": 534.03,
+   "expected": 1.97,
+   "start": 531.99,
+   "end": 534.5
+  },
+  {
+   "line": 158,
+   "text": "Se parecía al pilum: un mango de madera y un hierro larguísimo, de unos tres pies, casi un metro.",
+   "voStart": 534.62,
+   "voEnd": 541.05,
+   "expected": 5.64,
+   "start": 534.5,
+   "end": 541.46
+  },
+  {
+   "line": 159,
+   "text": "Suficiente, dice Livio, para atravesar la armadura y el cuerpo.",
+   "voStart": 541.58,
+   "voEnd": 545.76,
+   "expected": 4.04,
+   "start": 541.46,
+   "end": 546.35
+  },
+  {
+   "line": 160,
+   "text": "Pero los saguntinos le añadían algo más.",
+   "voStart": 546.47,
+   "voEnd": 548.73,
+   "expected": 2.45,
+   "start": 546.35,
+   "end": 549.08
+  },
+  {
+   "line": 161,
+   "text": "Envolvían la lanza con estopa, la untaban con pez y le prendían fuego.",
+   "voStart": 549.2,
+   "voEnd": 553.49,
+   "expected": 3.99,
+   "start": 549.08,
+   "end": 553.87
+  },
+  {
+   "line": 162,
+   "text": "Al volar, el aire avivaba la llama.",
+   "voStart": 553.99,
+   "voEnd": 556.39,
+   "expected": 2.45,
+   "start": 553.87,
+   "end": 556.85
+  },
+  {
+   "line": 163,
+   "text": "Y aquí viene lo interesante.",
+   "voStart": 556.97,
+   "voEnd": 558.34,
+   "expected": 1.92,
+   "start": 556.85,
+   "end": 558.71
+  },
+  {
+   "line": 164,
+   "text": "Livio explica qué ocurría cuando la falárica se quedaba en el escudo sin tocar al soldado.",
+   "voStart": 558.83,
+   "voEnd": 564.02,
+   "expected": 4.63,
+   "start": 558.71,
+   "end": 564.37
+  },
+  {
+   "line": 165,
+   "text": "No lo había herido.",
+   "voStart": 564.49,
+   "voEnd": 565.51,
+   "expected": 1.49,
+   "start": 564.37,
+   "end": 565.88
+  },
+  {
+   "line": 166,
+   "text": "Y sin embargo, el hombre soltaba el escudo, aterrado por el fuego.",
+   "voStart": 566.0,
+   "voEnd": 569.9,
+   "expected": 4.1,
+   "start": 565.88,
+   "end": 570.41
+  },
+  {
+   "line": 167,
+   "text": "Quedaba descubierto justo cuando llegaban los siguientes golpes.",
+   "voStart": 570.53,
+   "voEnd": 573.64,
+   "expected": 3.67,
+   "start": 570.41,
+   "end": 574.23
+  },
+  {
+   "line": 168,
+   "text": "Es la misma trampa.",
+   "voStart": 574.35,
+   "voEnd": 575.69,
+   "expected": 1.49,
+   "start": 574.23,
+   "end": 576.3
+  },
+  {
+   "line": 169,
+   "text": "Solo que ardiendo.",
+   "voStart": 576.42,
+   "voEnd": 577.37,
+   "expected": 1.49,
+   "start": 576.3,
+   "end": 578.26
+  },
+  {
+   "line": 170,
+   "text": "Los pueblos de Iberia conocían además otra arma de la misma familia.",
+   "voStart": 578.38,
+   "voEnd": 581.96,
+   "expected": 3.67,
+   "start": 578.26,
+   "end": 582.4
+  },
+  {
+   "line": 171,
+   "text": "Los romanos la llamaron soliferreum, que significa, más o menos, todo de hierro.",
+   "voStart": 582.52,
+   "voEnd": 587.25,
+   "expected": 5.05,
+   "start": 582.4,
+   "end": 587.68
+  },
+  {
+   "line": 172,
+   "text": "Y el nombre era exacto.",
+   "voStart": 587.8,
+   "voEnd": 589.16,
+   "expected": 1.65,
+   "start": 587.68,
+   "end": 589.5
+  },
+  {
+   "line": 173,
+   "text": "No tenía mango de madera.",
+   "voStart": 589.62,
+   "voEnd": 590.76,
+   "expected": 1.76,
+   "start": 589.5,
+   "end": 591.05
+  },
+  {
+   "line": 174,
+   "text": "Era una sola barra de hierro forjado, de punta a punta.",
+   "voStart": 591.17,
+   "voEnd": 594.68,
+   "expected": 3.3,
+   "start": 591.05,
+   "end": 595.26
+  },
+  {
+   "line": 175,
+   "text": "Los arqueólogos han encontrado muchas en tumbas ibéricas.",
+   "voStart": 595.38,
+   "voEnd": 598.14,
+   "expected": 3.3,
+   "start": 595.26,
+   "end": 598.49
+  },
+  {
+   "line": 176,
+   "text": "Los ejemplares completos miden, de media, algo más de un metro y noventa.",
+   "voStart": 598.61,
+   "voEnd": 602.51,
+   "expected": 4.42,
+   "start": 598.49,
+   "end": 603.01
+  },
+  {
+   "line": 177,
+   "text": "Muchas de sus puntas tenían barbas.",
+   "voStart": 603.13,
+   "voEnd": 604.92,
+   "expected": 2.23,
+   "start": 603.01,
+   "end": 605.26
+  },
+  {
+   "line": 178,
+   "text": "Y se usaban igual que el pilum: de cerca, justo antes de sacar la espada.",
+   "voStart": 605.38,
+   "voEnd": 609.95,
+   "expected": 4.31,
+   "start": 605.26,
+   "end": 610.82
+  },
+  {
+   "line": 179,
+   "text": "Hay un detalle hermoso y extraño.",
+   "voStart": 610.94,
+   "voEnd": 613.33,
+   "expected": 2.13,
+   "start": 610.82,
+   "end": 613.83
+  },
+  {
+   "line": 180,
+   "text": "Casi todos los que aparecen en las tumbas están doblados a propósito.",
+   "voStart": 613.95,
+   "voEnd": 617.39,
+   "expected": 3.72,
+   "start": 613.83,
+   "end": 617.8
+  },
+  {
+   "line": 181,
+   "text": "Algunos, en forma de ocho.",
+   "voStart": 617.92,
+   "voEnd": 619.31,
+   "expected": 2.07,
+   "start": 617.8,
+   "end": 619.91
+  },
+  {
+   "line": 182,
+   "text": "Quesada piensa que era un ritual: el dueño había muerto, y su arma tenía que morir con él.",
+   "voStart": 620.03,
+   "voEnd": 625.47,
+   "expected": 5.05,
+   "start": 619.91,
+   "end": 625.79
+  },
+  {
+   "line": 183,
+   "text": "Así que en Hispania las legiones se encontraron con gente que conocía muy bien este tipo de armas.",
+   "voStart": 625.91,
+   "voEnd": 631.27,
+   "expected": 4.95,
+   "start": 625.79,
+   "end": 631.78
+  },
+  {
+   "line": 184,
+   "text": "Livio lo muestra en una escena del año doscientos siete antes de Cristo.",
+   "voStart": 631.9,
+   "voEnd": 635.32,
+   "expected": 3.83,
+   "start": 631.78,
+   "end": 635.82
+  },
+  {
+   "line": 185,
+   "text": "Un general romano, Silano, se enfrenta en un terreno de rocas y matorrales a un ejército con miles de celtíberos.",
+   "voStart": 635.94,
+   "voEnd": 642.63,
+   "expected": 6.17,
+   "start": 635.82,
+   "end": 643.19
+  },
+  {
+   "line": 186,
+   "text": "Los romanos lanzan sus pila.",
+   "voStart": 643.31,
+   "voEnd": 645.0,
+   "expected": 1.92,
+   "start": 643.19,
+   "end": 645.41
+  },
+  {
+   "line": 187,
+   "text": "¿Y qué hacen los celtíberos?",
+   "voStart": 645.53,
+   "voEnd": 647.28,
+   "expected": 1.86,
+   "start": 645.41,
+   "end": 648.14
+  },
+  {
+   "line": 188,
+   "text": "Se agachan.",
+   "voStart": 648.26,
+   "voEnd": 648.98,
+   "expected": 1.17,
+   "start": 648.14,
+   "end": 649.56
+  },
+  {
+   "line": 189,
+   "text": "Toda la fila se encoge al mismo tiempo.",
+   "voStart": 649.68,
+   "voEnd": 651.52,
+   "expected": 2.34,
+   "start": 649.56,
+   "end": 651.89
+  },
+  {
+   "line": 190,
+   "text": "Las lanzas pasan.",
+   "voStart": 652.01,
+   "voEnd": 653.21,
+   "expected": 1.44,
+   "start": 651.89,
+   "end": 653.87
+  },
+  {
+   "line": 191,
+   "text": "Y entonces se ponen en pie de un salto y lanzan las suyas.",
+   "voStart": 653.99,
+   "voEnd": 657.29,
+   "expected": 3.09,
+   "start": 653.87,
+   "end": 657.65
+  },
+  {
+   "line": 192,
+   "text": "Los romanos las reciben con los escudos muy juntos, casi unos sobre otros.",
+   "voStart": 657.77,
+   "voEnd": 662.08,
+   "expected": 4.2,
+   "start": 657.65,
+   "end": 662.5
+  },
+  {
+   "line": 193,
+   "text": "Después, los dos bandos sacan las espadas y se encuentran pie contra pie.",
+   "voStart": 662.62,
+   "voEnd": 666.72,
+   "expected": 4.15,
+   "start": 662.5,
+   "end": 667.37
+  },
+  {
+   "line": 194,
+   "text": "Aquella vez ganó Roma.",
+   "voStart": 667.49,
+   "voEnd": 669.02,
+   "expected": 1.65,
+   "start": 667.37,
+   "end": 669.62
+  },
+  {
+   "line": 195,
+   "text": "Pero fíjate en lo que nos enseña la escena.",
+   "voStart": 669.74,
+   "voEnd": 671.79,
+   "expected": 2.5,
+   "start": 669.62,
+   "end": 672.23
+  },
+  {
+   "line": 196,
+   "text": "La mejor respuesta contra un pilum no era arrancarlo del escudo.",
+   "voStart": 672.35,
+   "voEnd": 675.87,
+   "expected": 3.51,
+   "start": 672.23,
+   "end": 676.31
+  },
+  {
+   "line": 197,
+   "text": "Era conseguir que nunca llegara a clavarse.",
+   "voStart": 676.43,
+   "voEnd": 678.74,
+   "expected": 2.61,
+   "start": 676.31,
+   "end": 679.93
+  },
+  {
+   "line": 198,
+   "text": "Y los romanos, ¿sabían ellos mismos lo que se sentía?",
+   "voStart": 680.05,
+   "voEnd": 683.94,
+   "expected": 3.19,
+   "start": 679.93,
+   "end": 684.41
+  },
+  {
+   "line": 199,
+   "text": "Lo sabían de sobra.",
+   "voStart": 684.53,
+   "voEnd": 685.68,
+   "expected": 1.49,
+   "start": 684.41,
+   "end": 686.06
+  },
+  {
+   "line": 200,
+   "text": "Cuatro años después de Bibracte, en el invierno del cincuenta y cuatro antes de Cristo, una legión de César está cercada en su campamento por los nervios, un pueblo del norte de la Galia.",
+   "voStart": 686.18,
+   "voEnd": 696.17,
+   "expected": 9.63,
+   "start": 686.06,
+   "end": 696.68
+  },
+  {
+   "line": 201,
+   "text": "En esa legión hay dos centuriones famosos por no soportarse: Tito Pulón y Lucio Voreno.",
+   "voStart": 696.8,
+   "voEnd": 702.5,
+   "expected": 4.79,
+   "start": 696.68,
+   "end": 702.94
+  },
+  {
+   "line": 202,
+   "text": "Llevan años compitiendo por los ascensos.",
+   "voStart": 703.06,
+   "voEnd": 705.38,
+   "expected": 2.55,
+   "start": 702.94,
+   "end": 705.73
+  },
+  {
+   "line": 203,
+   "text": "En lo peor del combate, Pulón reta a su rival delante de todos.",
+   "voStart": 705.85,
+   "voEnd": 709.68,
+   "expected": 3.62,
+   "start": 705.73,
+   "end": 710.0
+  },
+  {
+   "line": 204,
+   "text": "Le pregunta a qué espera.",
+   "voStart": 710.12,
+   "voEnd": 711.34,
+   "expected": 1.76,
+   "start": 710.0,
+   "end": 711.82
+  },
+  {
+   "line": 205,
+   "text": "Y sale él solo fuera de la muralla, contra el grupo más apretado de enemigos.",
+   "voStart": 711.94,
+   "voEnd": 716.49,
+   "expected": 4.26,
+   "start": 711.82,
+   "end": 716.83
+  },
+  {
+   "line": 206,
+   "text": "Lanza su pilum y derriba a un hombre.",
+   "voStart": 716.95,
+   "voEnd": 719.05,
+   "expected": 2.23,
+   "start": 716.83,
+   "end": 719.56
+  },
+  {
+   "line": 207,
+   "text": "La respuesta es inmediata.",
+   "voStart": 719.68,
+   "voEnd": 721.27,
+   "expected": 1.86,
+   "start": 719.56,
+   "end": 721.62
+  },
+  {
+   "line": 208,
+   "text": "Una jabalina gala atraviesa el escudo de Pulón y se clava en su cinturón.",
+   "voStart": 721.74,
+   "voEnd": 725.62,
+   "expected": 3.83,
+   "start": 721.62,
+   "end": 726.01
+  },
+  {
+   "line": 209,
+   "text": "El golpe le tuerce la vaina de la espada.",
+   "voStart": 726.13,
+   "voEnd": 728.17,
+   "expected": 2.39,
+   "start": 726.01,
+   "end": 728.56
+  },
+  {
+   "line": 210,
+   "text": "Pulón busca la empuñadura con la mano derecha y no la encuentra.",
+   "voStart": 728.68,
+   "voEnd": 731.82,
+   "expected": 3.46,
+   "start": 728.56,
+   "end": 732.29
+  },
+  {
+   "line": 211,
+   "text": "El escudo, clavado.",
+   "voStart": 732.41,
+   "voEnd": 733.77,
+   "expected": 1.81,
+   "start": 732.29,
+   "end": 734.07
+  },
+  {
+   "line": 212,
+   "text": "La espada, fuera de su alcance.",
+   "voStart": 734.19,
+   "voEnd": 735.99,
+   "expected": 2.29,
+   "start": 734.07,
+   "end": 736.35
+  },
+  {
+   "line": 213,
+   "text": "Y los enemigos, rodeándolo.",
+   "voStart": 736.47,
+   "voEnd": 738.18,
+   "expected": 2.18,
+   "start": 736.35,
+   "end": 738.68
+  },
+  {
+   "line": 214,
+   "text": "Es nuestro guerrero del principio, pero esta vez es un romano.",
+   "voStart": 738.8,
+   "voEnd": 742.38,
+   "expected": 3.67,
+   "start": 738.68,
+   "end": 742.78
+  },
+  {
+   "line": 215,
+   "text": "¿Qué lo salva?",
+   "voStart": 742.9,
+   "voEnd": 743.64,
+   "expected": 1.22,
+   "start": 742.78,
+   "end": 744.09
+  },
+  {
+   "line": 216,
+   "text": "Lo salva Voreno, el hombre que no lo soportaba, que ha salido detrás de él y se mete en medio.",
+   "voStart": 744.21,
+   "voEnd": 749.64,
+   "expected": 5.16,
+   "start": 744.09,
+   "end": 750.1
+  },
+  {
+   "line": 217,
+   "text": "Los nervios se vuelven contra Voreno.",
+   "voStart": 750.22,
+   "voEnd": 751.92,
+   "expected": 2.34,
+   "start": 750.1,
+   "end": 752.058
+  },
+  {
+   "line": 218,
+   "text": "Voreno tropieza y cae.",
+   "voStart": 752.15,
+   "voEnd": 753.85,
+   "expected": 1.65,
+   "start": 752.058,
+   "end": 754.23
+  },
+  {
+   "line": 219,
+   "text": "Y entonces es Pulón quien corre a rescatarlo.",
+   "voStart": 754.35,
+   "voEnd": 756.82,
+   "expected": 2.66,
+   "start": 754.23,
+   "end": 757.36
+  },
+  {
+   "line": 220,
+   "text": "Los dos vuelven vivos, entre los aplausos de la legión.",
+   "voStart": 757.48,
+   "voEnd": 760.66,
+   "expected": 3.35,
+   "start": 757.36,
+   "end": 761.48
+  },
+  {
+   "line": 221,
+   "text": "César termina diciendo que no se podía decidir cuál de los dos era más valiente.",
+   "voStart": 761.6,
+   "voEnd": 766.09,
+   "expected": 4.15,
+   "start": 761.48,
+   "end": 766.8
+  },
+  {
+   "line": 222,
+   "text": "Un hombre con un arma clavada en el escudo tenía una esperanza: que alguien le regalara los segundos que a él le faltaban.",
+   "voStart": 766.92,
+   "voEnd": 774.26,
+   "expected": 6.22,
+   "start": 766.8,
+   "end": 775.66
+  },
+  {
+   "line": 223,
+   "text": "Y ahora llegamos al detalle que casi todo el mundo cuenta mal.",
+   "voStart": 775.78,
+   "voEnd": 779.26,
+   "expected": 3.35,
+   "start": 775.66,
+   "end": 780.09
+  },
+  {
+   "line": 224,
+   "text": "Seguramente has oído esta explicación: los romanos fabricaban el pilum con un hierro blando, a propósito, para que se doblara al chocar.",
+   "voStart": 780.21,
+   "voEnd": 788.03,
+   "expected": 7.55,
+   "start": 780.09,
+   "end": 788.33
+  },
+  {
+   "line": 225,
+   "text": "Así el enemigo no podía sacarlo ni devolverlo.",
+   "voStart": 788.45,
+   "voEnd": 791.35,
+   "expected": 2.71,
+   "start": 788.33,
+   "end": 792.23
+  },
+  {
+   "line": 226,
+   "text": "La idea tiene una base antigua.",
+   "voStart": 792.35,
+   "voEnd": 793.86,
+   "expected": 2.02,
+   "start": 792.23,
+   "end": 794.18
+  },
+  {
+   "line": 227,
+   "text": "César, como hemos visto, habla de un hierro doblado.",
+   "voStart": 794.3,
+   "voEnd": 797.3,
+   "expected": 3.51,
+   "start": 794.18,
+   "end": 797.64
+  },
+  {
+   "line": 228,
+   "text": "Y Plutarco cuenta que el general Cayo Mario hizo un cambio curioso poco antes de una gran batalla, la de Vercelas, en el año ciento uno antes de Cristo.",
+   "voStart": 797.76,
+   "voEnd": 806.22,
+   "expected": 7.77,
+   "start": 797.64,
+   "end": 806.84
+  },
+  {
+   "line": 229,
+   "text": "Hasta entonces, dice, el hierro se unía al mango con dos clavos de metal.",
+   "voStart": 806.96,
+   "voEnd": 811.21,
+   "expected": 4.36,
+   "start": 806.84,
+   "end": 811.75
+  },
+  {
+   "line": 230,
+   "text": "Mario dejó uno y cambió el otro por una clavija de madera, que se rompía con facilidad.",
+   "voStart": 811.87,
+   "voEnd": 816.73,
+   "expected": 4.68,
+   "start": 811.75,
+   "end": 817.35
+  },
+  {
+   "line": 231,
+   "text": "Con el golpe, la clavija saltaba y el mango quedaba colgando, torcido, arrastrándose por el suelo.",
+   "voStart": 817.47,
+   "voEnd": 823.35,
+   "expected": 5.85,
+   "start": 817.35,
+   "end": 823.94
+  },
+  {
+   "line": 232,
+   "text": "Es una idea muy astuta.",
+   "voStart": 824.06,
+   "voEnd": 825.36,
+   "expected": 1.65,
+   "start": 823.94,
+   "end": 825.91
+  },
+  {
+   "line": 233,
+   "text": "Pero mira bien lo que dice Plutarco.",
+   "voStart": 826.03,
+   "voEnd": 827.54,
+   "expected": 2.23,
+   "start": 825.91,
+   "end": 828.01
+  },
+  {
+   "line": 234,
+   "text": "Lo que se rompía era la clavija.",
+   "voStart": 828.13,
+   "voEnd": 830.11,
+   "expected": 2.02,
+   "start": 828.01,
+   "end": 830.5
+  },
+  {
+   "line": 235,
+   "text": "No era el hierro el que se doblaba.",
+   "voStart": 830.62,
+   "voEnd": 832.27,
+   "expected": 2.13,
+   "start": 830.5,
+   "end": 832.8
+  },
+  {
+   "line": 236,
+   "text": "Y hay otro problema.",
+   "voStart": 832.92,
+   "voEnd": 833.84,
+   "expected": 1.54,
+   "start": 832.8,
+   "end": 834.39
+  },
+  {
+   "line": 237,
+   "text": "Cerca de Soria, en los campamentos que Roma levantó frente a Numancia, los arqueólogos encontraron muchos pila.",
+   "voStart": 834.51,
+   "voEnd": 840.62,
+   "expected": 6.22,
+   "start": 834.39,
+   "end": 841.23
+  },
+  {
+   "line": 238,
+   "text": "Quesada señala que los de Numancia, y los de otros lugares de España, llevaban dos remaches de hierro macizo.",
+   "voStart": 841.35,
+   "voEnd": 847.05,
+   "expected": 6.01,
+   "start": 841.23,
+   "end": 847.58
+  },
+  {
+   "line": 239,
+   "text": "Los dos de hierro.",
+   "voStart": 847.7,
+   "voEnd": 848.87,
+   "expected": 1.44,
+   "start": 847.58,
+   "end": 849.49
+  },
+  {
+   "line": 240,
+   "text": "Si el truco de Mario existió, no parece que se convirtiera en norma.",
+   "voStart": 849.61,
+   "voEnd": 853.06,
+   "expected": 3.88,
+   "start": 849.49,
+   "end": 853.42
+  },
+  {
+   "line": 241,
+   "text": "Entonces, ¿se doblaba o no se doblaba?",
+   "voStart": 853.54,
+   "voEnd": 856.68,
+   "expected": 2.55,
+   "start": 853.42,
+   "end": 857.08
+  },
+  {
+   "line": 242,
+   "text": "Para averiguarlo, el investigador británico Mike Bishop llamó a David Sim, que es herrero y especialista en metal romano.",
+   "voStart": 857.2,
+   "voEnd": 864.09,
+   "expected": 6.65,
+   "start": 857.08,
+   "end": 864.48
+  },
+  {
+   "line": 243,
+   "text": "Fabricaron réplicas y las probaron contra escudos de madera.",
+   "voStart": 864.6,
+   "voEnd": 867.52,
+   "expected": 3.4,
+   "start": 864.48,
+   "end": 867.81
+  },
+  {
+   "line": 244,
+   "text": "Y resultó que, al lanzarlas, no se doblaban.",
+   "voStart": 867.93,
+   "voEnd": 870.97,
+   "expected": 3.14,
+   "start": 867.81,
+   "end": 871.27
+  },
+  {
+   "line": 245,
+   "text": "Ni cuando se clavaban en el escudo, ni cuando se clavaban en la tierra.",
+   "voStart": 871.39,
+   "voEnd": 874.63,
+   "expected": 3.99,
+   "start": 871.27,
+   "end": 874.99
+  },
+  {
+   "line": 246,
+   "text": "¿Sabes cuándo se doblaban?",
+   "voStart": 875.11,
+   "voEnd": 876.52,
+   "expected": 1.81,
+   "start": 874.99,
+   "end": 877.35
+  },
+  {
+   "line": 247,
+   "text": "Cuando alguien intentaba sacarlas.",
+   "voStart": 877.47,
+   "voEnd": 879.5,
+   "expected": 2.29,
+   "start": 877.35,
+   "end": 879.97
+  },
+  {
+   "line": 248,
+   "text": "Al sacudir el escudo, al tirar del mango, el hierro cedía justo por debajo de la punta.",
+   "voStart": 880.09,
+   "voEnd": 885.08,
+   "expected": 4.95,
+   "start": 879.97,
+   "end": 885.36
+  },
+  {
+   "line": 249,
+   "text": "Y si se seguía forzando, acababa por romperse.",
+   "voStart": 885.48,
+   "voEnd": 887.94,
+   "expected": 2.98,
+   "start": 885.36,
+   "end": 888.37
+  },
+  {
+   "line": 250,
+   "text": "Piensa en lo que eso significa.",
+   "voStart": 888.49,
+   "voEnd": 889.95,
+   "expected": 2.02,
+   "start": 888.37,
+   "end": 890.29
+  },
+  {
+   "line": 251,
+   "text": "Vuelve a leer a César con esos ojos.",
+   "voStart": 890.41,
+   "voEnd": 892.12,
+   "expected": 2.18,
+   "start": 890.29,
+   "end": 892.51
+  },
+  {
+   "line": 252,
+   "text": "Los galos sacudían el brazo una y otra vez, y el hierro estaba torcido.",
+   "voStart": 892.63,
+   "voEnd": 896.92,
+   "expected": 3.99,
+   "start": 892.51,
+   "end": 897.27
+  },
+  {
+   "line": 253,
+   "text": "Quizá no estaba torcido desde el principio.",
+   "voStart": 897.39,
+   "voEnd": 899.39,
+   "expected": 2.61,
+   "start": 897.27,
+   "end": 899.64
+  },
+  {
+   "line": 254,
+   "text": "Quizá eran ellos, al tirar, quienes lo estaban torciendo.",
+   "voStart": 899.76,
+   "voEnd": 902.79,
+   "expected": 3.78,
+   "start": 899.64,
+   "end": 903.23
+  },
+  {
+   "line": 255,
+   "text": "Es una interpretación, no una certeza.",
+   "voStart": 903.35,
+   "voEnd": 905.58,
+   "expected": 2.66,
+   "start": 903.23,
+   "end": 905.91
+  },
+  {
+   "line": 256,
+   "text": "César no lo aclara, y un experimento moderno enseña lo que pudo pasar, no lo que pasó.",
+   "voStart": 906.03,
+   "voEnd": 911.55,
+   "expected": 4.89,
+   "start": 905.91,
+   "end": 911.96
+  },
+  {
+   "line": 257,
+   "text": "El propio Bishop lo reconoce.",
+   "voStart": 912.08,
+   "voEnd": 913.52,
+   "expected": 1.97,
+   "start": 911.96,
+   "end": 914.03
+  },
+  {
+   "line": 258,
+   "text": "Pero la idea es fascinante: cuanto más luchabas por librarte de la lanza, más atrapado quedabas.",
+   "voStart": 914.15,
+   "voEnd": 920.1,
+   "expected": 5.48,
+   "start": 914.03,
+   "end": 920.58
+  },
+  {
+   "line": 259,
+   "text": "Bishop va incluso más lejos.",
+   "voStart": 920.7,
+   "voEnd": 922.53,
+   "expected": 1.92,
+   "start": 920.58,
+   "end": 922.76
+  },
+  {
+   "line": 260,
+   "text": "Cree que el pilum no se diseñó para quedarse en los escudos, sino para atravesarlos y alcanzar al hombre.",
+   "voStart": 922.88,
+   "voEnd": 928.63,
+   "expected": 5.53,
+   "start": 922.76,
+   "end": 929.01
+  },
+  {
+   "line": 261,
+   "text": "Y que César contó lo de Bibracte precisamente porque era raro.",
+   "voStart": 929.13,
+   "voEnd": 932.48,
+   "expected": 3.4,
+   "start": 929.01,
+   "end": 933.1
+  },
+  {
+   "line": 262,
+   "text": "Y queda una última pregunta.",
+   "voStart": 933.22,
+   "voEnd": 934.82,
+   "expected": 1.92,
+   "start": 933.1,
+   "end": 935.25
+  },
+  {
+   "line": 263,
+   "text": "Si no se doblaba al chocar, ¿podía el enemigo recogerlo y devolverlo?",
+   "voStart": 935.37,
+   "voEnd": 939.4,
+   "expected": 3.94,
+   "start": 935.25,
+   "end": 939.97
+  },
+  {
+   "line": 264,
+   "text": "En medio de la carga, difícilmente.",
+   "voStart": 940.09,
+   "voEnd": 942.12,
+   "expected": 2.5,
+   "start": 939.97,
+   "end": 942.38
+  },
+  {
+   "line": 265,
+   "text": "Pero después, sí.",
+   "voStart": 942.5,
+   "voEnd": 943.59,
+   "expected": 1.7,
+   "start": 942.38,
+   "end": 943.94
+  },
+  {
+   "line": 266,
+   "text": "Las lanzas arrojadas se aprovechaban.",
+   "voStart": 944.06,
+   "voEnd": 945.82,
+   "expected": 2.39,
+   "start": 943.94,
+   "end": 946.25
+  },
+  {
+   "line": 267,
+   "text": "Livio recuerda que los soldados romanos juraban no abandonar nunca su puesto en la fila, salvo por unos pocos motivos.",
+   "voStart": 946.37,
+   "voEnd": 952.49,
+   "expected": 6.17,
+   "start": 946.25,
+   "end": 952.84
+  },
+  {
+   "line": 268,
+   "text": "Uno de ellos era recoger un arma arrojadiza.",
+   "voStart": 952.96,
+   "voEnd": 955.39,
+   "expected": 2.61,
+   "start": 952.84,
+   "end": 955.8
+  },
+  {
+   "line": 269,
+   "text": "Y Sim comprobó que, con una fragua, un pilum torcido se arreglaba en muy poco tiempo.",
+   "voStart": 955.92,
+   "voEnd": 960.76,
+   "expected": 4.89,
+   "start": 955.8,
+   "end": 961.72
+  },
+  {
+   "line": 270,
+   "text": "Volvamos, por última vez, a aquel hombre de la ladera.",
+   "voStart": 961.84,
+   "voEnd": 965.32,
+   "expected": 3.56,
+   "start": 961.72,
+   "end": 965.93
+  },
+  {
+   "line": 271,
+   "text": "Tiene la lanza en el escudo.",
+   "voStart": 966.05,
+   "voEnd": 967.31,
+   "expected": 1.86,
+   "start": 965.93,
+   "end": 967.68
+  },
+  {
+   "line": 272,
+   "text": "No está herido.",
+   "voStart": 967.8,
+   "voEnd": 969.1,
+   "expected": 1.33,
+   "start": 967.68,
+   "end": 969.172
+  },
+  {
+   "line": 273,
+   "text": "Y ahora ya sabemos todo lo que él no sabía.",
+   "voStart": 969.22,
+   "voEnd": 971.81,
+   "expected": 2.45,
+   "start": 969.172,
+   "end": 972.22
+  },
+  {
+   "line": 274,
+   "text": "Que la punta es más ancha que la varilla.",
+   "voStart": 972.34,
+   "voEnd": 974.28,
+   "expected": 2.39,
+   "start": 972.22,
+   "end": 974.59
+  },
+  {
+   "line": 275,
+   "text": "Que la madera aprieta.",
+   "voStart": 974.71,
+   "voEnd": 975.82,
+   "expected": 1.65,
+   "start": 974.59,
+   "end": 975.922
+  },
+  {
+   "line": 276,
+   "text": "Que, si tira con fuerza, puede torcer el hierro.",
+   "voStart": 975.99,
+   "voEnd": 979.01,
+   "expected": 3.3,
+   "start": 975.922,
+   "end": 979.41
+  },
+  {
+   "line": 277,
+   "text": "Y que los romanos ya vienen corriendo.",
+   "voStart": 979.53,
+   "voEnd": 981.54,
+   "expected": 2.34,
+   "start": 979.41,
+   "end": 982.21
+  },
+  {
+   "line": 278,
+   "text": "Arrancar la lanza no lo mataba.",
+   "voStart": 982.33,
+   "voEnd": 984.44,
+   "expected": 2.02,
+   "start": 982.21,
+   "end": 985.05
+  },
+  {
+   "line": 279,
+   "text": "Lo mataba el tiempo que tardaba en intentarlo.",
+   "voStart": 985.17,
+   "voEnd": 987.29,
+   "expected": 2.71,
+   "start": 985.05,
+   "end": 987.68
+  },
+  {
+   "line": 280,
+   "text": "Ahí estaba la inteligencia de aquella arma.",
+   "voStart": 987.8,
+   "voEnd": 989.78,
+   "expected": 2.61,
+   "start": 987.68,
+   "end": 989.888
+  },
+  {
+   "line": 281,
+   "text": "No necesitaba acertar siempre.",
+   "voStart": 989.96,
+   "voEnd": 991.69,
+   "expected": 2.07,
+   "start": 989.888,
+   "end": 991.95
+  },
+  {
+   "line": 282,
+   "text": "Si te daba, te hería.",
+   "voStart": 992.07,
+   "voEnd": 993.41,
+   "expected": 1.81,
+   "start": 991.95,
+   "end": 993.512
+  },
+  {
+   "line": 283,
+   "text": "Y si fallaba por un palmo y se quedaba en tu escudo, te robaba lo más valioso que tenías en ese momento: tres o cuatro segundos de atención.",
+   "voStart": 993.58,
+   "voEnd": 1001.64,
+   "expected": 7.18,
+   "start": 993.512,
+   "end": 1002.12
+  },
+  {
+   "line": 284,
+   "text": "Roma llenaba esos segundos con una espada.",
+   "voStart": 1002.24,
+   "voEnd": 1004.63,
+   "expected": 2.55,
+   "start": 1002.12,
+   "end": 1005.21
+  },
+  {
+   "line": 285,
+   "text": "Y ahora te toca a ti.",
+   "voStart": 1005.33,
+   "voEnd": 1006.35,
+   "expected": 1.49,
+   "start": 1005.21,
+   "end": 1006.71
+  },
+  {
+   "line": 286,
+   "text": "Estás en esa ladera, con el pilum clavado y el legionario a diez pasos.",
+   "voStart": 1006.83,
+   "voEnd": 1010.47,
+   "expected": 3.99,
+   "start": 1006.71,
+   "end": 1010.7
+  },
+  {
+   "line": 287,
+   "text": "¿Qué harías?",
+   "voStart": 1010.82,
+   "voEnd": 1011.68,
+   "expected": 1.17,
+   "start": 1010.7,
+   "end": 1011.752
+  },
+  {
+   "line": 288,
+   "text": "¿Tirarías de la lanza, lucharías con ella colgando o soltarías el escudo?",
+   "voStart": 1011.8,
+   "voEnd": 1015.72,
+   "expected": 4.15,
+   "start": 1011.752,
+   "end": 1016.1
+  },
+  {
+   "line": 289,
+   "text": "Cuéntanoslo en los comentarios, y dinos también desde dónde nos ves.",
+   "voStart": 1016.22,
+   "voEnd": 1019.82,
+   "expected": 3.99,
+   "start": 1016.1,
+   "end": 1020.15
+  },
+  {
+   "line": 290,
+   "text": "En la descripción tienes las fuentes, por si quieres leer a César, a Livio y a Polibio con tus propios ojos.",
+   "voStart": 1020.27,
+   "voEnd": 1026.35,
+   "expected": 5.85,
+   "start": 1020.15,
+   "end": 1026.524
+  },
+  {
+   "line": 291,
+   "text": "Gracias por acompañarnos.",
+   "voStart": 1026.64,
+   "voEnd": 1027.98,
+   "expected": 1.86,
+   "start": 1026.524,
+   "end": 1028.088
+  },
+  {
+   "line": 292,
+   "text": "Nos vemos en la próxima historia.",
+   "voStart": 1028.16,
+   "voEnd": 1029.94,
+   "expected": 2.13,
+   "start": 1028.088,
+   "end": 1030.12
+  },
+  {
+   "line": 293,
+   "text": "Y mantén el escudo en alto.",
+   "voStart": 1030.24,
+   "voEnd": 1031.95,
+   "expected": 1.81,
+   "start": 1030.12,
+   "end": 1032.12
+  }
+ ]
+}

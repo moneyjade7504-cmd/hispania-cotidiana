@@ -1,0 +1,1906 @@
+{
+  "schema_version": "1.0",
+  "status": "planned",
+  "project": "ep002_tornaviaje_urdaneta_pilot",
+  "style_lock": "Original historical editorial cartoon, handcrafted 2D ink illustration, compact expressive adult caricatures, slightly irregular dark brown ink contours with restrained variable line weight, historically appropriate costumes and architecture, muted antique earthy colors, antique gold, burgundy, olive and slate accents, flat colors with a single gentle cel shadow, subtle manuscript/printed storybook influence, clear silhouettes and intentional composition, visually consistent professional educational animated documentary, mature intelligent visual humor",
+  "negative_lock": "photorealism, glossy 3D, anime, nursery animation, generic corporate vector style, neon, excessive gradients, dirty high-frequency textures, inconsistent facial proportions, wrong period clothing, modern objects, incorrect maps, malformed anatomy, extra fingers, duplicate limbs, fused hands, cropped feet on full-body assets, watermark, logo, illegible lettering, embedded text, unintended borders",
+  "characters": [
+    {
+      "id": "narrator_01",
+      "name": "Narrador (Don Íñigo, presentador original del canal)",
+      "fictional": true,
+      "language": "es-ES",
+      "role": "presenter layer only; never appears inside a reenactment as a witness",
+      "dna": {
+        "height_heads": 3.0,
+        "head": "oval-pear head, broad lower cheeks, thick curved dark eyebrows, prominent rounded nose, warm brown eyes with simple round pupils",
+        "hair": "short dark-brown hair, neat side part, one silver streak at left temple",
+        "facial_hair": "small neatly curled dark mustache, clean-shaven chin",
+        "costume": "antique olive waistcoat (#737653) with 5 small brass buttons over ivory shirt with rolled sleeves, burgundy neck scarf (#853A3B), dark brown trousers, brown leather shoes",
+        "accessories": "small leather notebook and a goose quill tucked behind right ear (optional)",
+        "palette": [
+          "#737653",
+          "#E8DCC0",
+          "#853A3B",
+          "#302722",
+          "#6E5140",
+          "#DFB98B"
+        ],
+        "silhouette_lock": "pear head + waistcoat V + scarf knot; NO top hat, NO cape, NO glasses",
+        "screen_direction_default": "faces camera or 3/4 toward the graphic side"
+      },
+      "views": [
+        "front",
+        "three_quarter_left",
+        "three_quarter_right",
+        "profile",
+        "back"
+      ],
+      "expressions": [
+        "neutral",
+        "pleased",
+        "concerned",
+        "skeptical",
+        "startled",
+        "angry",
+        "sad",
+        "exhausted",
+        "smug"
+      ],
+      "visemes": [
+        "REST",
+        "A",
+        "E",
+        "I",
+        "O",
+        "U",
+        "MBP",
+        "F",
+        "L",
+        "OTHER"
+      ],
+      "hands": [
+        "relaxed",
+        "open",
+        "point",
+        "grip",
+        "fist",
+        "palm_up",
+        "hold_pen",
+        "hold_object"
+      ],
+      "rig": {
+        "pivot_units": "normalized sprite coordinates",
+        "coordinate_origin": "top_left",
+        "rotation": "clockwise",
+        "hierarchy": "root>pelvis>torso>neck>head>(eyes,brows,mouth,hair,headwear); torso>upper_arm>forearm>hand; pelvis>thigh>shin>foot",
+        "joint_overlap": "10-12% segment length, seams hidden under cuffs/sleeves/hose",
+        "parts": [
+          {
+            "id": "head_base",
+            "pivot": [
+              0.5,
+              0.92
+            ]
+          },
+          {
+            "id": "hair_back",
+            "pivot": [
+              0.5,
+              0.5
+            ]
+          },
+          {
+            "id": "hair_front",
+            "pivot": [
+              0.5,
+              0.5
+            ]
+          },
+          {
+            "id": "eyebrow_L",
+            "pivot": [
+              0.5,
+              0.5
+            ]
+          },
+          {
+            "id": "eyebrow_R",
+            "pivot": [
+              0.5,
+              0.5
+            ]
+          },
+          {
+            "id": "eye_white_L",
+            "pivot": [
+              0.5,
+              0.5
+            ]
+          },
+          {
+            "id": "eye_white_R",
+            "pivot": [
+              0.5,
+              0.5
+            ]
+          },
+          {
+            "id": "pupil_L",
+            "pivot": [
+              0.5,
+              0.5
+            ]
+          },
+          {
+            "id": "pupil_R",
+            "pivot": [
+              0.5,
+              0.5
+            ]
+          },
+          {
+            "id": "eyelid_L",
+            "pivot": [
+              0.5,
+              0.5
+            ]
+          },
+          {
+            "id": "eyelid_R",
+            "pivot": [
+              0.5,
+              0.5
+            ]
+          },
+          {
+            "id": "nose",
+            "pivot": [
+              0.5,
+              0.5
+            ]
+          },
+          {
+            "id": "mouth_set",
+            "pivot": [
+              0.5,
+              0.5
+            ]
+          },
+          {
+            "id": "facial_hair",
+            "pivot": [
+              0.5,
+              0.5
+            ]
+          },
+          {
+            "id": "headwear",
+            "pivot": [
+              0.5,
+              0.5
+            ]
+          },
+          {
+            "id": "neck",
+            "pivot": [
+              0.5,
+              0.1
+            ]
+          },
+          {
+            "id": "torso",
+            "pivot": [
+              0.5,
+              0.12
+            ]
+          },
+          {
+            "id": "pelvis",
+            "pivot": [
+              0.5,
+              0.2
+            ]
+          },
+          {
+            "id": "upper_arm_L",
+            "pivot": [
+              0.5,
+              0.08
+            ]
+          },
+          {
+            "id": "upper_arm_R",
+            "pivot": [
+              0.5,
+              0.08
+            ]
+          },
+          {
+            "id": "forearm_L",
+            "pivot": [
+              0.5,
+              0.07
+            ]
+          },
+          {
+            "id": "forearm_R",
+            "pivot": [
+              0.5,
+              0.07
+            ]
+          },
+          {
+            "id": "hand_L_set",
+            "pivot": [
+              0.5,
+              0.1
+            ]
+          },
+          {
+            "id": "hand_R_set",
+            "pivot": [
+              0.5,
+              0.1
+            ]
+          },
+          {
+            "id": "thigh_L",
+            "pivot": [
+              0.5,
+              0.06
+            ]
+          },
+          {
+            "id": "thigh_R",
+            "pivot": [
+              0.5,
+              0.06
+            ]
+          },
+          {
+            "id": "shin_L",
+            "pivot": [
+              0.5,
+              0.06
+            ]
+          },
+          {
+            "id": "shin_R",
+            "pivot": [
+              0.5,
+              0.06
+            ]
+          },
+          {
+            "id": "foot_L",
+            "pivot": [
+              0.3,
+              0.2
+            ]
+          },
+          {
+            "id": "foot_R",
+            "pivot": [
+              0.3,
+              0.2
+            ]
+          }
+        ]
+      },
+      "evidence": "fictional original design"
+    },
+    {
+      "id": "urdaneta_01",
+      "name": "Fray Andrés de Urdaneta (c. 1508–1568), edad en escena ~57",
+      "fictional": false,
+      "language": "es-ES",
+      "role": "cosmógrafo/piloto de la expedición de Legazpi (1564–65)",
+      "dna": {
+        "height_heads": 3.2,
+        "head": "long rectangular weathered face, deep-set wise eyes, squint lines, straight strong nose, high forehead",
+        "hair": "Augustinian tonsure: shaved crown with short grey fringe ring",
+        "facial_hair": "short trimmed grey beard, no mustache curl",
+        "costume": "black Augustinian habit (#2E2A2B) with wide sleeves, black leather belt with simple buckle, black hood resting on shoulders, plain dark leather sandals-shoes",
+        "accessories": "brass nautical astrolabe on cord (ring type), rolled sea chart under arm; sometimes a cross-staff",
+        "palette": [
+          "#2E2A2B",
+          "#6E5140",
+          "#B49A56",
+          "#C9A27E",
+          "#9C9C94"
+        ],
+        "silhouette_lock": "tall narrow black column + tonsured round crown + astrolabe ring at chest",
+        "screen_direction_default": "looks RIGHT (east / toward America on the map)"
+      },
+      "views": [
+        "front",
+        "three_quarter_left",
+        "three_quarter_right",
+        "profile",
+        "back"
+      ],
+      "expressions": [
+        "neutral",
+        "pleased",
+        "concerned",
+        "skeptical",
+        "startled",
+        "angry",
+        "sad",
+        "exhausted",
+        "smug",
+        "determined"
+      ],
+      "visemes": [
+        "REST",
+        "A",
+        "E",
+        "I",
+        "O",
+        "U",
+        "MBP",
+        "F",
+        "L",
+        "OTHER"
+      ],
+      "hands": [
+        "relaxed",
+        "open",
+        "point",
+        "grip",
+        "fist",
+        "palm_up",
+        "hold_pen",
+        "hold_object",
+        "hold_astrolabe"
+      ],
+      "rig": {
+        "pivot_units": "normalized sprite coordinates",
+        "coordinate_origin": "top_left",
+        "rotation": "clockwise",
+        "hierarchy": "root>pelvis>torso>neck>head>(eyes,brows,mouth,hair,headwear); torso>upper_arm>forearm>hand; pelvis>thigh>shin>foot",
+        "joint_overlap": "10-12% segment length, seams hidden under cuffs/sleeves/hose",
+        "parts": [
+          {
+            "id": "head_base",
+            "pivot": [
+              0.5,
+              0.92
+            ]
+          },
+          {
+            "id": "hair_back",
+            "pivot": [
+              0.5,
+              0.5
+            ]
+          },
+          {
+            "id": "hair_front",
+            "pivot": [
+              0.5,
+              0.5
+            ]
+          },
+          {
+            "id": "eyebrow_L",
+            "pivot": [
+              0.5,
+              0.5
+            ]
+          },
+          {
+            "id": "eyebrow_R",
+            "pivot": [
+              0.5,
+              0.5
+            ]
+          },
+          {
+            "id": "eye_white_L",
+            "pivot": [
+              0.5,
+              0.5
+            ]
+          },
+          {
+            "id": "eye_white_R",
+            "pivot": [
+              0.5,
+              0.5
+            ]
+          },
+          {
+            "id": "pupil_L",
+            "pivot": [
+              0.5,
+              0.5
+            ]
+          },
+          {
+            "id": "pupil_R",
+            "pivot": [
+              0.5,
+              0.5
+            ]
+          },
+          {
+            "id": "eyelid_L",
+            "pivot": [
+              0.5,
+              0.5
+            ]
+          },
+          {
+            "id": "eyelid_R",
+            "pivot": [
+              0.5,
+              0.5
+            ]
+          },
+          {
+            "id": "nose",
+            "pivot": [
+              0.5,
+              0.5
+            ]
+          },
+          {
+            "id": "mouth_set",
+            "pivot": [
+              0.5,
+              0.5
+            ]
+          },
+          {
+            "id": "facial_hair",
+            "pivot": [
+              0.5,
+              0.5
+            ]
+          },
+          {
+            "id": "headwear",
+            "pivot": [
+              0.5,
+              0.5
+            ]
+          },
+          {
+            "id": "neck",
+            "pivot": [
+              0.5,
+              0.1
+            ]
+          },
+          {
+            "id": "torso",
+            "pivot": [
+              0.5,
+              0.12
+            ]
+          },
+          {
+            "id": "pelvis",
+            "pivot": [
+              0.5,
+              0.2
+            ]
+          },
+          {
+            "id": "upper_arm_L",
+            "pivot": [
+              0.5,
+              0.08
+            ]
+          },
+          {
+            "id": "upper_arm_R",
+            "pivot": [
+              0.5,
+              0.08
+            ]
+          },
+          {
+            "id": "forearm_L",
+            "pivot": [
+              0.5,
+              0.07
+            ]
+          },
+          {
+            "id": "forearm_R",
+            "pivot": [
+              0.5,
+              0.07
+            ]
+          },
+          {
+            "id": "hand_L_set",
+            "pivot": [
+              0.5,
+              0.1
+            ]
+          },
+          {
+            "id": "hand_R_set",
+            "pivot": [
+              0.5,
+              0.1
+            ]
+          },
+          {
+            "id": "thigh_L",
+            "pivot": [
+              0.5,
+              0.06
+            ]
+          },
+          {
+            "id": "thigh_R",
+            "pivot": [
+              0.5,
+              0.06
+            ]
+          },
+          {
+            "id": "shin_L",
+            "pivot": [
+              0.5,
+              0.06
+            ]
+          },
+          {
+            "id": "shin_R",
+            "pivot": [
+              0.5,
+              0.06
+            ]
+          },
+          {
+            "id": "foot_L",
+            "pivot": [
+              0.3,
+              0.2
+            ]
+          },
+          {
+            "id": "foot_R",
+            "pivot": [
+              0.3,
+              0.2
+            ]
+          }
+        ]
+      },
+      "evidence": "No authenticated contemporary portrait → INTERPRETIVE CARTOON RECONSTRUCTION. Habit = documented order dress."
+    },
+    {
+      "id": "urdaneta_young_01",
+      "name": "Andrés de Urdaneta joven (~18–27 años, 1525–1535, Molucas)",
+      "fictional": false,
+      "language": "es-ES",
+      "role": "flashback variant of urdaneta_01 — same nose, eyes and face length",
+      "dna": {
+        "height_heads": 3.2,
+        "head": "same face geometry as urdaneta_01 without wrinkles, fuller cheeks",
+        "hair": "full dark-brown hair to the ears, no tonsure",
+        "facial_hair": "light dark stubble",
+        "costume": "early 16th-c. sailor/soldier: loose off-white linen shirt, short brown jerkin, knee-length slops (greguescos) in faded slate, bare feet or simple shoes, red knitted cap (bonete)",
+        "accessories": "clove branch in hand (scene prop)",
+        "palette": [
+          "#E8DCC0",
+          "#6E5140",
+          "#667783",
+          "#BD4E40",
+          "#C9A27E"
+        ],
+        "silhouette_lock": "same head as urdaneta_01 + red cap",
+        "screen_direction_default": "looks RIGHT"
+      },
+      "views": [
+        "three_quarter_right",
+        "front"
+      ],
+      "expressions": [
+        "neutral",
+        "pleased",
+        "startled"
+      ],
+      "visemes": [
+        "REST"
+      ],
+      "hands": [
+        "relaxed",
+        "hold_object"
+      ],
+      "rig": {
+        "pivot_units": "normalized sprite coordinates",
+        "coordinate_origin": "top_left",
+        "rotation": "clockwise",
+        "hierarchy": "root>pelvis>torso>neck>head>(eyes,brows,mouth,hair,headwear); torso>upper_arm>forearm>hand; pelvis>thigh>shin>foot",
+        "joint_overlap": "10-12% segment length, seams hidden under cuffs/sleeves/hose",
+        "parts": [
+          {
+            "id": "head_base",
+            "pivot": [
+              0.5,
+              0.92
+            ]
+          },
+          {
+            "id": "hair_back",
+            "pivot": [
+              0.5,
+              0.5
+            ]
+          },
+          {
+            "id": "hair_front",
+            "pivot": [
+              0.5,
+              0.5
+            ]
+          },
+          {
+            "id": "eyebrow_L",
+            "pivot": [
+              0.5,
+              0.5
+            ]
+          },
+          {
+            "id": "eyebrow_R",
+            "pivot": [
+              0.5,
+              0.5
+            ]
+          },
+          {
+            "id": "eye_white_L",
+            "pivot": [
+              0.5,
+              0.5
+            ]
+          },
+          {
+            "id": "eye_white_R",
+            "pivot": [
+              0.5,
+              0.5
+            ]
+          },
+          {
+            "id": "pupil_L",
+            "pivot": [
+              0.5,
+              0.5
+            ]
+          },
+          {
+            "id": "pupil_R",
+            "pivot": [
+              0.5,
+              0.5
+            ]
+          },
+          {
+            "id": "eyelid_L",
+            "pivot": [
+              0.5,
+              0.5
+            ]
+          },
+          {
+            "id": "eyelid_R",
+            "pivot": [
+              0.5,
+              0.5
+            ]
+          },
+          {
+            "id": "nose",
+            "pivot": [
+              0.5,
+              0.5
+            ]
+          },
+          {
+            "id": "mouth_set",
+            "pivot": [
+              0.5,
+              0.5
+            ]
+          },
+          {
+            "id": "facial_hair",
+            "pivot": [
+              0.5,
+              0.5
+            ]
+          },
+          {
+            "id": "headwear",
+            "pivot": [
+              0.5,
+              0.5
+            ]
+          },
+          {
+            "id": "neck",
+            "pivot": [
+              0.5,
+              0.1
+            ]
+          },
+          {
+            "id": "torso",
+            "pivot": [
+              0.5,
+              0.12
+            ]
+          },
+          {
+            "id": "pelvis",
+            "pivot": [
+              0.5,
+              0.2
+            ]
+          },
+          {
+            "id": "upper_arm_L",
+            "pivot": [
+              0.5,
+              0.08
+            ]
+          },
+          {
+            "id": "upper_arm_R",
+            "pivot": [
+              0.5,
+              0.08
+            ]
+          },
+          {
+            "id": "forearm_L",
+            "pivot": [
+              0.5,
+              0.07
+            ]
+          },
+          {
+            "id": "forearm_R",
+            "pivot": [
+              0.5,
+              0.07
+            ]
+          },
+          {
+            "id": "hand_L_set",
+            "pivot": [
+              0.5,
+              0.1
+            ]
+          },
+          {
+            "id": "hand_R_set",
+            "pivot": [
+              0.5,
+              0.1
+            ]
+          },
+          {
+            "id": "thigh_L",
+            "pivot": [
+              0.5,
+              0.06
+            ]
+          },
+          {
+            "id": "thigh_R",
+            "pivot": [
+              0.5,
+              0.06
+            ]
+          },
+          {
+            "id": "shin_L",
+            "pivot": [
+              0.5,
+              0.06
+            ]
+          },
+          {
+            "id": "shin_R",
+            "pivot": [
+              0.5,
+              0.06
+            ]
+          },
+          {
+            "id": "foot_L",
+            "pivot": [
+              0.3,
+              0.2
+            ]
+          },
+          {
+            "id": "foot_R",
+            "pivot": [
+              0.3,
+              0.2
+            ]
+          }
+        ]
+      },
+      "evidence": "INTERPRETIVE; clothing period-typical, needs costume reference check"
+    },
+    {
+      "id": "legazpi_01",
+      "name": "Miguel López de Legazpi (c. 1502–1572), edad en escena ~62",
+      "fictional": false,
+      "language": "es-ES",
+      "role": "general de la expedición",
+      "dna": {
+        "height_heads": 3.0,
+        "head": "broad square head, heavy-lidded calm eyes, short straight nose, firm mouth",
+        "hair": "short white hair, receding",
+        "facial_hair": "full white beard trimmed to a soft point",
+        "costume": "1560s Spanish gentleman: black doublet with small white lechuguilla ruff (small, not oversized), black short cape, black trunk hose, dark hose, black shoes; gold chain at chest",
+        "accessories": "baston de mando (plain dark wooden baton with gilt cap), sword at left hip (sheathed)",
+        "palette": [
+          "#262222",
+          "#F1E9D6",
+          "#B49A56",
+          "#6E5140",
+          "#DFB98B"
+        ],
+        "silhouette_lock": "wide black trapezoid + white ruff disk + pointed white beard",
+        "screen_direction_default": "looks LEFT toward Urdaneta in two-shots"
+      },
+      "views": [
+        "front",
+        "three_quarter_left",
+        "three_quarter_right",
+        "profile"
+      ],
+      "expressions": [
+        "neutral",
+        "pleased",
+        "concerned",
+        "skeptical",
+        "startled"
+      ],
+      "visemes": [
+        "REST",
+        "A",
+        "E",
+        "I",
+        "O",
+        "U",
+        "MBP",
+        "F",
+        "L",
+        "OTHER"
+      ],
+      "hands": [
+        "relaxed",
+        "open",
+        "point",
+        "grip",
+        "fist",
+        "palm_up",
+        "hold_pen",
+        "hold_object",
+        "hold_baton"
+      ],
+      "rig": {
+        "pivot_units": "normalized sprite coordinates",
+        "coordinate_origin": "top_left",
+        "rotation": "clockwise",
+        "hierarchy": "root>pelvis>torso>neck>head>(eyes,brows,mouth,hair,headwear); torso>upper_arm>forearm>hand; pelvis>thigh>shin>foot",
+        "joint_overlap": "10-12% segment length, seams hidden under cuffs/sleeves/hose",
+        "parts": [
+          {
+            "id": "head_base",
+            "pivot": [
+              0.5,
+              0.92
+            ]
+          },
+          {
+            "id": "hair_back",
+            "pivot": [
+              0.5,
+              0.5
+            ]
+          },
+          {
+            "id": "hair_front",
+            "pivot": [
+              0.5,
+              0.5
+            ]
+          },
+          {
+            "id": "eyebrow_L",
+            "pivot": [
+              0.5,
+              0.5
+            ]
+          },
+          {
+            "id": "eyebrow_R",
+            "pivot": [
+              0.5,
+              0.5
+            ]
+          },
+          {
+            "id": "eye_white_L",
+            "pivot": [
+              0.5,
+              0.5
+            ]
+          },
+          {
+            "id": "eye_white_R",
+            "pivot": [
+              0.5,
+              0.5
+            ]
+          },
+          {
+            "id": "pupil_L",
+            "pivot": [
+              0.5,
+              0.5
+            ]
+          },
+          {
+            "id": "pupil_R",
+            "pivot": [
+              0.5,
+              0.5
+            ]
+          },
+          {
+            "id": "eyelid_L",
+            "pivot": [
+              0.5,
+              0.5
+            ]
+          },
+          {
+            "id": "eyelid_R",
+            "pivot": [
+              0.5,
+              0.5
+            ]
+          },
+          {
+            "id": "nose",
+            "pivot": [
+              0.5,
+              0.5
+            ]
+          },
+          {
+            "id": "mouth_set",
+            "pivot": [
+              0.5,
+              0.5
+            ]
+          },
+          {
+            "id": "facial_hair",
+            "pivot": [
+              0.5,
+              0.5
+            ]
+          },
+          {
+            "id": "headwear",
+            "pivot": [
+              0.5,
+              0.5
+            ]
+          },
+          {
+            "id": "neck",
+            "pivot": [
+              0.5,
+              0.1
+            ]
+          },
+          {
+            "id": "torso",
+            "pivot": [
+              0.5,
+              0.12
+            ]
+          },
+          {
+            "id": "pelvis",
+            "pivot": [
+              0.5,
+              0.2
+            ]
+          },
+          {
+            "id": "upper_arm_L",
+            "pivot": [
+              0.5,
+              0.08
+            ]
+          },
+          {
+            "id": "upper_arm_R",
+            "pivot": [
+              0.5,
+              0.08
+            ]
+          },
+          {
+            "id": "forearm_L",
+            "pivot": [
+              0.5,
+              0.07
+            ]
+          },
+          {
+            "id": "forearm_R",
+            "pivot": [
+              0.5,
+              0.07
+            ]
+          },
+          {
+            "id": "hand_L_set",
+            "pivot": [
+              0.5,
+              0.1
+            ]
+          },
+          {
+            "id": "hand_R_set",
+            "pivot": [
+              0.5,
+              0.1
+            ]
+          },
+          {
+            "id": "thigh_L",
+            "pivot": [
+              0.5,
+              0.06
+            ]
+          },
+          {
+            "id": "thigh_R",
+            "pivot": [
+              0.5,
+              0.06
+            ]
+          },
+          {
+            "id": "shin_L",
+            "pivot": [
+              0.5,
+              0.06
+            ]
+          },
+          {
+            "id": "shin_R",
+            "pivot": [
+              0.5,
+              0.06
+            ]
+          },
+          {
+            "id": "foot_L",
+            "pivot": [
+              0.3,
+              0.2
+            ]
+          },
+          {
+            "id": "foot_R",
+            "pivot": [
+              0.3,
+              0.2
+            ]
+          }
+        ]
+      },
+      "evidence": "No verified life portrait → INTERPRETIVE; costume = documented 1560s Spanish elite dress (verify ruff size)."
+    },
+    {
+      "id": "sailor_a_01",
+      "name": "Marinero A (arquetipo, delgado y alto)",
+      "fictional": true,
+      "language": "es-ES",
+      "role": "crowd / gag actor",
+      "dna": {
+        "height_heads": 2.8,
+        "head": "long thin face, big ears, gap tooth",
+        "hair": "messy black hair under red knitted cap",
+        "facial_hair": "thin stubble",
+        "costume": "off-white linen shirt, brown vest, slate slops, barefoot",
+        "palette": [
+          "#E8DCC0",
+          "#6E5140",
+          "#667783",
+          "#BD4E40"
+        ],
+        "silhouette_lock": "tall + cap tip",
+        "screen_direction_default": "any"
+      },
+      "views": [
+        "front",
+        "three_quarter_right",
+        "three_quarter_left"
+      ],
+      "expressions": [
+        "neutral",
+        "pleased",
+        "startled",
+        "exhausted",
+        "sad"
+      ],
+      "visemes": [
+        "REST",
+        "A",
+        "O"
+      ],
+      "hands": [
+        "relaxed",
+        "grip",
+        "open"
+      ],
+      "rig": {
+        "pivot_units": "normalized sprite coordinates",
+        "coordinate_origin": "top_left",
+        "rotation": "clockwise",
+        "hierarchy": "root>pelvis>torso>neck>head>(eyes,brows,mouth,hair,headwear); torso>upper_arm>forearm>hand; pelvis>thigh>shin>foot",
+        "joint_overlap": "10-12% segment length, seams hidden under cuffs/sleeves/hose",
+        "parts": [
+          {
+            "id": "head_base",
+            "pivot": [
+              0.5,
+              0.92
+            ]
+          },
+          {
+            "id": "hair_back",
+            "pivot": [
+              0.5,
+              0.5
+            ]
+          },
+          {
+            "id": "hair_front",
+            "pivot": [
+              0.5,
+              0.5
+            ]
+          },
+          {
+            "id": "eyebrow_L",
+            "pivot": [
+              0.5,
+              0.5
+            ]
+          },
+          {
+            "id": "eyebrow_R",
+            "pivot": [
+              0.5,
+              0.5
+            ]
+          },
+          {
+            "id": "eye_white_L",
+            "pivot": [
+              0.5,
+              0.5
+            ]
+          },
+          {
+            "id": "eye_white_R",
+            "pivot": [
+              0.5,
+              0.5
+            ]
+          },
+          {
+            "id": "pupil_L",
+            "pivot": [
+              0.5,
+              0.5
+            ]
+          },
+          {
+            "id": "pupil_R",
+            "pivot": [
+              0.5,
+              0.5
+            ]
+          },
+          {
+            "id": "eyelid_L",
+            "pivot": [
+              0.5,
+              0.5
+            ]
+          },
+          {
+            "id": "eyelid_R",
+            "pivot": [
+              0.5,
+              0.5
+            ]
+          },
+          {
+            "id": "nose",
+            "pivot": [
+              0.5,
+              0.5
+            ]
+          },
+          {
+            "id": "mouth_set",
+            "pivot": [
+              0.5,
+              0.5
+            ]
+          },
+          {
+            "id": "facial_hair",
+            "pivot": [
+              0.5,
+              0.5
+            ]
+          },
+          {
+            "id": "headwear",
+            "pivot": [
+              0.5,
+              0.5
+            ]
+          },
+          {
+            "id": "neck",
+            "pivot": [
+              0.5,
+              0.1
+            ]
+          },
+          {
+            "id": "torso",
+            "pivot": [
+              0.5,
+              0.12
+            ]
+          },
+          {
+            "id": "pelvis",
+            "pivot": [
+              0.5,
+              0.2
+            ]
+          },
+          {
+            "id": "upper_arm_L",
+            "pivot": [
+              0.5,
+              0.08
+            ]
+          },
+          {
+            "id": "upper_arm_R",
+            "pivot": [
+              0.5,
+              0.08
+            ]
+          },
+          {
+            "id": "forearm_L",
+            "pivot": [
+              0.5,
+              0.07
+            ]
+          },
+          {
+            "id": "forearm_R",
+            "pivot": [
+              0.5,
+              0.07
+            ]
+          },
+          {
+            "id": "hand_L_set",
+            "pivot": [
+              0.5,
+              0.1
+            ]
+          },
+          {
+            "id": "hand_R_set",
+            "pivot": [
+              0.5,
+              0.1
+            ]
+          },
+          {
+            "id": "thigh_L",
+            "pivot": [
+              0.5,
+              0.06
+            ]
+          },
+          {
+            "id": "thigh_R",
+            "pivot": [
+              0.5,
+              0.06
+            ]
+          },
+          {
+            "id": "shin_L",
+            "pivot": [
+              0.5,
+              0.06
+            ]
+          },
+          {
+            "id": "shin_R",
+            "pivot": [
+              0.5,
+              0.06
+            ]
+          },
+          {
+            "id": "foot_L",
+            "pivot": [
+              0.3,
+              0.2
+            ]
+          },
+          {
+            "id": "foot_R",
+            "pivot": [
+              0.3,
+              0.2
+            ]
+          }
+        ]
+      },
+      "evidence": "fictional archetype"
+    },
+    {
+      "id": "sailor_b_01",
+      "name": "Marinero B (arquetipo, bajo y robusto)",
+      "fictional": true,
+      "language": "es-ES",
+      "role": "crowd / gag actor",
+      "dna": {
+        "height_heads": 2.5,
+        "head": "round head, bulbous nose, thick brows",
+        "hair": "bald with short brown fringe",
+        "facial_hair": "bushy brown beard",
+        "costume": "olive wool tunic, rope belt, brown slops, simple shoes",
+        "palette": [
+          "#737653",
+          "#6E5140",
+          "#CBB995",
+          "#302722"
+        ],
+        "silhouette_lock": "round barrel body",
+        "screen_direction_default": "any"
+      },
+      "views": [
+        "front",
+        "three_quarter_left",
+        "three_quarter_right"
+      ],
+      "expressions": [
+        "neutral",
+        "pleased",
+        "startled",
+        "exhausted",
+        "sad"
+      ],
+      "visemes": [
+        "REST",
+        "A",
+        "O"
+      ],
+      "hands": [
+        "relaxed",
+        "grip",
+        "open",
+        "fist"
+      ],
+      "rig": {
+        "pivot_units": "normalized sprite coordinates",
+        "coordinate_origin": "top_left",
+        "rotation": "clockwise",
+        "hierarchy": "root>pelvis>torso>neck>head>(eyes,brows,mouth,hair,headwear); torso>upper_arm>forearm>hand; pelvis>thigh>shin>foot",
+        "joint_overlap": "10-12% segment length, seams hidden under cuffs/sleeves/hose",
+        "parts": [
+          {
+            "id": "head_base",
+            "pivot": [
+              0.5,
+              0.92
+            ]
+          },
+          {
+            "id": "hair_back",
+            "pivot": [
+              0.5,
+              0.5
+            ]
+          },
+          {
+            "id": "hair_front",
+            "pivot": [
+              0.5,
+              0.5
+            ]
+          },
+          {
+            "id": "eyebrow_L",
+            "pivot": [
+              0.5,
+              0.5
+            ]
+          },
+          {
+            "id": "eyebrow_R",
+            "pivot": [
+              0.5,
+              0.5
+            ]
+          },
+          {
+            "id": "eye_white_L",
+            "pivot": [
+              0.5,
+              0.5
+            ]
+          },
+          {
+            "id": "eye_white_R",
+            "pivot": [
+              0.5,
+              0.5
+            ]
+          },
+          {
+            "id": "pupil_L",
+            "pivot": [
+              0.5,
+              0.5
+            ]
+          },
+          {
+            "id": "pupil_R",
+            "pivot": [
+              0.5,
+              0.5
+            ]
+          },
+          {
+            "id": "eyelid_L",
+            "pivot": [
+              0.5,
+              0.5
+            ]
+          },
+          {
+            "id": "eyelid_R",
+            "pivot": [
+              0.5,
+              0.5
+            ]
+          },
+          {
+            "id": "nose",
+            "pivot": [
+              0.5,
+              0.5
+            ]
+          },
+          {
+            "id": "mouth_set",
+            "pivot": [
+              0.5,
+              0.5
+            ]
+          },
+          {
+            "id": "facial_hair",
+            "pivot": [
+              0.5,
+              0.5
+            ]
+          },
+          {
+            "id": "headwear",
+            "pivot": [
+              0.5,
+              0.5
+            ]
+          },
+          {
+            "id": "neck",
+            "pivot": [
+              0.5,
+              0.1
+            ]
+          },
+          {
+            "id": "torso",
+            "pivot": [
+              0.5,
+              0.12
+            ]
+          },
+          {
+            "id": "pelvis",
+            "pivot": [
+              0.5,
+              0.2
+            ]
+          },
+          {
+            "id": "upper_arm_L",
+            "pivot": [
+              0.5,
+              0.08
+            ]
+          },
+          {
+            "id": "upper_arm_R",
+            "pivot": [
+              0.5,
+              0.08
+            ]
+          },
+          {
+            "id": "forearm_L",
+            "pivot": [
+              0.5,
+              0.07
+            ]
+          },
+          {
+            "id": "forearm_R",
+            "pivot": [
+              0.5,
+              0.07
+            ]
+          },
+          {
+            "id": "hand_L_set",
+            "pivot": [
+              0.5,
+              0.1
+            ]
+          },
+          {
+            "id": "hand_R_set",
+            "pivot": [
+              0.5,
+              0.1
+            ]
+          },
+          {
+            "id": "thigh_L",
+            "pivot": [
+              0.5,
+              0.06
+            ]
+          },
+          {
+            "id": "thigh_R",
+            "pivot": [
+              0.5,
+              0.06
+            ]
+          },
+          {
+            "id": "shin_L",
+            "pivot": [
+              0.5,
+              0.06
+            ]
+          },
+          {
+            "id": "shin_R",
+            "pivot": [
+              0.5,
+              0.06
+            ]
+          },
+          {
+            "id": "foot_L",
+            "pivot": [
+              0.3,
+              0.2
+            ]
+          },
+          {
+            "id": "foot_R",
+            "pivot": [
+              0.3,
+              0.2
+            ]
+          }
+        ]
+      },
+      "evidence": "fictional archetype"
+    },
+    {
+      "id": "merchant_sangley_01",
+      "name": "Mercader chino (sangley) — arquetipo para teaser del comercio",
+      "fictional": true,
+      "language": "es-ES",
+      "role": "teaser S026 only; respectful, dignified, no ethnic caricature",
+      "dna": {
+        "height_heads": 3.0,
+        "head": "oval face, calm intelligent eyes, neat features — caricature through posture/attitude only",
+        "hair": "hair in a topknot under a black gauze net cap (Ming-era wangjin)",
+        "facial_hair": "thin neat mustache",
+        "costume": "Ming-era long robe (changshan-type, cross-collar) in muted slate blue with dark sash; cloth shoes",
+        "accessories": "bolt of silk held in both hands",
+        "palette": [
+          "#667783",
+          "#302722",
+          "#E8DCC0",
+          "#B49A56"
+        ],
+        "silhouette_lock": "long robe column + net cap",
+        "screen_direction_default": "looks LEFT toward the silver"
+      },
+      "views": [
+        "three_quarter_left"
+      ],
+      "expressions": [
+        "neutral",
+        "pleased",
+        "smug"
+      ],
+      "visemes": [
+        "REST"
+      ],
+      "hands": [
+        "hold_object"
+      ],
+      "rig": {
+        "pivot_units": "normalized sprite coordinates",
+        "coordinate_origin": "top_left",
+        "rotation": "clockwise",
+        "hierarchy": "root>pelvis>torso>neck>head>(eyes,brows,mouth,hair,headwear); torso>upper_arm>forearm>hand; pelvis>thigh>shin>foot",
+        "joint_overlap": "10-12% segment length, seams hidden under cuffs/sleeves/hose",
+        "parts": [
+          {
+            "id": "head_base",
+            "pivot": [
+              0.5,
+              0.92
+            ]
+          },
+          {
+            "id": "hair_back",
+            "pivot": [
+              0.5,
+              0.5
+            ]
+          },
+          {
+            "id": "hair_front",
+            "pivot": [
+              0.5,
+              0.5
+            ]
+          },
+          {
+            "id": "eyebrow_L",
+            "pivot": [
+              0.5,
+              0.5
+            ]
+          },
+          {
+            "id": "eyebrow_R",
+            "pivot": [
+              0.5,
+              0.5
+            ]
+          },
+          {
+            "id": "eye_white_L",
+            "pivot": [
+              0.5,
+              0.5
+            ]
+          },
+          {
+            "id": "eye_white_R",
+            "pivot": [
+              0.5,
+              0.5
+            ]
+          },
+          {
+            "id": "pupil_L",
+            "pivot": [
+              0.5,
+              0.5
+            ]
+          },
+          {
+            "id": "pupil_R",
+            "pivot": [
+              0.5,
+              0.5
+            ]
+          },
+          {
+            "id": "eyelid_L",
+            "pivot": [
+              0.5,
+              0.5
+            ]
+          },
+          {
+            "id": "eyelid_R",
+            "pivot": [
+              0.5,
+              0.5
+            ]
+          },
+          {
+            "id": "nose",
+            "pivot": [
+              0.5,
+              0.5
+            ]
+          },
+          {
+            "id": "mouth_set",
+            "pivot": [
+              0.5,
+              0.5
+            ]
+          },
+          {
+            "id": "facial_hair",
+            "pivot": [
+              0.5,
+              0.5
+            ]
+          },
+          {
+            "id": "headwear",
+            "pivot": [
+              0.5,
+              0.5
+            ]
+          },
+          {
+            "id": "neck",
+            "pivot": [
+              0.5,
+              0.1
+            ]
+          },
+          {
+            "id": "torso",
+            "pivot": [
+              0.5,
+              0.12
+            ]
+          },
+          {
+            "id": "pelvis",
+            "pivot": [
+              0.5,
+              0.2
+            ]
+          },
+          {
+            "id": "upper_arm_L",
+            "pivot": [
+              0.5,
+              0.08
+            ]
+          },
+          {
+            "id": "upper_arm_R",
+            "pivot": [
+              0.5,
+              0.08
+            ]
+          },
+          {
+            "id": "forearm_L",
+            "pivot": [
+              0.5,
+              0.07
+            ]
+          },
+          {
+            "id": "forearm_R",
+            "pivot": [
+              0.5,
+              0.07
+            ]
+          },
+          {
+            "id": "hand_L_set",
+            "pivot": [
+              0.5,
+              0.1
+            ]
+          },
+          {
+            "id": "hand_R_set",
+            "pivot": [
+              0.5,
+              0.1
+            ]
+          },
+          {
+            "id": "thigh_L",
+            "pivot": [
+              0.5,
+              0.06
+            ]
+          },
+          {
+            "id": "thigh_R",
+            "pivot": [
+              0.5,
+              0.06
+            ]
+          },
+          {
+            "id": "shin_L",
+            "pivot": [
+              0.5,
+              0.06
+            ]
+          },
+          {
+            "id": "shin_R",
+            "pivot": [
+              0.5,
+              0.06
+            ]
+          },
+          {
+            "id": "foot_L",
+            "pivot": [
+              0.3,
+              0.2
+            ]
+          },
+          {
+            "id": "foot_R",
+            "pivot": [
+              0.3,
+              0.2
+            ]
+          }
+        ]
+      },
+      "evidence": "fictional archetype; Ming 16th-c. merchant dress — VERIFY costume refs (no Qing queue!)"
+    }
+  ]
+}

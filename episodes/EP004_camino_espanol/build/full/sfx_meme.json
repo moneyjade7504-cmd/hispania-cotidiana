@@ -1,0 +1,1612 @@
+[
+ {
+  "t": 0.0,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/whoosh_hi.wav",
+  "db": -17
+ },
+ {
+  "t": 2.6,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/pop.wav",
+  "db": -9
+ },
+ {
+  "t": 5.93,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/pop.wav",
+  "db": -9
+ },
+ {
+  "t": 5.93,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/whoosh_hi.wav",
+  "db": -17
+ },
+ {
+  "t": 5.93,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/thud.wav",
+  "db": -7
+ },
+ {
+  "t": 7.73,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/squelch.wav",
+  "db": -12
+ },
+ {
+  "t": 10.11,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/whoosh.wav",
+  "db": -17
+ },
+ {
+  "t": 13.31,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/pop.wav",
+  "db": -9
+ },
+ {
+  "t": 20.38,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/whoosh.wav",
+  "db": -17
+ },
+ {
+  "t": 21.98,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/pop.wav",
+  "db": -9
+ },
+ {
+  "t": 24.58,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/squelch.wav",
+  "db": -12
+ },
+ {
+  "t": 27.84,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/whoosh_hi.wav",
+  "db": -17
+ },
+ {
+  "t": 29.44,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/boing.wav",
+  "db": -12
+ },
+ {
+  "t": 31.24,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/pop.wav",
+  "db": -9
+ },
+ {
+  "t": 32.89,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/whoosh.wav",
+  "db": -17
+ },
+ {
+  "t": 34.89,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/sting.wav",
+  "db": -11
+ },
+ {
+  "t": 36.72,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/whoosh.wav",
+  "db": -17
+ },
+ {
+  "t": 37.22,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/tick.wav",
+  "db": -14
+ },
+ {
+  "t": 41.22,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/ding.wav",
+  "db": -13
+ },
+ {
+  "t": 46.47,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/pop.wav",
+  "db": -9
+ },
+ {
+  "t": 46.47,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/whoosh.wav",
+  "db": -17
+ },
+ {
+  "t": 46.47,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/sting.wav",
+  "db": -11
+ },
+ {
+  "t": 49.28,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/whoosh.wav",
+  "db": -17
+ },
+ {
+  "t": 59.01,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/whoosh_hi.wav",
+  "db": -17
+ },
+ {
+  "t": 59.01,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/sting.wav",
+  "db": -11
+ },
+ {
+  "t": 61.38,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/whoosh.wav",
+  "db": -10
+ },
+ {
+  "t": 61.38,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/whoosh_hi.wav",
+  "db": -17
+ },
+ {
+  "t": 67.3,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/whoosh.wav",
+  "db": -17
+ },
+ {
+  "t": 68.3,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/pop.wav",
+  "db": -9
+ },
+ {
+  "t": 70.65,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/whoosh.wav",
+  "db": -17
+ },
+ {
+  "t": 79.79,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/whoosh_hi.wav",
+  "db": -17
+ },
+ {
+  "t": 86.01,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/pop.wav",
+  "db": -9
+ },
+ {
+  "t": 86.01,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/whoosh.wav",
+  "db": -17
+ },
+ {
+  "t": 86.01,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/thud.wav",
+  "db": -7
+ },
+ {
+  "t": 96.3,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/whoosh.wav",
+  "db": -17
+ },
+ {
+  "t": 102.13,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/whoosh_hi.wav",
+  "db": -17
+ },
+ {
+  "t": 102.63,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/pop.wav",
+  "db": -9
+ },
+ {
+  "t": 105.38,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/whoosh_hi.wav",
+  "db": -17
+ },
+ {
+  "t": 106.58,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/ding.wav",
+  "db": -12
+ },
+ {
+  "t": 109.5,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/whoosh_hi.wav",
+  "db": -17
+ },
+ {
+  "t": 114.53,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/pop.wav",
+  "db": -9
+ },
+ {
+  "t": 114.53,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/whoosh.wav",
+  "db": -17
+ },
+ {
+  "t": 118.22,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/whoosh.wav",
+  "db": -10
+ },
+ {
+  "t": 118.22,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/whoosh_hi.wav",
+  "db": -17
+ },
+ {
+  "t": 126.2,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/whoosh.wav",
+  "db": -17
+ },
+ {
+  "t": 127.4,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/pop.wav",
+  "db": -9
+ },
+ {
+  "t": 130.35,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/whoosh.wav",
+  "db": -17
+ },
+ {
+  "t": 133.23,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/whoosh_hi.wav",
+  "db": -17
+ },
+ {
+  "t": 135.23,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/ding.wav",
+  "db": -12
+ },
+ {
+  "t": 137.78,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/pop.wav",
+  "db": -9
+ },
+ {
+  "t": 137.78,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/whoosh_hi.wav",
+  "db": -17
+ },
+ {
+  "t": 137.78,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/thud.wav",
+  "db": -7
+ },
+ {
+  "t": 143.2,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/whoosh_hi.wav",
+  "db": -17
+ },
+ {
+  "t": 144.2,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/pop.wav",
+  "db": -9
+ },
+ {
+  "t": 146.75,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/whoosh_hi.wav",
+  "db": -17
+ },
+ {
+  "t": 152.27,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/whoosh.wav",
+  "db": -17
+ },
+ {
+  "t": 160.99,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/whoosh_hi.wav",
+  "db": -17
+ },
+ {
+  "t": 162.79,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/pop.wav",
+  "db": -9
+ },
+ {
+  "t": 165.33,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/whoosh_hi.wav",
+  "db": -17
+ },
+ {
+  "t": 167.53,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/pop.wav",
+  "db": -9
+ },
+ {
+  "t": 172.91,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/whoosh_hi.wav",
+  "db": -17
+ },
+ {
+  "t": 179.11,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/whoosh.wav",
+  "db": -17
+ },
+ {
+  "t": 183.5,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/pop.wav",
+  "db": -9
+ },
+ {
+  "t": 183.5,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/whoosh_hi.wav",
+  "db": -17
+ },
+ {
+  "t": 183.5,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/thud.wav",
+  "db": -7
+ },
+ {
+  "t": 185.5,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/thud.wav",
+  "db": -6
+ },
+ {
+  "t": 187.26,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/whoosh.wav",
+  "db": -17
+ },
+ {
+  "t": 194.12,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/whoosh_hi.wav",
+  "db": -17
+ },
+ {
+  "t": 198.77,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/whoosh.wav",
+  "db": -17
+ },
+ {
+  "t": 199.77,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/pop.wav",
+  "db": -9
+ },
+ {
+  "t": 201.77,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/ding.wav",
+  "db": -12
+ },
+ {
+  "t": 204.19,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/whoosh_hi.wav",
+  "db": -17
+ },
+ {
+  "t": 204.79,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/tick.wav",
+  "db": -14
+ },
+ {
+  "t": 208.19,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/ding.wav",
+  "db": -13
+ },
+ {
+  "t": 209.05,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/whoosh_hi.wav",
+  "db": -17
+ },
+ {
+  "t": 210.05,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/pop.wav",
+  "db": -9
+ },
+ {
+  "t": 217.3,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/whoosh.wav",
+  "db": -10
+ },
+ {
+  "t": 217.3,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/whoosh_hi.wav",
+  "db": -17
+ },
+ {
+  "t": 221.8,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/whoosh.wav",
+  "db": -17
+ },
+ {
+  "t": 222.4,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/pop.wav",
+  "db": -9
+ },
+ {
+  "t": 224.4,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/pop.wav",
+  "db": -9
+ },
+ {
+  "t": 226.91,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/whoosh_hi.wav",
+  "db": -17
+ },
+ {
+  "t": 231.34,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/whoosh.wav",
+  "db": -17
+ },
+ {
+  "t": 231.64,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/tick.wav",
+  "db": -14
+ },
+ {
+  "t": 232.34,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/squelch.wav",
+  "db": -12
+ },
+ {
+  "t": 233.74,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/squelch.wav",
+  "db": -12
+ },
+ {
+  "t": 234.84,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/ding.wav",
+  "db": -13
+ },
+ {
+  "t": 238.32,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/whoosh.wav",
+  "db": -17
+ },
+ {
+  "t": 239.92,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/pop.wav",
+  "db": -9
+ },
+ {
+  "t": 243.85,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/whoosh.wav",
+  "db": -17
+ },
+ {
+  "t": 245.45,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/pop.wav",
+  "db": -9
+ },
+ {
+  "t": 248.88,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/whoosh.wav",
+  "db": -17
+ },
+ {
+  "t": 249.38,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/tick.wav",
+  "db": -14
+ },
+ {
+  "t": 252.88,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/ding.wav",
+  "db": -13
+ },
+ {
+  "t": 256.84,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/whoosh.wav",
+  "db": -17
+ },
+ {
+  "t": 257.04,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/tick.wav",
+  "db": -14
+ },
+ {
+  "t": 258.84,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/ding.wav",
+  "db": -13
+ },
+ {
+  "t": 260.25,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/whoosh.wav",
+  "db": -17
+ },
+ {
+  "t": 260.85,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/pop.wav",
+  "db": -9
+ },
+ {
+  "t": 262.25,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/ding.wav",
+  "db": -12
+ },
+ {
+  "t": 263.68,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/whoosh_hi.wav",
+  "db": -17
+ },
+ {
+  "t": 265.28,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/pop.wav",
+  "db": -9
+ },
+ {
+  "t": 271.16,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/whoosh_hi.wav",
+  "db": -17
+ },
+ {
+  "t": 271.66,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/tick.wav",
+  "db": -14
+ },
+ {
+  "t": 274.16,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/ding.wav",
+  "db": -13
+ },
+ {
+  "t": 278.25,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/whoosh.wav",
+  "db": -10
+ },
+ {
+  "t": 278.25,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/whoosh_hi.wav",
+  "db": -17
+ },
+ {
+  "t": 279.25,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/pop.wav",
+  "db": -9
+ },
+ {
+  "t": 281.68,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/whoosh_hi.wav",
+  "db": -17
+ },
+ {
+  "t": 283.18,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/squelch.wav",
+  "db": -12
+ },
+ {
+  "t": 287.2,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/whoosh_hi.wav",
+  "db": -17
+ },
+ {
+  "t": 287.7,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/tick.wav",
+  "db": -14
+ },
+ {
+  "t": 289.2,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/squelch.wav",
+  "db": -12
+ },
+ {
+  "t": 290.7,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/tick.wav",
+  "db": -14
+ },
+ {
+  "t": 290.7,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/ding.wav",
+  "db": -13
+ },
+ {
+  "t": 291.4,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/pop.wav",
+  "db": -9
+ },
+ {
+  "t": 292.7,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/ding.wav",
+  "db": -13
+ },
+ {
+  "t": 293.66,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/whoosh.wav",
+  "db": -17
+ },
+ {
+  "t": 293.96,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/squelch.wav",
+  "db": -12
+ },
+ {
+  "t": 294.86,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/ding.wav",
+  "db": -12
+ },
+ {
+  "t": 296.74,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/whoosh_hi.wav",
+  "db": -17
+ },
+ {
+  "t": 298.74,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/pop.wav",
+  "db": -9
+ },
+ {
+  "t": 303.56,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/whoosh_hi.wav",
+  "db": -17
+ },
+ {
+  "t": 308.06,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/pop.wav",
+  "db": -9
+ },
+ {
+  "t": 312.75,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/whoosh_hi.wav",
+  "db": -17
+ },
+ {
+  "t": 312.8,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/scratch.wav",
+  "db": -7
+ },
+ {
+  "t": 313.0,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/pop.wav",
+  "db": -9
+ },
+ {
+  "t": 313.7,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/whoosh.wav",
+  "db": -17
+ },
+ {
+  "t": 314.7,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/pop.wav",
+  "db": -9
+ },
+ {
+  "t": 318.73,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/whoosh.wav",
+  "db": -17
+ },
+ {
+  "t": 323.18,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/whoosh_hi.wav",
+  "db": -17
+ },
+ {
+  "t": 323.68,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/tick.wav",
+  "db": -12
+ },
+ {
+  "t": 324.18,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/tick.wav",
+  "db": -12
+ },
+ {
+  "t": 324.78,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/tick.wav",
+  "db": -12
+ },
+ {
+  "t": 327.03,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/whoosh_hi.wav",
+  "db": -17
+ },
+ {
+  "t": 329.63,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/whoosh.wav",
+  "db": -17
+ },
+ {
+  "t": 332.98,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/whoosh_hi.wav",
+  "db": -17
+ },
+ {
+  "t": 339.36,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/whoosh.wav",
+  "db": -17
+ },
+ {
+  "t": 339.76,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/tick.wav",
+  "db": -12
+ },
+ {
+  "t": 340.56,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/tick.wav",
+  "db": -12
+ },
+ {
+  "t": 343.02,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/whoosh_hi.wav",
+  "db": -17
+ },
+ {
+  "t": 348.4,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/whoosh.wav",
+  "db": -17
+ },
+ {
+  "t": 350.6,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/sting.wav",
+  "db": -11
+ },
+ {
+  "t": 351.0,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/pop.wav",
+  "db": -9
+ },
+ {
+  "t": 354.9,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/whoosh_hi.wav",
+  "db": -17
+ },
+ {
+  "t": 355.1,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/tick.wav",
+  "db": -14
+ },
+ {
+  "t": 356.7,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/ding.wav",
+  "db": -13
+ },
+ {
+  "t": 356.9,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/tick.wav",
+  "db": -14
+ },
+ {
+  "t": 358.5,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/ding.wav",
+  "db": -13
+ },
+ {
+  "t": 359.04,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/whoosh.wav",
+  "db": -17
+ },
+ {
+  "t": 361.44,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/tick.wav",
+  "db": -14
+ },
+ {
+  "t": 364.54,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/ding.wav",
+  "db": -13
+ },
+ {
+  "t": 366.82,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/whoosh.wav",
+  "db": -17
+ },
+ {
+  "t": 367.82,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/tick.wav",
+  "db": -14
+ },
+ {
+  "t": 371.82,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/ding.wav",
+  "db": -13
+ },
+ {
+  "t": 375.72,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/whoosh.wav",
+  "db": -17
+ },
+ {
+  "t": 377.22,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/pop.wav",
+  "db": -9
+ },
+ {
+  "t": 377.22,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/thud.wav",
+  "db": -7
+ },
+ {
+  "t": 377.22,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/sting.wav",
+  "db": -11
+ },
+ {
+  "t": 378.61,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/whoosh.wav",
+  "db": -10
+ },
+ {
+  "t": 378.61,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/whoosh_hi.wav",
+  "db": -17
+ },
+ {
+  "t": 385.22,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/whoosh.wav",
+  "db": -17
+ },
+ {
+  "t": 388.81,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/whoosh_hi.wav",
+  "db": -17
+ },
+ {
+  "t": 395.73,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/whoosh.wav",
+  "db": -17
+ },
+ {
+  "t": 401.13,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/whoosh_hi.wav",
+  "db": -17
+ },
+ {
+  "t": 406.77,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/whoosh.wav",
+  "db": -17
+ },
+ {
+  "t": 407.57,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/pop.wav",
+  "db": -9
+ },
+ {
+  "t": 409.63,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/whoosh.wav",
+  "db": -17
+ },
+ {
+  "t": 415.73,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/whoosh_hi.wav",
+  "db": -17
+ },
+ {
+  "t": 419.49,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/pop.wav",
+  "db": -9
+ },
+ {
+  "t": 419.49,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/whoosh.wav",
+  "db": -17
+ },
+ {
+  "t": 419.49,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/thud.wav",
+  "db": -7
+ },
+ {
+  "t": 424.69,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/whoosh.wav",
+  "db": -17
+ },
+ {
+  "t": 427.19,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/pop.wav",
+  "db": -9
+ },
+ {
+  "t": 433.2,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/whoosh.wav",
+  "db": -17
+ },
+ {
+  "t": 439.59,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/whoosh_hi.wav",
+  "db": -17
+ },
+ {
+  "t": 443.49,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/whoosh.wav",
+  "db": -17
+ },
+ {
+  "t": 443.99,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/pop.wav",
+  "db": -9
+ },
+ {
+  "t": 445.69,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/pop.wav",
+  "db": -9
+ },
+ {
+  "t": 447.82,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/whoosh_hi.wav",
+  "db": -17
+ },
+ {
+  "t": 450.82,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/pop.wav",
+  "db": -9
+ },
+ {
+  "t": 453.74,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/whoosh.wav",
+  "db": -10
+ },
+ {
+  "t": 453.74,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/whoosh.wav",
+  "db": -17
+ },
+ {
+  "t": 454.04,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/tick.wav",
+  "db": -14
+ },
+ {
+  "t": 456.74,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/ding.wav",
+  "db": -13
+ },
+ {
+  "t": 458.31,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/whoosh.wav",
+  "db": -17
+ },
+ {
+  "t": 470.79,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/whoosh_hi.wav",
+  "db": -17
+ },
+ {
+  "t": 477.02,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/whoosh.wav",
+  "db": -17
+ },
+ {
+  "t": 478.22,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/tick.wav",
+  "db": -14
+ },
+ {
+  "t": 481.62,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/sting.wav",
+  "db": -11
+ },
+ {
+  "t": 482.02,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/ding.wav",
+  "db": -13
+ },
+ {
+  "t": 482.02,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/thud.wav",
+  "db": -6
+ },
+ {
+  "t": 486.08,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/whoosh.wav",
+  "db": -17
+ },
+ {
+  "t": 487.28,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/pop.wav",
+  "db": -9
+ },
+ {
+  "t": 489.87,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/whoosh.wav",
+  "db": -17
+ },
+ {
+  "t": 490.37,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/squelch.wav",
+  "db": -12
+ },
+ {
+  "t": 491.47,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/pop.wav",
+  "db": -9
+ },
+ {
+  "t": 493.71,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/whoosh_hi.wav",
+  "db": -17
+ },
+ {
+  "t": 496.8,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/whoosh.wav",
+  "db": -17
+ },
+ {
+  "t": 518.33,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/whoosh_hi.wav",
+  "db": -17
+ },
+ {
+  "t": 521.88,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/pop.wav",
+  "db": -9
+ },
+ {
+  "t": 521.88,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/pop.wav",
+  "db": -9
+ },
+ {
+  "t": 521.88,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/whoosh.wav",
+  "db": -10
+ },
+ {
+  "t": 521.88,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/whoosh.wav",
+  "db": -17
+ },
+ {
+  "t": 527.23,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/pop.wav",
+  "db": -9
+ },
+ {
+  "t": 527.23,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/whoosh_hi.wav",
+  "db": -17
+ },
+ {
+  "t": 527.23,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/thud.wav",
+  "db": -7
+ },
+ {
+  "t": 531.11,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/whoosh_hi.wav",
+  "db": -17
+ },
+ {
+  "t": 539.9,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/whoosh.wav",
+  "db": -17
+ },
+ {
+  "t": 545.52,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/whoosh_hi.wav",
+  "db": -17
+ },
+ {
+  "t": 552.15,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/whoosh.wav",
+  "db": -17
+ },
+ {
+  "t": 553.35,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/pop.wav",
+  "db": -9
+ },
+ {
+  "t": 557.89,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/whoosh.wav",
+  "db": -17
+ },
+ {
+  "t": 567.54,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/pop.wav",
+  "db": -9
+ },
+ {
+  "t": 567.54,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/whoosh_hi.wav",
+  "db": -17
+ },
+ {
+  "t": 567.54,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/thud.wav",
+  "db": -7
+ },
+ {
+  "t": 568.14,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/pop.wav",
+  "db": -9
+ },
+ {
+  "t": 569.65,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/whoosh.wav",
+  "db": -17
+ },
+ {
+  "t": 579.01,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/whoosh_hi.wav",
+  "db": -17
+ },
+ {
+  "t": 579.51,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/tick.wav",
+  "db": -14
+ },
+ {
+  "t": 582.51,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/ding.wav",
+  "db": -13
+ },
+ {
+  "t": 582.61,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/thud.wav",
+  "db": -6
+ },
+ {
+  "t": 583.95,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/whoosh.wav",
+  "db": -17
+ },
+ {
+  "t": 586.15,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/pop.wav",
+  "db": -9
+ },
+ {
+  "t": 589.66,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/whoosh.wav",
+  "db": -17
+ },
+ {
+  "t": 590.26,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/tick.wav",
+  "db": -12
+ },
+ {
+  "t": 591.26,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/tick.wav",
+  "db": -12
+ },
+ {
+  "t": 595.95,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/pop.wav",
+  "db": -9
+ },
+ {
+  "t": 595.95,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/whoosh_hi.wav",
+  "db": -17
+ },
+ {
+  "t": 595.95,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/thud.wav",
+  "db": -7
+ },
+ {
+  "t": 596.45,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/ding.wav",
+  "db": -12
+ },
+ {
+  "t": 596.85,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/ding.wav",
+  "db": -12
+ },
+ {
+  "t": 600.52,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/whoosh_hi.wav",
+  "db": -17
+ },
+ {
+  "t": 601.52,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/pop.wav",
+  "db": -9
+ },
+ {
+  "t": 608.14,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/whoosh_hi.wav",
+  "db": -17
+ },
+ {
+  "t": 612.54,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/pop.wav",
+  "db": -9
+ },
+ {
+  "t": 619.66,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/whoosh_hi.wav",
+  "db": -17
+ },
+ {
+  "t": 627.41,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/whoosh.wav",
+  "db": -17
+ },
+ {
+  "t": 632.06,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/whoosh_hi.wav",
+  "db": -17
+ },
+ {
+  "t": 636.6,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/pop.wav",
+  "db": -9
+ },
+ {
+  "t": 636.6,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/whoosh.wav",
+  "db": -10
+ },
+ {
+  "t": 636.6,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/whoosh.wav",
+  "db": -17
+ },
+ {
+  "t": 636.6,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/sting.wav",
+  "db": -11
+ },
+ {
+  "t": 636.7,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/ding.wav",
+  "db": -9
+ },
+ {
+  "t": 642.69,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/whoosh_hi.wav",
+  "db": -17
+ },
+ {
+  "t": 651.16,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/whoosh.wav",
+  "db": -17
+ },
+ {
+  "t": 656.1,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/pop.wav",
+  "db": -9
+ },
+ {
+  "t": 656.1,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/whoosh_hi.wav",
+  "db": -17
+ },
+ {
+  "t": 656.1,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/thud.wav",
+  "db": -7
+ },
+ {
+  "t": 656.1,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/sting.wav",
+  "db": -11
+ },
+ {
+  "t": 659.71,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/whoosh.wav",
+  "db": -17
+ },
+ {
+  "t": 660.21,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/tick.wav",
+  "db": -14
+ },
+ {
+  "t": 664.71,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/ding.wav",
+  "db": -13
+ },
+ {
+  "t": 668.19,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/whoosh.wav",
+  "db": -17
+ },
+ {
+  "t": 668.69,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/tick.wav",
+  "db": -14
+ },
+ {
+  "t": 671.69,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/ding.wav",
+  "db": -13
+ },
+ {
+  "t": 672.66,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/pop.wav",
+  "db": -9
+ },
+ {
+  "t": 672.66,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/whoosh.wav",
+  "db": -17
+ },
+ {
+  "t": 672.96,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/sting.wav",
+  "db": -11
+ },
+ {
+  "t": 679.76,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/pop.wav",
+  "db": -9
+ },
+ {
+  "t": 679.76,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/whoosh.wav",
+  "db": -17
+ },
+ {
+  "t": 679.76,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/thud.wav",
+  "db": -7
+ },
+ {
+  "t": 680.36,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/boing.wav",
+  "db": -12
+ },
+ {
+  "t": 681.63,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/whoosh_hi.wav",
+  "db": -17
+ },
+ {
+  "t": 683.13,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/squelch.wav",
+  "db": -12
+ },
+ {
+  "t": 692.23,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/whoosh_hi.wav",
+  "db": -17
+ },
+ {
+  "t": 693.73,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/pop.wav",
+  "db": -9
+ },
+ {
+  "t": 693.73,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/sting.wav",
+  "db": -11
+ },
+ {
+  "t": 700.44,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/whoosh_hi.wav",
+  "db": -17
+ },
+ {
+  "t": 701.04,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/pop.wav",
+  "db": -9
+ },
+ {
+  "t": 702.82,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/whoosh_hi.wav",
+  "db": -17
+ },
+ {
+  "t": 711.68,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/whoosh.wav",
+  "db": -17
+ },
+ {
+  "t": 712.68,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/pop.wav",
+  "db": -9
+ },
+ {
+  "t": 712.68,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/thud.wav",
+  "db": -7
+ },
+ {
+  "t": 721.42,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/whoosh.wav",
+  "db": -17
+ },
+ {
+  "t": 728.28,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/whoosh_hi.wav",
+  "db": -17
+ },
+ {
+  "t": 737.07,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/whoosh.wav",
+  "db": -10
+ },
+ {
+  "t": 737.07,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/whoosh.wav",
+  "db": -17
+ },
+ {
+  "t": 741.54,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/whoosh_hi.wav",
+  "db": -17
+ },
+ {
+  "t": 747.54,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/pop.wav",
+  "db": -9
+ },
+ {
+  "t": 754.25,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/whoosh.wav",
+  "db": -17
+ },
+ {
+  "t": 754.85,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/pop.wav",
+  "db": -9
+ },
+ {
+  "t": 756.42,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/whoosh.wav",
+  "db": -17
+ },
+ {
+  "t": 756.62,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/tick.wav",
+  "db": -14
+ },
+ {
+  "t": 757.92,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/ding.wav",
+  "db": -13
+ },
+ {
+  "t": 769.1,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/whoosh.wav",
+  "db": -17
+ },
+ {
+  "t": 780.4,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/whoosh_hi.wav",
+  "db": -17
+ },
+ {
+  "t": 785.37,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/whoosh.wav",
+  "db": -17
+ },
+ {
+  "t": 799.19,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/pop.wav",
+  "db": -9
+ },
+ {
+  "t": 799.19,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/thud.wav",
+  "db": -7
+ },
+ {
+  "t": 813.84,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/pop.wav",
+  "db": -9
+ },
+ {
+  "t": 813.84,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/thud.wav",
+  "db": -7
+ },
+ {
+  "t": 818.5,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/pop.wav",
+  "db": -9
+ },
+ {
+  "t": 818.5,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/thud.wav",
+  "db": -7
+ },
+ {
+  "t": 819.5,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/pop.wav",
+  "db": -9
+ },
+ {
+  "t": 819.5,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/thud.wav",
+  "db": -7
+ },
+ {
+  "t": 839.52,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/pop.wav",
+  "db": -9
+ },
+ {
+  "t": 839.52,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/thud.wav",
+  "db": -7
+ },
+ {
+  "t": 843.74,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/whoosh.wav",
+  "db": -17
+ },
+ {
+  "t": 845.74,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/pop.wav",
+  "db": -9
+ },
+ {
+  "t": 849.37,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/whoosh.wav",
+  "db": -17
+ },
+ {
+  "t": 858.27,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/whoosh.wav",
+  "db": -10
+ },
+ {
+  "t": 858.27,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/whoosh_hi.wav",
+  "db": -17
+ },
+ {
+  "t": 863.27,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/pop.wav",
+  "db": -9
+ },
+ {
+  "t": 864.8,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/whoosh.wav",
+  "db": -17
+ },
+ {
+  "t": 871.01,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/whoosh_hi.wav",
+  "db": -17
+ },
+ {
+  "t": 877.22,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/whoosh.wav",
+  "db": -17
+ },
+ {
+  "t": 880.29,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/whoosh_hi.wav",
+  "db": -17
+ },
+ {
+  "t": 888.6,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/whoosh.wav",
+  "db": -17
+ },
+ {
+  "t": 891.53,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/whoosh_hi.wav",
+  "db": -17
+ },
+ {
+  "t": 895.93,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/whoosh.wav",
+  "db": -17
+ },
+ {
+  "t": 901.26,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/whoosh_hi.wav",
+  "db": -17
+ },
+ {
+  "t": 910.18,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/whoosh.wav",
+  "db": -17
+ },
+ {
+  "t": 911.38,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/pop.wav",
+  "db": -9
+ },
+ {
+  "t": 914.99,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/whoosh.wav",
+  "db": -17
+ },
+ {
+  "t": 917.99,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/pop.wav",
+  "db": -9
+ },
+ {
+  "t": 922.38,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/whoosh_hi.wav",
+  "db": -17
+ },
+ {
+  "t": 924.98,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/pop.wav",
+  "db": -9
+ },
+ {
+  "t": 928.52,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/pop.wav",
+  "db": -9
+ },
+ {
+  "t": 928.52,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/whoosh_hi.wav",
+  "db": -17
+ },
+ {
+  "t": 930.77,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/whoosh.wav",
+  "db": -17
+ },
+ {
+  "t": 930.77,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/sting.wav",
+  "db": -11
+ }
+]

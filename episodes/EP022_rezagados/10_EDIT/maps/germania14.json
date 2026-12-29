@@ -1,0 +1,4 @@
+{"bbox": [4.6, 50.6, 10.4, 53.3], "relief": 0.75, "rivers": ["Rhine","Weser","Ems","Lippe"],
+ "labels": [{"text": "GERMANIA", "lon": 9.2, "lat": 51.5, "size": 38, "style": "region", "spacing": 4}, {"text": "QUERUSCOS", "lon": 9.3, "lat": 52.35, "size": 26, "style": "people", "spacing": 3}, {"text": "GALIA", "lon": 5.4, "lat": 50.95, "size": 28, "style": "region", "spacing": 3}],
+ "places": [{"name": "Vetera", "lon": 6.45, "lat": 51.66, "kind": "camp"}, {"name": "Teutoburgo", "lon": 8.13, "lat": 52.41, "kind": "battle"}],
+ "title": ["Germania", "15 d. C."], "note": "Ubicaciones aproximadas", "compass": true}

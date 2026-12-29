@@ -1,0 +1,1689 @@
+{
+  "schema_version": "1.0",
+  "project": "ep002_tornaviaje_urdaneta_pilot",
+  "assets": [
+    {
+      "id": "paper_01",
+      "type": "background",
+      "status": "planned",
+      "path": null,
+      "transparent": false,
+      "source_ids": [],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "size_px": [
+        2208,
+        1242
+      ],
+      "version": 1,
+      "historical_note": "neutral parchment stage, 15% overscan",
+      "reuse": "all narrator/gag/explainer scenes",
+      "prompt_ref": "D"
+    },
+    {
+      "id": "pacific_map_base_01",
+      "type": "background",
+      "status": "planned",
+      "path": null,
+      "transparent": false,
+      "source_ids": [
+        "SRC01"
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "size_px": [
+        2400,
+        1350
+      ],
+      "version": 1,
+      "historical_note": "Pacific from Moluccas/Philippines to New Spain; coastlines from a modern projection traced, NO borders, NO labels",
+      "reuse": "S006-S014,S022-S023,S025-S026",
+      "prompt_ref": "G"
+    },
+    {
+      "id": "cebu_shore_1565_bg_01",
+      "type": "background",
+      "status": "planned",
+      "path": null,
+      "transparent": false,
+      "source_ids": [
+        "SRC01"
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "size_px": [
+        2304,
+        1296
+      ],
+      "version": 1,
+      "historical_note": "sky + distant hills + sea, early morning (dawn)",
+      "reuse": "S001-S002",
+      "prompt_ref": "D"
+    },
+    {
+      "id": "cebu_shore_1565_mid_01",
+      "type": "background",
+      "status": "planned",
+      "path": null,
+      "transparent": true,
+      "source_ids": [
+        "SRC01"
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "size_px": [
+        2304,
+        1296
+      ],
+      "version": 1,
+      "historical_note": "beach, palisade of the first Spanish camp (wood), palm trees; nao San Pedro anchored",
+      "reuse": "S001-S002,S025",
+      "prompt_ref": "D"
+    },
+    {
+      "id": "cebu_shore_1565_fg_01",
+      "type": "foreground",
+      "status": "planned",
+      "path": null,
+      "transparent": true,
+      "source_ids": [],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "size_px": [
+        2304,
+        1296
+      ],
+      "version": 1,
+      "historical_note": "foreground palm fronds + beached small boat, framing left",
+      "reuse": "S002",
+      "prompt_ref": "D"
+    },
+    {
+      "id": "ship_deck_nao_01",
+      "type": "background",
+      "status": "planned",
+      "path": null,
+      "transparent": false,
+      "source_ids": [],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "size_px": [
+        2304,
+        1296
+      ],
+      "version": 1,
+      "historical_note": "main deck of a mid-16th-c. Spanish nao: mainmast base, capstan, coiled ropes, sloped deck, rail; sea behind",
+      "reuse": "S001,S011",
+      "prompt_ref": "D"
+    },
+    {
+      "id": "storm_sea_bg_01",
+      "type": "background",
+      "status": "planned",
+      "path": null,
+      "transparent": false,
+      "source_ids": [],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "size_px": [
+        2304,
+        1296
+      ],
+      "version": 1,
+      "historical_note": "North Pacific storm sky, dark slate waves (stylized, no gore)",
+      "reuse": "S011",
+      "prompt_ref": "D"
+    },
+    {
+      "id": "cabin_night_01",
+      "type": "background",
+      "status": "planned",
+      "path": null,
+      "transparent": false,
+      "source_ids": [],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "size_px": [
+        2208,
+        1242
+      ],
+      "version": 1,
+      "historical_note": "cramped stern cabin, oak beams, small leaded window with moonlight, table with chart; candle light",
+      "reuse": "S025, chapter 2",
+      "prompt_ref": "D"
+    },
+    {
+      "id": "convent_cloister_mexico_01",
+      "type": "background",
+      "status": "planned",
+      "path": null,
+      "transparent": false,
+      "source_ids": [],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "size_px": [
+        2208,
+        1242
+      ],
+      "version": 1,
+      "historical_note": "simple 16th-c. Augustinian cloister in New Spain: whitewashed arches, stone, small garden; VERIFY early colonial architecture",
+      "reuse": "S018-S020",
+      "prompt_ref": "D"
+    },
+    {
+      "id": "moluccas_shore_flash_01",
+      "type": "background",
+      "status": "planned",
+      "path": null,
+      "transparent": false,
+      "source_ids": [],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "size_px": [
+        2208,
+        1242
+      ],
+      "version": 1,
+      "historical_note": "Moluccan island shore with clove trees and volcano silhouette (Ternate/Tidore type), warm sepia flashback tint",
+      "reuse": "S017",
+      "prompt_ref": "D"
+    },
+    {
+      "id": "archive_desk_01",
+      "type": "background",
+      "status": "planned",
+      "path": null,
+      "transparent": false,
+      "source_ids": [],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "size_px": [
+        2208,
+        1242
+      ],
+      "version": 1,
+      "historical_note": "overhead wooden desk, paper stack, inkpot",
+      "reuse": "S019",
+      "prompt_ref": "D"
+    },
+    {
+      "id": "narrator_01_front",
+      "type": "rig",
+      "status": "planned",
+      "path": null,
+      "transparent": true,
+      "source_ids": [],
+      "pivot": [
+        0.5,
+        0.97
+      ],
+      "size_px": [
+        900,
+        1500
+      ],
+      "version": 1,
+      "historical_note": "",
+      "reuse": "all presenter shots",
+      "prompt_ref": "A/B"
+    },
+    {
+      "id": "urdaneta_01_front",
+      "type": "rig",
+      "status": "planned",
+      "path": null,
+      "transparent": true,
+      "source_ids": [
+        "SRC05"
+      ],
+      "pivot": [
+        0.5,
+        0.97
+      ],
+      "size_px": [
+        900,
+        1550
+      ],
+      "version": 1,
+      "historical_note": "interpretive",
+      "reuse": "whole episode",
+      "prompt_ref": "A/B"
+    },
+    {
+      "id": "narrator_01_three_quarter_left",
+      "type": "rig",
+      "status": "planned",
+      "path": null,
+      "transparent": true,
+      "source_ids": [],
+      "pivot": [
+        0.5,
+        0.97
+      ],
+      "size_px": [
+        900,
+        1500
+      ],
+      "version": 1,
+      "historical_note": "",
+      "reuse": "all presenter shots",
+      "prompt_ref": "A/B"
+    },
+    {
+      "id": "urdaneta_01_three_quarter_left",
+      "type": "rig",
+      "status": "planned",
+      "path": null,
+      "transparent": true,
+      "source_ids": [
+        "SRC05"
+      ],
+      "pivot": [
+        0.5,
+        0.97
+      ],
+      "size_px": [
+        900,
+        1550
+      ],
+      "version": 1,
+      "historical_note": "interpretive",
+      "reuse": "whole episode",
+      "prompt_ref": "A/B"
+    },
+    {
+      "id": "narrator_01_three_quarter_right",
+      "type": "rig",
+      "status": "planned",
+      "path": null,
+      "transparent": true,
+      "source_ids": [],
+      "pivot": [
+        0.5,
+        0.97
+      ],
+      "size_px": [
+        900,
+        1500
+      ],
+      "version": 1,
+      "historical_note": "",
+      "reuse": "all presenter shots",
+      "prompt_ref": "A/B"
+    },
+    {
+      "id": "urdaneta_01_three_quarter_right",
+      "type": "rig",
+      "status": "planned",
+      "path": null,
+      "transparent": true,
+      "source_ids": [
+        "SRC05"
+      ],
+      "pivot": [
+        0.5,
+        0.97
+      ],
+      "size_px": [
+        900,
+        1550
+      ],
+      "version": 1,
+      "historical_note": "interpretive",
+      "reuse": "whole episode",
+      "prompt_ref": "A/B"
+    },
+    {
+      "id": "narrator_01_profile",
+      "type": "rig",
+      "status": "planned",
+      "path": null,
+      "transparent": true,
+      "source_ids": [],
+      "pivot": [
+        0.5,
+        0.97
+      ],
+      "size_px": [
+        900,
+        1500
+      ],
+      "version": 1,
+      "historical_note": "",
+      "reuse": "all presenter shots",
+      "prompt_ref": "A/B"
+    },
+    {
+      "id": "urdaneta_01_profile",
+      "type": "rig",
+      "status": "planned",
+      "path": null,
+      "transparent": true,
+      "source_ids": [
+        "SRC05"
+      ],
+      "pivot": [
+        0.5,
+        0.97
+      ],
+      "size_px": [
+        900,
+        1550
+      ],
+      "version": 1,
+      "historical_note": "interpretive",
+      "reuse": "whole episode",
+      "prompt_ref": "A/B"
+    },
+    {
+      "id": "narrator_01_back",
+      "type": "rig",
+      "status": "planned",
+      "path": null,
+      "transparent": true,
+      "source_ids": [],
+      "pivot": [
+        0.5,
+        0.97
+      ],
+      "size_px": [
+        900,
+        1500
+      ],
+      "version": 1,
+      "historical_note": "",
+      "reuse": "all presenter shots",
+      "prompt_ref": "A/B"
+    },
+    {
+      "id": "urdaneta_01_back",
+      "type": "rig",
+      "status": "planned",
+      "path": null,
+      "transparent": true,
+      "source_ids": [
+        "SRC05"
+      ],
+      "pivot": [
+        0.5,
+        0.97
+      ],
+      "size_px": [
+        900,
+        1550
+      ],
+      "version": 1,
+      "historical_note": "interpretive",
+      "reuse": "whole episode",
+      "prompt_ref": "A/B"
+    },
+    {
+      "id": "legazpi_01_front",
+      "type": "rig",
+      "status": "planned",
+      "path": null,
+      "transparent": true,
+      "source_ids": [
+        "SRC01"
+      ],
+      "pivot": [
+        0.5,
+        0.97
+      ],
+      "size_px": [
+        950,
+        1450
+      ],
+      "version": 1,
+      "historical_note": "interpretive",
+      "reuse": "whole episode",
+      "prompt_ref": "A/B"
+    },
+    {
+      "id": "legazpi_01_three_quarter_left",
+      "type": "rig",
+      "status": "planned",
+      "path": null,
+      "transparent": true,
+      "source_ids": [
+        "SRC01"
+      ],
+      "pivot": [
+        0.5,
+        0.97
+      ],
+      "size_px": [
+        950,
+        1450
+      ],
+      "version": 1,
+      "historical_note": "interpretive",
+      "reuse": "whole episode",
+      "prompt_ref": "A/B"
+    },
+    {
+      "id": "legazpi_01_three_quarter_right",
+      "type": "rig",
+      "status": "planned",
+      "path": null,
+      "transparent": true,
+      "source_ids": [
+        "SRC01"
+      ],
+      "pivot": [
+        0.5,
+        0.97
+      ],
+      "size_px": [
+        950,
+        1450
+      ],
+      "version": 1,
+      "historical_note": "interpretive",
+      "reuse": "whole episode",
+      "prompt_ref": "A/B"
+    },
+    {
+      "id": "legazpi_01_profile",
+      "type": "rig",
+      "status": "planned",
+      "path": null,
+      "transparent": true,
+      "source_ids": [
+        "SRC01"
+      ],
+      "pivot": [
+        0.5,
+        0.97
+      ],
+      "size_px": [
+        950,
+        1450
+      ],
+      "version": 1,
+      "historical_note": "interpretive",
+      "reuse": "whole episode",
+      "prompt_ref": "A/B"
+    },
+    {
+      "id": "urdaneta_young_01_three_quarter_right",
+      "type": "rig",
+      "status": "planned",
+      "path": null,
+      "transparent": true,
+      "source_ids": [],
+      "pivot": [
+        0.5,
+        0.97
+      ],
+      "size_px": [
+        900,
+        1550
+      ],
+      "version": 1,
+      "historical_note": "flashback variant",
+      "reuse": "",
+      "prompt_ref": "A/B"
+    },
+    {
+      "id": "sailor_a_01_front",
+      "type": "rig",
+      "status": "planned",
+      "path": null,
+      "transparent": true,
+      "source_ids": [],
+      "pivot": [
+        0.5,
+        0.97
+      ],
+      "size_px": [
+        800,
+        1300
+      ],
+      "version": 1,
+      "historical_note": "",
+      "reuse": "crowds, gags",
+      "prompt_ref": "A/B"
+    },
+    {
+      "id": "sailor_a_01_three_quarter_left",
+      "type": "rig",
+      "status": "planned",
+      "path": null,
+      "transparent": true,
+      "source_ids": [],
+      "pivot": [
+        0.5,
+        0.97
+      ],
+      "size_px": [
+        800,
+        1300
+      ],
+      "version": 1,
+      "historical_note": "",
+      "reuse": "crowds, gags",
+      "prompt_ref": "A/B"
+    },
+    {
+      "id": "sailor_a_01_three_quarter_right",
+      "type": "rig",
+      "status": "planned",
+      "path": null,
+      "transparent": true,
+      "source_ids": [],
+      "pivot": [
+        0.5,
+        0.97
+      ],
+      "size_px": [
+        800,
+        1300
+      ],
+      "version": 1,
+      "historical_note": "",
+      "reuse": "crowds, gags",
+      "prompt_ref": "A/B"
+    },
+    {
+      "id": "sailor_b_01_front",
+      "type": "rig",
+      "status": "planned",
+      "path": null,
+      "transparent": true,
+      "source_ids": [],
+      "pivot": [
+        0.5,
+        0.97
+      ],
+      "size_px": [
+        800,
+        1300
+      ],
+      "version": 1,
+      "historical_note": "",
+      "reuse": "crowds, gags",
+      "prompt_ref": "A/B"
+    },
+    {
+      "id": "sailor_b_01_three_quarter_left",
+      "type": "rig",
+      "status": "planned",
+      "path": null,
+      "transparent": true,
+      "source_ids": [],
+      "pivot": [
+        0.5,
+        0.97
+      ],
+      "size_px": [
+        800,
+        1300
+      ],
+      "version": 1,
+      "historical_note": "",
+      "reuse": "crowds, gags",
+      "prompt_ref": "A/B"
+    },
+    {
+      "id": "sailor_b_01_three_quarter_right",
+      "type": "rig",
+      "status": "planned",
+      "path": null,
+      "transparent": true,
+      "source_ids": [],
+      "pivot": [
+        0.5,
+        0.97
+      ],
+      "size_px": [
+        800,
+        1300
+      ],
+      "version": 1,
+      "historical_note": "",
+      "reuse": "crowds, gags",
+      "prompt_ref": "A/B"
+    },
+    {
+      "id": "merchant_sangley_01_three_quarter_left",
+      "type": "rig",
+      "status": "planned",
+      "path": null,
+      "transparent": true,
+      "source_ids": [],
+      "pivot": [
+        0.5,
+        0.97
+      ],
+      "size_px": [
+        900,
+        1450
+      ],
+      "version": 1,
+      "historical_note": "Ming dress verify",
+      "reuse": "",
+      "prompt_ref": "A/B"
+    },
+    {
+      "id": "narrator_01_face_pack",
+      "type": "rig_parts",
+      "status": "planned",
+      "path": null,
+      "transparent": true,
+      "source_ids": [],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "size_px": [
+        600,
+        600
+      ],
+      "version": 1,
+      "historical_note": "expressions + Spanish visemes, registered to same anchor",
+      "reuse": "",
+      "prompt_ref": "C"
+    },
+    {
+      "id": "narrator_01_hand_pack",
+      "type": "rig_parts",
+      "status": "planned",
+      "path": null,
+      "transparent": true,
+      "source_ids": [],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "size_px": [
+        300,
+        300
+      ],
+      "version": 1,
+      "historical_note": "hand sheet",
+      "reuse": "",
+      "prompt_ref": "B"
+    },
+    {
+      "id": "urdaneta_01_face_pack",
+      "type": "rig_parts",
+      "status": "planned",
+      "path": null,
+      "transparent": true,
+      "source_ids": [],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "size_px": [
+        600,
+        600
+      ],
+      "version": 1,
+      "historical_note": "expressions + Spanish visemes, registered to same anchor",
+      "reuse": "",
+      "prompt_ref": "C"
+    },
+    {
+      "id": "urdaneta_01_hand_pack",
+      "type": "rig_parts",
+      "status": "planned",
+      "path": null,
+      "transparent": true,
+      "source_ids": [],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "size_px": [
+        300,
+        300
+      ],
+      "version": 1,
+      "historical_note": "hand sheet",
+      "reuse": "",
+      "prompt_ref": "B"
+    },
+    {
+      "id": "legazpi_01_face_pack",
+      "type": "rig_parts",
+      "status": "planned",
+      "path": null,
+      "transparent": true,
+      "source_ids": [],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "size_px": [
+        600,
+        600
+      ],
+      "version": 1,
+      "historical_note": "expressions + Spanish visemes, registered to same anchor",
+      "reuse": "",
+      "prompt_ref": "C"
+    },
+    {
+      "id": "legazpi_01_hand_pack",
+      "type": "rig_parts",
+      "status": "planned",
+      "path": null,
+      "transparent": true,
+      "source_ids": [],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "size_px": [
+        300,
+        300
+      ],
+      "version": 1,
+      "historical_note": "hand sheet",
+      "reuse": "",
+      "prompt_ref": "B"
+    },
+    {
+      "id": "hourglass_ampolleta_01",
+      "type": "prop",
+      "status": "planned",
+      "path": null,
+      "transparent": true,
+      "source_ids": [],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "size_px": [
+        512,
+        512
+      ],
+      "version": 1,
+      "historical_note": "ship's half-hour sand glass (ampolleta) in wooden frame",
+      "reuse": "S001",
+      "prompt_ref": "E"
+    },
+    {
+      "id": "logbook_urdaneta_01",
+      "type": "prop",
+      "status": "planned",
+      "path": null,
+      "transparent": true,
+      "source_ids": [],
+      "pivot": [
+        0.5,
+        0.9
+      ],
+      "size_px": [
+        512,
+        512
+      ],
+      "version": 1,
+      "historical_note": "leather-bound log book, open & closed states (separate)",
+      "reuse": "S001,S025",
+      "prompt_ref": "E"
+    },
+    {
+      "id": "quill_01",
+      "type": "prop",
+      "status": "planned",
+      "path": null,
+      "transparent": true,
+      "source_ids": [],
+      "pivot": [
+        0.1,
+        0.9
+      ],
+      "size_px": [
+        512,
+        512
+      ],
+      "version": 1,
+      "historical_note": "goose quill",
+      "reuse": "S025",
+      "prompt_ref": "E"
+    },
+    {
+      "id": "inkpot_01",
+      "type": "prop",
+      "status": "planned",
+      "path": null,
+      "transparent": true,
+      "source_ids": [],
+      "pivot": [
+        0.5,
+        1.0
+      ],
+      "size_px": [
+        512,
+        512
+      ],
+      "version": 1,
+      "historical_note": "ceramic inkpot",
+      "reuse": "S019,S025",
+      "prompt_ref": "E"
+    },
+    {
+      "id": "astrolabe_nautical_01",
+      "type": "prop",
+      "status": "planned",
+      "path": null,
+      "transparent": true,
+      "source_ids": [],
+      "pivot": [
+        0.5,
+        0.05
+      ],
+      "size_px": [
+        512,
+        512
+      ],
+      "version": 1,
+      "historical_note": "brass mariner's astrolabe (open ring type, 16th c.)",
+      "reuse": "S016,S025",
+      "prompt_ref": "E"
+    },
+    {
+      "id": "cross_staff_ballestilla_01",
+      "type": "prop",
+      "status": "planned",
+      "path": null,
+      "transparent": true,
+      "source_ids": [],
+      "pivot": [
+        0.1,
+        0.5
+      ],
+      "size_px": [
+        512,
+        512
+      ],
+      "version": 1,
+      "historical_note": "wooden cross-staff (ballestilla)",
+      "reuse": "S016",
+      "prompt_ref": "E"
+    },
+    {
+      "id": "mooring_rope_01",
+      "type": "prop",
+      "status": "planned",
+      "path": null,
+      "transparent": true,
+      "source_ids": [],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "size_px": [
+        512,
+        512
+      ],
+      "version": 1,
+      "historical_note": "thick hemp rope coil + taut segment",
+      "reuse": "S001,S002",
+      "prompt_ref": "E"
+    },
+    {
+      "id": "ship_nao_side_01",
+      "type": "prop",
+      "status": "planned",
+      "path": null,
+      "transparent": true,
+      "source_ids": [],
+      "pivot": [
+        0.5,
+        0.85
+      ],
+      "size_px": [
+        512,
+        512
+      ],
+      "version": 1,
+      "historical_note": "mid-16th-c. Spanish nao side view, two/three masts, square sails, no flag text",
+      "reuse": "S002,S026",
+      "prompt_ref": "E"
+    },
+    {
+      "id": "ship_trinidad_side_01",
+      "type": "prop",
+      "status": "planned",
+      "path": null,
+      "transparent": true,
+      "source_ids": [],
+      "pivot": [
+        0.5,
+        0.85
+      ],
+      "size_px": [
+        512,
+        512
+      ],
+      "version": 1,
+      "historical_note": "Trinidad (Magellan fleet nao) side view, battered sails",
+      "reuse": "S010,S011",
+      "prompt_ref": "E"
+    },
+    {
+      "id": "ship_icon_map_01",
+      "type": "prop",
+      "status": "planned",
+      "path": null,
+      "transparent": true,
+      "source_ids": [],
+      "pivot": [
+        0.5,
+        0.7
+      ],
+      "size_px": [
+        512,
+        512
+      ],
+      "version": 1,
+      "historical_note": "small stylized ship icon for maps (top/side mix)",
+      "reuse": "maps",
+      "prompt_ref": "E"
+    },
+    {
+      "id": "royal_letter_cedula_01",
+      "type": "prop",
+      "status": "planned",
+      "path": null,
+      "transparent": true,
+      "source_ids": [],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "size_px": [
+        512,
+        512
+      ],
+      "version": 1,
+      "historical_note": "folded 16th-c. royal paper letter, blank (text added in comp), with ribbon",
+      "reuse": "S019,S020",
+      "prompt_ref": "E"
+    },
+    {
+      "id": "wax_seal_red_01",
+      "type": "prop",
+      "status": "planned",
+      "path": null,
+      "transparent": true,
+      "source_ids": [],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "size_px": [
+        512,
+        512
+      ],
+      "version": 1,
+      "historical_note": "plain red wax seal, generic crown impression (no specific arms until verified)",
+      "reuse": "S019",
+      "prompt_ref": "E"
+    },
+    {
+      "id": "clove_branch_01",
+      "type": "prop",
+      "status": "planned",
+      "path": null,
+      "transparent": true,
+      "source_ids": [],
+      "pivot": [
+        0.15,
+        0.85
+      ],
+      "size_px": [
+        512,
+        512
+      ],
+      "version": 1,
+      "historical_note": "clove branch with buds",
+      "reuse": "S017",
+      "prompt_ref": "E"
+    },
+    {
+      "id": "sailor_cap_red_01",
+      "type": "prop",
+      "status": "planned",
+      "path": null,
+      "transparent": true,
+      "source_ids": [],
+      "pivot": [
+        0.5,
+        0.9
+      ],
+      "size_px": [
+        512,
+        512
+      ],
+      "version": 1,
+      "historical_note": "red knitted sailor cap (separate for swap gag)",
+      "reuse": "S018",
+      "prompt_ref": "E"
+    },
+    {
+      "id": "baston_mando_01",
+      "type": "prop",
+      "status": "planned",
+      "path": null,
+      "transparent": true,
+      "source_ids": [],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "size_px": [
+        512,
+        512
+      ],
+      "version": 1,
+      "historical_note": "dark wooden command baton with gilt cap",
+      "reuse": "S021",
+      "prompt_ref": "E"
+    },
+    {
+      "id": "candle_holder_01",
+      "type": "prop",
+      "status": "planned",
+      "path": null,
+      "transparent": true,
+      "source_ids": [],
+      "pivot": [
+        0.5,
+        1.0
+      ],
+      "size_px": [
+        512,
+        512
+      ],
+      "version": 1,
+      "historical_note": "brass candlestick with lit tallow candle (flame as separate layer)",
+      "reuse": "S025",
+      "prompt_ref": "E"
+    },
+    {
+      "id": "sea_chart_blank_01",
+      "type": "prop",
+      "status": "planned",
+      "path": null,
+      "transparent": true,
+      "source_ids": [],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "size_px": [
+        512,
+        512
+      ],
+      "version": 1,
+      "historical_note": "16th-c. sea chart sheet with rhumb lines, coastline sketch, NO lettering",
+      "reuse": "S016,S025",
+      "prompt_ref": "E"
+    },
+    {
+      "id": "silver_coin_8_reales_01",
+      "type": "prop",
+      "status": "planned",
+      "path": null,
+      "transparent": true,
+      "source_ids": [],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "size_px": [
+        512,
+        512
+      ],
+      "version": 1,
+      "historical_note": "Spanish silver 8-real coin (real de a ocho) — VERIFY design for 1560s Mexico mint",
+      "reuse": "S026",
+      "prompt_ref": "E"
+    },
+    {
+      "id": "silk_bolt_01",
+      "type": "prop",
+      "status": "planned",
+      "path": null,
+      "transparent": true,
+      "source_ids": [],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "size_px": [
+        512,
+        512
+      ],
+      "version": 1,
+      "historical_note": "rolled bolt of red-gold silk",
+      "reuse": "S026",
+      "prompt_ref": "E"
+    },
+    {
+      "id": "porcelain_jar_ming_01",
+      "type": "prop",
+      "status": "planned",
+      "path": null,
+      "transparent": true,
+      "source_ids": [],
+      "pivot": [
+        0.5,
+        1.0
+      ],
+      "size_px": [
+        512,
+        512
+      ],
+      "version": 1,
+      "historical_note": "blue-and-white Ming porcelain jar (Jiajing/Wanli style) — VERIFY",
+      "reuse": "S026",
+      "prompt_ref": "E"
+    },
+    {
+      "id": "water_barrel_01",
+      "type": "prop",
+      "status": "planned",
+      "path": null,
+      "transparent": true,
+      "source_ids": [],
+      "pivot": [
+        0.5,
+        1.0
+      ],
+      "size_px": [
+        512,
+        512
+      ],
+      "version": 1,
+      "historical_note": "wooden water barrel",
+      "reuse": "S011,S027",
+      "prompt_ref": "E"
+    },
+    {
+      "id": "title_scroll_01",
+      "type": "graphic",
+      "status": "planned",
+      "path": null,
+      "transparent": true,
+      "source_ids": [],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "size_px": [
+        1024,
+        512
+      ],
+      "version": 1,
+      "historical_note": "",
+      "reuse": "",
+      "prompt_ref": "H"
+    },
+    {
+      "id": "nameplate_frame_01",
+      "type": "graphic",
+      "status": "planned",
+      "path": null,
+      "transparent": true,
+      "source_ids": [],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "size_px": [
+        1024,
+        512
+      ],
+      "version": 1,
+      "historical_note": "",
+      "reuse": "",
+      "prompt_ref": "H"
+    },
+    {
+      "id": "date_stamp_frame_01",
+      "type": "graphic",
+      "status": "planned",
+      "path": null,
+      "transparent": true,
+      "source_ids": [],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "size_px": [
+        1024,
+        512
+      ],
+      "version": 1,
+      "historical_note": "",
+      "reuse": "",
+      "prompt_ref": "H"
+    },
+    {
+      "id": "question_mark_01",
+      "type": "graphic",
+      "status": "planned",
+      "path": null,
+      "transparent": true,
+      "source_ids": [],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "size_px": [
+        1024,
+        512
+      ],
+      "version": 1,
+      "historical_note": "",
+      "reuse": "",
+      "prompt_ref": "H"
+    },
+    {
+      "id": "ink_cross_01",
+      "type": "graphic",
+      "status": "planned",
+      "path": null,
+      "transparent": true,
+      "source_ids": [],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "size_px": [
+        1024,
+        512
+      ],
+      "version": 1,
+      "historical_note": "",
+      "reuse": "",
+      "prompt_ref": "H"
+    },
+    {
+      "id": "wind_arrow_01",
+      "type": "graphic",
+      "status": "planned",
+      "path": null,
+      "transparent": true,
+      "source_ids": [],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "size_px": [
+        1024,
+        512
+      ],
+      "version": 1,
+      "historical_note": "",
+      "reuse": "",
+      "prompt_ref": "H"
+    },
+    {
+      "id": "route_line_brush_01",
+      "type": "graphic",
+      "status": "planned",
+      "path": null,
+      "transparent": true,
+      "source_ids": [],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "size_px": [
+        1024,
+        512
+      ],
+      "version": 1,
+      "historical_note": "",
+      "reuse": "",
+      "prompt_ref": "H"
+    },
+    {
+      "id": "map_pin_01",
+      "type": "graphic",
+      "status": "planned",
+      "path": null,
+      "transparent": true,
+      "source_ids": [],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "size_px": [
+        1024,
+        512
+      ],
+      "version": 1,
+      "historical_note": "",
+      "reuse": "",
+      "prompt_ref": "H"
+    },
+    {
+      "id": "timeline_bar_01",
+      "type": "graphic",
+      "status": "planned",
+      "path": null,
+      "transparent": true,
+      "source_ids": [],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "size_px": [
+        1024,
+        512
+      ],
+      "version": 1,
+      "historical_note": "",
+      "reuse": "",
+      "prompt_ref": "H"
+    },
+    {
+      "id": "flowchart_box_01",
+      "type": "graphic",
+      "status": "planned",
+      "path": null,
+      "transparent": true,
+      "source_ids": [],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "size_px": [
+        1024,
+        512
+      ],
+      "version": 1,
+      "historical_note": "",
+      "reuse": "",
+      "prompt_ref": "H"
+    },
+    {
+      "id": "slope_ramp_01",
+      "type": "graphic",
+      "status": "planned",
+      "path": null,
+      "transparent": true,
+      "source_ids": [],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "size_px": [
+        1024,
+        512
+      ],
+      "version": 1,
+      "historical_note": "",
+      "reuse": "",
+      "prompt_ref": "H"
+    },
+    {
+      "id": "sweat_drop_01",
+      "type": "graphic",
+      "status": "planned",
+      "path": null,
+      "transparent": true,
+      "source_ids": [],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "size_px": [
+        1024,
+        512
+      ],
+      "version": 1,
+      "historical_note": "",
+      "reuse": "",
+      "prompt_ref": "H"
+    },
+    {
+      "id": "motion_lines_01",
+      "type": "graphic",
+      "status": "planned",
+      "path": null,
+      "transparent": true,
+      "source_ids": [],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "size_px": [
+        1024,
+        512
+      ],
+      "version": 1,
+      "historical_note": "",
+      "reuse": "",
+      "prompt_ref": "H"
+    },
+    {
+      "id": "compass_rose_01",
+      "type": "graphic",
+      "status": "planned",
+      "path": null,
+      "transparent": true,
+      "source_ids": [],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "size_px": [
+        1024,
+        512
+      ],
+      "version": 1,
+      "historical_note": "",
+      "reuse": "",
+      "prompt_ref": "H"
+    },
+    {
+      "id": "check_mark_01",
+      "type": "graphic",
+      "status": "planned",
+      "path": null,
+      "transparent": true,
+      "source_ids": [],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "size_px": [
+        1024,
+        512
+      ],
+      "version": 1,
+      "historical_note": "",
+      "reuse": "",
+      "prompt_ref": "H"
+    },
+    {
+      "id": "ink_wipe_01",
+      "type": "graphic",
+      "status": "planned",
+      "path": null,
+      "transparent": true,
+      "source_ids": [],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "size_px": [
+        1024,
+        512
+      ],
+      "version": 1,
+      "historical_note": "",
+      "reuse": "",
+      "prompt_ref": "H"
+    },
+    {
+      "id": "paper_wipe_01",
+      "type": "graphic",
+      "status": "planned",
+      "path": null,
+      "transparent": true,
+      "source_ids": [],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "size_px": [
+        1024,
+        512
+      ],
+      "version": 1,
+      "historical_note": "",
+      "reuse": "",
+      "prompt_ref": "H"
+    },
+    {
+      "id": "wind_puff_face_01",
+      "type": "graphic",
+      "status": "planned",
+      "path": null,
+      "transparent": true,
+      "source_ids": [],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "size_px": [
+        1024,
+        512
+      ],
+      "version": 1,
+      "historical_note": "",
+      "reuse": "",
+      "prompt_ref": "H"
+    },
+    {
+      "id": "dust_puff_01",
+      "type": "graphic",
+      "status": "planned",
+      "path": null,
+      "transparent": true,
+      "source_ids": [],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "size_px": [
+        1024,
+        512
+      ],
+      "version": 1,
+      "historical_note": "",
+      "reuse": "",
+      "prompt_ref": "H"
+    },
+    {
+      "id": "spark_star_01",
+      "type": "graphic",
+      "status": "planned",
+      "path": null,
+      "transparent": true,
+      "source_ids": [],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "size_px": [
+        1024,
+        512
+      ],
+      "version": 1,
+      "historical_note": "",
+      "reuse": "",
+      "prompt_ref": "H"
+    },
+    {
+      "id": "focus_mask_proc",
+      "type": "procedural",
+      "status": "planned",
+      "path": null,
+      "transparent": true,
+      "source_ids": [],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "size_px": null,
+      "version": 1,
+      "historical_note": "compositor-generated vignette mask, no image needed",
+      "reuse": "",
+      "prompt_ref": null
+    },
+    {
+      "id": "candle_flame_proc",
+      "type": "procedural",
+      "status": "planned",
+      "path": null,
+      "transparent": true,
+      "source_ids": [],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "size_px": null,
+      "version": 1,
+      "historical_note": "2-frame flicker drawn in compositor",
+      "reuse": "",
+      "prompt_ref": null
+    }
+  ],
+  "notes": {
+    "unused_in_pilot_but_planned_for_episode": [
+      "cross_staff_ballestilla_01",
+      "ink_wipe_01",
+      "legazpi_01_face_pack",
+      "legazpi_01_front",
+      "legazpi_01_hand_pack",
+      "legazpi_01_profile",
+      "legazpi_01_three_quarter_right",
+      "mooring_rope_01",
+      "narrator_01_back",
+      "narrator_01_face_pack",
+      "narrator_01_hand_pack",
+      "narrator_01_profile",
+      "paper_wipe_01",
+      "quill_01",
+      "sailor_b_01_front",
+      "spark_star_01",
+      "urdaneta_01_back",
+      "urdaneta_01_face_pack",
+      "urdaneta_01_profile",
+      "urdaneta_01_three_quarter_left"
+    ],
+    "all_status": "planned — nothing generated"
+  }
+}

@@ -1,0 +1,1 @@
+{"bbox": [34.2, 32.2, 36.4, 33.4], "relief": 0.9, "rivers": ["Jordan"], "labels": [{"text": "GALILEA", "lon": 35.38, "lat": 32.86, "size": 38, "style": "region", "spacing": 4}], "places": [{"name": "Ptolemaida", "lon": 35.08, "lat": 32.93, "kind": "city"}, {"name": "Tiberíades", "lon": 35.54, "lat": 32.79, "kind": "city"}], "title": ["Galilea", "67 d. C."], "compass": true}

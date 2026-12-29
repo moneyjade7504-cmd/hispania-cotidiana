@@ -1,0 +1,72 @@
+[
+  {
+    "id": "neutral",
+    "status": "PROCEDURAL",
+    "note": "Profile facial expression; not lip sync"
+  },
+  {
+    "id": "happy",
+    "status": "PROCEDURAL",
+    "note": "Profile facial expression; not lip sync"
+  },
+  {
+    "id": "worried",
+    "status": "PROCEDURAL",
+    "note": "Profile facial expression; not lip sync"
+  },
+  {
+    "id": "surprised",
+    "status": "PROCEDURAL",
+    "note": "Profile facial expression; not lip sync"
+  },
+  {
+    "id": "angry",
+    "status": "PROCEDURAL",
+    "note": "Profile facial expression; not lip sync"
+  },
+  {
+    "id": "sad",
+    "status": "PROCEDURAL",
+    "note": "Profile facial expression; not lip sync"
+  },
+  {
+    "id": "tired",
+    "status": "PROCEDURAL",
+    "note": "Profile facial expression; not lip sync"
+  },
+  {
+    "id": "fear",
+    "status": "PROCEDURAL",
+    "note": "Profile facial expression; not lip sync"
+  },
+  {
+    "id": "disgust",
+    "status": "PROCEDURAL",
+    "note": "Profile facial expression; not lip sync"
+  },
+  {
+    "id": "proud",
+    "status": "PROCEDURAL",
+    "note": "Profile facial expression; not lip sync"
+  },
+  {
+    "id": "determined",
+    "status": "PROCEDURAL",
+    "note": "Profile facial expression; not lip sync"
+  },
+  {
+    "id": "confused",
+    "status": "PROCEDURAL",
+    "note": "Profile facial expression; not lip sync"
+  },
+  {
+    "id": "laugh",
+    "status": "PROCEDURAL",
+    "note": "Profile facial expression; not lip sync"
+  },
+  {
+    "id": "sleepy",
+    "status": "PROCEDURAL",
+    "note": "Profile facial expression; not lip sync"
+  }
+]

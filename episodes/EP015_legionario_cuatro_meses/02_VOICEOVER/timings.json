@@ -1,0 +1,2048 @@
+{
+ "total": 1008.28,
+ "lines": [
+  {
+   "line": 1,
+   "text": "Año 120 después de Cristo.",
+   "voStart": 0.06,
+   "voEnd": 2.2,
+   "expected": 2.83,
+   "start": 0.0,
+   "end": 2.52
+  },
+  {
+   "line": 2,
+   "text": "Norte de Hispania.",
+   "voStart": 2.64,
+   "voEnd": 3.59,
+   "expected": 1.53,
+   "start": 2.52,
+   "end": 4.25
+  },
+  {
+   "line": 3,
+   "text": "A las puertas del campamento de la Legión Séptima Gémina, en el lugar que hoy llamamos León, espera un muchacho de dieciocho años.",
+   "voStart": 4.37,
+   "voEnd": 11.44,
+   "expected": 7.08,
+   "start": 4.25,
+   "end": 11.86
+  },
+  {
+   "line": 4,
+   "text": "Lo llamaremos Marco.",
+   "voStart": 11.98,
+   "voEnd": 13.27,
+   "expected": 1.63,
+   "start": 11.86,
+   "end": 13.83
+  },
+  {
+   "line": 5,
+   "text": "Es hijo de campesinos.",
+   "voStart": 13.95,
+   "voEnd": 15.1,
+   "expected": 1.69,
+   "start": 13.83,
+   "end": 15.262
+  },
+  {
+   "line": 6,
+   "text": "Sabe arar, sabe cuidar cabras, sabe cargar sacos.",
+   "voStart": 15.37,
+   "voEnd": 18.68,
+   "expected": 3.49,
+   "start": 15.262,
+   "end": 19.04
+  },
+  {
+   "line": 7,
+   "text": "Pero nunca ha empuñado una espada.",
+   "voStart": 19.16,
+   "voEnd": 21.1,
+   "expected": 2.23,
+   "start": 19.04,
+   "end": 21.77
+  },
+  {
+   "line": 8,
+   "text": "Dentro de cuatro meses, si aguanta, Marco será capaz de marchar casi treinta kilómetros en cinco horas.",
+   "voStart": 21.89,
+   "voEnd": 28.14,
+   "expected": 5.94,
+   "start": 21.77,
+   "end": 28.58
+  },
+  {
+   "line": 9,
+   "text": "Cargará unos veinte kilos a la espalda, además de sus armas.",
+   "voStart": 28.7,
+   "voEnd": 31.76,
+   "expected": 3.65,
+   "start": 28.58,
+   "end": 32.15
+  },
+  {
+   "line": 10,
+   "text": "Sabrá levantar un campamento fortificado en una sola tarde.",
+   "voStart": 32.27,
+   "voEnd": 35.64,
+   "expected": 3.43,
+   "start": 32.15,
+   "end": 36.0
+  },
+  {
+   "line": 11,
+   "text": "Y habrá aprendido a matar con una estocada de apenas cinco centímetros de profundidad.",
+   "voStart": 36.12,
+   "voEnd": 40.38,
+   "expected": 4.63,
+   "start": 36.0,
+   "end": 41.38
+  },
+  {
+   "line": 12,
+   "text": "No es una exageración de película.",
+   "voStart": 41.5,
+   "voEnd": 43.25,
+   "expected": 2.23,
+   "start": 41.38,
+   "end": 43.6
+  },
+  {
+   "line": 13,
+   "text": "Todo esto aparece en un manual romano que se escribió para el emperador y que se siguió leyendo durante más de mil años.",
+   "voStart": 43.72,
+   "voEnd": 50.58,
+   "expected": 5.99,
+   "start": 43.6,
+   "end": 51.05
+  },
+  {
+   "line": 14,
+   "text": "Y Marco no será una excepción.",
+   "voStart": 51.17,
+   "voEnd": 53.02,
+   "expected": 2.02,
+   "start": 51.05,
+   "end": 53.42
+  },
+  {
+   "line": 15,
+   "text": "Ese mismo proceso, repetido con miles y miles de muchachos de todas las provincias, desde Britania hasta Siria, fue una de las razones por las que Roma pudo dominar el Mediterráneo durante siglos.",
+   "voStart": 53.54,
+   "voEnd": 64.7,
+   "expected": 10.41,
+   "start": 53.42,
+   "end": 65.16
+  },
+  {
+   "line": 16,
+   "text": "No tenía a los guerreros más fuertes ni a los más numerosos.",
+   "voStart": 65.28,
+   "voEnd": 68.16,
+   "expected": 3.32,
+   "start": 65.16,
+   "end": 68.51
+  },
+  {
+   "line": 17,
+   "text": "Tenía a los mejor entrenados.",
+   "voStart": 68.63,
+   "voEnd": 70.53,
+   "expected": 2.02,
+   "start": 68.51,
+   "end": 71.37
+  },
+  {
+   "line": 18,
+   "text": "Marco es un personaje imaginario.",
+   "voStart": 71.49,
+   "voEnd": 73.15,
+   "expected": 2.23,
+   "start": 71.37,
+   "end": 73.7
+  },
+  {
+   "line": 19,
+   "text": "Pero lo que le va a pasar está sacado de las fuentes: de lo que contaron un alto funcionario romano, un historiador griego y un judío que vio a las legiones de cerca y que acabó escribiendo su historia.",
+   "voStart": 73.82,
+   "voEnd": 84.43,
+   "expected": 10.13,
+   "start": 73.7,
+   "end": 85.29
+  },
+  {
+   "line": 20,
+   "text": "En este vídeo vamos a seguir a Marco paso a paso.",
+   "voStart": 85.41,
+   "voEnd": 88.03,
+   "expected": 2.78,
+   "start": 85.29,
+   "end": 88.64
+  },
+  {
+   "line": 21,
+   "text": "Cómo elegía Roma a sus soldados.",
+   "voStart": 88.76,
+   "voEnd": 91.47,
+   "expected": 2.12,
+   "start": 88.64,
+   "end": 91.85
+  },
+  {
+   "line": 22,
+   "text": "Qué juraban.",
+   "voStart": 91.97,
+   "voEnd": 93.21,
+   "expected": 1.25,
+   "start": 91.85,
+   "end": 93.342
+  },
+  {
+   "line": 23,
+   "text": "Cómo aprendían a caminar, a pelear y a cavar.",
+   "voStart": 93.43,
+   "voEnd": 96.43,
+   "expected": 2.94,
+   "start": 93.342,
+   "end": 96.88
+  },
+  {
+   "line": 24,
+   "text": "Qué pasaba si fallaban.",
+   "voStart": 97.0,
+   "voEnd": 98.77,
+   "expected": 1.74,
+   "start": 96.88,
+   "end": 99.42
+  },
+  {
+   "line": 25,
+   "text": "Y al final, la pregunta importante: ¿de verdad bastaban cuatro meses para convertir a un campesino en una máquina de matar?",
+   "voStart": 99.54,
+   "voEnd": 103.87,
+   "expected": 6.76,
+   "start": 99.42,
+   "end": 104.54
+  },
+  {
+   "line": 26,
+   "text": "Porque la respuesta tiene trampa.",
+   "voStart": 104.66,
+   "voEnd": 106.61,
+   "expected": 2.23,
+   "start": 104.54,
+   "end": 107.54
+  },
+  {
+   "line": 27,
+   "text": "Antes de empezar, una cosa rápida.",
+   "voStart": 107.66,
+   "voEnd": 109.35,
+   "expected": 2.51,
+   "start": 107.54,
+   "end": 109.61
+  },
+  {
+   "line": 28,
+   "text": "Bienvenido a Hispania Cotidiana.",
+   "voStart": 109.73,
+   "voEnd": 111.57,
+   "expected": 2.23,
+   "start": 109.61,
+   "end": 111.99
+  },
+  {
+   "line": 29,
+   "text": "Aquí contamos la historia de España con fuentes, con mapas y sin prisas: Roma, la Edad Media, los Tercios, el Imperio.",
+   "voStart": 112.11,
+   "voEnd": 119.85,
+   "expected": 7.35,
+   "start": 111.99,
+   "end": 120.24
+  },
+  {
+   "line": 30,
+   "text": "Si te gusta este tipo de historia, suscríbete y activa la campanita, porque subimos vídeos nuevos cada semana, y es la mejor forma de ayudar a que este canal siga creciendo.",
+   "voStart": 120.36,
+   "voEnd": 129.01,
+   "expected": 9.26,
+   "start": 120.24,
+   "end": 129.42
+  },
+  {
+   "line": 31,
+   "text": "Y ahora sí, volvamos con Marco, que lo están esperando.",
+   "voStart": 129.54,
+   "voEnd": 132.17,
+   "expected": 3.7,
+   "start": 129.42,
+   "end": 132.79
+  },
+  {
+   "line": 32,
+   "text": "Lo primero que hace un oficial romano al ver a Marco no es preguntarle qué sabe hacer con las armas.",
+   "voStart": 132.91,
+   "voEnd": 137.95,
+   "expected": 5.07,
+   "start": 132.79,
+   "end": 138.38
+  },
+  {
+   "line": 33,
+   "text": "Es mirarle las manos.",
+   "voStart": 138.5,
+   "voEnd": 139.77,
+   "expected": 1.63,
+   "start": 138.38,
+   "end": 140.56
+  },
+  {
+   "line": 34,
+   "text": "Nuestra guía principal en este vídeo es Vegecio, un autor romano de finales del siglo cuarto que escribió un manual militar dedicado al emperador.",
+   "voStart": 140.68,
+   "voEnd": 148.02,
+   "expected": 7.63,
+   "start": 140.56,
+   "end": 148.45
+  },
+  {
+   "line": 35,
+   "text": "Y Vegecio lo tiene muy claro: los mejores reclutas salen del campo.",
+   "voStart": 148.57,
+   "voEnd": 153.06,
+   "expected": 3.98,
+   "start": 148.45,
+   "end": 153.52
+  },
+  {
+   "line": 36,
+   "text": "Los campesinos, dice, son los más aptos para llevar armas.",
+   "voStart": 153.64,
+   "voEnd": 157.09,
+   "expected": 3.87,
+   "start": 153.52,
+   "end": 157.39
+  },
+  {
+   "line": 37,
+   "text": "A los de ciudad solo hay que recurrir en caso de necesidad.",
+   "voStart": 157.51,
+   "voEnd": 160.35,
+   "expected": 3.27,
+   "start": 157.39,
+   "end": 161.02
+  },
+  {
+   "line": 38,
+   "text": "¿Por qué?",
+   "voStart": 161.14,
+   "voEnd": 161.53,
+   "expected": 1.04,
+   "start": 161.02,
+   "end": 161.85
+  },
+  {
+   "line": 39,
+   "text": "Porque un chico de campo está acostumbrado al sol, al frío, a dormir mal, a comer poco y a trabajar de sol a sol.",
+   "voStart": 161.97,
+   "voEnd": 168.91,
+   "expected": 6.37,
+   "start": 161.85,
+   "end": 169.48
+  },
+  {
+   "line": 40,
+   "text": "La ciudad, según Vegecio, ablanda.",
+   "voStart": 169.6,
+   "voEnd": 172.08,
+   "expected": 2.83,
+   "start": 169.48,
+   "end": 172.95
+  },
+  {
+   "line": 41,
+   "text": "También importaba el oficio.",
+   "voStart": 173.07,
+   "voEnd": 174.34,
+   "expected": 2.02,
+   "start": 172.95,
+   "end": 174.7
+  },
+  {
+   "line": 42,
+   "text": "Vegecio recomienda herreros, carpinteros, carniceros y cazadores: gente con fuerza en los brazos y sin miedo a la sangre.",
+   "voStart": 174.82,
+   "voEnd": 182.53,
+   "expected": 7.08,
+   "start": 174.7,
+   "end": 183.1
+  },
+  {
+   "line": 43,
+   "text": "En cambio, deja fuera a pescadores, cazadores de pájaros, pasteleros y tejedores.",
+   "voStart": 183.22,
+   "voEnd": 188.35,
+   "expected": 5.28,
+   "start": 183.1,
+   "end": 188.74
+  },
+  {
+   "line": 44,
+   "text": "Oficios demasiado delicados para la guerra.",
+   "voStart": 188.86,
+   "voEnd": 191.11,
+   "expected": 2.72,
+   "start": 188.74,
+   "end": 191.99
+  },
+  {
+   "line": 45,
+   "text": "¿Y la edad?",
+   "voStart": 192.11,
+   "voEnd": 192.57,
+   "expected": 1.09,
+   "start": 191.99,
+   "end": 193.13
+  },
+  {
+   "line": 46,
+   "text": "Vegecio dice que conviene alistarlos al entrar en la pubertad.",
+   "voStart": 193.25,
+   "voEnd": 196.13,
+   "expected": 3.54,
+   "start": 193.13,
+   "end": 196.63
+  },
+  {
+   "line": 47,
+   "text": "En la práctica, la mayoría de los soldados romanos se alistaba entre los dieciocho y los veinte años.",
+   "voStart": 196.75,
+   "voEnd": 201.72,
+   "expected": 5.5,
+   "start": 196.63,
+   "end": 202.53
+  },
+  {
+   "line": 48,
+   "text": "¿Y la estatura?",
+   "voStart": 202.65,
+   "voEnd": 203.32,
+   "expected": 1.31,
+   "start": 202.53,
+   "end": 203.79
+  },
+  {
+   "line": 49,
+   "text": "Aquí Vegecio es sorprendentemente práctico: es mucho más importante que un soldado sea fuerte que alto.",
+   "voStart": 203.91,
+   "voEnd": 210.11,
+   "expected": 5.72,
+   "start": 203.79,
+   "end": 210.62
+  },
+  {
+   "line": 50,
+   "text": "Y menos mal, porque los estudios de esqueletos de Italia de aquella época dan una estatura media masculina de unos ciento sesenta y ocho centímetros.",
+   "voStart": 210.74,
+   "voEnd": 218.48,
+   "expected": 7.74,
+   "start": 210.62,
+   "end": 218.85
+  },
+  {
+   "line": 51,
+   "text": "En la época de Marco, ya no hacía falta obligar a nadie.",
+   "voStart": 218.97,
+   "voEnd": 221.84,
+   "expected": 3.38,
+   "start": 218.85,
+   "end": 222.18
+  },
+  {
+   "line": 52,
+   "text": "La mayoría de los legionarios eran voluntarios, y firmaban por muchos años: primero dieciséis, más tarde veinte y luego hasta veinticinco.",
+   "voStart": 222.3,
+   "voEnd": 231.04,
+   "expected": 7.9,
+   "start": 222.18,
+   "end": 231.38
+  },
+  {
+   "line": 53,
+   "text": "Un cuarto de siglo de vida.",
+   "voStart": 231.5,
+   "voEnd": 233.18,
+   "expected": 1.85,
+   "start": 231.38,
+   "end": 233.64
+  },
+  {
+   "line": 54,
+   "text": "A cambio, una paga fija, comida, un oficio y, si sobrevivía, una recompensa al licenciarse.",
+   "voStart": 233.76,
+   "voEnd": 240.46,
+   "expected": 6.21,
+   "start": 233.64,
+   "end": 241.22
+  },
+  {
+   "line": 55,
+   "text": "Siglos antes, en tiempos de la República, las cosas eran distintas.",
+   "voStart": 241.34,
+   "voEnd": 245.28,
+   "expected": 4.3,
+   "start": 241.22,
+   "end": 245.63
+  },
+  {
+   "line": 56,
+   "text": "El historiador griego Polibio cuenta cómo se hacía la leva: los tribunos llamaban a los ciudadanos tribu por tribu, y de cada una iban escogiendo grupos de cuatro muchachos de edad y complexión parecidas, para repartirlos de forma equilibrada entre las legiones.",
+   "voStart": 245.75,
+   "voEnd": 260.58,
+   "expected": 13.51,
+   "start": 245.63,
+   "end": 261.43
+  },
+  {
+   "line": 57,
+   "text": "Seguramente has oído que todo esto cambió de golpe con un general llamado Mario, que abrió el ejército a los pobres hacia el año 107 antes de Cristo.",
+   "voStart": 261.55,
+   "voEnd": 269.52,
+   "expected": 8.55,
+   "start": 261.43,
+   "end": 269.89
+  },
+  {
+   "line": 58,
+   "text": "Es lo que se suele llamar la reforma de Mario.",
+   "voStart": 270.01,
+   "voEnd": 272.33,
+   "expected": 2.67,
+   "start": 269.89,
+   "end": 272.69
+  },
+  {
+   "line": 59,
+   "text": "Pero cuidado: hoy muchos especialistas creen que esa gran reforma es, en buena parte, una construcción de los historiadores modernos.",
+   "voStart": 272.81,
+   "voEnd": 281.0,
+   "expected": 7.68,
+   "start": 272.69,
+   "end": 281.44
+  },
+  {
+   "line": 60,
+   "text": "Los cambios fueron más lentos y más desordenados de lo que cuentan los libros de texto.",
+   "voStart": 281.56,
+   "voEnd": 285.81,
+   "expected": 4.58,
+   "start": 281.44,
+   "end": 286.57
+  },
+  {
+   "line": 61,
+   "text": "Volvamos a León.",
+   "voStart": 286.69,
+   "voEnd": 287.44,
+   "expected": 1.42,
+   "start": 286.57,
+   "end": 287.94
+  },
+  {
+   "line": 62,
+   "text": "Marco ha sido aceptado.",
+   "voStart": 288.06,
+   "voEnd": 289.44,
+   "expected": 1.74,
+   "start": 287.94,
+   "end": 289.79
+  },
+  {
+   "line": 63,
+   "text": "Pero todavía no es soldado.",
+   "voStart": 289.91,
+   "voEnd": 291.42,
+   "expected": 1.91,
+   "start": 289.79,
+   "end": 291.94
+  },
+  {
+   "line": 64,
+   "text": "Vegecio insiste en un detalle: al recluta no se le marca nada más llegar.",
+   "voStart": 292.06,
+   "voEnd": 296.55,
+   "expected": 4.19,
+   "start": 291.94,
+   "end": 296.93
+  },
+  {
+   "line": 65,
+   "text": "Primero hay que comprobar, con el entrenamiento, si de verdad sirve para el trabajo.",
+   "voStart": 297.05,
+   "voEnd": 301.49,
+   "expected": 5.07,
+   "start": 296.93,
+   "end": 301.92
+  },
+  {
+   "line": 66,
+   "text": "Solo cuando ha superado esa prueba, recibe la marca que lo convierte en soldado.",
+   "voStart": 302.04,
+   "voEnd": 306.07,
+   "expected": 4.58,
+   "start": 301.92,
+   "end": 306.62
+  },
+  {
+   "line": 67,
+   "text": "¿Qué marca?",
+   "voStart": 306.74,
+   "voEnd": 307.32,
+   "expected": 1.14,
+   "start": 306.62,
+   "end": 307.85
+  },
+  {
+   "line": 68,
+   "text": "Vegecio habla de unos pequeños puntos en la piel.",
+   "voStart": 307.97,
+   "voEnd": 310.57,
+   "expected": 2.89,
+   "start": 307.85,
+   "end": 310.87
+  },
+  {
+   "line": 69,
+   "text": "Un tatuaje, para entendernos.",
+   "voStart": 310.99,
+   "voEnd": 312.41,
+   "expected": 2.34,
+   "start": 310.87,
+   "end": 312.74
+  },
+  {
+   "line": 70,
+   "text": "Una señal que no se podía borrar.",
+   "voStart": 312.86,
+   "voEnd": 314.72,
+   "expected": 2.12,
+   "start": 312.74,
+   "end": 315.17
+  },
+  {
+   "line": 71,
+   "text": "A partir de ese momento, ya no había vuelta atrás.",
+   "voStart": 315.29,
+   "voEnd": 317.95,
+   "expected": 3.16,
+   "start": 315.17,
+   "end": 318.44
+  },
+  {
+   "line": 72,
+   "text": "Y luego venía el juramento.",
+   "voStart": 318.56,
+   "voEnd": 319.98,
+   "expected": 1.91,
+   "start": 318.44,
+   "end": 320.47
+  },
+  {
+   "line": 73,
+   "text": "Polibio describe cómo se hacía en su tiempo: se elegía a un recluta, que juraba en voz alta obedecer a sus oficiales y cumplir sus órdenes en la medida de sus fuerzas.",
+   "voStart": 320.59,
+   "voEnd": 330.32,
+   "expected": 8.61,
+   "start": 320.47,
+   "end": 330.65
+  },
+  {
+   "line": 74,
+   "text": "Después, uno por uno, todos los demás juraban lo mismo.",
+   "voStart": 330.77,
+   "voEnd": 334.21,
+   "expected": 3.7,
+   "start": 330.65,
+   "end": 334.62
+  },
+  {
+   "line": 75,
+   "text": "Vegecio recoge una versión muy posterior.",
+   "voStart": 334.74,
+   "voEnd": 337.15,
+   "expected": 2.61,
+   "start": 334.62,
+   "end": 337.49
+  },
+  {
+   "line": 76,
+   "text": "En su tiempo, los soldados juraban por Dios, por Cristo y por el Espíritu Santo, y por la majestad del emperador.",
+   "voStart": 337.61,
+   "voEnd": 344.32,
+   "expected": 6.54,
+   "start": 337.49,
+   "end": 344.77
+  },
+  {
+   "line": 77,
+   "text": "Ese detalle es importante, y lo vamos a recordar al final del vídeo: nos dice que Vegecio escribía en un imperio ya cristiano, siglos después de que vivieran soldados como Marco.",
+   "voStart": 344.89,
+   "voEnd": 355.01,
+   "expected": 9.53,
+   "start": 344.77,
+   "end": 355.45
+  },
+  {
+   "line": 78,
+   "text": "Pero, sobre todo, Vegecio da la cifra que da título a este vídeo.",
+   "voStart": 355.57,
+   "voEnd": 359.41,
+   "expected": 4.09,
+   "start": 355.45,
+   "end": 359.81
+  },
+  {
+   "line": 79,
+   "text": "Escribe que los reclutas debían entrenarse todos los días durante cuatro meses, o más, antes de formar parte de la legión.",
+   "voStart": 359.93,
+   "voEnd": 367.28,
+   "expected": 6.76,
+   "start": 359.81,
+   "end": 367.97
+  },
+  {
+   "line": 80,
+   "text": "Cuatro meses.",
+   "voStart": 368.09,
+   "voEnd": 369.42,
+   "expected": 1.31,
+   "start": 367.97,
+   "end": 369.82
+  },
+  {
+   "line": 81,
+   "text": "Así que veamos qué hacía Marco cada uno de esos días.",
+   "voStart": 369.94,
+   "voEnd": 373.1,
+   "expected": 3.0,
+   "start": 369.82,
+   "end": 373.7
+  },
+  {
+   "line": 82,
+   "text": "Parece una broma, pero lo primero que aprende un recluta romano es a andar.",
+   "voStart": 373.82,
+   "voEnd": 378.11,
+   "expected": 4.3,
+   "start": 373.7,
+   "end": 378.55
+  },
+  {
+   "line": 83,
+   "text": "No a pasear.",
+   "voStart": 378.67,
+   "voEnd": 379.36,
+   "expected": 1.2,
+   "start": 378.55,
+   "end": 379.63
+  },
+  {
+   "line": 84,
+   "text": "A marchar.",
+   "voStart": 379.75,
+   "voEnd": 380.5,
+   "expected": 1.14,
+   "start": 379.63,
+   "end": 380.82
+  },
+  {
+   "line": 85,
+   "text": "Al mismo paso que el hombre de al lado, sin romper la fila, durante horas.",
+   "voStart": 380.94,
+   "voEnd": 385.17,
+   "expected": 4.47,
+   "start": 380.82,
+   "end": 385.46
+  },
+  {
+   "line": 86,
+   "text": "Vegecio lo explica muy bien: un ejército que marcha desordenado y con huecos está siempre en peligro.",
+   "voStart": 385.58,
+   "voEnd": 391.78,
+   "expected": 5.56,
+   "start": 385.46,
+   "end": 392.33
+  },
+  {
+   "line": 87,
+   "text": "Y aquí llegan los números.",
+   "voStart": 392.45,
+   "voEnd": 393.98,
+   "expected": 1.85,
+   "start": 392.33,
+   "end": 394.52
+  },
+  {
+   "line": 88,
+   "text": "Al paso militar normal, los reclutas debían recorrer veinte millas romanas en cinco horas de verano.",
+   "voStart": 394.64,
+   "voEnd": 400.22,
+   "expected": 5.56,
+   "start": 394.52,
+   "end": 400.6
+  },
+  {
+   "line": 89,
+   "text": "Eso son casi treinta kilómetros.",
+   "voStart": 400.72,
+   "voEnd": 402.53,
+   "expected": 2.18,
+   "start": 400.6,
+   "end": 402.93
+  },
+  {
+   "line": 90,
+   "text": "Al paso rápido, veinticuatro millas en el mismo tiempo: unos treinta y cinco kilómetros.",
+   "voStart": 403.05,
+   "voEnd": 408.33,
+   "expected": 5.28,
+   "start": 402.93,
+   "end": 408.84
+  },
+  {
+   "line": 91,
+   "text": "Según Vegecio, estas marchas se practicaban tres veces al mes.",
+   "voStart": 408.96,
+   "voEnd": 412.37,
+   "expected": 3.81,
+   "start": 408.84,
+   "end": 412.87
+  },
+  {
+   "line": 92,
+   "text": "Ojo al detalle de las horas de verano.",
+   "voStart": 412.99,
+   "voEnd": 414.61,
+   "expected": 2.34,
+   "start": 412.87,
+   "end": 414.94
+  },
+  {
+   "line": 93,
+   "text": "Los romanos dividían el día en doce horas, desde el amanecer hasta la puesta de sol, así que en verano cada hora era más larga que las nuestras.",
+   "voStart": 415.06,
+   "voEnd": 423.19,
+   "expected": 7.57,
+   "start": 414.94,
+   "end": 423.43
+  },
+  {
+   "line": 94,
+   "text": "Aun así, es un ritmo durísimo.",
+   "voStart": 423.55,
+   "voEnd": 425.79,
+   "expected": 2.29,
+   "start": 423.43,
+   "end": 426.43
+  },
+  {
+   "line": 95,
+   "text": "Después venían la carrera y el salto.",
+   "voStart": 426.55,
+   "voEnd": 428.93,
+   "expected": 2.34,
+   "start": 426.43,
+   "end": 429.37
+  },
+  {
+   "line": 96,
+   "text": "Correr, para cargar contra el enemigo con más fuerza y para alcanzar a los que huían.",
+   "voStart": 429.49,
+   "voEnd": 433.98,
+   "expected": 4.74,
+   "start": 429.37,
+   "end": 434.38
+  },
+  {
+   "line": 97,
+   "text": "Saltar, para pasar zanjas y obstáculos sin detenerse.",
+   "voStart": 434.5,
+   "voEnd": 437.7,
+   "expected": 3.43,
+   "start": 434.38,
+   "end": 438.14
+  },
+  {
+   "line": 98,
+   "text": "Y nadar.",
+   "voStart": 438.26,
+   "voEnd": 438.78,
+   "expected": 1.04,
+   "start": 438.14,
+   "end": 439.24
+  },
+  {
+   "line": 99,
+   "text": "Vegecio dice que todo recluta, sin excepción, debía aprender a nadar en los meses de verano.",
+   "voStart": 439.36,
+   "voEnd": 444.47,
+   "expected": 5.39,
+   "start": 439.24,
+   "end": 444.87
+  },
+  {
+   "line": 100,
+   "text": "Los ejércitos no siempre encontraban puentes, y un río podía convertirse en una trampa mortal.",
+   "voStart": 444.99,
+   "voEnd": 450.65,
+   "expected": 5.28,
+   "start": 444.87,
+   "end": 451.51
+  },
+  {
+   "line": 101,
+   "text": "Pero lo que de verdad endurecía a Marco era la carga.",
+   "voStart": 451.63,
+   "voEnd": 454.68,
+   "expected": 3.0,
+   "start": 451.51,
+   "end": 455.32
+  },
+  {
+   "line": 102,
+   "text": "Vegecio dice que los reclutas debían acostumbrarse a llevar no menos de sesenta libras romanas, sin contar las armas.",
+   "voStart": 455.44,
+   "voEnd": 462.56,
+   "expected": 6.32,
+   "start": 455.32,
+   "end": 462.98
+  },
+  {
+   "line": 103,
+   "text": "Unos veinte kilos.",
+   "voStart": 463.1,
+   "voEnd": 464.43,
+   "expected": 1.53,
+   "start": 462.98,
+   "end": 465.35
+  },
+  {
+   "line": 104,
+   "text": "¿Qué llevaba un legionario a la espalda?",
+   "voStart": 465.47,
+   "voEnd": 467.04,
+   "expected": 2.45,
+   "start": 465.35,
+   "end": 467.69
+  },
+  {
+   "line": 105,
+   "text": "Nos lo cuenta Flavio Josefo, un judío que combatió contra Roma en el siglo primero, fue capturado y acabó escribiendo la historia de aquella guerra.",
+   "voStart": 467.81,
+   "voEnd": 475.51,
+   "expected": 7.95,
+   "start": 467.69,
+   "end": 476.26
+  },
+  {
+   "line": 106,
+   "text": "Josefo enumera la carga de un soldado de infantería: una sierra, una cesta, un pico, un hacha, una correa de cuero, un gancho y provisiones para tres días.",
+   "voStart": 476.38,
+   "voEnd": 487.7,
+   "expected": 9.26,
+   "start": 476.26,
+   "end": 488.2
+  },
+  {
+   "line": 107,
+   "text": "Y añade, con cierta ironía, que con todo eso un soldado de infantería casi no necesitaba una mula.",
+   "voStart": 488.32,
+   "voEnd": 494.22,
+   "expected": 5.61,
+   "start": 488.2,
+   "end": 495.01
+  },
+  {
+   "line": 108,
+   "text": "Por eso, a los legionarios se les acabó llamando, en broma, las mulas de Mario.",
+   "voStart": 495.13,
+   "voEnd": 499.61,
+   "expected": 5.01,
+   "start": 495.01,
+   "end": 500.71
+  },
+  {
+   "line": 109,
+   "text": "Llega el momento que Marco estaba esperando: las armas.",
+   "voStart": 500.83,
+   "voEnd": 504.16,
+   "expected": 3.49,
+   "start": 500.71,
+   "end": 504.69
+  },
+  {
+   "line": 110,
+   "text": "Pero no son las que imaginaba.",
+   "voStart": 504.81,
+   "voEnd": 506.73,
+   "expected": 2.02,
+   "start": 504.69,
+   "end": 507.14
+  },
+  {
+   "line": 111,
+   "text": "Le dan un escudo redondo de mimbre trenzado y una espada de madera.",
+   "voStart": 507.26,
+   "voEnd": 510.92,
+   "expected": 3.65,
+   "start": 507.14,
+   "end": 511.34
+  },
+  {
+   "line": 112,
+   "text": "Y las dos cosas pesan el doble que las armas de verdad.",
+   "voStart": 511.46,
+   "voEnd": 514.29,
+   "expected": 3.05,
+   "start": 511.34,
+   "end": 514.94
+  },
+  {
+   "line": 113,
+   "text": "La idea era sencilla.",
+   "voStart": 515.06,
+   "voEnd": 516.11,
+   "expected": 1.63,
+   "start": 514.94,
+   "end": 516.44
+  },
+  {
+   "line": 114,
+   "text": "Si te acostumbras a pelear con un escudo y una espada que pesan el doble, cuando por fin tengas en la mano las armas reales, te parecerán ligeras.",
+   "voStart": 516.56,
+   "voEnd": 524.17,
+   "expected": 7.68,
+   "start": 516.44,
+   "end": 524.55
+  },
+  {
+   "line": 115,
+   "text": "Tus brazos aguantarán más que los del enemigo.",
+   "voStart": 524.67,
+   "voEnd": 526.93,
+   "expected": 2.78,
+   "start": 524.55,
+   "end": 527.58
+  },
+  {
+   "line": 116,
+   "text": "¿Y contra quién peleaba Marco?",
+   "voStart": 527.7,
+   "voEnd": 529.38,
+   "expected": 2.02,
+   "start": 527.58,
+   "end": 529.89
+  },
+  {
+   "line": 117,
+   "text": "Contra un poste.",
+   "voStart": 530.01,
+   "voEnd": 530.84,
+   "expected": 1.42,
+   "start": 529.89,
+   "end": 531.36
+  },
+  {
+   "line": 118,
+   "text": "Cada recluta tenía el suyo, clavado en el suelo, de unos seis pies de altura: casi un metro ochenta.",
+   "voStart": 531.48,
+   "voEnd": 537.01,
+   "expected": 5.94,
+   "start": 531.36,
+   "end": 537.42
+  },
+  {
+   "line": 119,
+   "text": "Y ese poste era su enemigo.",
+   "voStart": 537.54,
+   "voEnd": 539.33,
+   "expected": 1.85,
+   "start": 537.42,
+   "end": 539.87
+  },
+  {
+   "line": 120,
+   "text": "Marco lo atacaba como si fuera un hombre: a la cabeza, a la cara, a los costados, a las piernas.",
+   "voStart": 539.99,
+   "voEnd": 545.78,
+   "expected": 5.94,
+   "start": 539.87,
+   "end": 546.06
+  },
+  {
+   "line": 121,
+   "text": "Avanzando, retrocediendo, saltando, sin dejar nunca de cubrirse con el escudo.",
+   "voStart": 546.18,
+   "voEnd": 551.2,
+   "expected": 5.18,
+   "start": 546.06,
+   "end": 551.95
+  },
+  {
+   "line": 122,
+   "text": "Vegecio dice que este ejercicio se hacía por la mañana y por la tarde.",
+   "voStart": 552.07,
+   "voEnd": 555.68,
+   "expected": 3.76,
+   "start": 551.95,
+   "end": 556.05
+  },
+  {
+   "line": 123,
+   "text": "Todos los días.",
+   "voStart": 556.17,
+   "voEnd": 557.1,
+   "expected": 1.36,
+   "start": 556.05,
+   "end": 557.5
+  },
+  {
+   "line": 124,
+   "text": "Imagina lo que suponía.",
+   "voStart": 557.62,
+   "voEnd": 558.85,
+   "expected": 1.74,
+   "start": 557.5,
+   "end": 559.24
+  },
+  {
+   "line": 125,
+   "text": "Horas golpeando un tronco con una espada que pesa el doble, bajo el sol de agosto o bajo la lluvia del norte.",
+   "voStart": 559.36,
+   "voEnd": 565.28,
+   "expected": 5.72,
+   "start": 559.24,
+   "end": 565.63
+  },
+  {
+   "line": 126,
+   "text": "Los brazos ardiendo.",
+   "voStart": 565.75,
+   "voEnd": 567.23,
+   "expected": 1.63,
+   "start": 565.63,
+   "end": 567.58
+  },
+  {
+   "line": 127,
+   "text": "El instructor gritando cada vez que el escudo bajaba un palmo.",
+   "voStart": 567.7,
+   "voEnd": 570.77,
+   "expected": 3.49,
+   "start": 567.58,
+   "end": 571.3
+  },
+  {
+   "line": 128,
+   "text": "No había gloria en eso.",
+   "voStart": 571.42,
+   "voEnd": 572.57,
+   "expected": 1.69,
+   "start": 571.3,
+   "end": 572.93
+  },
+  {
+   "line": 129,
+   "text": "Solo repetición.",
+   "voStart": 573.05,
+   "voEnd": 574.02,
+   "expected": 1.47,
+   "start": 572.93,
+   "end": 574.67
+  },
+  {
+   "line": 130,
+   "text": "Pero era esa repetición la que, años después, mantendría vivo a Marco en una batalla de verdad.",
+   "voStart": 574.79,
+   "voEnd": 580.21,
+   "expected": 5.5,
+   "start": 574.67,
+   "end": 581.21
+  },
+  {
+   "line": 131,
+   "text": "Con el tiempo, el entrenamiento con armas se fue perfeccionando.",
+   "voStart": 581.33,
+   "voEnd": 584.35,
+   "expected": 3.92,
+   "start": 581.21,
+   "end": 584.72
+  },
+  {
+   "line": 132,
+   "text": "Los romanos llegaron a usar un término que venía del mundo de los gladiadores: la armatura, el ejercicio con armas.",
+   "voStart": 584.84,
+   "voEnd": 591.45,
+   "expected": 6.43,
+   "start": 584.72,
+   "end": 592.02
+  },
+  {
+   "line": 133,
+   "text": "Vegecio se lamenta de que en su época esa instrucción ya casi solo se veía en el circo, en los días de fiesta.",
+   "voStart": 592.14,
+   "voEnd": 598.07,
+   "expected": 5.72,
+   "start": 592.02,
+   "end": 598.8
+  },
+  {
+   "line": 134,
+   "text": "Y entonces, la lección más importante.",
+   "voStart": 598.92,
+   "voEnd": 601.45,
+   "expected": 2.72,
+   "start": 598.8,
+   "end": 601.85
+  },
+  {
+   "line": 135,
+   "text": "La que convertía a un campesino en un soldado peligroso.",
+   "voStart": 601.97,
+   "voEnd": 604.96,
+   "expected": 3.21,
+   "start": 601.85,
+   "end": 605.6
+  },
+  {
+   "line": 136,
+   "text": "Vegecio la resume en el título de un capítulo: no cortar, sino herir de punta.",
+   "voStart": 605.72,
+   "voEnd": 611.03,
+   "expected": 4.69,
+   "start": 605.6,
+   "end": 611.91
+  },
+  {
+   "line": 137,
+   "text": "Un tajo, por fuerte que sea, muchas veces no mata.",
+   "voStart": 612.03,
+   "voEnd": 615.46,
+   "expected": 3.43,
+   "start": 611.91,
+   "end": 615.91
+  },
+  {
+   "line": 138,
+   "text": "Choca contra el hueso, contra la armadura.",
+   "voStart": 616.03,
+   "voEnd": 618.21,
+   "expected": 2.89,
+   "start": 615.91,
+   "end": 618.67
+  },
+  {
+   "line": 139,
+   "text": "Y para darlo hay que levantar el brazo y dejar el cuerpo al descubierto.",
+   "voStart": 618.79,
+   "voEnd": 622.34,
+   "expected": 3.87,
+   "start": 618.67,
+   "end": 622.69
+  },
+  {
+   "line": 140,
+   "text": "En cambio, una estocada, aunque solo penetre dos pulgadas, unos cinco centímetros, suele ser mortal.",
+   "voStart": 622.81,
+   "voEnd": 629.32,
+   "expected": 6.43,
+   "start": 622.69,
+   "end": 629.73
+  },
+  {
+   "line": 141,
+   "text": "Y se da sin abrir la guardia, con el cuerpo protegido detrás del escudo.",
+   "voStart": 629.85,
+   "voEnd": 633.83,
+   "expected": 4.14,
+   "start": 629.73,
+   "end": 634.58
+  },
+  {
+   "line": 142,
+   "text": "Esa es la máquina de matar del título.",
+   "voStart": 634.7,
+   "voEnd": 636.83,
+   "expected": 2.34,
+   "start": 634.58,
+   "end": 637.13
+  },
+  {
+   "line": 143,
+   "text": "No un guerrero furioso que lanza golpes.",
+   "voStart": 637.25,
+   "voEnd": 639.27,
+   "expected": 2.51,
+   "start": 637.13,
+   "end": 639.64
+  },
+  {
+   "line": 144,
+   "text": "Un hombre tranquilo, detrás de un escudo, en una fila de hombres iguales a él, que espera el momento y lanza una estocada corta.",
+   "voStart": 639.76,
+   "voEnd": 647.2,
+   "expected": 7.19,
+   "start": 639.64,
+   "end": 648.1
+  },
+  {
+   "line": 145,
+   "text": "Pero Marco no solo aprendía a usar la espada.",
+   "voStart": 648.22,
+   "voEnd": 650.4,
+   "expected": 2.67,
+   "start": 648.1,
+   "end": 650.68
+  },
+  {
+   "line": 146,
+   "text": "También practicaba con jabalinas más pesadas de lo normal, lanzándolas contra el mismo poste.",
+   "voStart": 650.8,
+   "voEnd": 655.73,
+   "expected": 5.28,
+   "start": 650.68,
+   "end": 656.19
+  },
+  {
+   "line": 147,
+   "text": "Aprendía a tirar piedras con la honda.",
+   "voStart": 656.31,
+   "voEnd": 658.25,
+   "expected": 2.4,
+   "start": 656.19,
+   "end": 658.69
+  },
+  {
+   "line": 148,
+   "text": "Y los más hábiles, entre una tercera y una cuarta parte de los reclutas, se entrenaban además con el arco.",
+   "voStart": 658.81,
+   "voEnd": 664.77,
+   "expected": 5.94,
+   "start": 658.69,
+   "end": 665.4
+  },
+  {
+   "line": 149,
+   "text": "Incluso tenían que aprender a montar de un salto.",
+   "voStart": 665.52,
+   "voEnd": 667.97,
+   "expected": 2.89,
+   "start": 665.4,
+   "end": 668.49
+  },
+  {
+   "line": 150,
+   "text": "Vegecio cuenta que se usaban caballos de madera: primero los reclutas saltaban sin armas, después con todo el equipo, y por los dos lados.",
+   "voStart": 668.61,
+   "voEnd": 676.73,
+   "expected": 7.74,
+   "start": 668.49,
+   "end": 677.04
+  },
+  {
+   "line": 151,
+   "text": "Si Marco pensaba que iba a pasar cuatro meses peleando, se equivocaba.",
+   "voStart": 677.16,
+   "voEnd": 681.04,
+   "expected": 4.14,
+   "start": 677.04,
+   "end": 681.46
+  },
+  {
+   "line": 152,
+   "text": "Una parte enorme de su tiempo la pasaba cavando.",
+   "voStart": 681.58,
+   "voEnd": 684.34,
+   "expected": 2.83,
+   "start": 681.46,
+   "end": 684.86
+  },
+  {
+   "line": 153,
+   "text": "Vegecio dice que los reclutas debían aprender a fortificar un campamento.",
+   "voStart": 684.98,
+   "voEnd": 688.48,
+   "expected": 4.09,
+   "start": 684.86,
+   "end": 688.78
+  },
+  {
+   "line": 154,
+   "text": "Y no era un detalle menor.",
+   "voStart": 688.9,
+   "voEnd": 690.05,
+   "expected": 1.8,
+   "start": 688.78,
+   "end": 690.45
+  },
+  {
+   "line": 155,
+   "text": "Para muchos historiadores modernos, aprender a construir, y a construir deprisa, era una parte básica de la instrucción.",
+   "voStart": 690.57,
+   "voEnd": 696.9,
+   "expected": 7.08,
+   "start": 690.45,
+   "end": 697.69
+  },
+  {
+   "line": 156,
+   "text": "Josefo, que vio a las legiones en acción, se quedó impresionado.",
+   "voStart": 697.81,
+   "voEnd": 701.22,
+   "expected": 4.14,
+   "start": 697.69,
+   "end": 701.65
+  },
+  {
+   "line": 157,
+   "text": "Cuenta que, en cuanto entraban en territorio enemigo, lo primero que hacían los romanos, antes de combatir, era levantar un campamento amurallado.",
+   "voStart": 701.77,
+   "voEnd": 709.36,
+   "expected": 8.55,
+   "start": 701.65,
+   "end": 709.84
+  },
+  {
+   "line": 158,
+   "text": "Allanaban el terreno, lo trazaban en forma cuadrada, levantaban torres a intervalos iguales y abrían cuatro puertas.",
+   "voStart": 709.96,
+   "voEnd": 716.5,
+   "expected": 6.65,
+   "start": 709.84,
+   "end": 716.93
+  },
+  {
+   "line": 159,
+   "text": "Dentro había calles, un mercado y un lugar para juzgar los pleitos.",
+   "voStart": 717.05,
+   "voEnd": 721.15,
+   "expected": 3.98,
+   "start": 716.93,
+   "end": 721.61
+  },
+  {
+   "line": 160,
+   "text": "Josefo lo describe como una ciudad construida de repente.",
+   "voStart": 721.73,
+   "voEnd": 725.21,
+   "expected": 3.32,
+   "start": 721.61,
+   "end": 725.74
+  },
+  {
+   "line": 161,
+   "text": "Y lo más asombroso: según él, la muralla se levantaba más deprisa de lo que nadie podría imaginar.",
+   "voStart": 725.86,
+   "voEnd": 731.64,
+   "expected": 5.61,
+   "start": 725.74,
+   "end": 731.95
+  },
+  {
+   "line": 162,
+   "text": "Si hacía falta, se cavaba además un foso de cuatro codos de profundidad, unos dos metros.",
+   "voStart": 732.07,
+   "voEnd": 737.65,
+   "expected": 5.23,
+   "start": 731.95,
+   "end": 738.15
+  },
+  {
+   "line": 163,
+   "text": "Cada noche, en campaña, un campamento nuevo.",
+   "voStart": 738.27,
+   "voEnd": 741.01,
+   "expected": 3.27,
+   "start": 738.15,
+   "end": 741.37
+  },
+  {
+   "line": 164,
+   "text": "Y cada recluta tenía que saber exactamente qué parte le tocaba.",
+   "voStart": 741.49,
+   "voEnd": 745.3,
+   "expected": 3.54,
+   "start": 741.37,
+   "end": 746.01
+  },
+  {
+   "line": 165,
+   "text": "La arqueología lo confirma.",
+   "voStart": 746.13,
+   "voEnd": 747.35,
+   "expected": 1.96,
+   "start": 746.01,
+   "end": 747.66
+  },
+  {
+   "line": 166,
+   "text": "En muchos lugares del antiguo imperio se han encontrado campos de maniobras, zonas de tiro y las huellas de innumerables campamentos de práctica, a veces muchos en el mismo terreno.",
+   "voStart": 747.78,
+   "voEnd": 757.18,
+   "expected": 9.48,
+   "start": 747.66,
+   "end": 757.61
+  },
+  {
+   "line": 167,
+   "text": "Los soldados los construían solo para entrenarse.",
+   "voStart": 757.73,
+   "voEnd": 760.15,
+   "expected": 3.0,
+   "start": 757.61,
+   "end": 761.14
+  },
+  {
+   "line": 168,
+   "text": "Y si Marco fallaba, ¿qué pasaba?",
+   "voStart": 761.26,
+   "voEnd": 763.68,
+   "expected": 2.34,
+   "start": 761.14,
+   "end": 764.34
+  },
+  {
+   "line": 169,
+   "text": "Los romanos eran famosos por su disciplina.",
+   "voStart": 764.46,
+   "voEnd": 766.63,
+   "expected": 2.67,
+   "start": 764.34,
+   "end": 766.96
+  },
+  {
+   "line": 170,
+   "text": "Y esa disciplina tenía un lado muy oscuro.",
+   "voStart": 767.08,
+   "voEnd": 769.56,
+   "expected": 2.56,
+   "start": 766.96,
+   "end": 770.41
+  },
+  {
+   "line": 171,
+   "text": "Polibio describe un castigo llamado el fustuario.",
+   "voStart": 770.53,
+   "voEnd": 773.25,
+   "expected": 3.0,
+   "start": 770.41,
+   "end": 773.65
+  },
+  {
+   "line": 172,
+   "text": "Se aplicaba, por ejemplo, al centinela que se dormía en su guardia.",
+   "voStart": 773.77,
+   "voEnd": 777.22,
+   "expected": 4.25,
+   "start": 773.65,
+   "end": 777.68
+  },
+  {
+   "line": 173,
+   "text": "Tras un juicio, un tribuno tocaba al condenado con un bastón.",
+   "voStart": 777.8,
+   "voEnd": 781.03,
+   "expected": 3.7,
+   "start": 777.68,
+   "end": 781.48
+  },
+  {
+   "line": 174,
+   "text": "Y entonces todos los soldados del campamento caían sobre él a palos y a pedradas.",
+   "voStart": 781.6,
+   "voEnd": 786.73,
+   "expected": 4.3,
+   "start": 781.48,
+   "end": 787.08
+  },
+  {
+   "line": 175,
+   "text": "Muchas veces moría allí mismo.",
+   "voStart": 787.2,
+   "voEnd": 788.92,
+   "expected": 2.07,
+   "start": 787.08,
+   "end": 789.24
+  },
+  {
+   "line": 176,
+   "text": "Si era una unidad entera la que huía en combate, el castigo podía ser la diezma.",
+   "voStart": 789.36,
+   "voEnd": 793.99,
+   "expected": 4.47,
+   "start": 789.24,
+   "end": 794.5
+  },
+  {
+   "line": 177,
+   "text": "Se formaba a la legión y se sorteaba más o menos a uno de cada diez de los culpables.",
+   "voStart": 794.62,
+   "voEnd": 799.5,
+   "expected": 4.3,
+   "start": 794.5,
+   "end": 799.98
+  },
+  {
+   "line": 178,
+   "text": "Los elegidos eran ejecutados a golpes.",
+   "voStart": 800.1,
+   "voEnd": 802.44,
+   "expected": 2.45,
+   "start": 799.98,
+   "end": 802.95
+  },
+  {
+   "line": 179,
+   "text": "Los demás recibían cebada en lugar de trigo, y tenían que acampar fuera de la protección de los muros.",
+   "voStart": 803.07,
+   "voEnd": 808.48,
+   "expected": 5.5,
+   "start": 802.95,
+   "end": 809.39
+  },
+  {
+   "line": 180,
+   "text": "Josefo añade que entre los romanos había penas de muerte no solo por abandonar la fila, sino incluso por la pereza.",
+   "voStart": 809.51,
+   "voEnd": 816.13,
+   "expected": 6.1,
+   "start": 809.39,
+   "end": 816.9
+  },
+  {
+   "line": 181,
+   "text": "Pero no todo era castigo.",
+   "voStart": 817.02,
+   "voEnd": 818.31,
+   "expected": 1.8,
+   "start": 816.9,
+   "end": 818.58
+  },
+  {
+   "line": 182,
+   "text": "También había recompensas.",
+   "voStart": 818.7,
+   "voEnd": 820.01,
+   "expected": 1.96,
+   "start": 818.58,
+   "end": 820.59
+  },
+  {
+   "line": 183,
+   "text": "Polibio cuenta que, tras una batalla, el general elogiaba en público a los más valientes.",
+   "voStart": 820.71,
+   "voEnd": 825.79,
+   "expected": 5.28,
+   "start": 820.59,
+   "end": 826.31
+  },
+  {
+   "line": 184,
+   "text": "Al que hería a un enemigo le daba una lanza.",
+   "voStart": 826.43,
+   "voEnd": 828.72,
+   "expected": 2.56,
+   "start": 826.31,
+   "end": 829.04
+  },
+  {
+   "line": 185,
+   "text": "Al que mataba y despojaba a uno, una copa o unos adornos para el caballo.",
+   "voStart": 829.16,
+   "voEnd": 833.36,
+   "expected": 4.14,
+   "start": 829.04,
+   "end": 833.84
+  },
+  {
+   "line": 186,
+   "text": "Y al primero en subir a la muralla de una ciudad enemiga, una corona de oro.",
+   "voStart": 833.96,
+   "voEnd": 837.97,
+   "expected": 4.25,
+   "start": 833.84,
+   "end": 838.83
+  },
+  {
+   "line": 187,
+   "text": "¿Y la paga?",
+   "voStart": 838.95,
+   "voEnd": 839.42,
+   "expected": 1.09,
+   "start": 838.83,
+   "end": 840.2
+  },
+  {
+   "line": 188,
+   "text": "En tiempos de Polibio, un soldado de infantería cobraba dos óbolos al día.",
+   "voStart": 840.32,
+   "voEnd": 844.42,
+   "expected": 4.3,
+   "start": 840.2,
+   "end": 844.84
+  },
+  {
+   "line": 189,
+   "text": "Pero de ahí se le descontaban la comida, la ropa y las armas que necesitara.",
+   "voStart": 844.96,
+   "voEnd": 849.26,
+   "expected": 4.3,
+   "start": 844.84,
+   "end": 849.62
+  },
+  {
+   "line": 190,
+   "text": "Ser legionario no te hacía rico.",
+   "voStart": 849.74,
+   "voEnd": 851.68,
+   "expected": 2.12,
+   "start": 849.62,
+   "end": 852.3
+  },
+  {
+   "line": 191,
+   "text": "Y ahora, la trampa del título.",
+   "voStart": 852.42,
+   "voEnd": 854.39,
+   "expected": 2.29,
+   "start": 852.3,
+   "end": 854.91
+  },
+  {
+   "line": 192,
+   "text": "Es verdad que Vegecio habla de cuatro meses de entrenamiento diario.",
+   "voStart": 855.03,
+   "voEnd": 858.4,
+   "expected": 3.81,
+   "start": 854.91,
+   "end": 858.78
+  },
+  {
+   "line": 193,
+   "text": "Pero hay que leerlo con cuidado.",
+   "voStart": 858.9,
+   "voEnd": 860.58,
+   "expected": 2.12,
+   "start": 858.78,
+   "end": 861.01
+  },
+  {
+   "line": 194,
+   "text": "Primero, porque Vegecio no era un soldado que contara lo que había visto.",
+   "voStart": 861.13,
+   "voEnd": 864.81,
+   "expected": 4.25,
+   "start": 861.01,
+   "end": 865.17
+  },
+  {
+   "line": 195,
+   "text": "Escribía a finales del siglo cuarto, en un imperio cristiano y en crisis, y miraba con nostalgia a las legiones de siglos antes.",
+   "voStart": 865.29,
+   "voEnd": 872.54,
+   "expected": 6.97,
+   "start": 865.17,
+   "end": 872.91
+  },
+  {
+   "line": 196,
+   "text": "Su manual es una mezcla de textos más antiguos, de autores como Catón o Frontino, escogidos según sus propias ideas.",
+   "voStart": 873.03,
+   "voEnd": 879.96,
+   "expected": 6.48,
+   "start": 872.91,
+   "end": 880.35
+  },
+  {
+   "line": 197,
+   "text": "Describe un ejército ideal, el que a él le habría gustado recuperar.",
+   "voStart": 880.47,
+   "voEnd": 884.5,
+   "expected": 4.03,
+   "start": 880.35,
+   "end": 885.06
+  },
+  {
+   "line": 198,
+   "text": "Y segundo, y más importante: los cuatro meses eran solo el principio.",
+   "voStart": 885.18,
+   "voEnd": 889.65,
+   "expected": 4.36,
+   "start": 885.06,
+   "end": 890.04
+  },
+  {
+   "line": 199,
+   "text": "Después de recibir su marca y hacer el juramento, Marco no dejaba de entrenarse.",
+   "voStart": 890.16,
+   "voEnd": 894.54,
+   "expected": 4.58,
+   "start": 890.04,
+   "end": 894.9
+  },
+  {
+   "line": 200,
+   "text": "Nunca.",
+   "voStart": 895.02,
+   "voEnd": 895.55,
+   "expected": 0.98,
+   "start": 894.9,
+   "end": 895.98
+  },
+  {
+   "line": 201,
+   "text": "Josefo lo explica mejor que nadie.",
+   "voStart": 896.1,
+   "voEnd": 897.67,
+   "expected": 2.23,
+   "start": 895.98,
+   "end": 898.04
+  },
+  {
+   "line": 202,
+   "text": "Dice que los romanos no esperan a que llegue la guerra para aprender a usar las armas.",
+   "voStart": 898.16,
+   "voEnd": 902.03,
+   "expected": 4.47,
+   "start": 898.04,
+   "end": 902.33
+  },
+  {
+   "line": 203,
+   "text": "Que cada soldado se ejercita todos los días con tanto empeño como si estuviera en guerra.",
+   "voStart": 902.45,
+   "voEnd": 907.48,
+   "expected": 4.69,
+   "start": 902.33,
+   "end": 907.97
+  },
+  {
+   "line": 204,
+   "text": "Y que por eso aguantan tan bien el cansancio de las batallas: ni el desorden, ni el miedo, ni el trabajo los hacen salir de su sitio.",
+   "voStart": 908.09,
+   "voEnd": 915.95,
+   "expected": 7.3,
+   "start": 907.97,
+   "end": 916.78
+  },
+  {
+   "line": 205,
+   "text": "Así que la máquina de matar no se fabricaba en cuatro meses.",
+   "voStart": 916.9,
+   "voEnd": 920.06,
+   "expected": 3.32,
+   "start": 916.78,
+   "end": 920.28
+  },
+  {
+   "line": 206,
+   "text": "Se empezaba a fabricar en cuatro meses.",
+   "voStart": 920.4,
+   "voEnd": 922.98,
+   "expected": 2.45,
+   "start": 920.28,
+   "end": 923.36
+  },
+  {
+   "line": 207,
+   "text": "Y luego se mantenía engrasada durante veinte o veinticinco años de servicio.",
+   "voStart": 923.48,
+   "voEnd": 927.84,
+   "expected": 4.19,
+   "start": 923.36,
+   "end": 928.73
+  },
+  {
+   "line": 208,
+   "text": "Por cierto, la legión de Marco existió de verdad.",
+   "voStart": 928.85,
+   "voEnd": 931.25,
+   "expected": 3.16,
+   "start": 928.73,
+   "end": 931.74
+  },
+  {
+   "line": 209,
+   "text": "La Legión Séptima Gémina fue creada en Hispania en el año 68 por Galba, que se rebelaba contra Nerón.",
+   "voStart": 931.86,
+   "voEnd": 937.75,
+   "expected": 6.1,
+   "start": 931.74,
+   "end": 938.31
+  },
+  {
+   "line": 210,
+   "text": "Desde el año 74 se instaló en el norte de la península.",
+   "voStart": 938.43,
+   "voEnd": 941.46,
+   "expected": 3.7,
+   "start": 938.31,
+   "end": 941.9
+  },
+  {
+   "line": 211,
+   "text": "Y allí se quedó unos trescientos años, hasta finales del siglo cuarto.",
+   "voStart": 942.02,
+   "voEnd": 945.7,
+   "expected": 4.14,
+   "start": 941.9,
+   "end": 946.24
+  },
+  {
+   "line": 212,
+   "text": "Tanto tiempo, que la ciudad que creció junto a su campamento todavía lleva su nombre.",
+   "voStart": 946.36,
+   "voEnd": 950.72,
+   "expected": 4.79,
+   "start": 946.24,
+   "end": 951.23
+  },
+  {
+   "line": 213,
+   "text": "Legio.",
+   "voStart": 951.35,
+   "voEnd": 951.78,
+   "expected": 0.98,
+   "start": 951.23,
+   "end": 952.35
+  },
+  {
+   "line": 214,
+   "text": "León.",
+   "voStart": 952.47,
+   "voEnd": 952.91,
+   "expected": 0.93,
+   "start": 952.35,
+   "end": 953.83
+  },
+  {
+   "line": 215,
+   "text": "Un campesino de dieciocho años.",
+   "voStart": 953.95,
+   "voEnd": 955.81,
+   "expected": 2.12,
+   "start": 953.83,
+   "end": 956.13
+  },
+  {
+   "line": 216,
+   "text": "Cuatro meses de marchas, postes, palas y castigos.",
+   "voStart": 956.25,
+   "voEnd": 959.94,
+   "expected": 3.54,
+   "start": 956.13,
+   "end": 960.31
+  },
+  {
+   "line": 217,
+   "text": "Y después, toda una vida de entrenamiento.",
+   "voStart": 960.43,
+   "voEnd": 963.02,
+   "expected": 2.89,
+   "start": 960.31,
+   "end": 963.39
+  },
+  {
+   "line": 218,
+   "text": "Esa fue una de las grandes armas de Roma.",
+   "voStart": 963.51,
+   "voEnd": 965.83,
+   "expected": 2.45,
+   "start": 963.39,
+   "end": 966.1
+  },
+  {
+   "line": 219,
+   "text": "No una espada mágica, ni un general genial.",
+   "voStart": 966.22,
+   "voEnd": 968.72,
+   "expected": 2.89,
+   "start": 966.1,
+   "end": 969.21
+  },
+  {
+   "line": 220,
+   "text": "Una rutina.",
+   "voStart": 969.33,
+   "voEnd": 970.08,
+   "expected": 1.2,
+   "start": 969.21,
+   "end": 970.57
+  },
+  {
+   "line": 221,
+   "text": "La misma, día tras día, en cientos de campamentos repartidos desde Britania hasta Siria, y también aquí, en Hispania.",
+   "voStart": 970.69,
+   "voEnd": 978.17,
+   "expected": 7.14,
+   "start": 970.57,
+   "end": 978.71
+  },
+  {
+   "line": 222,
+   "text": "Josefo lo resumió en una frase que se ha citado durante casi dos mil años: no se equivocaría quien llamara a sus ejercicios batallas sin sangre, y a sus batallas, ejercicios con sangre.",
+   "voStart": 978.83,
+   "voEnd": 990.06,
+   "expected": 9.81,
+   "start": 978.71,
+   "end": 990.8
+  },
+  {
+   "line": 223,
+   "text": "Ahora te pregunto a ti: ¿crees que habrías aguantado los cuatro meses de Marco?",
+   "voStart": 990.92,
+   "voEnd": 995.09,
+   "expected": 4.47,
+   "start": 990.8,
+   "end": 995.59
+  },
+  {
+   "line": 224,
+   "text": "¿Y qué parte te parece más dura: la marcha, el poste o la pala?",
+   "voStart": 995.71,
+   "voEnd": 999.82,
+   "expected": 3.87,
+   "start": 995.59,
+   "end": 1000.23
+  },
+  {
+   "line": 225,
+   "text": "Déjamelo en los comentarios.",
+   "voStart": 1000.35,
+   "voEnd": 1001.51,
+   "expected": 2.02,
+   "start": 1000.23,
+   "end": 1002.06
+  },
+  {
+   "line": 226,
+   "text": "Si te ha gustado este vídeo, suscríbete a Hispania Cotidiana, dale a me gusta, y nos vemos en el próximo.",
+   "voStart": 1002.18,
+   "voEnd": 1007.25,
+   "expected": 6.16,
+   "start": 1002.06,
+   "end": 1007.45
+  },
+  {
+   "line": 227,
+   "text": "Hasta pronto.",
+   "voStart": 1007.57,
+   "voEnd": 1008.12,
+   "expected": 1.31,
+   "start": 1007.45,
+   "end": 1008.28
+  }
+ ]
+}

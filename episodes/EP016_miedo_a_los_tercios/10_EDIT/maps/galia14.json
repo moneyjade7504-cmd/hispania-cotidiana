@@ -1,0 +1,4 @@
+{"bbox": [1.0, 48.9, 7.6, 51.6], "relief": 0.75, "rivers": ["Meuse","Scheldt","Sambre","Moselle","Oise","Rhine","Somme"],
+ "labels": [{"text": "NERVIOS", "lon": 3.75, "lat": 50.75, "size": 34, "style": "people", "spacing": 3}, {"text": "EBURONES", "lon": 5.95, "lat": 51.15, "size": 28, "style": "people", "spacing": 3}, {"text": "GALIA BELGA", "lon": 3.4, "lat": 49.35, "size": 32, "style": "region", "spacing": 4}, {"text": "GERMANIA", "lon": 7.0, "lat": 50.75, "size": 24, "style": "region", "spacing": 2}],
+ "places": [{"name": "César", "lon": 2.30, "lat": 49.89, "kind": "camp"}, {"name": "Quinto Cicerón", "lon": 4.55, "lat": 50.42, "kind": "camp"}, {"name": "Sabino y Cota", "lon": 5.46, "lat": 50.78, "kind": "camp"}],
+ "title": ["La Galia Belga", "invierno del 54 a. C."], "note": "Ubicaciones aproximadas", "compass": true}

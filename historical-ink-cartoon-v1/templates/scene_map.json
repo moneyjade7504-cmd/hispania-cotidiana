@@ -1,0 +1,105 @@
+{
+  "schema_version": "1.0",
+  "project": "example_pilot",
+  "resolution": [
+    1920,
+    1080
+  ],
+  "fps": 24,
+  "timing_status": "ESTIMATED",
+  "scenes": [
+    {
+      "scene_id": "S001",
+      "start": 0.0,
+      "end": 3.0,
+      "timing_status": "ESTIMATED",
+      "narration_es": "¿Qué puede contarnos una moneda sobre el poder?",
+      "scene_type": "HOOK",
+      "period": "illustrative, not dated",
+      "location": "parchment stage",
+      "source_ids": [],
+      "claim_status": "illustrative question",
+      "layers": [
+        {
+          "id": "bg",
+          "asset_id": "paper_01",
+          "z": 0,
+          "position": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "id": "host",
+          "asset_id": "narrator_01_front",
+          "z": 50,
+          "position": [
+            0.33,
+            0.66
+          ]
+        },
+        {
+          "id": "question",
+          "asset_id": "question_mark_01",
+          "z": 80,
+          "position": [
+            0.71,
+            0.38
+          ]
+        }
+      ],
+      "primary_action": "Narrator raises eyebrow; question mark appears on question stress.",
+      "on_screen_text_es": null,
+      "camera": {
+        "preset": "push_in",
+        "zoom_start": 1.0,
+        "zoom_end": 1.04
+      },
+      "transition_out": "hard_cut",
+      "qc_flags": [
+        "actual voice and rig pending"
+      ]
+    },
+    {
+      "scene_id": "S002",
+      "start": 3.0,
+      "end": 7.5,
+      "timing_status": "ESTIMATED",
+      "narration_es": "Observemos primero sus símbolos.",
+      "scene_type": "DETAIL",
+      "period": "illustrative, not dated",
+      "location": "archive desk",
+      "source_ids": [],
+      "claim_status": "illustrative",
+      "layers": [
+        {
+          "id": "desk",
+          "asset_id": "archive_desk_01",
+          "z": 0,
+          "position": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "id": "coin",
+          "asset_id": "coin_generic_01",
+          "z": 50,
+          "position": [
+            0.5,
+            0.48
+          ]
+        }
+      ],
+      "primary_action": "Coin appears and emblem is highlighted.",
+      "on_screen_text_es": "SÍMBOLOS",
+      "camera": {
+        "preset": "static"
+      },
+      "transition_out": "hard_cut",
+      "qc_flags": [
+        "replace generic coin with verified period coin for actual documentary"
+      ]
+    }
+  ]
+}

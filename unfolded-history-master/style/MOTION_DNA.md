@@ -1,0 +1,2 @@
+# Motion DNA
+Hybrid animation: limited cutout + face swaps + selective frame-by-frame + motion graphics. 25fps master default; on twos ~12.5fps look. Motion is motivated by speech, emotion, causal changes. Use idle, blink, hand gesture, head turn, pose swap, camera push/pan, reveal, parallax, purposeful impact. Avoid jitter, constant bouncing, randomly shifting camera, excessive shake or AI morph. Hold information long enough to read; map movement must follow data. Keep source layer names stable.

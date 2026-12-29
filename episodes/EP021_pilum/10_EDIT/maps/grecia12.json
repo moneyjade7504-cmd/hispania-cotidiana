@@ -1,0 +1,4 @@
+{"bbox": [17.5, 35.6, 30.5, 42.4], "relief": 0.9, "rivers": [],
+ "labels": [{"text": "IMPERIO PERSA", "lon": 28.6, "lat": 39.1, "size": 30, "style": "region"}, {"text": "Mar Egeo", "lon": 25.2, "lat": 38.6, "size": 24, "style": "sea"}],
+ "places": [{"name": "Atenas", "lon": 23.73, "lat": 37.98, "kind": "city"}, {"name": "Esparta", "lon": 22.43, "lat": 37.07, "kind": "city"}, {"name": "Termópilas", "lon": 22.54, "lat": 38.80, "kind": "battle"}, {"name": "Tebas", "lon": 23.32, "lat": 38.32, "kind": "city"}],
+ "title": ["Grecia", "480 a. C."], "compass": true}

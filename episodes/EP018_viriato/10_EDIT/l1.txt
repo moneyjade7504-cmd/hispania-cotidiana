@@ -1,0 +1,13 @@
+ERR h_operacion  crowd(pen, tt, men, md, rate=rate)
+  File "D:\claude\episodes\EP018_viriato\10_EDIT\act3.py", line 408, in crowd
+    im, (ax, ay) = sprite(who, psi, act, ph, n_ph, hq, key, kw); k = h / hq
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\claude\episodes\EP018_viriato\10_EDIT\act3.py", line 391, in sprite
+    else: f.draw(p, ph / n_ph * per, 10, key)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\claude\episodes\EP018_viriato\10_EDIT\act3.py", line 296, in draw
+    P, W_ = ACT[a](k, t if not k.get("route") else t, s, wp)
+            ~~~^^^
+KeyError: 'march'
+
+sheets 2

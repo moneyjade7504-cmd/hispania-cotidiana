@@ -1,0 +1,1913 @@
+{
+ "total": 1017.18,
+ "lines": [
+  {
+   "line": 1,
+   "text": "Año 36 antes de Cristo.",
+   "voStart": 0.12,
+   "voEnd": 2.46,
+   "expected": 2.38,
+   "start": 0.0,
+   "end": 2.65
+  },
+  {
+   "line": 2,
+   "text": "En algún lugar de las montañas entre Armenia y el actual Irán, un ejército romano se retira.",
+   "voStart": 2.77,
+   "voEnd": 7.95,
+   "expected": 5.14,
+   "start": 2.65,
+   "end": 8.4
+  },
+  {
+   "line": 3,
+   "text": "Lo manda Marco Antonio, el mismo que años después acabaría en Egipto junto a Cleopatra.",
+   "voStart": 8.52,
+   "voEnd": 12.94,
+   "expected": 4.97,
+   "start": 8.4,
+   "end": 13.46
+  },
+  {
+   "line": 4,
+   "text": "De repente, el cielo se oscurece.",
+   "voStart": 13.58,
+   "voEnd": 15.65,
+   "expected": 2.49,
+   "start": 13.46,
+   "end": 16.34
+  },
+  {
+   "line": 5,
+   "text": "No son nubes.",
+   "voStart": 16.46,
+   "voEnd": 17.24,
+   "expected": 1.27,
+   "start": 16.34,
+   "end": 17.64
+  },
+  {
+   "line": 6,
+   "text": "Son flechas.",
+   "voStart": 17.76,
+   "voEnd": 18.69,
+   "expected": 1.27,
+   "start": 17.64,
+   "end": 18.96
+  },
+  {
+   "line": 7,
+   "text": "Miles de flechas lanzadas por los arqueros a caballo del Imperio parto, los mejores tiradores de su tiempo.",
+   "voStart": 19.08,
+   "voEnd": 25.16,
+   "expected": 5.91,
+   "start": 18.96,
+   "end": 25.7
+  },
+  {
+   "line": 8,
+   "text": "Y entonces los romanos hacen algo extraño.",
+   "voStart": 25.82,
+   "voEnd": 27.91,
+   "expected": 2.65,
+   "start": 25.7,
+   "end": 28.33
+  },
+  {
+   "line": 9,
+   "text": "Juntan los escudos, los levantan por encima de la cabeza y se arrodillan.",
+   "voStart": 28.45,
+   "voEnd": 32.61,
+   "expected": 4.31,
+   "start": 28.33,
+   "end": 33.11
+  },
+  {
+   "line": 10,
+   "text": "Uno junto a otro.",
+   "voStart": 33.23,
+   "voEnd": 34.2,
+   "expected": 1.44,
+   "start": 33.11,
+   "end": 34.61
+  },
+  {
+   "line": 11,
+   "text": "Inmóviles.",
+   "voStart": 34.73,
+   "voEnd": 35.49,
+   "expected": 1.22,
+   "start": 34.61,
+   "end": 36.22
+  },
+  {
+   "line": 12,
+   "text": "Los partos ven a miles de hombres en el suelo y creen que están heridos, agotados, a punto de rendirse.",
+   "voStart": 36.34,
+   "voEnd": 42.0,
+   "expected": 5.86,
+   "start": 36.22,
+   "end": 42.53
+  },
+  {
+   "line": 13,
+   "text": "Tiran los arcos, bajan de los caballos y sacan los puñales para rematarlos de cerca.",
+   "voStart": 42.65,
+   "voEnd": 47.19,
+   "expected": 4.81,
+   "start": 42.53,
+   "end": 47.62
+  },
+  {
+   "line": 14,
+   "text": "Es justo lo que esperaban los romanos.",
+   "voStart": 47.74,
+   "voEnd": 49.9,
+   "expected": 2.43,
+   "start": 47.62,
+   "end": 50.21
+  },
+  {
+   "line": 15,
+   "text": "A una orden, se levantan todos a la vez, extienden la línea y caen sobre unos enemigos que ya no llevan armadura ni arcos en las manos.",
+   "voStart": 50.33,
+   "voEnd": 58.33,
+   "expected": 7.24,
+   "start": 50.21,
+   "end": 59.41
+  },
+  {
+   "line": 16,
+   "text": "La matanza es enorme.",
+   "voStart": 59.53,
+   "voEnd": 61.35,
+   "expected": 1.66,
+   "start": 59.41,
+   "end": 62.2
+  },
+  {
+   "line": 17,
+   "text": "Este episodio no es una leyenda moderna.",
+   "voStart": 62.32,
+   "voEnd": 64.74,
+   "expected": 2.54,
+   "start": 62.2,
+   "end": 65.08
+  },
+  {
+   "line": 18,
+   "text": "Lo cuentan dos autores antiguos, Casio Dion y Plutarco.",
+   "voStart": 65.2,
+   "voEnd": 68.41,
+   "expected": 3.54,
+   "start": 65.08,
+   "end": 69.07
+  },
+  {
+   "line": 19,
+   "text": "Y la formación que salvó a aquellos soldados tenía un nombre muy sencillo: la tortuga.",
+   "voStart": 69.19,
+   "voEnd": 73.91,
+   "expected": 4.92,
+   "start": 69.07,
+   "end": 74.41
+  },
+  {
+   "line": 20,
+   "text": "En latín, testudo.",
+   "voStart": 74.53,
+   "voEnd": 75.91,
+   "expected": 1.82,
+   "start": 74.41,
+   "end": 76.76
+  },
+  {
+   "line": 21,
+   "text": "En este vídeo vamos a ver cómo se formaba la tortuga, de qué estaban hechos los escudos que la hacían posible, si de verdad las flechas rebotaban en ella, y también, porque esta historia tiene su lado oscuro, las veces en que la tortuga no sirvió de nada.",
+   "voStart": 76.88,
+   "voEnd": 91.05,
+   "expected": 13.53,
+   "start": 76.76,
+   "end": 92.77
+  },
+  {
+   "line": 22,
+   "text": "Empecemos por lo básico.",
+   "voStart": 92.89,
+   "voEnd": 94.02,
+   "expected": 1.82,
+   "start": 92.77,
+   "end": 94.46
+  },
+  {
+   "line": 23,
+   "text": "¿Qué era exactamente la tortuga?",
+   "voStart": 94.58,
+   "voEnd": 96.61,
+   "expected": 2.15,
+   "start": 94.46,
+   "end": 97.42
+  },
+  {
+   "line": 24,
+   "text": "El historiador Casio Dion, que escribió a comienzos del siglo tercero, la describe con bastante detalle.",
+   "voStart": 97.54,
+   "voEnd": 102.92,
+   "expected": 6.13,
+   "start": 97.42,
+   "end": 103.36
+  },
+  {
+   "line": 25,
+   "text": "En el centro se colocaba todo lo que había que proteger: los animales de carga, las tropas ligeras y la caballería.",
+   "voStart": 103.48,
+   "voEnd": 109.78,
+   "expected": 6.46,
+   "start": 103.36,
+   "end": 110.27
+  },
+  {
+   "line": 26,
+   "text": "Alrededor, formando un rectángulo, se ponían los legionarios con escudos grandes y curvos, mirando hacia fuera.",
+   "voStart": 110.39,
+   "voEnd": 116.66,
+   "expected": 6.79,
+   "start": 110.27,
+   "end": 117.0
+  },
+  {
+   "line": 27,
+   "text": "Y dentro, otros soldados levantaban sus escudos por encima de las cabezas de todos.",
+   "voStart": 117.12,
+   "voEnd": 121.64,
+   "expected": 4.81,
+   "start": 117.0,
+   "end": 122.08
+  },
+  {
+   "line": 28,
+   "text": "El resultado, según Dion, era que desde fuera solo se veían escudos.",
+   "voStart": 122.2,
+   "voEnd": 126.52,
+   "expected": 4.36,
+   "start": 122.08,
+   "end": 126.79
+  },
+  {
+   "line": 29,
+   "text": "Ni una cara, ni un brazo, ni un hueco.",
+   "voStart": 126.91,
+   "voEnd": 129.55,
+   "expected": 2.87,
+   "start": 126.79,
+   "end": 129.89
+  },
+  {
+   "line": 30,
+   "text": "Los proyectiles no tenían por dónde entrar.",
+   "voStart": 130.01,
+   "voEnd": 132.36,
+   "expected": 2.71,
+   "start": 129.89,
+   "end": 133.25
+  },
+  {
+   "line": 31,
+   "text": "Plutarco, que escribió algo antes, a finales del siglo primero, lo describe desde otro ángulo.",
+   "voStart": 133.37,
+   "voEnd": 138.54,
+   "expected": 5.91,
+   "start": 133.25,
+   "end": 139.02
+  },
+  {
+   "line": 32,
+   "text": "Cuenta que los portadores de escudo de la primera fila hincaban una rodilla en el suelo y ponían el escudo delante, y que los de detrás levantaban los suyos por encima.",
+   "voStart": 139.14,
+   "voEnd": 147.85,
+   "expected": 8.56,
+   "start": 139.02,
+   "end": 148.31
+  },
+  {
+   "line": 33,
+   "text": "Visto desde fuera, dice, aquello parecía un tejado.",
+   "voStart": 148.43,
+   "voEnd": 152.01,
+   "expected": 3.65,
+   "start": 148.31,
+   "end": 152.45
+  },
+  {
+   "line": 34,
+   "text": "Y añade que era la protección más segura contra las flechas.",
+   "voStart": 152.57,
+   "voEnd": 155.86,
+   "expected": 3.42,
+   "start": 152.45,
+   "end": 156.14
+  },
+  {
+   "line": 35,
+   "text": "Pero lo más sorprendente es lo que Dion dice sobre su resistencia.",
+   "voStart": 156.26,
+   "voEnd": 160.0,
+   "expected": 3.7,
+   "start": 156.14,
+   "end": 160.39
+  },
+  {
+   "line": 36,
+   "text": "Asegura que la tortuga era tan fuerte que los hombres podían caminar por encima.",
+   "voStart": 160.51,
+   "voEnd": 165.34,
+   "expected": 4.36,
+   "start": 160.39,
+   "end": 165.76
+  },
+  {
+   "line": 37,
+   "text": "Y que, cuando había que cruzar un barranco estrecho, incluso los caballos y los carros podían pasar sobre ella.",
+   "voStart": 165.88,
+   "voEnd": 172.26,
+   "expected": 6.35,
+   "start": 165.76,
+   "end": 172.68
+  },
+  {
+   "line": 38,
+   "text": "Puede sonar exagerado.",
+   "voStart": 172.8,
+   "voEnd": 174.16,
+   "expected": 1.77,
+   "start": 172.68,
+   "end": 174.6
+  },
+  {
+   "line": 39,
+   "text": "Pero hay otro autor que cuenta algo parecido.",
+   "voStart": 174.72,
+   "voEnd": 177.2,
+   "expected": 2.76,
+   "start": 174.6,
+   "end": 177.68
+  },
+  {
+   "line": 40,
+   "text": "Tito Livio, el gran historiador de Roma, describe un ejercicio que se hacía en los juegos públicos.",
+   "voStart": 177.8,
+   "voEnd": 183.18,
+   "expected": 5.8,
+   "start": 177.68,
+   "end": 183.58
+  },
+  {
+   "line": 41,
+   "text": "Grupos de unos sesenta jóvenes formaban en filas con los escudos juntos sobre la cabeza.",
+   "voStart": 183.7,
+   "voEnd": 189.15,
+   "expected": 4.75,
+   "start": 183.58,
+   "end": 189.62
+  },
+  {
+   "line": 42,
+   "text": "La primera fila, de pie.",
+   "voStart": 189.74,
+   "voEnd": 191.07,
+   "expected": 2.04,
+   "start": 189.62,
+   "end": 191.44
+  },
+  {
+   "line": 43,
+   "text": "La segunda, algo agachada.",
+   "voStart": 191.56,
+   "voEnd": 193.1,
+   "expected": 2.21,
+   "start": 191.44,
+   "end": 193.47
+  },
+  {
+   "line": 44,
+   "text": "La tercera y la cuarta, más todavía.",
+   "voStart": 193.59,
+   "voEnd": 195.64,
+   "expected": 2.6,
+   "start": 193.47,
+   "end": 195.93
+  },
+  {
+   "line": 45,
+   "text": "Y la última, de rodillas.",
+   "voStart": 196.05,
+   "voEnd": 197.65,
+   "expected": 2.1,
+   "start": 195.93,
+   "end": 198.08
+  },
+  {
+   "line": 46,
+   "text": "Así se formaba una tortuga inclinada, como el tejado de una casa.",
+   "voStart": 198.2,
+   "voEnd": 201.73,
+   "expected": 3.92,
+   "start": 198.08,
+   "end": 202.26
+  },
+  {
+   "line": 47,
+   "text": "Y entonces dos hombres armados subían por encima y se ponían a luchar entre ellos sobre los escudos, saltando de un lado a otro como si estuvieran en tierra firme.",
+   "voStart": 202.38,
+   "voEnd": 211.62,
+   "expected": 8.34,
+   "start": 202.26,
+   "end": 212.16
+  },
+  {
+   "line": 48,
+   "text": "Livio dice que aquello era más un espectáculo que un ejercicio militar.",
+   "voStart": 212.28,
+   "voEnd": 215.92,
+   "expected": 3.98,
+   "start": 212.16,
+   "end": 216.29
+  },
+  {
+   "line": 49,
+   "text": "Pero en el año 169 antes de Cristo, durante una guerra en Macedonia, los romanos usaron una versión modificada en el asedio de una ciudad llamada Heraclea.",
+   "voStart": 216.41,
+   "voEnd": 226.03,
+   "expected": 9.34,
+   "start": 216.29,
+   "end": 226.51
+  },
+  {
+   "line": 50,
+   "text": "Convirtieron la tortuga en una rampa humana para que los soldados subieran a las murallas.",
+   "voStart": 226.63,
+   "voEnd": 231.36,
+   "expected": 4.86,
+   "start": 226.51,
+   "end": 232.68
+  },
+  {
+   "line": 51,
+   "text": "La tortuga funcionaba por dos razones.",
+   "voStart": 232.8,
+   "voEnd": 234.92,
+   "expected": 2.49,
+   "start": 232.68,
+   "end": 235.15
+  },
+  {
+   "line": 52,
+   "text": "La primera era la disciplina, y hablaremos de ella enseguida.",
+   "voStart": 235.27,
+   "voEnd": 238.38,
+   "expected": 3.81,
+   "start": 235.15,
+   "end": 238.77
+  },
+  {
+   "line": 53,
+   "text": "La segunda era el escudo.",
+   "voStart": 238.89,
+   "voEnd": 240.75,
+   "expected": 1.82,
+   "start": 238.77,
+   "end": 241.46
+  },
+  {
+   "line": 54,
+   "text": "El escudo del legionario se llamaba scutum.",
+   "voStart": 241.58,
+   "voEnd": 244.22,
+   "expected": 2.71,
+   "start": 241.46,
+   "end": 244.6
+  },
+  {
+   "line": 55,
+   "text": "Y no era una simple tabla de madera.",
+   "voStart": 244.72,
+   "voEnd": 246.63,
+   "expected": 2.26,
+   "start": 244.6,
+   "end": 247.1
+  },
+  {
+   "line": 56,
+   "text": "El historiador griego Polibio, que conoció de cerca el ejército romano en el siglo segundo antes de Cristo, explica cómo se hacía en su época.",
+   "voStart": 247.22,
+   "voEnd": 254.96,
+   "expected": 7.73,
+   "start": 247.1,
+   "end": 255.54
+  },
+  {
+   "line": 57,
+   "text": "Se pegaban dos tablas de madera, se cubrían con una tela y después con piel de becerro.",
+   "voStart": 255.66,
+   "voEnd": 260.88,
+   "expected": 4.86,
+   "start": 255.54,
+   "end": 261.42
+  },
+  {
+   "line": 58,
+   "text": "Los bordes de arriba y de abajo se reforzaban con hierro, y en el centro llevaba una pieza metálica abombada, el umbo.",
+   "voStart": 261.54,
+   "voEnd": 268.65,
+   "expected": 6.57,
+   "start": 261.42,
+   "end": 269.1
+  },
+  {
+   "line": 59,
+   "text": "Medía unos setenta y seis centímetros de ancho y alrededor de un metro veinte de alto.",
+   "voStart": 269.22,
+   "voEnd": 273.98,
+   "expected": 4.59,
+   "start": 269.1,
+   "end": 274.33
+  },
+  {
+   "line": 60,
+   "text": "Y era curvo, como si abrazara el cuerpo.",
+   "voStart": 274.45,
+   "voEnd": 277.24,
+   "expected": 2.76,
+   "start": 274.33,
+   "end": 277.69
+  },
+  {
+   "line": 61,
+   "text": "Pero el mejor ejemplo que conservamos no viene de un libro.",
+   "voStart": 277.81,
+   "voEnd": 280.67,
+   "expected": 3.37,
+   "start": 277.69,
+   "end": 281.02
+  },
+  {
+   "line": 62,
+   "text": "Viene de la arqueología.",
+   "voStart": 281.14,
+   "voEnd": 282.61,
+   "expected": 1.82,
+   "start": 281.02,
+   "end": 283.1
+  },
+  {
+   "line": 63,
+   "text": "En Dura Europos, una ciudad romana a orillas del Éufrates, en la actual Siria, apareció un escudo rectangular casi completo.",
+   "voStart": 283.22,
+   "voEnd": 290.5,
+   "expected": 7.29,
+   "start": 283.1,
+   "end": 290.95
+  },
+  {
+   "line": 64,
+   "text": "Hoy se considera el ejemplar mejor conservado que tenemos.",
+   "voStart": 291.07,
+   "voEnd": 294.38,
+   "expected": 3.42,
+   "start": 290.95,
+   "end": 294.72
+  },
+  {
+   "line": 65,
+   "text": "Y su construcción es fascinante.",
+   "voStart": 294.84,
+   "voEnd": 297.26,
+   "expected": 2.21,
+   "start": 294.72,
+   "end": 297.66
+  },
+  {
+   "line": 66,
+   "text": "Está hecho con tiras de madera muy finas, de entre treinta y ochenta milímetros de ancho y apenas uno o dos milímetros de grosor.",
+   "voStart": 297.78,
+   "voEnd": 305.51,
+   "expected": 6.79,
+   "start": 297.66,
+   "end": 305.89
+  },
+  {
+   "line": 67,
+   "text": "Esas tiras se colocaban en tres capas, una sobre otra, hasta formar una plancha de unos cinco o seis milímetros.",
+   "voStart": 306.01,
+   "voEnd": 312.69,
+   "expected": 6.35,
+   "start": 305.89,
+   "end": 313.03
+  },
+  {
+   "line": 68,
+   "text": "Después se cubría con tela y cuero.",
+   "voStart": 313.15,
+   "voEnd": 315.4,
+   "expected": 2.26,
+   "start": 313.03,
+   "end": 315.82
+  },
+  {
+   "line": 69,
+   "text": "Si te suena, es porque se parece mucho a lo que hoy llamamos contrachapado.",
+   "voStart": 315.94,
+   "voEnd": 320.09,
+   "expected": 4.36,
+   "start": 315.82,
+   "end": 320.54
+  },
+  {
+   "line": 70,
+   "text": "Capas finas de madera pegadas entre sí, más resistentes juntas que una tabla maciza del mismo grosor.",
+   "voStart": 320.66,
+   "voEnd": 326.6,
+   "expected": 5.63,
+   "start": 320.54,
+   "end": 326.99
+  },
+  {
+   "line": 71,
+   "text": "Además, al ser curvo, el escudo de Dura medía unos ciento cinco centímetros de alto y su curva tenía una profundidad de unos treinta centímetros.",
+   "voStart": 327.11,
+   "voEnd": 336.2,
+   "expected": 7.9,
+   "start": 326.99,
+   "end": 336.98
+  },
+  {
+   "line": 72,
+   "text": "¿Cuánto pesaba algo así?",
+   "voStart": 337.1,
+   "voEnd": 338.4,
+   "expected": 1.77,
+   "start": 336.98,
+   "end": 339.77
+  },
+  {
+   "line": 73,
+   "text": "Las estimaciones hablan de unos diez kilos.",
+   "voStart": 339.89,
+   "voEnd": 342.52,
+   "expected": 2.71,
+   "start": 339.77,
+   "end": 342.95
+  },
+  {
+   "line": 74,
+   "text": "Diez kilos que un legionario tenía que sostener con un solo brazo, a veces durante horas.",
+   "voStart": 343.07,
+   "voEnd": 348.65,
+   "expected": 5.03,
+   "start": 342.95,
+   "end": 349.29
+  },
+  {
+   "line": 75,
+   "text": "Y el scutum no era solo defensivo.",
+   "voStart": 349.41,
+   "voEnd": 351.38,
+   "expected": 2.21,
+   "start": 349.29,
+   "end": 351.75
+  },
+  {
+   "line": 76,
+   "text": "El umbo metálico del centro se podía usar para golpear al enemigo en la cara.",
+   "voStart": 351.87,
+   "voEnd": 355.85,
+   "expected": 4.14,
+   "start": 351.75,
+   "end": 356.28
+  },
+  {
+   "line": 77,
+   "text": "Un escudo que también era un arma.",
+   "voStart": 356.4,
+   "voEnd": 358.34,
+   "expected": 2.21,
+   "start": 356.28,
+   "end": 359.18
+  },
+  {
+   "line": 78,
+   "text": "Con el tiempo, la forma fue cambiando.",
+   "voStart": 359.3,
+   "voEnd": 361.19,
+   "expected": 2.71,
+   "start": 359.18,
+   "end": 361.58
+  },
+  {
+   "line": 79,
+   "text": "Al principio era ovalado.",
+   "voStart": 361.7,
+   "voEnd": 363.15,
+   "expected": 1.88,
+   "start": 361.58,
+   "end": 363.54
+  },
+  {
+   "line": 80,
+   "text": "A comienzos del Imperio se volvió rectangular, el escudo que todos imaginamos cuando pensamos en un legionario.",
+   "voStart": 363.66,
+   "voEnd": 369.1,
+   "expected": 6.19,
+   "start": 363.54,
+   "end": 369.63
+  },
+  {
+   "line": 81,
+   "text": "Y más tarde volvió a ser ovalado o redondo.",
+   "voStart": 369.75,
+   "voEnd": 372.23,
+   "expected": 2.6,
+   "start": 369.63,
+   "end": 373.49
+  },
+  {
+   "line": 82,
+   "text": "Y ahora, la pregunta del título.",
+   "voStart": 373.61,
+   "voEnd": 375.6,
+   "expected": 2.43,
+   "start": 373.49,
+   "end": 376.13
+  },
+  {
+   "line": 83,
+   "text": "¿De verdad las flechas rebotaban en la tortuga?",
+   "voStart": 376.25,
+   "voEnd": 378.81,
+   "expected": 2.82,
+   "start": 376.13,
+   "end": 379.56
+  },
+  {
+   "line": 84,
+   "text": "La respuesta honesta es: algunas sí, y muchas no.",
+   "voStart": 379.68,
+   "voEnd": 383.53,
+   "expected": 3.48,
+   "start": 379.56,
+   "end": 384.13
+  },
+  {
+   "line": 85,
+   "text": "Pero eso no importaba.",
+   "voStart": 384.25,
+   "voEnd": 385.32,
+   "expected": 1.71,
+   "start": 384.13,
+   "end": 385.67
+  },
+  {
+   "line": 86,
+   "text": "Una flecha que golpea de lado sobre una superficie curva y forrada de cuero puede desviarse y salir despedida.",
+   "voStart": 385.79,
+   "voEnd": 392.18,
+   "expected": 5.75,
+   "start": 385.67,
+   "end": 392.59
+  },
+  {
+   "line": 87,
+   "text": "Pero muchas otras se clavaban en la madera.",
+   "voStart": 392.71,
+   "voEnd": 394.86,
+   "expected": 2.65,
+   "start": 392.59,
+   "end": 395.29
+  },
+  {
+   "line": 88,
+   "text": "Y ese era, precisamente, el trabajo del escudo: que la flecha se quedara en él y no en el cuerpo del soldado.",
+   "voStart": 395.41,
+   "voEnd": 401.85,
+   "expected": 6.35,
+   "start": 395.29,
+   "end": 402.37
+  },
+  {
+   "line": 89,
+   "text": "Por eso la clave de la tortuga no era que los escudos fueran indestructibles.",
+   "voStart": 402.49,
+   "voEnd": 406.3,
+   "expected": 4.2,
+   "start": 402.37,
+   "end": 406.59
+  },
+  {
+   "line": 90,
+   "text": "Era que no hubiera huecos.",
+   "voStart": 406.71,
+   "voEnd": 408.24,
+   "expected": 1.88,
+   "start": 406.59,
+   "end": 408.74
+  },
+  {
+   "line": 91,
+   "text": "Un escudo aislado protege a un hombre por delante.",
+   "voStart": 408.86,
+   "voEnd": 411.31,
+   "expected": 2.98,
+   "start": 408.74,
+   "end": 411.67
+  },
+  {
+   "line": 92,
+   "text": "Cientos de escudos solapados, unos sobre otros como las tejas de un tejado, protegen a todos por todas partes.",
+   "voStart": 411.79,
+   "voEnd": 418.46,
+   "expected": 6.3,
+   "start": 411.67,
+   "end": 418.98
+  },
+  {
+   "line": 93,
+   "text": "Una flecha que atraviesa por un hueco puede matar.",
+   "voStart": 419.1,
+   "voEnd": 421.55,
+   "expected": 2.98,
+   "start": 418.98,
+   "end": 421.96
+  },
+  {
+   "line": 94,
+   "text": "Una flecha que se clava en el cuero de un escudo, no.",
+   "voStart": 422.08,
+   "voEnd": 425.03,
+   "expected": 3.26,
+   "start": 421.96,
+   "end": 425.78
+  },
+  {
+   "line": 95,
+   "text": "Y eso nos lleva a la primera razón que dijimos antes: la disciplina.",
+   "voStart": 425.9,
+   "voEnd": 429.77,
+   "expected": 4.03,
+   "start": 425.78,
+   "end": 430.25
+  },
+  {
+   "line": 96,
+   "text": "Formar una tortuga no es fácil.",
+   "voStart": 430.37,
+   "voEnd": 432.21,
+   "expected": 2.1,
+   "start": 430.25,
+   "end": 432.67
+  },
+  {
+   "line": 97,
+   "text": "Cada hombre tiene que saber exactamente dónde ponerse, a qué altura levantar el escudo y cómo encajarlo con el de su compañero.",
+   "voStart": 432.79,
+   "voEnd": 439.76,
+   "expected": 6.79,
+   "start": 432.67,
+   "end": 440.2
+  },
+  {
+   "line": 98,
+   "text": "Si uno se mueve, se abre un hueco.",
+   "voStart": 440.32,
+   "voEnd": 442.3,
+   "expected": 2.43,
+   "start": 440.2,
+   "end": 442.64
+  },
+  {
+   "line": 99,
+   "text": "Si uno baja el brazo por cansancio, se abre un hueco.",
+   "voStart": 442.76,
+   "voEnd": 445.85,
+   "expected": 3.31,
+   "start": 442.64,
+   "end": 446.22
+  },
+  {
+   "line": 100,
+   "text": "Y por ese hueco entra la muerte.",
+   "voStart": 446.34,
+   "voEnd": 448.73,
+   "expected": 2.1,
+   "start": 446.22,
+   "end": 449.37
+  },
+  {
+   "line": 101,
+   "text": "Pensemos además en el peso.",
+   "voStart": 449.49,
+   "voEnd": 450.86,
+   "expected": 1.93,
+   "start": 449.37,
+   "end": 451.36
+  },
+  {
+   "line": 102,
+   "text": "Si cada escudo pesaba unos diez kilos, sostenerlo por encima de la cabeza durante una emboscada larga era un suplicio para los hombros.",
+   "voStart": 451.48,
+   "voEnd": 458.93,
+   "expected": 7.18,
+   "start": 451.36,
+   "end": 459.55
+  },
+  {
+   "line": 103,
+   "text": "La tortuga no solo exigía coordinación.",
+   "voStart": 459.67,
+   "voEnd": 461.72,
+   "expected": 2.54,
+   "start": 459.55,
+   "end": 462.06
+  },
+  {
+   "line": 104,
+   "text": "Exigía aguante.",
+   "voStart": 462.18,
+   "voEnd": 463.48,
+   "expected": 1.44,
+   "start": 462.06,
+   "end": 464.05
+  },
+  {
+   "line": 105,
+   "text": "Por eso los romanos la practicaban una y otra vez, hasta en los juegos públicos.",
+   "voStart": 464.17,
+   "voEnd": 468.35,
+   "expected": 4.59,
+   "start": 464.05,
+   "end": 468.85
+  },
+  {
+   "line": 106,
+   "text": "No era un truco que se improvisaba en el campo de batalla.",
+   "voStart": 468.97,
+   "voEnd": 471.24,
+   "expected": 3.26,
+   "start": 468.85,
+   "end": 471.58
+  },
+  {
+   "line": 107,
+   "text": "Era un movimiento ensayado, casi una coreografía.",
+   "voStart": 471.7,
+   "voEnd": 474.51,
+   "expected": 3.31,
+   "start": 471.58,
+   "end": 475.75
+  },
+  {
+   "line": 108,
+   "text": "Antes de seguir con la gran prueba de fuego de la tortuga, una cosa rápida.",
+   "voStart": 475.87,
+   "voEnd": 479.57,
+   "expected": 4.31,
+   "start": 475.75,
+   "end": 479.79
+  },
+  {
+   "line": 109,
+   "text": "Bienvenido a Hispania Cotidiana.",
+   "voStart": 479.91,
+   "voEnd": 481.84,
+   "expected": 2.26,
+   "start": 479.79,
+   "end": 482.07
+  },
+  {
+   "line": 110,
+   "text": "Aquí contamos la historia de España y de Roma con fuentes, con mapas y sin prisas.",
+   "voStart": 482.19,
+   "voEnd": 486.97,
+   "expected": 4.64,
+   "start": 482.07,
+   "end": 487.35
+  },
+  {
+   "line": 111,
+   "text": "Si te está gustando este vídeo, suscríbete y activa la campanita, porque subimos vídeos nuevos cada semana, y es la mejor manera de ayudar a que el canal siga creciendo.",
+   "voStart": 487.47,
+   "voEnd": 496.04,
+   "expected": 9.23,
+   "start": 487.35,
+   "end": 496.34
+  },
+  {
+   "line": 112,
+   "text": "Y ahora sí, volvamos con Marco Antonio, que lo dejamos rodeado de flechas.",
+   "voStart": 496.46,
+   "voEnd": 500.61,
+   "expected": 4.64,
+   "start": 496.34,
+   "end": 502.58
+  },
+  {
+   "line": 113,
+   "text": "Volvamos al año 36 antes de Cristo.",
+   "voStart": 502.7,
+   "voEnd": 505.16,
+   "expected": 2.93,
+   "start": 502.58,
+   "end": 505.65
+  },
+  {
+   "line": 114,
+   "text": "Marco Antonio había invadido el territorio de los partos con un gran ejército.",
+   "voStart": 505.77,
+   "voEnd": 509.69,
+   "expected": 4.31,
+   "start": 505.65,
+   "end": 510.16
+  },
+  {
+   "line": 115,
+   "text": "La campaña salió mal, y tuvo que retirarse a través de un terreno hostil, perseguido día tras día por la caballería enemiga.",
+   "voStart": 510.28,
+   "voEnd": 517.47,
+   "expected": 6.91,
+   "start": 510.16,
+   "end": 518.34
+  },
+  {
+   "line": 116,
+   "text": "Los partos tenían un estilo de combate muy distinto al romano.",
+   "voStart": 518.46,
+   "voEnd": 521.46,
+   "expected": 3.54,
+   "start": 518.34,
+   "end": 521.86
+  },
+  {
+   "line": 117,
+   "text": "Sus jinetes no buscaban el choque cuerpo a cuerpo.",
+   "voStart": 521.98,
+   "voEnd": 524.38,
+   "expected": 2.98,
+   "start": 521.86,
+   "end": 524.72
+  },
+  {
+   "line": 118,
+   "text": "Se acercaban, disparaban, se alejaban y volvían a disparar.",
+   "voStart": 524.84,
+   "voEnd": 528.6,
+   "expected": 4.03,
+   "start": 524.72,
+   "end": 529.21
+  },
+  {
+   "line": 119,
+   "text": "Contra un ejército a pie, era una táctica terrible.",
+   "voStart": 529.33,
+   "voEnd": 532.18,
+   "expected": 3.31,
+   "start": 529.21,
+   "end": 532.98
+  },
+  {
+   "line": 120,
+   "text": "Y aquí es donde la tortuga se convirtió en la mejor defensa de Antonio.",
+   "voStart": 533.1,
+   "voEnd": 536.88,
+   "expected": 3.87,
+   "start": 532.98,
+   "end": 537.62
+  },
+  {
+   "line": 121,
+   "text": "Casio Dion cuenta el episodio con el que empezamos este vídeo.",
+   "voStart": 537.74,
+   "voEnd": 540.64,
+   "expected": 3.54,
+   "start": 537.62,
+   "end": 541.44
+  },
+  {
+   "line": 122,
+   "text": "Los romanos cayeron en una emboscada bajo una lluvia de flechas.",
+   "voStart": 541.56,
+   "voEnd": 545.04,
+   "expected": 3.65,
+   "start": 541.44,
+   "end": 545.4
+  },
+  {
+   "line": 123,
+   "text": "Formaron la tortuga y apoyaron la rodilla izquierda en el suelo.",
+   "voStart": 545.52,
+   "voEnd": 548.66,
+   "expected": 3.65,
+   "start": 545.4,
+   "end": 549.0
+  },
+  {
+   "line": 124,
+   "text": "Los partos pensaron que habían caído por sus heridas, y que bastaba un último golpe para acabar con ellos.",
+   "voStart": 549.12,
+   "voEnd": 554.57,
+   "expected": 5.8,
+   "start": 549.0,
+   "end": 554.97
+  },
+  {
+   "line": 125,
+   "text": "Dejaron los arcos, bajaron de los caballos y se acercaron con los puñales en la mano.",
+   "voStart": 555.09,
+   "voEnd": 559.52,
+   "expected": 4.81,
+   "start": 554.97,
+   "end": 559.9
+  },
+  {
+   "line": 126,
+   "text": "Y entonces los romanos se levantaron, extendieron la línea y los masacraron, porque ellos iban con armadura completa y los partos, no.",
+   "voStart": 560.02,
+   "voEnd": 568.57,
+   "expected": 7.73,
+   "start": 559.9,
+   "end": 569.24
+  },
+  {
+   "line": 127,
+   "text": "Plutarco cuenta lo mismo con otras palabras: los partos tomaron aquel gesto de arrodillarse como una señal de agotamiento, dejaron los arcos y se acercaron.",
+   "voStart": 569.36,
+   "voEnd": 578.31,
+   "expected": 8.51,
+   "start": 569.24,
+   "end": 578.84
+  },
+  {
+   "line": 128,
+   "text": "Los romanos se levantaron de golpe con un grito de guerra y los pusieron en fuga.",
+   "voStart": 578.96,
+   "voEnd": 582.96,
+   "expected": 4.31,
+   "start": 578.84,
+   "end": 583.42
+  },
+  {
+   "line": 129,
+   "text": "Dion añade un detalle curioso.",
+   "voStart": 583.54,
+   "voEnd": 585.37,
+   "expected": 2.1,
+   "start": 583.42,
+   "end": 585.82
+  },
+  {
+   "line": 130,
+   "text": "Cuando los arqueros los rodeaban, los romanos se agachaban todos juntos, e incluso tenían caballos entrenados para arrodillarse o tumbarse, de modo que el enemigo creyera que estaban exhaustos.",
+   "voStart": 585.94,
+   "voEnd": 596.19,
+   "expected": 10.61,
+   "start": 585.82,
+   "end": 596.55
+  },
+  {
+   "line": 131,
+   "text": "Y luego se levantaban de golpe y sembraban la confusión.",
+   "voStart": 596.67,
+   "voEnd": 599.48,
+   "expected": 3.26,
+   "start": 596.55,
+   "end": 600.41
+  },
+  {
+   "line": 132,
+   "text": "La tortuga, por tanto, no era solo un escudo.",
+   "voStart": 600.53,
+   "voEnd": 603.31,
+   "expected": 3.26,
+   "start": 600.41,
+   "end": 603.67
+  },
+  {
+   "line": 133,
+   "text": "También era un engaño.",
+   "voStart": 603.79,
+   "voEnd": 605.19,
+   "expected": 1.71,
+   "start": 603.67,
+   "end": 605.62
+  },
+  {
+   "line": 134,
+   "text": "Pero no hay que pensar que aquella retirada fue un éxito.",
+   "voStart": 605.74,
+   "voEnd": 608.67,
+   "expected": 3.26,
+   "start": 605.62,
+   "end": 609.15
+  },
+  {
+   "line": 135,
+   "text": "Según Plutarco, el ejército de Antonio marchó durante veintisiete días y libró dieciocho batallas contra los partos.",
+   "voStart": 609.27,
+   "voEnd": 615.92,
+   "expected": 6.46,
+   "start": 609.15,
+   "end": 616.41
+  },
+  {
+   "line": 136,
+   "text": "Al final había perdido veinte mil infantes y cuatro mil jinetes.",
+   "voStart": 616.53,
+   "voEnd": 620.48,
+   "expected": 3.65,
+   "start": 616.41,
+   "end": 620.98
+  },
+  {
+   "line": 137,
+   "text": "Eso sí, Plutarco aclara que más de la mitad murió de enfermedad, no por las flechas.",
+   "voStart": 621.1,
+   "voEnd": 625.61,
+   "expected": 5.03,
+   "start": 620.98,
+   "end": 626.06
+  },
+  {
+   "line": 138,
+   "text": "Sin la tortuga, probablemente no habría vuelto casi nadie.",
+   "voStart": 626.18,
+   "voEnd": 629.09,
+   "expected": 3.7,
+   "start": 626.06,
+   "end": 630.04
+  },
+  {
+   "line": 139,
+   "text": "Y ahora, la otra cara.",
+   "voStart": 630.16,
+   "voEnd": 631.75,
+   "expected": 1.93,
+   "start": 630.04,
+   "end": 632.28
+  },
+  {
+   "line": 140,
+   "text": "Porque diecisiete años antes, en el mismo tipo de terreno y contra el mismo enemigo, los romanos habían sufrido uno de los peores desastres de su historia.",
+   "voStart": 632.4,
+   "voEnd": 641.33,
+   "expected": 8.34,
+   "start": 632.28,
+   "end": 642.02
+  },
+  {
+   "line": 141,
+   "text": "Año 53 antes de Cristo.",
+   "voStart": 642.14,
+   "voEnd": 644.27,
+   "expected": 2.38,
+   "start": 642.02,
+   "end": 644.56
+  },
+  {
+   "line": 142,
+   "text": "Carras, cerca de la actual frontera entre Turquía y Siria.",
+   "voStart": 644.68,
+   "voEnd": 648.03,
+   "expected": 3.65,
+   "start": 644.56,
+   "end": 648.5
+  },
+  {
+   "line": 143,
+   "text": "Marco Licinio Craso, el hombre más rico de Roma, se enfrenta a un ejército parto dirigido por un general llamado Surena.",
+   "voStart": 648.62,
+   "voEnd": 655.47,
+   "expected": 6.74,
+   "start": 648.5,
+   "end": 655.96
+  },
+  {
+   "line": 144,
+   "text": "Plutarco describe la batalla con un tono casi de pesadilla.",
+   "voStart": 656.08,
+   "voEnd": 659.32,
+   "expected": 3.42,
+   "start": 655.96,
+   "end": 659.7
+  },
+  {
+   "line": 145,
+   "text": "Cuenta que las flechas partas rompían las armaduras y atravesaban cualquier protección, fuera dura o blanda.",
+   "voStart": 659.82,
+   "voEnd": 666.19,
+   "expected": 6.08,
+   "start": 659.7,
+   "end": 666.58
+  },
+  {
+   "line": 146,
+   "text": "Y que los partos tenían camellos cargados de flechas de repuesto, así que los arqueros nunca se quedaban sin munición.",
+   "voStart": 666.7,
+   "voEnd": 672.72,
+   "expected": 6.41,
+   "start": 666.58,
+   "end": 673.18
+  },
+  {
+   "line": 147,
+   "text": "La lluvia no paraba nunca.",
+   "voStart": 673.3,
+   "voEnd": 675.35,
+   "expected": 1.88,
+   "start": 673.18,
+   "end": 675.9
+  },
+  {
+   "line": 148,
+   "text": "¿Por qué no funcionó la tortuga en Carras?",
+   "voStart": 676.02,
+   "voEnd": 678.04,
+   "expected": 2.54,
+   "start": 675.9,
+   "end": 678.63
+  },
+  {
+   "line": 149,
+   "text": "Porque Surena no tenía solo arqueros.",
+   "voStart": 678.75,
+   "voEnd": 680.99,
+   "expected": 2.43,
+   "start": 678.63,
+   "end": 681.25
+  },
+  {
+   "line": 150,
+   "text": "Tenía también catafractos: jinetes pesados, cubiertos de armadura de la cabeza a los pies, armados con lanzas largas.",
+   "voStart": 681.37,
+   "voEnd": 688.68,
+   "expected": 7.02,
+   "start": 681.25,
+   "end": 689.05
+  },
+  {
+   "line": 151,
+   "text": "Y eso ponía a los romanos ante un dilema imposible.",
+   "voStart": 689.17,
+   "voEnd": 692.26,
+   "expected": 2.98,
+   "start": 689.05,
+   "end": 692.68
+  },
+  {
+   "line": 152,
+   "text": "Según Casio Dion, si cerraban filas y juntaban los escudos para protegerse de las flechas, los catafractos cargaban contra ellos y los arrollaban.",
+   "voStart": 692.8,
+   "voEnd": 700.51,
+   "expected": 8.07,
+   "start": 692.68,
+   "end": 701.0
+  },
+  {
+   "line": 153,
+   "text": "Si abrían filas para resistir la carga, quedaban expuestos a las flechas.",
+   "voStart": 701.12,
+   "voEnd": 704.9,
+   "expected": 4.36,
+   "start": 701.0,
+   "end": 705.31
+  },
+  {
+   "line": 154,
+   "text": "Ni la tortuga ni la formación abierta servían.",
+   "voStart": 705.43,
+   "voEnd": 707.87,
+   "expected": 2.82,
+   "start": 705.31,
+   "end": 708.26
+  },
+  {
+   "line": 155,
+   "text": "Cualquier cosa que hicieran era un error.",
+   "voStart": 708.38,
+   "voEnd": 710.5,
+   "expected": 2.6,
+   "start": 708.26,
+   "end": 710.86
+  },
+  {
+   "line": 156,
+   "text": "Plutarco cuenta una escena terrible.",
+   "voStart": 710.98,
+   "voEnd": 713.02,
+   "expected": 2.43,
+   "start": 710.86,
+   "end": 713.38
+  },
+  {
+   "line": 157,
+   "text": "El hijo de Craso, Publio, salió con una fuerza de caballería y varias cohortes para intentar romper el cerco.",
+   "voStart": 713.5,
+   "voEnd": 719.5,
+   "expected": 6.24,
+   "start": 713.38,
+   "end": 720.09
+  },
+  {
+   "line": 158,
+   "text": "Los partos fingieron retirarse, lo atrajeron lejos del ejército principal y lo rodearon.",
+   "voStart": 720.21,
+   "voEnd": 725.05,
+   "expected": 5.14,
+   "start": 720.09,
+   "end": 725.67
+  },
+  {
+   "line": 159,
+   "text": "Sus hombres se refugiaron en una pequeña colina de arena y juntaron los escudos.",
+   "voStart": 725.79,
+   "voEnd": 729.81,
+   "expected": 4.36,
+   "start": 725.67,
+   "end": 730.35
+  },
+  {
+   "line": 160,
+   "text": "Pero aquella defensa solo sirvió para dejarlos atrapados.",
+   "voStart": 730.47,
+   "voEnd": 733.41,
+   "expected": 3.42,
+   "start": 730.35,
+   "end": 734.81
+  },
+  {
+   "line": 161,
+   "text": "Publio, herido, pidió a su escudero que lo matara.",
+   "voStart": 734.93,
+   "voEnd": 737.97,
+   "expected": 3.54,
+   "start": 734.81,
+   "end": 738.6
+  },
+  {
+   "line": 162,
+   "text": "Según Plutarco, en Carras murieron unos veinte mil romanos y otros diez mil fueron hechos prisioneros.",
+   "voStart": 738.72,
+   "voEnd": 744.53,
+   "expected": 5.75,
+   "start": 738.6,
+   "end": 746.07
+  },
+  {
+   "line": 163,
+   "text": "La tortuga podía resistir una lluvia de flechas.",
+   "voStart": 746.19,
+   "voEnd": 748.69,
+   "expected": 2.93,
+   "start": 746.07,
+   "end": 749.03
+  },
+  {
+   "line": 164,
+   "text": "Pero no podía hacerlo para siempre, y menos contra un enemigo que sabía combinar arqueros y jinetes pesados.",
+   "voStart": 749.15,
+   "voEnd": 754.95,
+   "expected": 5.97,
+   "start": 749.03,
+   "end": 756.57
+  },
+  {
+   "line": 165,
+   "text": "Donde la tortuga sí brillaba de verdad era en los asedios.",
+   "voStart": 756.69,
+   "voEnd": 759.92,
+   "expected": 3.31,
+   "start": 756.57,
+   "end": 760.5
+  },
+  {
+   "line": 166,
+   "text": "Livio cuenta cómo, en el año 293 antes de Cristo, durante una guerra contra los samnitas en el sur de Italia, los romanos atacaron una ciudad llamada Aquilonia.",
+   "voStart": 760.62,
+   "voEnd": 770.32,
+   "expected": 9.83,
+   "start": 760.5,
+   "end": 770.67
+  },
+  {
+   "line": 167,
+   "text": "Un comandante preguntó a sus hombres si iban a permitir que otros se llevaran la gloria.",
+   "voStart": 770.79,
+   "voEnd": 775.12,
+   "expected": 4.7,
+   "start": 770.67,
+   "end": 775.51
+  },
+  {
+   "line": 168,
+   "text": "Ellos gritaron que no.",
+   "voStart": 775.63,
+   "voEnd": 776.67,
+   "expected": 1.71,
+   "start": 775.51,
+   "end": 777.14
+  },
+  {
+   "line": 169,
+   "text": "Entonces levantó el escudo sobre su cabeza y corrió hacia la puerta.",
+   "voStart": 777.26,
+   "voEnd": 780.97,
+   "expected": 3.81,
+   "start": 777.14,
+   "end": 781.39
+  },
+  {
+   "line": 170,
+   "text": "Los soldados hicieron lo mismo, cubriéndose con sus escudos, y entraron en la ciudad.",
+   "voStart": 781.51,
+   "voEnd": 785.75,
+   "expected": 5.19,
+   "start": 781.39,
+   "end": 786.83
+  },
+  {
+   "line": 171,
+   "text": "Pero la mejor descripción de una tortuga en un asedio real nos la deja otro gran historiador, Tácito.",
+   "voStart": 786.95,
+   "voEnd": 792.76,
+   "expected": 5.58,
+   "start": 786.83,
+   "end": 793.49
+  },
+  {
+   "line": 172,
+   "text": "En el año 69 después de Cristo, el llamado año de los cuatro emperadores, dos ejércitos romanos se enfrentaron por el trono.",
+   "voStart": 793.61,
+   "voEnd": 801.12,
+   "expected": 7.57,
+   "start": 793.49,
+   "end": 801.6
+  },
+  {
+   "line": 173,
+   "text": "Uno de ellos atacó el campamento enemigo junto a la ciudad de Cremona, en el norte de Italia.",
+   "voStart": 801.72,
+   "voEnd": 806.46,
+   "expected": 5.14,
+   "start": 801.6,
+   "end": 806.96
+  },
+  {
+   "line": 174,
+   "text": "Los atacantes avanzaron hacia la muralla en formación de tortuga.",
+   "voStart": 807.08,
+   "voEnd": 810.6,
+   "expected": 3.76,
+   "start": 806.96,
+   "end": 811.02
+  },
+  {
+   "line": 175,
+   "text": "Y Tácito cuenta cómo se defendieron los de dentro.",
+   "voStart": 811.14,
+   "voEnd": 813.82,
+   "expected": 2.98,
+   "start": 811.02,
+   "end": 814.4
+  },
+  {
+   "line": 176,
+   "text": "Primero dejaron caer piedras enormes sobre los escudos.",
+   "voStart": 814.52,
+   "voEnd": 817.67,
+   "expected": 3.31,
+   "start": 814.4,
+   "end": 817.98
+  },
+  {
+   "line": 177,
+   "text": "Después, cuando la tortuga se desordenó, metieron lanzas y picas por las juntas para separar los escudos y abrirla desde arriba.",
+   "voStart": 818.1,
+   "voEnd": 825.34,
+   "expected": 7.18,
+   "start": 817.98,
+   "end": 825.67
+  },
+  {
+   "line": 178,
+   "text": "La tortuga se rompió.",
+   "voStart": 825.79,
+   "voEnd": 827.38,
+   "expected": 1.66,
+   "start": 825.67,
+   "end": 827.79
+  },
+  {
+   "line": 179,
+   "text": "Pero los atacantes la volvieron a formar.",
+   "voStart": 827.91,
+   "voEnd": 830.06,
+   "expected": 2.6,
+   "start": 827.79,
+   "end": 830.33
+  },
+  {
+   "line": 180,
+   "text": "Algunos subieron sobre los hombros de sus compañeros para llegar a lo alto del muro.",
+   "voStart": 830.45,
+   "voEnd": 834.4,
+   "expected": 4.53,
+   "start": 830.33,
+   "end": 834.79
+  },
+  {
+   "line": 181,
+   "text": "Y los defensores, desesperados, llegaron a empujar una de sus propias máquinas de guerra para que cayera sobre los atacantes.",
+   "voStart": 834.91,
+   "voEnd": 841.52,
+   "expected": 7.07,
+   "start": 834.79,
+   "end": 841.91
+  },
+  {
+   "line": 182,
+   "text": "Aplastó a varios, pero arrastró en su caída parte del parapeto.",
+   "voStart": 842.03,
+   "voEnd": 845.58,
+   "expected": 3.87,
+   "start": 841.91,
+   "end": 846.11
+  },
+  {
+   "line": 183,
+   "text": "Poco después, una legión rompió una de las puertas y el campamento cayó.",
+   "voStart": 846.23,
+   "voEnd": 850.45,
+   "expected": 4.25,
+   "start": 846.11,
+   "end": 850.82
+  },
+  {
+   "line": 184,
+   "text": "Esa escena muestra las debilidades reales de la tortuga.",
+   "voStart": 850.94,
+   "voEnd": 854.06,
+   "expected": 3.31,
+   "start": 850.82,
+   "end": 854.44
+  },
+  {
+   "line": 185,
+   "text": "Era lenta.",
+   "voStart": 854.56,
+   "voEnd": 855.15,
+   "expected": 1.16,
+   "start": 854.44,
+   "end": 855.5
+  },
+  {
+   "line": 186,
+   "text": "Hacía difícil el combate cuerpo a cuerpo, porque los hombres estaban tan apretados que apenas podían moverse.",
+   "voStart": 855.62,
+   "voEnd": 861.05,
+   "expected": 6.08,
+   "start": 855.5,
+   "end": 861.58
+  },
+  {
+   "line": 187,
+   "text": "Y contra objetos muy pesados, o contra un enemigo que la atacaba desde arriba, podía romperse.",
+   "voStart": 861.7,
+   "voEnd": 866.76,
+   "expected": 5.58,
+   "start": 861.58,
+   "end": 868.04
+  },
+  {
+   "line": 188,
+   "text": "Lo más curioso es que la tortuga no desapareció con el Imperio romano.",
+   "voStart": 868.16,
+   "voEnd": 872.07,
+   "expected": 3.87,
+   "start": 868.04,
+   "end": 872.43
+  },
+  {
+   "line": 189,
+   "text": "Y tampoco fue un invento exclusivo de Roma.",
+   "voStart": 872.55,
+   "voEnd": 874.8,
+   "expected": 2.65,
+   "start": 872.43,
+   "end": 875.2
+  },
+  {
+   "line": 190,
+   "text": "El propio Livio cuenta que, en el año 295 antes de Cristo, en la batalla de Sentino, en el centro de Italia, fueron los galos, enemigos de Roma, quienes se cubrieron con sus escudos formando una tortuga.",
+   "voStart": 875.32,
+   "voEnd": 887.67,
+   "expected": 12.54,
+   "start": 875.2,
+   "end": 888.22
+  },
+  {
+   "line": 191,
+   "text": "La idea estaba al alcance de cualquiera.",
+   "voStart": 888.34,
+   "voEnd": 890.1,
+   "expected": 2.54,
+   "start": 888.22,
+   "end": 890.42
+  },
+  {
+   "line": 192,
+   "text": "Lo difícil era hacerla bien, con cientos de hombres, durante horas, bajo una lluvia de proyectiles.",
+   "voStart": 890.54,
+   "voEnd": 896.73,
+   "expected": 6.13,
+   "start": 890.42,
+   "end": 897.17
+  },
+  {
+   "line": 193,
+   "text": "Y en eso, nadie fue tan constante como las legiones.",
+   "voStart": 897.29,
+   "voEnd": 900.4,
+   "expected": 3.31,
+   "start": 897.17,
+   "end": 901.26
+  },
+  {
+   "line": 194,
+   "text": "En el Imperio bizantino, la formación siguió usándose con un nombre griego, foulkon, y tuvo un papel importante en las guerras contra los enemigos de Oriente.",
+   "voStart": 901.38,
+   "voEnd": 909.68,
+   "expected": 8.84,
+   "start": 901.26,
+   "end": 910.13
+  },
+  {
+   "line": 195,
+   "text": "Y en la Edad Media aparece una y otra vez en asedios.",
+   "voStart": 910.25,
+   "voEnd": 913.29,
+   "expected": 2.98,
+   "start": 910.13,
+   "end": 913.75
+  },
+  {
+   "line": 196,
+   "text": "Uno de ellos nos toca muy de cerca: el asedio de Barcelona, entre los años 800 y 801, cuando los francos de Carlomagno sitiaron la ciudad, entonces en manos musulmanas.",
+   "voStart": 913.87,
+   "voEnd": 924.93,
+   "expected": 11.43,
+   "start": 913.75,
+   "end": 925.22
+  },
+  {
+   "line": 197,
+   "text": "Incluso hoy se pueden ver tortugas.",
+   "voStart": 925.34,
+   "voEnd": 927.56,
+   "expected": 2.32,
+   "start": 925.22,
+   "end": 927.84
+  },
+  {
+   "line": 198,
+   "text": "Las unidades antidisturbios de muchos países usan escudos rectangulares que, en ciertos momentos, juntan sobre la cabeza exactamente como hacían los legionarios.",
+   "voStart": 927.96,
+   "voEnd": 937.19,
+   "expected": 8.95,
+   "start": 927.84,
+   "end": 937.66
+  },
+  {
+   "line": 199,
+   "text": "En 2014, durante las protestas de Kiev, la policía ucraniana llegó a formar una tortuga casi idéntica a la romana.",
+   "voStart": 937.78,
+   "voEnd": 944.5,
+   "expected": 7.9,
+   "start": 937.66,
+   "end": 944.95
+  },
+  {
+   "line": 200,
+   "text": "Dos mil años después, la idea sigue funcionando por la misma razón: un escudo protege a un hombre, pero muchos escudos juntos protegen a todos.",
+   "voStart": 945.07,
+   "voEnd": 954.12,
+   "expected": 8.07,
+   "start": 944.95,
+   "end": 955.54
+  },
+  {
+   "line": 201,
+   "text": "Entonces, ¿por qué las flechas no conseguían atravesar la tortuga romana?",
+   "voStart": 955.66,
+   "voEnd": 959.64,
+   "expected": 4.36,
+   "start": 955.54,
+   "end": 960.46
+  },
+  {
+   "line": 202,
+   "text": "Por un escudo bien diseñado, hecho de capas de madera, tela y cuero, curvo y reforzado.",
+   "voStart": 960.58,
+   "voEnd": 966.24,
+   "expected": 5.47,
+   "start": 960.46,
+   "end": 966.71
+  },
+  {
+   "line": 203,
+   "text": "Por una formación sin huecos, en la que cada escudo cubría el espacio que dejaba el de al lado.",
+   "voStart": 966.83,
+   "voEnd": 971.56,
+   "expected": 5.19,
+   "start": 966.71,
+   "end": 971.98
+  },
+  {
+   "line": 204,
+   "text": "Y, sobre todo, por la disciplina de cientos de hombres capaces de quedarse quietos bajo una lluvia de flechas, confiando en que el compañero no bajaría el brazo.",
+   "voStart": 972.1,
+   "voEnd": 981.18,
+   "expected": 8.89,
+   "start": 971.98,
+   "end": 981.6
+  },
+  {
+   "line": 205,
+   "text": "No era invencible.",
+   "voStart": 981.72,
+   "voEnd": 982.84,
+   "expected": 1.55,
+   "start": 981.6,
+   "end": 983.27
+  },
+  {
+   "line": 206,
+   "text": "En Carras se rompió, y en Cremona la desmontaron a golpe de piedra.",
+   "voStart": 983.39,
+   "voEnd": 987.54,
+   "expected": 3.98,
+   "start": 983.27,
+   "end": 988.37
+  },
+  {
+   "line": 207,
+   "text": "Pero durante siglos fue una de las razones por las que un ejército romano podía sobrevivir donde otros habrían sido aniquilados.",
+   "voStart": 988.49,
+   "voEnd": 995.13,
+   "expected": 6.63,
+   "start": 988.37,
+   "end": 995.62
+  },
+  {
+   "line": 208,
+   "text": "Ahora te pregunto a ti: si fueras un legionario, ¿preferirías estar en la primera fila, con el escudo delante, o dentro de la tortuga, sosteniendo el techo?",
+   "voStart": 995.74,
+   "voEnd": 1004.22,
+   "expected": 9.17,
+   "start": 995.62,
+   "end": 1004.63
+  },
+  {
+   "line": 209,
+   "text": "Déjamelo en los comentarios.",
+   "voStart": 1004.75,
+   "voEnd": 1005.91,
+   "expected": 2.04,
+   "start": 1004.63,
+   "end": 1006.26
+  },
+  {
+   "line": 210,
+   "text": "Y si te ha gustado este vídeo, aquí tienes otro sobre cómo Roma convertía a un campesino en legionario en solo cuatro meses.",
+   "voStart": 1006.38,
+   "voEnd": 1012.26,
+   "expected": 6.57,
+   "start": 1006.26,
+   "end": 1012.332
+  },
+  {
+   "line": 211,
+   "text": "Suscríbete a Hispania Cotidiana, y nos vemos en el próximo.",
+   "voStart": 1012.38,
+   "voEnd": 1015.76,
+   "expected": 3.7,
+   "start": 1012.332,
+   "end": 1015.784
+  },
+  {
+   "line": 212,
+   "text": "Hasta pronto.",
+   "voStart": 1015.8,
+   "voEnd": 1017.02,
+   "expected": 1.33,
+   "start": 1015.784,
+   "end": 1017.18
+  }
+ ]
+}

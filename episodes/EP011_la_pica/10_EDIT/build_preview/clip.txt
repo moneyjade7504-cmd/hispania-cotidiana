@@ -1,0 +1,4 @@
+file 'D:/claude/episodes/EP011_la_pica/10_EDIT/build/S007.mp4'
+file 'D:/claude/episodes/EP011_la_pica/10_EDIT/build/S008.mp4'
+file 'D:/claude/episodes/EP011_la_pica/10_EDIT/build/S009.mp4'
+file 'D:/claude/episodes/EP011_la_pica/10_EDIT/build/S010.mp4'

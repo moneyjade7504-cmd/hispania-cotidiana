@@ -1,0 +1,92 @@
+[
+ {
+  "id": "P0",
+  "title": "La Bicoca y qué es una pica",
+  "lines": [
+   1,
+   25
+  ],
+  "start": 0.0,
+  "end": 128.71
+ },
+ {
+  "id": "P1",
+  "title": "El origen",
+  "lines": [
+   26,
+   32
+  ],
+  "start": 128.71,
+  "end": 171.57
+ },
+ {
+  "id": "P2",
+  "title": "Seminara y Ceriñola",
+  "lines": [
+   33,
+   43
+  ],
+  "start": 171.57,
+  "end": 242.23
+ },
+ {
+  "id": "P3",
+  "title": "De vuelta a La Bicoca",
+  "lines": [
+   44,
+   55
+  ],
+  "start": 242.23,
+  "end": 302.54
+ },
+ {
+  "id": "P4",
+  "title": "Pica y arcabuz: los tercios",
+  "lines": [
+   56,
+   75
+  ],
+  "start": 302.54,
+  "end": 401.61
+ },
+ {
+  "id": "P5",
+  "title": "Quién llevaba la pica",
+  "lines": [
+   76,
+   83
+  ],
+  "start": 401.61,
+  "end": 450.02
+ },
+ {
+  "id": "P6",
+  "title": "Cómo se manejaba",
+  "lines": [
+   84,
+   97
+  ],
+  "start": 450.02,
+  "end": 520.16
+ },
+ {
+  "id": "P7",
+  "title": "Cuatro razones y el idioma",
+  "lines": [
+   98,
+   119
+  ],
+  "start": 520.16,
+  "end": 624.31
+ },
+ {
+  "id": "P8",
+  "title": "Rocroi, la bayoneta y cierre",
+  "lines": [
+   120,
+   139
+  ],
+  "start": 624.31,
+  "end": 742.24
+ }
+]

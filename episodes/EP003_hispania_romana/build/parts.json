@@ -1,0 +1,132 @@
+[
+ {
+  "id": "P0",
+  "title": "Mở đầu: César 8 năm vs Hispania 200 năm, câu móc 1 de enero, 5 lý do",
+  "lines": [
+   1,
+   16
+  ],
+  "start": 0.0,
+  "end": 55.31,
+  "dur": 55.31,
+  "words": 162,
+  "shots_est": 13
+ },
+ {
+  "id": "P1",
+  "title": "Giới thiệu kênh",
+  "lines": [
+   17,
+   18
+  ],
+  "start": 55.31,
+  "end": 61.55,
+  "dur": 6.24,
+  "words": 16,
+  "shots_est": 1
+ },
+ {
+  "id": "P2",
+  "title": "Năm 218: Emporion, Cartago, Aníbal, Escipión Africano, Itálica, 2 tỉnh",
+  "lines": [
+   19,
+   44
+  ],
+  "start": 61.55,
+  "end": 171.59,
+  "dur": 110.04,
+  "words": 280,
+  "shots_est": 26
+ },
+ {
+  "id": "P3",
+  "title": "Lý do 1: địa hình",
+  "lines": [
+   45,
+   51
+  ],
+  "start": 171.59,
+  "end": 204.36,
+  "dur": 32.77,
+  "words": 79,
+  "shots_est": 8
+ },
+ {
+  "id": "P4",
+  "title": "Lý do 2: không có vua, hàng trăm thành; Catón, Graco",
+  "lines": [
+   52,
+   71
+  ],
+  "start": 204.36,
+  "end": 286.98,
+  "dur": 82.62,
+  "words": 217,
+  "shots_est": 20
+ },
+ {
+  "id": "P5",
+  "title": "Lý do 3: thống đốc tham công; Cauca, Galba",
+  "lines": [
+   72,
+   83
+  ],
+  "start": 286.98,
+  "end": 337.71,
+  "dur": 50.73,
+  "words": 135,
+  "shots_est": 12
+ },
+ {
+  "id": "P6",
+  "title": "Lý do 4: Viriato",
+  "lines": [
+   84,
+   103
+  ],
+  "start": 337.71,
+  "end": 416.1,
+  "dur": 78.39,
+  "words": 190,
+  "shots_est": 19
+ },
+ {
+  "id": "P7",
+  "title": "Segeda, 1 de enero, Numancia",
+  "lines": [
+   104,
+   137
+  ],
+  "start": 416.1,
+  "end": 567.55,
+  "dur": 151.45,
+  "words": 386,
+  "shots_est": 36
+ },
+ {
+  "id": "P8",
+  "title": "Lý do 5: nội chiến; Sertorio, César, Cantabria, Augusto, León",
+  "lines": [
+   138,
+   155
+  ],
+  "start": 567.55,
+  "end": 671.95,
+  "dur": 104.4,
+  "words": 270,
+  "shots_est": 25
+ },
+ {
+  "id": "P9",
+  "title": "Kết: 5 lý do, Mérida, Itálica, Trajano, kêu gọi đăng ký",
+  "lines": [
+   156,
+   177
+  ],
+  "start": 671.95,
+  "end": 752.2,
+  "dur": 80.25,
+  "words": 226,
+  "shots_est": 19
+ }
+]

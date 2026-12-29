@@ -1,0 +1,9 @@
+# V6.1 visual quality patch — angular civilian profile
+Applies to new renders. This is a cooking rig prototype, not a global replacement of the entire V6.1 character library.
+- Match approved profile: small angular head, pointed nose, narrow long torso, slender limbs with visible thickness, simple rectangular eye, historical civilian clothing. No chibi or soldiers by default.
+- Rebuild low-resolution cropped faces as clean paths or use high-resolution illustrated assets; no tiny raster head enlargement. Preserve clean antialiasing and continuous joint silhouettes. Avoid round detached elbow joints.
+- Palette (sRGB): outline #49362A; skin base #EDC59B; skin shadow #D9AC84; linen #E6D1AA; linen shadow #BDA27B; leather #765338; hair #604631. These are the cooking-scene palette only; other characters and locations may use other harmonious palettes. Keep all limbs of one person in the same skin family and match illumination direction.
+- Use source aspect ratio; crop rather than stretch. Render vectors at target 1920x1080, 30 fps, BT.709 video output. Background raster is still upscaled in this prototype; replace with high-resolution original background plates in production.
+- Motion: working hand follows a smooth ellipse, spoon anchored to hand and tip kept within pot. Keep feet planted. Check front/back overlap, seams, contact shadows and at least three distinct frames before approval.
+- Run: `python render.py` with Pillow, CairoSVG and ffmpeg installed. The provided MP4 contains 150 decoded frames (5 s), silent. The render script targets 6 s. `--preview` renders only a preview and SVG.
+- Limitations: this patch applies only to the side-profile cooking prototype. It does not upgrade all 160 model configurations, nor complete eight-direction working rigs. The reused kitchen background retains a soft/inpainted wall and existing source graphic at the upper-right edge.

@@ -1,0 +1,3 @@
+# BATCH_AGENT
+
+Read approved scene map + style lock + asset manifest. Work on batch [NUMBER] only, up to 20 unique production items. Determine missing/reusable assets, map IDs to output filenames. Generate all items in batch before renaming/moving. QC identity, history, anatomy, transparency, resolution, visual match and prompt leakage. Repair failures. Bulk rename numeric filenames in episode folder, record ID mappings, move to collection only if supported, verify actual paths/status. Stop and ask approval for next batch. If no generation tool, return queue and BLOCKED status, never imaginary file links.

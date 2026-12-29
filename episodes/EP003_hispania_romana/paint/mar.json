@@ -1,0 +1,5 @@
+{"seed": 3, "items": [
+ {"type": "sky", "top": "#7FA9C9", "bottom": "#F2DEB2", "sun": [0.2, 0.2, 0.05], "clouds": 5, "cloud_y": [0.05, 0.25], "seed": 4},
+ {"type": "mountains", "y": 0.5, "amp": 0.06, "color": "#9DA9B0", "haze": 0.6, "seed": 2, "x0": 0.55, "blur": 2},
+ {"type": "sea", "y": 0.52, "top": "#5E93B3", "bottom": "#2F5D7E", "waves": 120, "seed": 5}
+]}

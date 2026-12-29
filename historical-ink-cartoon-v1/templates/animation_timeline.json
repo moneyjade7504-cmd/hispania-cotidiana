@@ -1,0 +1,75 @@
+{
+  "schema_version": "1.0",
+  "timing_units": "scene_local_seconds",
+  "status": "planned",
+  "scenes": [
+    {
+      "scene_id": "S001",
+      "cues": [
+        {
+          "target": "host",
+          "preset": "eyebrow_raise",
+          "start": 0.2,
+          "end": 0.6,
+          "easing": "ease_out",
+          "parameters": {
+            "lift_px": 5
+          }
+        },
+        {
+          "target": "host",
+          "preset": "open_palm",
+          "start": 0.7,
+          "end": 1.5,
+          "easing": "ease_in_out",
+          "parameters": {}
+        },
+        {
+          "target": "question",
+          "preset": "question_pop",
+          "start": 1.3,
+          "end": 1.75,
+          "easing": "ease_out",
+          "parameters": {}
+        }
+      ],
+      "sfx": [
+        {
+          "id": "soft_pop",
+          "at": 1.3,
+          "status": "planned"
+        }
+      ],
+      "lip_sync_status": "PENDING_AUDIO"
+    },
+    {
+      "scene_id": "S002",
+      "cues": [
+        {
+          "target": "coin",
+          "preset": "coin_drop",
+          "start": 0.2,
+          "end": 0.8,
+          "easing": "ease_in",
+          "parameters": {}
+        },
+        {
+          "target": "coin",
+          "preset": "object_highlight",
+          "start": 1.4,
+          "end": 2.0,
+          "easing": "ease_out",
+          "parameters": {}
+        }
+      ],
+      "sfx": [
+        {
+          "id": "coin_contact",
+          "at": 0.8,
+          "status": "planned"
+        }
+      ],
+      "lip_sync_status": "OFFSCREEN_NARRATION"
+    }
+  ]
+}

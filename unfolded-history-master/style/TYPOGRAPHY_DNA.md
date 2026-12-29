@@ -1,0 +1,2 @@
+# Typography DNA
+Editable sans serif (e.g. Noto Sans / Source Sans 3; verify availability/licensing), bold date/location labels, white subtitle with charcoal outline or shaded backing. Use 48–64px date headings and 42–54px subtitles as 1080p starting values; test readability, margins ~5–8%, contrast. Default ES; retain correct accents and historical spellings. Maximum two subtitle lines; no baked prompt text, no long labels competing with action. Use postproduction text and verify names manually.

@@ -1,0 +1,632 @@
+{
+ "width": 1920,
+ "height": 1080,
+ "fps": 25,
+ "language": "es",
+ "audio": "mix.wav",
+ "lip_audio": "../../audio/vo_paced.wav",
+ "lip": "rhubarb",
+ "subtitles": "subtitles.srt",
+ "scenes": [
+  {
+   "id": "S001",
+   "start": 0.0,
+   "end": 2.53,
+   "background": "../../batch_02/001.jpg",
+   "zoom_start": 1.0,
+   "zoom": 1.07,
+   "fx": [
+    {
+     "type": "water",
+     "box": [
+      0,
+      0.45,
+      1,
+      1
+     ],
+     "mask": "blue",
+     "amp": 0.0022,
+     "wavelength": 0.018,
+     "speed": 1.5
+    },
+    {
+     "type": "birds",
+     "count": 3,
+     "y": [
+      0.05,
+      0.22
+     ],
+     "speed": 0.05,
+     "size": 0.011,
+     "color": "#2e2a28",
+     "seed": 1
+    }
+   ],
+   "label": "ABRIL DE 1453"
+  },
+  {
+   "id": "S002",
+   "start": 2.53,
+   "end": 5.7,
+   "background": "../../batch_02/002.jpg",
+   "zoom_start": 1.08,
+   "zoom": 1.08,
+   "focus_x": 0.0,
+   "focus_x_end": 1.0,
+   "fx": [
+    {
+     "type": "water",
+     "box": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "mask": "blue",
+     "amp": 0.002,
+     "wavelength": 0.016,
+     "speed": 1.4
+    },
+    {
+     "type": "birds",
+     "count": 3,
+     "y": [
+      0.05,
+      0.22
+     ],
+     "speed": 0.05,
+     "size": 0.011,
+     "color": "#2e2a28",
+     "seed": 2
+    }
+   ]
+  },
+  {
+   "id": "S003",
+   "start": 5.7,
+   "end": 8.15,
+   "background": "../../batch_02/003.jpg",
+   "zoom_start": 1.0,
+   "zoom": 1.1,
+   "focus_x": 0.75,
+   "fx": [
+    {
+     "type": "water",
+     "box": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "mask": "blue",
+     "amp": 0.002,
+     "wavelength": 0.016,
+     "speed": 1.4
+    }
+   ]
+  },
+  {
+   "id": "S004",
+   "start": 8.15,
+   "end": 10.09,
+   "background": "../../batch_02/004.jpg",
+   "zoom_start": 1.0,
+   "zoom": 1.1,
+   "focus_x": 0.75,
+   "fx": [
+    {
+     "type": "motes",
+     "box": [
+      0.05,
+      0.1,
+      0.95,
+      0.9
+     ],
+     "count": 16,
+     "size": 0.003,
+     "color": "#ffe39a",
+     "alpha": 0.55,
+     "front": true,
+     "seed": 4
+    }
+   ]
+  },
+  {
+   "id": "S005",
+   "start": 10.09,
+   "end": 15.63,
+   "background": "../../batch_02/005.jpg",
+   "zoom_start": 1.08,
+   "zoom": 1.08,
+   "focus_x": 0.0,
+   "focus_x_end": 1.0,
+   "fx": [
+    {
+     "type": "smoke",
+     "points": [
+      [
+       0.22,
+       0.575,
+       1
+      ],
+      [
+       0.47,
+       0.585,
+       1
+      ],
+      [
+       0.735,
+       0.58,
+       1
+      ],
+      [
+       0.915,
+       0.575,
+       1
+      ]
+     ],
+     "rate": 9,
+     "life": 5,
+     "size": 0.03,
+     "rise": 0.06,
+     "drift": 0.02,
+     "alpha": 0.85,
+     "color": "#5e5853",
+     "color_top": "#cfc9c1"
+    },
+    {
+     "type": "birds",
+     "count": 3,
+     "y": [
+      0.05,
+      0.22
+     ],
+     "speed": 0.05,
+     "size": 0.011,
+     "color": "#2e2a28",
+     "seed": 5
+    }
+   ]
+  },
+  {
+   "id": "S006",
+   "start": 15.63,
+   "end": 20.47,
+   "background": "../../render/maps_v2/base.png",
+   "zoom_start": 1.0,
+   "zoom": 1.2,
+   "fx": [
+    {
+     "type": "water",
+     "box": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "mask": "blue",
+     "amp": 0.002,
+     "wavelength": 0.016,
+     "speed": 1.4
+    }
+   ],
+   "focus_x": 0.62,
+   "layers": [
+    {
+     "image": "../../render/maps_v2/fleet_bosphorus.png",
+     "full": true
+    },
+    {
+     "image": "../../render/maps_v2/chain.png",
+     "full": true,
+     "appear": 1.4,
+     "wipe": "down"
+    }
+   ]
+  },
+  {
+   "id": "S007",
+   "start": 20.47,
+   "end": 24.23,
+   "background": "../../batch_02/006.jpg",
+   "zoom_start": 1.08,
+   "zoom": 1.0,
+   "fx": [
+    {
+     "type": "glow",
+     "x": 0.045,
+     "y": 0.75,
+     "r": 0.3,
+     "color": "#ffa040",
+     "strength": 0.35,
+     "front": true,
+     "seed": 7
+    }
+   ],
+   "label": "MEHMED II"
+  },
+  {
+   "id": "S008",
+   "start": 24.23,
+   "end": 27.52,
+   "background": "../../batch_02/007.jpg",
+   "zoom_start": 1.0,
+   "zoom": 1.07,
+   "fx": [
+    {
+     "type": "glow",
+     "x": 0.15,
+     "y": 0.5,
+     "r": 0.3,
+     "color": "#ffa040",
+     "strength": 0.35,
+     "front": true,
+     "seed": 8
+    },
+    {
+     "type": "motes",
+     "box": [
+      0.05,
+      0.1,
+      0.95,
+      0.9
+     ],
+     "count": 16,
+     "size": 0.003,
+     "color": "#ffe39a",
+     "alpha": 0.55,
+     "front": true,
+     "seed": 8
+    }
+   ]
+  },
+  {
+   "id": "S009",
+   "start": 27.52,
+   "end": 31.19,
+   "background": "../../batch_02/008.jpg",
+   "zoom_start": 1.0,
+   "zoom": 1.07,
+   "fx": [
+    {
+     "type": "sway",
+     "box": [
+      0,
+      0,
+      1,
+      0.8
+     ],
+     "mask": "green",
+     "amp": 0.0035,
+     "speed": 1.7,
+     "seed": 9
+    },
+    {
+     "type": "birds",
+     "count": 3,
+     "y": [
+      0.05,
+      0.22
+     ],
+     "speed": 0.05,
+     "size": 0.011,
+     "color": "#2e2a28",
+     "seed": 9
+    }
+   ]
+  },
+  {
+   "id": "S010",
+   "start": 31.19,
+   "end": 33.537,
+   "background": "../../batch_02/009.jpg",
+   "zoom_start": 1.0,
+   "zoom": 1.1,
+   "focus_x": 0.25,
+   "fx": [
+    {
+     "type": "sway",
+     "box": [
+      0,
+      0,
+      1,
+      0.8
+     ],
+     "mask": "green",
+     "amp": 0.0035,
+     "speed": 1.7,
+     "seed": 10
+    },
+    {
+     "type": "motes",
+     "box": [
+      0,
+      0.4,
+      1,
+      1
+     ],
+     "count": 24,
+     "size": 0.0035,
+     "color": "#d9c7a4",
+     "alpha": 0.45,
+     "front": true,
+     "seed": 10
+    }
+   ]
+  },
+  {
+   "id": "S010b",
+   "start": 33.537,
+   "end": 35.53,
+   "background": "../../batch_01/009.jpg",
+   "zoom_start": 1.08,
+   "zoom": 1.08,
+   "focus_x": 1.0,
+   "focus_x_end": 0.0,
+   "fx": [
+    {
+     "type": "sway",
+     "box": [
+      0,
+      0,
+      1,
+      0.8
+     ],
+     "mask": "green",
+     "amp": 0.0035,
+     "speed": 1.7,
+     "seed": 11
+    }
+   ]
+  },
+  {
+   "id": "S011",
+   "start": 35.53,
+   "end": 39.25,
+   "background": "../../batch_02/010.jpg",
+   "zoom_start": 1.08,
+   "zoom": 1.08,
+   "focus_x": 1.0,
+   "focus_x_end": 0.0,
+   "fx": [
+    {
+     "type": "sway",
+     "box": [
+      0,
+      0,
+      1,
+      0.8
+     ],
+     "mask": "green",
+     "amp": 0.0035,
+     "speed": 1.7,
+     "seed": 12
+    },
+    {
+     "type": "motes",
+     "box": [
+      0,
+      0.4,
+      1,
+      1
+     ],
+     "count": 24,
+     "size": 0.0035,
+     "color": "#d9c7a4",
+     "alpha": 0.45,
+     "front": true,
+     "seed": 12
+    }
+   ]
+  },
+  {
+   "id": "S012",
+   "start": 39.25,
+   "end": 44.02,
+   "background": "../../render/maps_v2/base.png",
+   "zoom_start": 1.08,
+   "zoom": 1.0,
+   "fx": [
+    {
+     "type": "water",
+     "box": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "mask": "blue",
+     "amp": 0.002,
+     "wavelength": 0.016,
+     "speed": 1.4
+    }
+   ],
+   "label": "C. 22 DE ABRIL",
+   "layers": [
+    {
+     "image": "../../render/maps_v2/chain.png",
+     "full": true
+    },
+    {
+     "line": [
+      [
+       0.657,
+       0.278
+      ],
+      [
+       0.6,
+       0.228
+      ],
+      [
+       0.52,
+       0.218
+      ],
+      [
+       0.465,
+       0.268
+      ],
+      [
+       0.437,
+       0.335
+      ],
+      [
+       0.417,
+       0.418
+      ]
+     ],
+     "dash": [
+      0.022,
+      0.012
+     ],
+     "draw": 1.8
+    },
+    {
+     "image": "../../render/maps_v2/fleet_horn.png",
+     "full": true,
+     "appear": 2.2,
+     "fade": 0.5
+    },
+    {
+     "image": "../../render/maps_v2/note_70.png",
+     "full": true,
+     "appear": 2.9,
+     "fade": 0.3
+    }
+   ]
+  },
+  {
+   "id": "S013",
+   "start": 44.02,
+   "end": 49.26,
+   "background": "../../batch_02/011.jpg",
+   "zoom_start": 1.0,
+   "zoom": 1.1,
+   "focus_x": 0.25,
+   "fx": [
+    {
+     "type": "water",
+     "box": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "mask": "blue",
+     "amp": 0.002,
+     "wavelength": 0.016,
+     "speed": 1.4
+    },
+    {
+     "type": "birds",
+     "count": 3,
+     "y": [
+      0.05,
+      0.22
+     ],
+     "speed": 0.05,
+     "size": 0.011,
+     "color": "#2e2a28",
+     "seed": 14
+    }
+   ],
+   "label": "CONSTANTINO XI"
+  },
+  {
+   "id": "S014",
+   "start": 49.26,
+   "end": 54.2,
+   "background": "../../batch_02/012.jpg",
+   "zoom_start": 1.08,
+   "zoom": 1.08,
+   "focus_x": 0.0,
+   "focus_x_end": 1.0,
+   "fx": [
+    {
+     "type": "water",
+     "box": [
+      0,
+      0.45,
+      1,
+      1
+     ],
+     "mask": "blue",
+     "amp": 0.0022,
+     "wavelength": 0.018,
+     "speed": 1.5
+    },
+    {
+     "type": "birds",
+     "count": 3,
+     "y": [
+      0.05,
+      0.22
+     ],
+     "speed": 0.05,
+     "size": 0.011,
+     "color": "#2e2a28",
+     "seed": 15
+    }
+   ]
+  },
+  {
+   "id": "S015",
+   "start": 54.2,
+   "end": 59.28,
+   "background": "../../batch_02/013.jpg",
+   "zoom_start": 1.0,
+   "zoom": 1.07,
+   "fx": [
+    {
+     "type": "smoke",
+     "points": [
+      [
+       0.2,
+       0.45,
+       1.2
+      ],
+      [
+       0.43,
+       0.42,
+       1.2
+      ],
+      [
+       0.82,
+       0.38,
+       1.2
+      ]
+     ],
+     "rate": 5,
+     "life": 5,
+     "size": 0.02,
+     "rise": 0.045,
+     "drift": 0.014,
+     "alpha": 0.65,
+     "color": "#5a5552",
+     "color_top": "#a9a39c"
+    },
+    {
+     "type": "water",
+     "box": [
+      0,
+      0.45,
+      1,
+      1
+     ],
+     "mask": "blue",
+     "amp": 0.0022,
+     "wavelength": 0.018,
+     "speed": 1.5
+    }
+   ],
+   "label": "29 DE MAYO DE 1453"
+  },
+  {
+   "id": "S016",
+   "start": 59.28,
+   "end": 64.0,
+   "background": "../../batch_02/014.jpg",
+   "zoom_start": 1.0,
+   "zoom": 1.0
+  }
+ ]
+}

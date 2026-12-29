@@ -1,0 +1,642 @@
+[
+  {
+    "id": "P001",
+    "name": "bánh dẹt",
+    "family": "food",
+    "design": "Tạo asset alpha; kiểm tra vật liệu và niên đại; mặt trước, nghiêng và góc 3/4",
+    "attachment": "grip hoặc world pivot tùy hành động",
+    "status": "DESIGN_SPEC"
+  },
+  {
+    "id": "P002",
+    "name": "bánh mì",
+    "family": "food",
+    "design": "Tạo asset alpha; kiểm tra vật liệu và niên đại; mặt trước, nghiêng và góc 3/4",
+    "attachment": "grip hoặc world pivot tùy hành động",
+    "status": "DESIGN_SPEC"
+  },
+  {
+    "id": "P003",
+    "name": "ô liu",
+    "family": "food",
+    "design": "Tạo asset alpha; kiểm tra vật liệu và niên đại; mặt trước, nghiêng và góc 3/4",
+    "attachment": "grip hoặc world pivot tùy hành động",
+    "status": "DESIGN_SPEC"
+  },
+  {
+    "id": "P004",
+    "name": "nho",
+    "family": "food",
+    "design": "Tạo asset alpha; kiểm tra vật liệu và niên đại; mặt trước, nghiêng và góc 3/4",
+    "attachment": "grip hoặc world pivot tùy hành động",
+    "status": "DESIGN_SPEC"
+  },
+  {
+    "id": "P005",
+    "name": "hạt",
+    "family": "food",
+    "design": "Tạo asset alpha; kiểm tra vật liệu và niên đại; mặt trước, nghiêng và góc 3/4",
+    "attachment": "grip hoặc world pivot tùy hành động",
+    "status": "DESIGN_SPEC"
+  },
+  {
+    "id": "P006",
+    "name": "cá khô",
+    "family": "food",
+    "design": "Tạo asset alpha; kiểm tra vật liệu và niên đại; mặt trước, nghiêng và góc 3/4",
+    "attachment": "grip hoặc world pivot tùy hành động",
+    "status": "DESIGN_SPEC"
+  },
+  {
+    "id": "P007",
+    "name": "rau",
+    "family": "food",
+    "design": "Tạo asset alpha; kiểm tra vật liệu và niên đại; mặt trước, nghiêng và góc 3/4",
+    "attachment": "grip hoặc world pivot tùy hành động",
+    "status": "DESIGN_SPEC"
+  },
+  {
+    "id": "P008",
+    "name": "quả sung",
+    "family": "food",
+    "design": "Tạo asset alpha; kiểm tra vật liệu và niên đại; mặt trước, nghiêng và góc 3/4",
+    "attachment": "grip hoặc world pivot tùy hành động",
+    "status": "DESIGN_SPEC"
+  },
+  {
+    "id": "P009",
+    "name": "phô mai",
+    "family": "food",
+    "design": "Tạo asset alpha; kiểm tra vật liệu và niên đại; mặt trước, nghiêng và góc 3/4",
+    "attachment": "grip hoặc world pivot tùy hành động",
+    "status": "DESIGN_SPEC"
+  },
+  {
+    "id": "P010",
+    "name": "bột",
+    "family": "food",
+    "design": "Tạo asset alpha; kiểm tra vật liệu và niên đại; mặt trước, nghiêng và góc 3/4",
+    "attachment": "grip hoặc world pivot tùy hành động",
+    "status": "DESIGN_SPEC"
+  },
+  {
+    "id": "P011",
+    "name": "nồi",
+    "family": "kitchen",
+    "design": "Tạo asset alpha; kiểm tra vật liệu và niên đại; mặt trước, nghiêng và góc 3/4",
+    "attachment": "grip hoặc world pivot tùy hành động",
+    "status": "DESIGN_SPEC"
+  },
+  {
+    "id": "P012",
+    "name": "chảo",
+    "family": "kitchen",
+    "design": "Tạo asset alpha; kiểm tra vật liệu và niên đại; mặt trước, nghiêng và góc 3/4",
+    "attachment": "grip hoặc world pivot tùy hành động",
+    "status": "DESIGN_SPEC"
+  },
+  {
+    "id": "P013",
+    "name": "bát",
+    "family": "kitchen",
+    "design": "Tạo asset alpha; kiểm tra vật liệu và niên đại; mặt trước, nghiêng và góc 3/4",
+    "attachment": "grip hoặc world pivot tùy hành động",
+    "status": "DESIGN_SPEC"
+  },
+  {
+    "id": "P014",
+    "name": "đĩa",
+    "family": "kitchen",
+    "design": "Tạo asset alpha; kiểm tra vật liệu và niên đại; mặt trước, nghiêng và góc 3/4",
+    "attachment": "grip hoặc world pivot tùy hành động",
+    "status": "DESIGN_SPEC"
+  },
+  {
+    "id": "P015",
+    "name": "cốc",
+    "family": "kitchen",
+    "design": "Tạo asset alpha; kiểm tra vật liệu và niên đại; mặt trước, nghiêng và góc 3/4",
+    "attachment": "grip hoặc world pivot tùy hành động",
+    "status": "DESIGN_SPEC"
+  },
+  {
+    "id": "P016",
+    "name": "thìa",
+    "family": "kitchen",
+    "design": "Tạo asset alpha; kiểm tra vật liệu và niên đại; mặt trước, nghiêng và góc 3/4",
+    "attachment": "grip hoặc world pivot tùy hành động",
+    "status": "DESIGN_SPEC"
+  },
+  {
+    "id": "P017",
+    "name": "dao bếp",
+    "family": "kitchen",
+    "design": "Tạo asset alpha; kiểm tra vật liệu và niên đại; mặt trước, nghiêng và góc 3/4",
+    "attachment": "grip hoặc world pivot tùy hành động",
+    "status": "DESIGN_SPEC"
+  },
+  {
+    "id": "P018",
+    "name": "cối",
+    "family": "kitchen",
+    "design": "Tạo asset alpha; kiểm tra vật liệu và niên đại; mặt trước, nghiêng và góc 3/4",
+    "attachment": "grip hoặc world pivot tùy hành động",
+    "status": "DESIGN_SPEC"
+  },
+  {
+    "id": "P019",
+    "name": "chày",
+    "family": "kitchen",
+    "design": "Tạo asset alpha; kiểm tra vật liệu và niên đại; mặt trước, nghiêng và góc 3/4",
+    "attachment": "grip hoặc world pivot tùy hành động",
+    "status": "DESIGN_SPEC"
+  },
+  {
+    "id": "P020",
+    "name": "bình nước",
+    "family": "kitchen",
+    "design": "Tạo asset alpha; kiểm tra vật liệu và niên đại; mặt trước, nghiêng và góc 3/4",
+    "attachment": "grip hoặc world pivot tùy hành động",
+    "status": "DESIGN_SPEC"
+  },
+  {
+    "id": "P021",
+    "name": "cân",
+    "family": "trade",
+    "design": "Tạo asset alpha; kiểm tra vật liệu và niên đại; mặt trước, nghiêng và góc 3/4",
+    "attachment": "grip hoặc world pivot tùy hành động",
+    "status": "DESIGN_SPEC"
+  },
+  {
+    "id": "P022",
+    "name": "quả cân",
+    "family": "trade",
+    "design": "Tạo asset alpha; kiểm tra vật liệu và niên đại; mặt trước, nghiêng và góc 3/4",
+    "attachment": "grip hoặc world pivot tùy hành động",
+    "status": "DESIGN_SPEC"
+  },
+  {
+    "id": "P023",
+    "name": "tiền xu",
+    "family": "trade",
+    "design": "Tạo asset alpha; kiểm tra vật liệu và niên đại; mặt trước, nghiêng và góc 3/4",
+    "attachment": "grip hoặc world pivot tùy hành động",
+    "status": "DESIGN_SPEC"
+  },
+  {
+    "id": "P024",
+    "name": "túi tiền",
+    "family": "trade",
+    "design": "Tạo asset alpha; kiểm tra vật liệu và niên đại; mặt trước, nghiêng và góc 3/4",
+    "attachment": "grip hoặc world pivot tùy hành động",
+    "status": "DESIGN_SPEC"
+  },
+  {
+    "id": "P025",
+    "name": "thùng",
+    "family": "trade",
+    "design": "Tạo asset alpha; kiểm tra vật liệu và niên đại; mặt trước, nghiêng và góc 3/4",
+    "attachment": "grip hoặc world pivot tùy hành động",
+    "status": "DESIGN_SPEC"
+  },
+  {
+    "id": "P026",
+    "name": "bao",
+    "family": "trade",
+    "design": "Tạo asset alpha; kiểm tra vật liệu và niên đại; mặt trước, nghiêng và góc 3/4",
+    "attachment": "grip hoặc world pivot tùy hành động",
+    "status": "DESIGN_SPEC"
+  },
+  {
+    "id": "P027",
+    "name": "giỏ",
+    "family": "trade",
+    "design": "Tạo asset alpha; kiểm tra vật liệu và niên đại; mặt trước, nghiêng và góc 3/4",
+    "attachment": "grip hoặc world pivot tùy hành động",
+    "status": "DESIGN_SPEC"
+  },
+  {
+    "id": "P028",
+    "name": "cuộn vải",
+    "family": "trade",
+    "design": "Tạo asset alpha; kiểm tra vật liệu và niên đại; mặt trước, nghiêng và góc 3/4",
+    "attachment": "grip hoặc world pivot tùy hành động",
+    "status": "DESIGN_SPEC"
+  },
+  {
+    "id": "P029",
+    "name": "dây thừng",
+    "family": "trade",
+    "design": "Tạo asset alpha; kiểm tra vật liệu và niên đại; mặt trước, nghiêng và góc 3/4",
+    "attachment": "grip hoặc world pivot tùy hành động",
+    "status": "DESIGN_SPEC"
+  },
+  {
+    "id": "P030",
+    "name": "bảng sáp",
+    "family": "trade",
+    "design": "Tạo asset alpha; kiểm tra vật liệu và niên đại; mặt trước, nghiêng và góc 3/4",
+    "attachment": "grip hoặc world pivot tùy hành động",
+    "status": "DESIGN_SPEC"
+  },
+  {
+    "id": "P031",
+    "name": "búa",
+    "family": "craft",
+    "design": "Tạo asset alpha; kiểm tra vật liệu và niên đại; mặt trước, nghiêng và góc 3/4",
+    "attachment": "grip hoặc world pivot tùy hành động",
+    "status": "DESIGN_SPEC"
+  },
+  {
+    "id": "P032",
+    "name": "đe",
+    "family": "craft",
+    "design": "Tạo asset alpha; kiểm tra vật liệu và niên đại; mặt trước, nghiêng và góc 3/4",
+    "attachment": "grip hoặc world pivot tùy hành động",
+    "status": "DESIGN_SPEC"
+  },
+  {
+    "id": "P033",
+    "name": "kìm",
+    "family": "craft",
+    "design": "Tạo asset alpha; kiểm tra vật liệu và niên đại; mặt trước, nghiêng và góc 3/4",
+    "attachment": "grip hoặc world pivot tùy hành động",
+    "status": "DESIGN_SPEC"
+  },
+  {
+    "id": "P034",
+    "name": "đục",
+    "family": "craft",
+    "design": "Tạo asset alpha; kiểm tra vật liệu và niên đại; mặt trước, nghiêng và góc 3/4",
+    "attachment": "grip hoặc world pivot tùy hành động",
+    "status": "DESIGN_SPEC"
+  },
+  {
+    "id": "P035",
+    "name": "cưa",
+    "family": "craft",
+    "design": "Tạo asset alpha; kiểm tra vật liệu và niên đại; mặt trước, nghiêng và góc 3/4",
+    "attachment": "grip hoặc world pivot tùy hành động",
+    "status": "DESIGN_SPEC"
+  },
+  {
+    "id": "P036",
+    "name": "bàn xoay",
+    "family": "craft",
+    "design": "Tạo asset alpha; kiểm tra vật liệu và niên đại; mặt trước, nghiêng và góc 3/4",
+    "attachment": "grip hoặc world pivot tùy hành động",
+    "status": "DESIGN_SPEC"
+  },
+  {
+    "id": "P037",
+    "name": "kim",
+    "family": "craft",
+    "design": "Tạo asset alpha; kiểm tra vật liệu và niên đại; mặt trước, nghiêng và góc 3/4",
+    "attachment": "grip hoặc world pivot tùy hành động",
+    "status": "DESIGN_SPEC"
+  },
+  {
+    "id": "P038",
+    "name": "khung dệt",
+    "family": "craft",
+    "design": "Tạo asset alpha; kiểm tra vật liệu và niên đại; mặt trước, nghiêng và góc 3/4",
+    "attachment": "grip hoặc world pivot tùy hành động",
+    "status": "DESIGN_SPEC"
+  },
+  {
+    "id": "P039",
+    "name": "thoi",
+    "family": "craft",
+    "design": "Tạo asset alpha; kiểm tra vật liệu và niên đại; mặt trước, nghiêng và góc 3/4",
+    "attachment": "grip hoặc world pivot tùy hành động",
+    "status": "DESIGN_SPEC"
+  },
+  {
+    "id": "P040",
+    "name": "chổi",
+    "family": "craft",
+    "design": "Tạo asset alpha; kiểm tra vật liệu và niên đại; mặt trước, nghiêng và góc 3/4",
+    "attachment": "grip hoặc world pivot tùy hành động",
+    "status": "DESIGN_SPEC"
+  },
+  {
+    "id": "P041",
+    "name": "cuốc",
+    "family": "farm",
+    "design": "Tạo asset alpha; kiểm tra vật liệu và niên đại; mặt trước, nghiêng và góc 3/4",
+    "attachment": "grip hoặc world pivot tùy hành động",
+    "status": "DESIGN_SPEC"
+  },
+  {
+    "id": "P042",
+    "name": "xẻng",
+    "family": "farm",
+    "design": "Tạo asset alpha; kiểm tra vật liệu và niên đại; mặt trước, nghiêng và góc 3/4",
+    "attachment": "grip hoặc world pivot tùy hành động",
+    "status": "DESIGN_SPEC"
+  },
+  {
+    "id": "P043",
+    "name": "liềm",
+    "family": "farm",
+    "design": "Tạo asset alpha; kiểm tra vật liệu và niên đại; mặt trước, nghiêng và góc 3/4",
+    "attachment": "grip hoặc world pivot tùy hành động",
+    "status": "DESIGN_SPEC"
+  },
+  {
+    "id": "P044",
+    "name": "gầu",
+    "family": "farm",
+    "design": "Tạo asset alpha; kiểm tra vật liệu và niên đại; mặt trước, nghiêng và góc 3/4",
+    "attachment": "grip hoặc world pivot tùy hành động",
+    "status": "DESIGN_SPEC"
+  },
+  {
+    "id": "P045",
+    "name": "gậy",
+    "family": "farm",
+    "design": "Tạo asset alpha; kiểm tra vật liệu và niên đại; mặt trước, nghiêng và góc 3/4",
+    "attachment": "grip hoặc world pivot tùy hành động",
+    "status": "DESIGN_SPEC"
+  },
+  {
+    "id": "P046",
+    "name": "sọt",
+    "family": "farm",
+    "design": "Tạo asset alpha; kiểm tra vật liệu và niên đại; mặt trước, nghiêng và góc 3/4",
+    "attachment": "grip hoặc world pivot tùy hành động",
+    "status": "DESIGN_SPEC"
+  },
+  {
+    "id": "P047",
+    "name": "bó lúa",
+    "family": "farm",
+    "design": "Tạo asset alpha; kiểm tra vật liệu và niên đại; mặt trước, nghiêng và góc 3/4",
+    "attachment": "grip hoặc world pivot tùy hành động",
+    "status": "DESIGN_SPEC"
+  },
+  {
+    "id": "P048",
+    "name": "cành ô liu",
+    "family": "farm",
+    "design": "Tạo asset alpha; kiểm tra vật liệu và niên đại; mặt trước, nghiêng và góc 3/4",
+    "attachment": "grip hoặc world pivot tùy hành động",
+    "status": "DESIGN_SPEC"
+  },
+  {
+    "id": "P049",
+    "name": "dây buộc",
+    "family": "farm",
+    "design": "Tạo asset alpha; kiểm tra vật liệu và niên đại; mặt trước, nghiêng và góc 3/4",
+    "attachment": "grip hoặc world pivot tùy hành động",
+    "status": "DESIGN_SPEC"
+  },
+  {
+    "id": "P050",
+    "name": "thùng nước",
+    "family": "farm",
+    "design": "Tạo asset alpha; kiểm tra vật liệu và niên đại; mặt trước, nghiêng và góc 3/4",
+    "attachment": "grip hoặc world pivot tùy hành động",
+    "status": "DESIGN_SPEC"
+  },
+  {
+    "id": "P051",
+    "name": "đèn dầu",
+    "family": "home",
+    "design": "Tạo asset alpha; kiểm tra vật liệu và niên đại; mặt trước, nghiêng và góc 3/4",
+    "attachment": "grip hoặc world pivot tùy hành động",
+    "status": "DESIGN_SPEC"
+  },
+  {
+    "id": "P052",
+    "name": "ghế",
+    "family": "home",
+    "design": "Tạo asset alpha; kiểm tra vật liệu và niên đại; mặt trước, nghiêng và góc 3/4",
+    "attachment": "grip hoặc world pivot tùy hành động",
+    "status": "DESIGN_SPEC"
+  },
+  {
+    "id": "P053",
+    "name": "bàn",
+    "family": "home",
+    "design": "Tạo asset alpha; kiểm tra vật liệu và niên đại; mặt trước, nghiêng và góc 3/4",
+    "attachment": "grip hoặc world pivot tùy hành động",
+    "status": "DESIGN_SPEC"
+  },
+  {
+    "id": "P054",
+    "name": "chiếu",
+    "family": "home",
+    "design": "Tạo asset alpha; kiểm tra vật liệu và niên đại; mặt trước, nghiêng và góc 3/4",
+    "attachment": "grip hoặc world pivot tùy hành động",
+    "status": "DESIGN_SPEC"
+  },
+  {
+    "id": "P055",
+    "name": "chăn",
+    "family": "home",
+    "design": "Tạo asset alpha; kiểm tra vật liệu và niên đại; mặt trước, nghiêng và góc 3/4",
+    "attachment": "grip hoặc world pivot tùy hành động",
+    "status": "DESIGN_SPEC"
+  },
+  {
+    "id": "P056",
+    "name": "gối",
+    "family": "home",
+    "design": "Tạo asset alpha; kiểm tra vật liệu và niên đại; mặt trước, nghiêng và góc 3/4",
+    "attachment": "grip hoặc world pivot tùy hành động",
+    "status": "DESIGN_SPEC"
+  },
+  {
+    "id": "P057",
+    "name": "chum",
+    "family": "home",
+    "design": "Tạo asset alpha; kiểm tra vật liệu và niên đại; mặt trước, nghiêng và góc 3/4",
+    "attachment": "grip hoặc world pivot tùy hành động",
+    "status": "DESIGN_SPEC"
+  },
+  {
+    "id": "P058",
+    "name": "móc",
+    "family": "home",
+    "design": "Tạo asset alpha; kiểm tra vật liệu và niên đại; mặt trước, nghiêng và góc 3/4",
+    "attachment": "grip hoặc world pivot tùy hành động",
+    "status": "DESIGN_SPEC"
+  },
+  {
+    "id": "P059",
+    "name": "cửa gỗ",
+    "family": "home",
+    "design": "Tạo asset alpha; kiểm tra vật liệu và niên đại; mặt trước, nghiêng và góc 3/4",
+    "attachment": "grip hoặc world pivot tùy hành động",
+    "status": "DESIGN_SPEC"
+  },
+  {
+    "id": "P060",
+    "name": "rèm",
+    "family": "home",
+    "design": "Tạo asset alpha; kiểm tra vật liệu và niên đại; mặt trước, nghiêng và góc 3/4",
+    "attachment": "grip hoặc world pivot tùy hành động",
+    "status": "DESIGN_SPEC"
+  },
+  {
+    "id": "P061",
+    "name": "túi",
+    "family": "travel",
+    "design": "Tạo asset alpha; kiểm tra vật liệu và niên đại; mặt trước, nghiêng và góc 3/4",
+    "attachment": "grip hoặc world pivot tùy hành động",
+    "status": "DESIGN_SPEC"
+  },
+  {
+    "id": "P062",
+    "name": "gậy đi đường",
+    "family": "travel",
+    "design": "Tạo asset alpha; kiểm tra vật liệu và niên đại; mặt trước, nghiêng và góc 3/4",
+    "attachment": "grip hoặc world pivot tùy hành động",
+    "status": "DESIGN_SPEC"
+  },
+  {
+    "id": "P063",
+    "name": "dây cương",
+    "family": "travel",
+    "design": "Tạo asset alpha; kiểm tra vật liệu và niên đại; mặt trước, nghiêng và góc 3/4",
+    "attachment": "grip hoặc world pivot tùy hành động",
+    "status": "DESIGN_SPEC"
+  },
+  {
+    "id": "P064",
+    "name": "yên",
+    "family": "travel",
+    "design": "Tạo asset alpha; kiểm tra vật liệu và niên đại; mặt trước, nghiêng và góc 3/4",
+    "attachment": "grip hoặc world pivot tùy hành động",
+    "status": "DESIGN_SPEC"
+  },
+  {
+    "id": "P065",
+    "name": "mái chèo",
+    "family": "travel",
+    "design": "Tạo asset alpha; kiểm tra vật liệu và niên đại; mặt trước, nghiêng và góc 3/4",
+    "attachment": "grip hoặc world pivot tùy hành động",
+    "status": "DESIGN_SPEC"
+  },
+  {
+    "id": "P066",
+    "name": "neo",
+    "family": "travel",
+    "design": "Tạo asset alpha; kiểm tra vật liệu và niên đại; mặt trước, nghiêng và góc 3/4",
+    "attachment": "grip hoặc world pivot tùy hành động",
+    "status": "DESIGN_SPEC"
+  },
+  {
+    "id": "P067",
+    "name": "buồm",
+    "family": "travel",
+    "design": "Tạo asset alpha; kiểm tra vật liệu và niên đại; mặt trước, nghiêng và góc 3/4",
+    "attachment": "grip hoặc world pivot tùy hành động",
+    "status": "DESIGN_SPEC"
+  },
+  {
+    "id": "P068",
+    "name": "cọc",
+    "family": "travel",
+    "design": "Tạo asset alpha; kiểm tra vật liệu và niên đại; mặt trước, nghiêng và góc 3/4",
+    "attachment": "grip hoặc world pivot tùy hành động",
+    "status": "DESIGN_SPEC"
+  },
+  {
+    "id": "P069",
+    "name": "bánh xe",
+    "family": "travel",
+    "design": "Tạo asset alpha; kiểm tra vật liệu và niên đại; mặt trước, nghiêng và góc 3/4",
+    "attachment": "grip hoặc world pivot tùy hành động",
+    "status": "DESIGN_SPEC"
+  },
+  {
+    "id": "P070",
+    "name": "trục",
+    "family": "travel",
+    "design": "Tạo asset alpha; kiểm tra vật liệu và niên đại; mặt trước, nghiêng và góc 3/4",
+    "attachment": "grip hoặc world pivot tùy hành động",
+    "status": "DESIGN_SPEC"
+  },
+  {
+    "id": "P071",
+    "name": "cuộn giấy",
+    "family": "learning",
+    "design": "Tạo asset alpha; kiểm tra vật liệu và niên đại; mặt trước, nghiêng và góc 3/4",
+    "attachment": "grip hoặc world pivot tùy hành động",
+    "status": "DESIGN_SPEC"
+  },
+  {
+    "id": "P072",
+    "name": "bút",
+    "family": "learning",
+    "design": "Tạo asset alpha; kiểm tra vật liệu và niên đại; mặt trước, nghiêng và góc 3/4",
+    "attachment": "grip hoặc world pivot tùy hành động",
+    "status": "DESIGN_SPEC"
+  },
+  {
+    "id": "P073",
+    "name": "bảng viết",
+    "family": "learning",
+    "design": "Tạo asset alpha; kiểm tra vật liệu và niên đại; mặt trước, nghiêng và góc 3/4",
+    "attachment": "grip hoặc world pivot tùy hành động",
+    "status": "DESIGN_SPEC"
+  },
+  {
+    "id": "P074",
+    "name": "túi sách",
+    "family": "learning",
+    "design": "Tạo asset alpha; kiểm tra vật liệu và niên đại; mặt trước, nghiêng và góc 3/4",
+    "attachment": "grip hoặc world pivot tùy hành động",
+    "status": "DESIGN_SPEC"
+  },
+  {
+    "id": "P075",
+    "name": "bản đồ",
+    "family": "learning",
+    "design": "Tạo asset alpha; kiểm tra vật liệu và niên đại; mặt trước, nghiêng và góc 3/4",
+    "attachment": "grip hoặc world pivot tùy hành động",
+    "status": "DESIGN_SPEC"
+  },
+  {
+    "id": "P076",
+    "name": "con dấu",
+    "family": "learning",
+    "design": "Tạo asset alpha; kiểm tra vật liệu và niên đại; mặt trước, nghiêng và góc 3/4",
+    "attachment": "grip hoặc world pivot tùy hành động",
+    "status": "DESIGN_SPEC"
+  },
+  {
+    "id": "P077",
+    "name": "hộp",
+    "family": "learning",
+    "design": "Tạo asset alpha; kiểm tra vật liệu và niên đại; mặt trước, nghiêng và góc 3/4",
+    "attachment": "grip hoặc world pivot tùy hành động",
+    "status": "DESIGN_SPEC"
+  },
+  {
+    "id": "P078",
+    "name": "lọ mực",
+    "family": "learning",
+    "design": "Tạo asset alpha; kiểm tra vật liệu và niên đại; mặt trước, nghiêng và góc 3/4",
+    "attachment": "grip hoặc world pivot tùy hành động",
+    "status": "DESIGN_SPEC"
+  },
+  {
+    "id": "P079",
+    "name": "dây buộc sách",
+    "family": "learning",
+    "design": "Tạo asset alpha; kiểm tra vật liệu và niên đại; mặt trước, nghiêng và góc 3/4",
+    "attachment": "grip hoặc world pivot tùy hành động",
+    "status": "DESIGN_SPEC"
+  },
+  {
+    "id": "P080",
+    "name": "thước",
+    "family": "learning",
+    "design": "Tạo asset alpha; kiểm tra vật liệu và niên đại; mặt trước, nghiêng và góc 3/4",
+    "attachment": "grip hoặc world pivot tùy hành động",
+    "status": "DESIGN_SPEC"
+  }
+]

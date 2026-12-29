@@ -1,0 +1,12 @@
+<!doctype html><meta charset=utf8><link rel=stylesheet href=js/fonts.css><canvas id=c width=1920 height=1080></canvas>
+<script src=js/toon.js></script><script src=js/common.js></script><script src=js/chars.js></script><script>
+const ctx=c.getContext('2d');window.READY=Promise.all(['600 40px Fredoka','500 40px Fredoka','700 40px Fredoka','40px "Luckiest Guy"'].map(f=>document.fonts.load(f)));
+window.DUR=1;window.renderAt=t=>{ctx.fillStyle='#ffe3a8';ctx.fillRect(0,0,1920,1080);const D=Chars.draw;
+D(ctx,'curator',{x:210,y:760,turn:.4,handR:[150,-470],shapeR:'point',face:{look:[.4,0],brow:'up',mouth:'grin'}});
+D(ctx,'viking',{x:590,y:760,turn:-.2,handL:[-150,-430],shapeL:'open',face:{look:[-.5,-.6],brow:'up',mouth:'o',wide:1}});
+D(ctx,'farmer',{x:970,y:760,lean:.12,turn:.5,handL:[20,-250],handR:[110,-330],shapeL:'grip',shapeR:'grip',face:{look:[.5,.5],mouth:'flat'}});
+D(ctx,'designer',{x:1340,y:760,turn:-.4,handL:[-90,-380],shapeL:'fist',face:{look:[-.6,.3],brow:'skeptic',mouth:'smirk'}});
+D(ctx,'singer',{x:1700,y:760,handL:[-150,-460],handR:[150,-460],face:{brow:'sad',mouth:'sing',blink:1}});
+['gjermundbu','horned','winged','vekso'].forEach((h,i)=>Toon.at(ctx,200+i*330,1020,{s:.75},d=>Chars.HAT[h](d)));
+D(ctx,'curator',{x:1500,y:1070,s:.42,...Chars.walk(.1)});D(ctx,'farmer',{x:1720,y:1070,s:.42,...Chars.walk(.4)});}
+</script>

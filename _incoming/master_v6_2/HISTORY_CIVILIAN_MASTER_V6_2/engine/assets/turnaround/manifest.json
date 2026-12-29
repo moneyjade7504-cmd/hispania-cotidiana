@@ -1,0 +1,298 @@
+{
+  "T01_ADULT_MAN": {
+    "0": {
+      "path": "assets/turnaround/T01_ADULT_MAN/000.png",
+      "anchor": [
+        57.5,
+        219
+      ],
+      "width": 115,
+      "height": 221
+    },
+    "45": {
+      "path": "assets/turnaround/T01_ADULT_MAN/045.png",
+      "anchor": [
+        54.5,
+        219
+      ],
+      "width": 109,
+      "height": 221
+    },
+    "90": {
+      "path": "assets/turnaround/T01_ADULT_MAN/090.png",
+      "anchor": [
+        49.0,
+        217
+      ],
+      "width": 98,
+      "height": 219
+    },
+    "135": {
+      "path": "assets/turnaround/T01_ADULT_MAN/135.png",
+      "anchor": [
+        53.0,
+        218
+      ],
+      "width": 106,
+      "height": 220
+    },
+    "180": {
+      "path": "assets/turnaround/T01_ADULT_MAN/180.png",
+      "anchor": [
+        55.0,
+        219
+      ],
+      "width": 110,
+      "height": 221
+    },
+    "225": {
+      "path": "assets/turnaround/T01_ADULT_MAN/225.png",
+      "anchor": [
+        53.0,
+        217
+      ],
+      "width": 106,
+      "height": 219
+    },
+    "270": {
+      "path": "assets/turnaround/T01_ADULT_MAN/270.png",
+      "anchor": [
+        49.5,
+        216
+      ],
+      "width": 99,
+      "height": 218
+    },
+    "315": {
+      "path": "assets/turnaround/T01_ADULT_MAN/315.png",
+      "anchor": [
+        55.5,
+        219
+      ],
+      "width": 111,
+      "height": 221
+    }
+  },
+  "T02_ADULT_WOMAN": {
+    "0": {
+      "path": "assets/turnaround/T02_ADULT_WOMAN/000.png",
+      "anchor": [
+        56.5,
+        229
+      ],
+      "width": 113,
+      "height": 231
+    },
+    "45": {
+      "path": "assets/turnaround/T02_ADULT_WOMAN/045.png",
+      "anchor": [
+        51.0,
+        228
+      ],
+      "width": 102,
+      "height": 230
+    },
+    "90": {
+      "path": "assets/turnaround/T02_ADULT_WOMAN/090.png",
+      "anchor": [
+        48.5,
+        228
+      ],
+      "width": 97,
+      "height": 230
+    },
+    "135": {
+      "path": "assets/turnaround/T02_ADULT_WOMAN/135.png",
+      "anchor": [
+        51.0,
+        228
+      ],
+      "width": 102,
+      "height": 230
+    },
+    "180": {
+      "path": "assets/turnaround/T02_ADULT_WOMAN/180.png",
+      "anchor": [
+        54.5,
+        229
+      ],
+      "width": 109,
+      "height": 231
+    },
+    "225": {
+      "path": "assets/turnaround/T02_ADULT_WOMAN/225.png",
+      "anchor": [
+        51.0,
+        228
+      ],
+      "width": 102,
+      "height": 230
+    },
+    "270": {
+      "path": "assets/turnaround/T02_ADULT_WOMAN/270.png",
+      "anchor": [
+        50.0,
+        228
+      ],
+      "width": 100,
+      "height": 230
+    },
+    "315": {
+      "path": "assets/turnaround/T02_ADULT_WOMAN/315.png",
+      "anchor": [
+        52.5,
+        229
+      ],
+      "width": 105,
+      "height": 231
+    }
+  },
+  "T03_ELDER_MAN": {
+    "0": {
+      "path": "assets/turnaround/T03_ELDER_MAN/000.png",
+      "anchor": [
+        61.0,
+        238
+      ],
+      "width": 122,
+      "height": 240
+    },
+    "45": {
+      "path": "assets/turnaround/T03_ELDER_MAN/045.png",
+      "anchor": [
+        54.5,
+        237
+      ],
+      "width": 109,
+      "height": 239
+    },
+    "90": {
+      "path": "assets/turnaround/T03_ELDER_MAN/090.png",
+      "anchor": [
+        52.0,
+        237
+      ],
+      "width": 104,
+      "height": 239
+    },
+    "135": {
+      "path": "assets/turnaround/T03_ELDER_MAN/135.png",
+      "anchor": [
+        55.5,
+        237
+      ],
+      "width": 111,
+      "height": 239
+    },
+    "180": {
+      "path": "assets/turnaround/T03_ELDER_MAN/180.png",
+      "anchor": [
+        57.0,
+        237
+      ],
+      "width": 114,
+      "height": 239
+    },
+    "225": {
+      "path": "assets/turnaround/T03_ELDER_MAN/225.png",
+      "anchor": [
+        56.0,
+        236
+      ],
+      "width": 112,
+      "height": 238
+    },
+    "270": {
+      "path": "assets/turnaround/T03_ELDER_MAN/270.png",
+      "anchor": [
+        54.0,
+        237
+      ],
+      "width": 108,
+      "height": 239
+    },
+    "315": {
+      "path": "assets/turnaround/T03_ELDER_MAN/315.png",
+      "anchor": [
+        58.0,
+        238
+      ],
+      "width": 116,
+      "height": 240
+    }
+  },
+  "T04_CHILD": {
+    "0": {
+      "path": "assets/turnaround/T04_CHILD/000.png",
+      "anchor": [
+        51.0,
+        180
+      ],
+      "width": 102,
+      "height": 182
+    },
+    "45": {
+      "path": "assets/turnaround/T04_CHILD/045.png",
+      "anchor": [
+        48.5,
+        179
+      ],
+      "width": 97,
+      "height": 181
+    },
+    "90": {
+      "path": "assets/turnaround/T04_CHILD/090.png",
+      "anchor": [
+        43.5,
+        179
+      ],
+      "width": 87,
+      "height": 181
+    },
+    "135": {
+      "path": "assets/turnaround/T04_CHILD/135.png",
+      "anchor": [
+        46.5,
+        179
+      ],
+      "width": 93,
+      "height": 181
+    },
+    "180": {
+      "path": "assets/turnaround/T04_CHILD/180.png",
+      "anchor": [
+        49.0,
+        180
+      ],
+      "width": 98,
+      "height": 182
+    },
+    "225": {
+      "path": "assets/turnaround/T04_CHILD/225.png",
+      "anchor": [
+        47.0,
+        179
+      ],
+      "width": 94,
+      "height": 181
+    },
+    "270": {
+      "path": "assets/turnaround/T04_CHILD/270.png",
+      "anchor": [
+        43.5,
+        178
+      ],
+      "width": 87,
+      "height": 180
+    },
+    "315": {
+      "path": "assets/turnaround/T04_CHILD/315.png",
+      "anchor": [
+        49.0,
+        179
+      ],
+      "width": 98,
+      "height": 181
+    }
+  }
+}

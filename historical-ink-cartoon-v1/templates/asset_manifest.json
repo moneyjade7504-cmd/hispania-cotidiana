@@ -1,0 +1,71 @@
+{
+  "schema_version": "1.0",
+  "project": "example_pilot",
+  "assets": [
+    {
+      "id": "paper_01",
+      "type": "background",
+      "status": "planned",
+      "path": null,
+      "transparent": false,
+      "source_ids": [],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "version": 1
+    },
+    {
+      "id": "narrator_01_front",
+      "type": "rig",
+      "status": "planned",
+      "path": null,
+      "transparent": true,
+      "source_ids": [],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "version": 1
+    },
+    {
+      "id": "question_mark_01",
+      "type": "graphic",
+      "status": "planned",
+      "path": null,
+      "transparent": true,
+      "source_ids": [],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "version": 1
+    },
+    {
+      "id": "archive_desk_01",
+      "type": "background",
+      "status": "planned",
+      "path": null,
+      "transparent": false,
+      "source_ids": [],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "version": 1
+    },
+    {
+      "id": "coin_generic_01",
+      "type": "prop",
+      "status": "planned",
+      "path": null,
+      "transparent": true,
+      "source_ids": [],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "version": 1
+    }
+  ]
+}

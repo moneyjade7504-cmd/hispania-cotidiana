@@ -1,0 +1,12 @@
+Traceback (most recent call last):
+  File "D:\claude\episodes\EP006_guadalupe_1966\10_EDIT\full.py", line 1241, in f
+    img = fn(t, D)
+          ^^^^^^^^
+  File "D:\claude\episodes\EP006_guadalupe_1966\10_EDIT\full.py", line 701, in B58
+    comment_cards(pen, t, [wt(59, "recuerdas") - T0("B58"), wt(60, "te tocó") - T0("B58"), wt(61, "Cuéntanos") - T0("B58")], 760, 260, 3)
+  File "D:\claude\episodes\EP006_guadalupe_1966\10_EDIT\places2.py", line 738, in comment_cards
+    u = prog(t, at + i * 0.45, at + i * 0.45 + 0.35)
+                ~~~^~~~~~~~~~
+TypeError: can only concatenate list (not "float") to list
+ERR B58 TypeError('can only concatenate list (not "float") to list')
+stills ok 30

@@ -1,0 +1,4 @@
+asset_id,asset_type,project_id,version,file_path,reference_status,used_in_scenes,notes
+CHAR_MAIN_01,character,PROJECT_ID,v01,,approved,SC_001;SC_004,
+ENV_01,environment,PROJECT_ID,v01,,approved,SC_002;SC_005,
+PROP_01,prop,PROJECT_ID,v01,,pending,SC_006,

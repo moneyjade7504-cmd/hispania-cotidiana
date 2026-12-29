@@ -1,0 +1,43 @@
+{
+  "metadata": {
+    "soundFile": "D:\\claude\\episodes\\EP002_tornaviaje_urdaneta\\test_1min\\vo\\L13.wav",
+    "duration": 4.44
+  },
+  "mouthCues": [
+    { "start": 0.00, "end": 0.02, "value": "X" },
+    { "start": 0.02, "end": 0.13, "value": "B" },
+    { "start": 0.13, "end": 0.21, "value": "A" },
+    { "start": 0.21, "end": 0.32, "value": "C" },
+    { "start": 0.32, "end": 0.42, "value": "B" },
+    { "start": 0.42, "end": 0.44, "value": "A" },
+    { "start": 0.44, "end": 0.52, "value": "C" },
+    { "start": 0.52, "end": 0.60, "value": "A" },
+    { "start": 0.60, "end": 0.74, "value": "E" },
+    { "start": 0.74, "end": 0.82, "value": "A" },
+    { "start": 0.82, "end": 0.99, "value": "B" },
+    { "start": 0.99, "end": 1.62, "value": "C" },
+    { "start": 1.62, "end": 1.76, "value": "G" },
+    { "start": 1.76, "end": 1.90, "value": "B" },
+    { "start": 1.90, "end": 2.04, "value": "C" },
+    { "start": 2.04, "end": 2.11, "value": "B" },
+    { "start": 2.11, "end": 2.39, "value": "X" },
+    { "start": 2.39, "end": 2.54, "value": "B" },
+    { "start": 2.54, "end": 2.68, "value": "E" },
+    { "start": 2.68, "end": 2.75, "value": "F" },
+    { "start": 2.75, "end": 2.84, "value": "A" },
+    { "start": 2.84, "end": 3.01, "value": "F" },
+    { "start": 3.01, "end": 3.15, "value": "B" },
+    { "start": 3.15, "end": 3.23, "value": "A" },
+    { "start": 3.23, "end": 3.46, "value": "B" },
+    { "start": 3.46, "end": 3.53, "value": "C" },
+    { "start": 3.53, "end": 3.67, "value": "B" },
+    { "start": 3.67, "end": 3.75, "value": "A" },
+    { "start": 3.75, "end": 3.80, "value": "E" },
+    { "start": 3.80, "end": 3.92, "value": "F" },
+    { "start": 3.92, "end": 4.00, "value": "A" },
+    { "start": 4.00, "end": 4.21, "value": "B" },
+    { "start": 4.21, "end": 4.28, "value": "C" },
+    { "start": 4.28, "end": 4.35, "value": "B" },
+    { "start": 4.35, "end": 4.44, "value": "X" }
+  ]
+}

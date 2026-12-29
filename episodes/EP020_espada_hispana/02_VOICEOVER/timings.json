@@ -1,0 +1,2255 @@
+{
+ "total": 951.29,
+ "lines": [
+  {
+   "line": 1,
+   "text": "Macedonia, año doscientos antes de Cristo.",
+   "voStart": 0.06,
+   "voEnd": 2.96,
+   "expected": 2.91,
+   "start": 0.0,
+   "end": 3.2
+  },
+  {
+   "line": 2,
+   "text": "El rey Filipo quinto recoge a sus caídos después de un choque de caballería contra los romanos.",
+   "voStart": 3.32,
+   "voEnd": 8.06,
+   "expected": 4.91,
+   "start": 3.2,
+   "end": 8.64
+  },
+  {
+   "line": 3,
+   "text": "No ha sido una gran batalla.",
+   "voStart": 8.76,
+   "voEnd": 9.96,
+   "expected": 1.89,
+   "start": 8.64,
+   "end": 10.37
+  },
+  {
+   "line": 4,
+   "text": "Han muerto unos cuarenta de los suyos y treinta y cinco del enemigo.",
+   "voStart": 10.49,
+   "voEnd": 13.79,
+   "expected": 3.67,
+   "start": 10.37,
+   "end": 14.18
+  },
+  {
+   "line": 5,
+   "text": "Casi un empate.",
+   "voStart": 14.3,
+   "voEnd": 15.01,
+   "expected": 1.35,
+   "start": 14.18,
+   "end": 15.88
+  },
+  {
+   "line": 6,
+   "text": "Filipo quiere enterrarlos con honores, delante de todo el ejército.",
+   "voStart": 16.0,
+   "voEnd": 19.46,
+   "expected": 4.04,
+   "start": 15.88,
+   "end": 19.94
+  },
+  {
+   "line": 7,
+   "text": "Piensa que así sus hombres lucharán con más ganas.",
+   "voStart": 20.06,
+   "voEnd": 22.62,
+   "expected": 2.91,
+   "start": 19.94,
+   "end": 23.55
+  },
+  {
+   "line": 8,
+   "text": "Pero cuando los soldados ven los cuerpos, se quedan helados.",
+   "voStart": 23.67,
+   "voEnd": 26.86,
+   "expected": 3.67,
+   "start": 23.55,
+   "end": 27.36
+  },
+  {
+   "line": 9,
+   "text": "Estaban acostumbrados a heridas de flecha, de jabalina, alguna vez de lanza.",
+   "voStart": 27.48,
+   "voEnd": 31.6,
+   "expected": 4.69,
+   "start": 27.36,
+   "end": 32.1
+  },
+  {
+   "line": 10,
+   "text": "Aquello era otra cosa.",
+   "voStart": 32.22,
+   "voEnd": 33.73,
+   "expected": 1.67,
+   "start": 32.1,
+   "end": 34.25
+  },
+  {
+   "line": 11,
+   "text": "Tito Livio habla de brazos cortados y de cabezas separadas del cuerpo.",
+   "voStart": 34.37,
+   "voEnd": 38.3,
+   "expected": 3.83,
+   "start": 34.25,
+   "end": 38.74
+  },
+  {
+   "line": 12,
+   "text": "Y dice qué arma lo había hecho.",
+   "voStart": 38.86,
+   "voEnd": 40.51,
+   "expected": 2.0,
+   "start": 38.74,
+   "end": 41.04
+  },
+  {
+   "line": 13,
+   "text": "No la llama espada romana.",
+   "voStart": 41.16,
+   "voEnd": 42.46,
+   "expected": 1.83,
+   "start": 41.04,
+   "end": 42.87
+  },
+  {
+   "line": 14,
+   "text": "La llama espada hispana.",
+   "voStart": 42.99,
+   "voEnd": 44.55,
+   "expected": 1.78,
+   "start": 42.87,
+   "end": 45.06
+  },
+  {
+   "line": 15,
+   "text": "Piénsalo un momento.",
+   "voStart": 45.18,
+   "voEnd": 46.06,
+   "expected": 1.62,
+   "start": 45.06,
+   "end": 46.58
+  },
+  {
+   "line": 16,
+   "text": "Los romanos estaban a punto de dominar el Mediterráneo.",
+   "voStart": 46.7,
+   "voEnd": 49.46,
+   "expected": 3.18,
+   "start": 46.58,
+   "end": 49.9
+  },
+  {
+   "line": 17,
+   "text": "Y la espada que llevaban en la mano tenía el nombre de otro pueblo.",
+   "voStart": 50.02,
+   "voEnd": 53.14,
+   "expected": 3.56,
+   "start": 49.9,
+   "end": 53.49
+  },
+  {
+   "line": 18,
+   "text": "Un pueblo contra el que habían luchado, y contra el que iban a luchar durante casi dos siglos más.",
+   "voStart": 53.61,
+   "voEnd": 58.78,
+   "expected": 5.23,
+   "start": 53.49,
+   "end": 59.13
+  },
+  {
+   "line": 19,
+   "text": "¿Por qué Roma abandonó su propia espada por la de sus enemigos hispanos?",
+   "voStart": 59.25,
+   "voEnd": 63.04,
+   "expected": 3.83,
+   "start": 59.13,
+   "end": 63.62
+  },
+  {
+   "line": 20,
+   "text": "La respuesta pasa por una derrota terrible, una ciudad llena de herreros y un secreto que Roma, según los antiguos, nunca consiguió copiar.",
+   "voStart": 63.74,
+   "voEnd": 72.41,
+   "expected": 7.77,
+   "start": 63.62,
+   "end": 73.37
+  },
+  {
+   "line": 21,
+   "text": "Empecemos por lo que abandonaron.",
+   "voStart": 73.49,
+   "voEnd": 74.94,
+   "expected": 2.21,
+   "start": 73.37,
+   "end": 75.41
+  },
+  {
+   "line": 22,
+   "text": "¿Con qué luchaba un romano antes de conocer la espada hispana?",
+   "voStart": 75.53,
+   "voEnd": 78.54,
+   "expected": 3.4,
+   "start": 75.41,
+   "end": 79.3
+  },
+  {
+   "line": 23,
+   "text": "Probablemente, con una espada de estilo griego, el xifos.",
+   "voStart": 79.42,
+   "voEnd": 82.82,
+   "expected": 3.83,
+   "start": 79.3,
+   "end": 83.14
+  },
+  {
+   "line": 24,
+   "text": "Una hoja corta, de unos cuarenta y cinco centímetros, con forma de hoja de árbol.",
+   "voStart": 83.26,
+   "voEnd": 87.48,
+   "expected": 4.8,
+   "start": 83.14,
+   "end": 88.13
+  },
+  {
+   "line": 25,
+   "text": "También circulaban por Italia espadas de tipo galo, más largas.",
+   "voStart": 88.25,
+   "voEnd": 91.67,
+   "expected": 3.83,
+   "start": 88.13,
+   "end": 92.08
+  },
+  {
+   "line": 26,
+   "text": "Se ha encontrado una, en el Lacio, con una inscripción en la hoja que dice que fue fabricada en Roma.",
+   "voStart": 92.2,
+   "voEnd": 97.31,
+   "expected": 5.61,
+   "start": 92.08,
+   "end": 97.88
+  },
+  {
+   "line": 27,
+   "text": "Pero hay un detalle que cambia la imagen que tenemos en la cabeza.",
+   "voStart": 98.0,
+   "voEnd": 100.9,
+   "expected": 3.56,
+   "start": 97.88,
+   "end": 101.44
+  },
+  {
+   "line": 28,
+   "text": "En aquella época, la espada no era todavía la gran protagonista.",
+   "voStart": 101.56,
+   "voEnd": 105.12,
+   "expected": 3.83,
+   "start": 101.44,
+   "end": 105.45
+  },
+  {
+   "line": 29,
+   "text": "Un estudio publicado en dos mil veintiséis por el historiador Connor Beattie la describe como un arma secundaria, propia de quien podía pagarla.",
+   "voStart": 105.57,
+   "voEnd": 113.5,
+   "expected": 7.5,
+   "start": 105.45,
+   "end": 113.96
+  },
+  {
+   "line": 30,
+   "text": "El centro del combate seguía siendo la lanza.",
+   "voStart": 114.08,
+   "voEnd": 116.54,
+   "expected": 2.7,
+   "start": 113.96,
+   "end": 117.09
+  },
+  {
+   "line": 31,
+   "text": "Y ojo, porque la vieja espada romana no era inútil.",
+   "voStart": 117.21,
+   "voEnd": 120.17,
+   "expected": 3.18,
+   "start": 117.09,
+   "end": 120.63
+  },
+  {
+   "line": 32,
+   "text": "Polibio cuenta un combate en el norte de Italia, pocos años antes de la guerra contra Aníbal.",
+   "voStart": 120.75,
+   "voEnd": 125.13,
+   "expected": 5.07,
+   "start": 120.63,
+   "end": 125.56
+  },
+  {
+   "line": 33,
+   "text": "Enfrente estaban los galos.",
+   "voStart": 125.68,
+   "voEnd": 127.24,
+   "expected": 1.94,
+   "start": 125.56,
+   "end": 127.7
+  },
+  {
+   "line": 34,
+   "text": "Dice que sus espadas se doblaban al primer golpe, y que tenían que enderezarlas en el suelo con el pie.",
+   "voStart": 127.82,
+   "voEnd": 133.12,
+   "expected": 5.45,
+   "start": 127.7,
+   "end": 133.73
+  },
+  {
+   "line": 35,
+   "text": "Es una exageración, y hoy muchos especialistas no se la creen.",
+   "voStart": 133.85,
+   "voEnd": 137.16,
+   "expected": 3.72,
+   "start": 133.73,
+   "end": 137.61
+  },
+  {
+   "line": 36,
+   "text": "Pero lo interesante es lo que hicieron los romanos.",
+   "voStart": 137.73,
+   "voEnd": 140.1,
+   "expected": 2.97,
+   "start": 137.61,
+   "end": 140.42
+  },
+  {
+   "line": 37,
+   "text": "Dejaron que los galos gastaran sus golpes contra las lanzas.",
+   "voStart": 140.54,
+   "voEnd": 143.52,
+   "expected": 3.4,
+   "start": 140.42,
+   "end": 143.84
+  },
+  {
+   "line": 38,
+   "text": "Después se pegaron a ellos, les quitaron el espacio y atacaron con la punta, al pecho y a la cara.",
+   "voStart": 143.96,
+   "voEnd": 149.72,
+   "expected": 5.45,
+   "start": 143.84,
+   "end": 150.3
+  },
+  {
+   "line": 39,
+   "text": "Roma ya sabía clavar.",
+   "voStart": 150.42,
+   "voEnd": 151.9,
+   "expected": 1.62,
+   "start": 150.3,
+   "end": 152.22
+  },
+  {
+   "line": 40,
+   "text": "Lo que le faltaba era un arma que hiciera las dos cosas.",
+   "voStart": 152.34,
+   "voEnd": 155.21,
+   "expected": 3.07,
+   "start": 152.22,
+   "end": 155.65
+  },
+  {
+   "line": 41,
+   "text": "Es decir: Roma no cambió solo una espada por otra.",
+   "voStart": 155.77,
+   "voEnd": 159.31,
+   "expected": 3.13,
+   "start": 155.65,
+   "end": 159.74
+  },
+  {
+   "line": 42,
+   "text": "Con el tiempo, cambió su manera de matar.",
+   "voStart": 159.86,
+   "voEnd": 162.18,
+   "expected": 2.75,
+   "start": 159.74,
+   "end": 162.55
+  },
+  {
+   "line": 43,
+   "text": "¿Y no era una humillación usar el arma del enemigo?",
+   "voStart": 162.67,
+   "voEnd": 165.27,
+   "expected": 2.86,
+   "start": 162.55,
+   "end": 165.7
+  },
+  {
+   "line": 44,
+   "text": "Para nosotros, quizá.",
+   "voStart": 165.82,
+   "voEnd": 166.96,
+   "expected": 1.94,
+   "start": 165.7,
+   "end": 167.28
+  },
+  {
+   "line": 45,
+   "text": "Para un romano, no.",
+   "voStart": 167.4,
+   "voEnd": 168.53,
+   "expected": 1.78,
+   "start": 167.28,
+   "end": 168.96
+  },
+  {
+   "line": 46,
+   "text": "Los propios romanos presumían de copiar.",
+   "voStart": 169.08,
+   "voEnd": 171.16,
+   "expected": 2.53,
+   "start": 168.96,
+   "end": 171.45
+  },
+  {
+   "line": 47,
+   "text": "Un texto antiguo pone en boca de un romano, que habla con un cartaginés, una especie de advertencia.",
+   "voStart": 171.57,
+   "voEnd": 176.71,
+   "expected": 5.66,
+   "start": 171.45,
+   "end": 177.0
+  },
+  {
+   "line": 48,
+   "text": "Viene a decir esto: nosotros aprendemos de quien nos ataca.",
+   "voStart": 177.12,
+   "voEnd": 180.64,
+   "expected": 3.61,
+   "start": 177.0,
+   "end": 180.95
+  },
+  {
+   "line": 49,
+   "text": "Copiamos sus armas, y después lo vencemos con ellas.",
+   "voStart": 181.07,
+   "voEnd": 183.92,
+   "expected": 3.29,
+   "start": 180.95,
+   "end": 184.4
+  },
+  {
+   "line": 50,
+   "text": "Los historiadores de hoy dudan de algunos detalles de ese discurso.",
+   "voStart": 184.52,
+   "voEnd": 187.69,
+   "expected": 3.72,
+   "start": 184.4,
+   "end": 187.94
+  },
+  {
+   "line": 51,
+   "text": "Pero la idea es muy romana.",
+   "voStart": 188.06,
+   "voEnd": 189.62,
+   "expected": 1.83,
+   "start": 187.94,
+   "end": 189.89
+  },
+  {
+   "line": 52,
+   "text": "Un arma no tenía patria.",
+   "voStart": 190.01,
+   "voEnd": 191.55,
+   "expected": 1.73,
+   "start": 189.89,
+   "end": 191.75
+  },
+  {
+   "line": 53,
+   "text": "Si funcionaba, se adoptaba.",
+   "voStart": 191.87,
+   "voEnd": 193.44,
+   "expected": 2.21,
+   "start": 191.75,
+   "end": 193.73
+  },
+  {
+   "line": 54,
+   "text": "Y en Hispania había una que funcionaba demasiado bien.",
+   "voStart": 193.85,
+   "voEnd": 197.07,
+   "expected": 3.13,
+   "start": 193.73,
+   "end": 198.57
+  },
+  {
+   "line": 55,
+   "text": "En el interior de la Península vivían los celtíberos.",
+   "voStart": 198.69,
+   "voEnd": 201.3,
+   "expected": 3.07,
+   "start": 198.57,
+   "end": 201.5
+  },
+  {
+   "line": 56,
+   "text": "Ocupaban tierras frías y altas, entre el Ebro y el nacimiento del Duero.",
+   "voStart": 201.62,
+   "voEnd": 205.46,
+   "expected": 4.15,
+   "start": 201.5,
+   "end": 205.78
+  },
+  {
+   "line": 57,
+   "text": "Y tenían fama de hacer las mejores espadas del mundo.",
+   "voStart": 205.9,
+   "voEnd": 208.82,
+   "expected": 3.02,
+   "start": 205.78,
+   "end": 209.18
+  },
+  {
+   "line": 58,
+   "text": "Tampoco eran unos guerreros cualquiera.",
+   "voStart": 209.3,
+   "voEnd": 211.05,
+   "expected": 2.53,
+   "start": 209.18,
+   "end": 211.42
+  },
+  {
+   "line": 59,
+   "text": "Llevaban capas negras de lana áspera y cascos de bronce con penachos de color púrpura.",
+   "voStart": 211.54,
+   "voEnd": 216.56,
+   "expected": 4.53,
+   "start": 211.42,
+   "end": 217.02
+  },
+  {
+   "line": 60,
+   "text": "Además de la espada, usaban un puñal de un palmo para la lucha cuerpo a cuerpo.",
+   "voStart": 217.14,
+   "voEnd": 221.34,
+   "expected": 4.37,
+   "start": 217.02,
+   "end": 221.78
+  },
+  {
+   "line": 61,
+   "text": "Combatían a caballo, y cuando vencían a los jinetes enemigos, bajaban a tierra y seguían a pie.",
+   "voStart": 221.9,
+   "voEnd": 227.13,
+   "expected": 5.45,
+   "start": 221.78,
+   "end": 227.96
+  },
+  {
+   "line": 62,
+   "text": "Otro fragmento antiguo añade un detalle precioso.",
+   "voStart": 228.08,
+   "voEnd": 230.81,
+   "expected": 2.97,
+   "start": 227.96,
+   "end": 231.29
+  },
+  {
+   "line": 63,
+   "text": "Las riendas de sus caballos terminaban en una pequeña estaca.",
+   "voStart": 231.41,
+   "voEnd": 234.58,
+   "expected": 3.45,
+   "start": 231.29,
+   "end": 235.02
+  },
+  {
+   "line": 64,
+   "text": "El jinete la clavaba en el suelo, se iba a luchar, y el caballo lo esperaba allí, quieto, en su fila, hasta que volvía.",
+   "voStart": 235.14,
+   "voEnd": 242.38,
+   "expected": 7.17,
+   "start": 235.02,
+   "end": 243.04
+  },
+  {
+   "line": 65,
+   "text": "Eran gente que cuidaba cada herramienta de la guerra.",
+   "voStart": 243.16,
+   "voEnd": 245.79,
+   "expected": 3.07,
+   "start": 243.04,
+   "end": 246.29
+  },
+  {
+   "line": 66,
+   "text": "Y la que más cuidaban era la espada.",
+   "voStart": 246.41,
+   "voEnd": 248.71,
+   "expected": 2.21,
+   "start": 246.29,
+   "end": 249.19
+  },
+  {
+   "line": 67,
+   "text": "El historiador Diodoro cuenta cómo las fabricaban, y parece magia.",
+   "voStart": 249.31,
+   "voEnd": 253.3,
+   "expected": 3.99,
+   "start": 249.19,
+   "end": 253.74
+  },
+  {
+   "line": 68,
+   "text": "Enterraban láminas de hierro bajo tierra y esperaban.",
+   "voStart": 253.86,
+   "voEnd": 256.72,
+   "expected": 3.13,
+   "start": 253.74,
+   "end": 257.28
+  },
+  {
+   "line": 69,
+   "text": "El óxido se comía la parte débil del metal.",
+   "voStart": 257.4,
+   "voEnd": 259.72,
+   "expected": 2.53,
+   "start": 257.28,
+   "end": 260.11
+  },
+  {
+   "line": 70,
+   "text": "Lo que quedaba era lo más duro.",
+   "voStart": 260.23,
+   "voEnd": 262.08,
+   "expected": 2.0,
+   "start": 260.11,
+   "end": 262.43
+  },
+  {
+   "line": 71,
+   "text": "Y con eso forjaban la espada.",
+   "voStart": 262.55,
+   "voEnd": 264.3,
+   "expected": 1.94,
+   "start": 262.43,
+   "end": 264.78
+  },
+  {
+   "line": 72,
+   "text": "Dice Diodoro que ningún escudo, ningún casco y ningún hueso resistía su golpe.",
+   "voStart": 264.9,
+   "voEnd": 270.25,
+   "expected": 4.48,
+   "start": 264.78,
+   "end": 270.83
+  },
+  {
+   "line": 73,
+   "text": "¿Era verdad?",
+   "voStart": 270.95,
+   "voEnd": 271.61,
+   "expected": 1.19,
+   "start": 270.83,
+   "end": 272.02
+  },
+  {
+   "line": 74,
+   "text": "El resultado seguramente está exagerado.",
+   "voStart": 272.14,
+   "voEnd": 274.34,
+   "expected": 2.59,
+   "start": 272.02,
+   "end": 274.72
+  },
+  {
+   "line": 75,
+   "text": "Y el método puede ser una explicación de alguien que nunca pisó aquellos talleres.",
+   "voStart": 274.84,
+   "voEnd": 278.86,
+   "expected": 4.37,
+   "start": 274.72,
+   "end": 279.34
+  },
+  {
+   "line": 76,
+   "text": "Pero nadie inventa una leyenda sobre un hierro malo.",
+   "voStart": 279.46,
+   "voEnd": 282.3,
+   "expected": 3.02,
+   "start": 279.34,
+   "end": 283.11
+  },
+  {
+   "line": 77,
+   "text": "Otros autores buscaron el secreto en el agua.",
+   "voStart": 283.23,
+   "voEnd": 285.49,
+   "expected": 2.7,
+   "start": 283.11,
+   "end": 285.93
+  },
+  {
+   "line": 78,
+   "text": "Plinio escribió que Bilbilis, junto a la actual Calatayud, y Turiaso, la actual Tarazona, eran famosas por su hierro aunque no tenían minas.",
+   "voStart": 286.05,
+   "voEnd": 294.92,
+   "expected": 8.09,
+   "start": 285.93,
+   "end": 295.41
+  },
+  {
+   "line": 79,
+   "text": "Lo que las hacía especiales, según él, era el agua de sus ríos, donde templaban el metal al rojo.",
+   "voStart": 295.53,
+   "voEnd": 301.08,
+   "expected": 5.72,
+   "start": 295.41,
+   "end": 301.58
+  },
+  {
+   "line": 80,
+   "text": "Y el poeta Marcial, que nació en Bilbilis, presumía de su río Salo, el Jalón, el río que templa las armas.",
+   "voStart": 301.7,
+   "voEnd": 308.99,
+   "expected": 6.36,
+   "start": 301.58,
+   "end": 309.77
+  },
+  {
+   "line": 81,
+   "text": "Hierro enterrado.",
+   "voStart": 309.89,
+   "voEnd": 311.19,
+   "expected": 1.51,
+   "start": 309.77,
+   "end": 311.66
+  },
+  {
+   "line": 82,
+   "text": "Agua helada.",
+   "voStart": 311.78,
+   "voEnd": 312.63,
+   "expected": 1.24,
+   "start": 311.66,
+   "end": 313.36
+  },
+  {
+   "line": 83,
+   "text": "Los antiguos no se ponían de acuerdo en el truco.",
+   "voStart": 313.48,
+   "voEnd": 315.55,
+   "expected": 2.8,
+   "start": 313.36,
+   "end": 315.99
+  },
+  {
+   "line": 84,
+   "text": "Pero sí en el resultado.",
+   "voStart": 316.11,
+   "voEnd": 317.41,
+   "expected": 1.73,
+   "start": 315.99,
+   "end": 317.91
+  },
+  {
+   "line": 85,
+   "text": "Roma no conoció aquella espada en un mercado.",
+   "voStart": 318.03,
+   "voEnd": 320.49,
+   "expected": 2.7,
+   "start": 317.91,
+   "end": 320.89
+  },
+  {
+   "line": 86,
+   "text": "La conoció en manos de quien quería matarla.",
+   "voStart": 321.01,
+   "voEnd": 323.34,
+   "expected": 2.64,
+   "start": 320.89,
+   "end": 325.3
+  },
+  {
+   "line": 87,
+   "text": "Año doscientos dieciséis antes de Cristo.",
+   "voStart": 325.42,
+   "voEnd": 327.98,
+   "expected": 2.59,
+   "start": 325.3,
+   "end": 328.42
+  },
+  {
+   "line": 88,
+   "text": "Aníbal espera a los romanos en la llanura de Cannas, en el sur de Italia.",
+   "voStart": 328.54,
+   "voEnd": 332.48,
+   "expected": 4.1,
+   "start": 328.42,
+   "end": 332.87
+  },
+  {
+   "line": 89,
+   "text": "En el centro de su línea coloca a galos y a hispanos, por compañías alternas.",
+   "voStart": 332.99,
+   "voEnd": 337.5,
+   "expected": 4.31,
+   "start": 332.87,
+   "end": 338.06
+  },
+  {
+   "line": 90,
+   "text": "Los galos luchan con el torso desnudo.",
+   "voStart": 338.18,
+   "voEnd": 340.09,
+   "expected": 2.37,
+   "start": 338.06,
+   "end": 340.51
+  },
+  {
+   "line": 91,
+   "text": "Los hispanos llevan túnicas cortas de lino, con franjas de color púrpura.",
+   "voStart": 340.63,
+   "voEnd": 344.53,
+   "expected": 4.26,
+   "start": 340.51,
+   "end": 345.32
+  },
+  {
+   "line": 92,
+   "text": "Polibio dice que verlos juntos era extraño y daba miedo.",
+   "voStart": 345.44,
+   "voEnd": 348.87,
+   "expected": 3.18,
+   "start": 345.32,
+   "end": 349.48
+  },
+  {
+   "line": 93,
+   "text": "Sus escudos se parecían.",
+   "voStart": 349.6,
+   "voEnd": 350.8,
+   "expected": 1.78,
+   "start": 349.48,
+   "end": 351.83
+  },
+  {
+   "line": 94,
+   "text": "Sus espadas, no.",
+   "voStart": 351.95,
+   "voEnd": 353.23,
+   "expected": 1.67,
+   "start": 351.83,
+   "end": 353.87
+  },
+  {
+   "line": 95,
+   "text": "La espada gala solo servía para golpear de filo.",
+   "voStart": 353.99,
+   "voEnd": 356.34,
+   "expected": 2.8,
+   "start": 353.87,
+   "end": 356.76
+  },
+  {
+   "line": 96,
+   "text": "Necesitaba espacio para tomar impulso.",
+   "voStart": 356.88,
+   "voEnd": 358.81,
+   "expected": 2.48,
+   "start": 356.76,
+   "end": 359.39
+  },
+  {
+   "line": 97,
+   "text": "La hispana, en cambio, hería igual de bien con el filo y con la punta.",
+   "voStart": 359.51,
+   "voEnd": 363.54,
+   "expected": 4.21,
+   "start": 359.39,
+   "end": 363.93
+  },
+  {
+   "line": 98,
+   "text": "Podía cortar.",
+   "voStart": 364.05,
+   "voEnd": 364.87,
+   "expected": 1.29,
+   "start": 363.93,
+   "end": 365.23
+  },
+  {
+   "line": 99,
+   "text": "Y podía clavarse.",
+   "voStart": 365.35,
+   "voEnd": 366.41,
+   "expected": 1.46,
+   "start": 365.23,
+   "end": 367.15
+  },
+  {
+   "line": 100,
+   "text": "Parece un detalle pequeño.",
+   "voStart": 367.27,
+   "voEnd": 368.4,
+   "expected": 1.89,
+   "start": 367.15,
+   "end": 368.78
+  },
+  {
+   "line": 101,
+   "text": "No lo es.",
+   "voStart": 368.9,
+   "voEnd": 369.49,
+   "expected": 1.02,
+   "start": 368.78,
+   "end": 370.0
+  },
+  {
+   "line": 102,
+   "text": "Imagina la batalla cuando las filas se aprietan.",
+   "voStart": 370.12,
+   "voEnd": 372.18,
+   "expected": 2.86,
+   "start": 370.0,
+   "end": 372.58
+  },
+  {
+   "line": 103,
+   "text": "Hombro contra hombro, escudo contra escudo.",
+   "voStart": 372.7,
+   "voEnd": 375.26,
+   "expected": 2.97,
+   "start": 372.58,
+   "end": 375.68
+  },
+  {
+   "line": 104,
+   "text": "No puedes levantar el brazo.",
+   "voStart": 375.8,
+   "voEnd": 377.14,
+   "expected": 1.94,
+   "start": 375.68,
+   "end": 377.56
+  },
+  {
+   "line": 105,
+   "text": "El que necesita espacio para golpear está perdido.",
+   "voStart": 377.68,
+   "voEnd": 380.16,
+   "expected": 2.97,
+   "start": 377.56,
+   "end": 380.53
+  },
+  {
+   "line": 106,
+   "text": "El que puede clavar la punta sigue siendo peligroso.",
+   "voStart": 380.65,
+   "voEnd": 383.25,
+   "expected": 3.02,
+   "start": 380.53,
+   "end": 383.87
+  },
+  {
+   "line": 107,
+   "text": "Y aquel día, en Cannas, el espacio desapareció.",
+   "voStart": 383.99,
+   "voEnd": 387.68,
+   "expected": 3.34,
+   "start": 383.87,
+   "end": 388.27
+  },
+  {
+   "line": 108,
+   "text": "Aníbal cerró la trampa, y los romanos quedaron tan apretados que casi no podían usar sus armas.",
+   "voStart": 388.39,
+   "voEnd": 394.16,
+   "expected": 5.18,
+   "start": 388.27,
+   "end": 394.46
+  },
+  {
+   "line": 109,
+   "text": "Fue una de las peores derrotas de su historia.",
+   "voStart": 394.58,
+   "voEnd": 397.21,
+   "expected": 2.7,
+   "start": 394.46,
+   "end": 397.76
+  },
+  {
+   "line": 110,
+   "text": "Los romanos salieron de allí con miles de muertos.",
+   "voStart": 397.88,
+   "voEnd": 400.53,
+   "expected": 2.91,
+   "start": 397.76,
+   "end": 401.41
+  },
+  {
+   "line": 111,
+   "text": "Y con una lección.",
+   "voStart": 401.53,
+   "voEnd": 402.49,
+   "expected": 1.46,
+   "start": 401.41,
+   "end": 403.94
+  },
+  {
+   "line": 112,
+   "text": "Siete años después, un joven general romano está al mando en Hispania.",
+   "voStart": 404.06,
+   "voEnd": 408.29,
+   "expected": 4.1,
+   "start": 403.94,
+   "end": 408.66
+  },
+  {
+   "line": 113,
+   "text": "Se llama Publio Cornelio Escipión.",
+   "voStart": 408.78,
+   "voEnd": 410.92,
+   "expected": 2.27,
+   "start": 408.66,
+   "end": 411.42
+  },
+  {
+   "line": 114,
+   "text": "Y en lugar de perseguir a los ejércitos cartagineses, hace algo que nadie espera.",
+   "voStart": 411.54,
+   "voEnd": 415.9,
+   "expected": 4.58,
+   "start": 411.42,
+   "end": 416.41
+  },
+  {
+   "line": 115,
+   "text": "Ataca su capital: Cartago Nova, la actual Cartagena.",
+   "voStart": 416.53,
+   "voEnd": 420.31,
+   "expected": 3.61,
+   "start": 416.41,
+   "end": 420.82
+  },
+  {
+   "line": 116,
+   "text": "La toma en un golpe rapidísimo.",
+   "voStart": 420.94,
+   "voEnd": 422.89,
+   "expected": 2.05,
+   "start": 420.82,
+   "end": 423.25
+  },
+  {
+   "line": 117,
+   "text": "Y dentro encuentra un tesoro que no es oro.",
+   "voStart": 423.37,
+   "voEnd": 426.03,
+   "expected": 2.53,
+   "start": 423.25,
+   "end": 426.43
+  },
+  {
+   "line": 118,
+   "text": "Encuentra artesanos.",
+   "voStart": 426.55,
+   "voEnd": 427.92,
+   "expected": 1.67,
+   "start": 426.43,
+   "end": 428.15
+  },
+  {
+   "line": 119,
+   "text": "Unos dos mil, según Polibio.",
+   "voStart": 428.27,
+   "voEnd": 429.97,
+   "expected": 2.21,
+   "start": 428.15,
+   "end": 430.51
+  },
+  {
+   "line": 120,
+   "text": "Escipión los reúne y les hace una oferta.",
+   "voStart": 430.63,
+   "voEnd": 432.74,
+   "expected": 2.48,
+   "start": 430.51,
+   "end": 433.13
+  },
+  {
+   "line": 121,
+   "text": "Desde ese día son esclavos públicos de Roma.",
+   "voStart": 433.25,
+   "voEnd": 436.04,
+   "expected": 2.64,
+   "start": 433.13,
+   "end": 436.43
+  },
+  {
+   "line": 122,
+   "text": "Pero si trabajan bien y con buena voluntad, cuando termine la guerra serán libres.",
+   "voStart": 436.55,
+   "voEnd": 441.09,
+   "expected": 4.64,
+   "start": 436.43,
+   "end": 441.67
+  },
+  {
+   "line": 123,
+   "text": "Después los apunta en una lista y pone un vigilante romano por cada treinta hombres.",
+   "voStart": 441.79,
+   "voEnd": 446.72,
+   "expected": 4.42,
+   "start": 441.67,
+   "end": 447.07
+  },
+  {
+   "line": 124,
+   "text": "Y la ciudad entera se convierte en un taller.",
+   "voStart": 447.19,
+   "voEnd": 449.63,
+   "expected": 2.64,
+   "start": 447.07,
+   "end": 450.04
+  },
+  {
+   "line": 125,
+   "text": "Escipión visita las forjas cada día y reparte él mismo los materiales.",
+   "voStart": 450.16,
+   "voEnd": 454.32,
+   "expected": 3.83,
+   "start": 450.04,
+   "end": 454.65
+  },
+  {
+   "line": 126,
+   "text": "Fuera, sus soldados entrenan sin parar.",
+   "voStart": 454.77,
+   "voEnd": 457.43,
+   "expected": 2.75,
+   "start": 454.65,
+   "end": 457.62
+  },
+  {
+   "line": 127,
+   "text": "Un día corren con la armadura puesta.",
+   "voStart": 457.74,
+   "voEnd": 459.69,
+   "expected": 2.32,
+   "start": 457.62,
+   "end": 459.94
+  },
+  {
+   "line": 128,
+   "text": "Otro día limpian y reparan sus armas.",
+   "voStart": 460.06,
+   "voEnd": 462.16,
+   "expected": 2.32,
+   "start": 459.94,
+   "end": 462.41
+  },
+  {
+   "line": 129,
+   "text": "Otro descansan.",
+   "voStart": 462.53,
+   "voEnd": 463.64,
+   "expected": 1.4,
+   "start": 462.41,
+   "end": 463.814
+  },
+  {
+   "line": 130,
+   "text": "Y al siguiente luchan con espadas de madera, forradas de cuero, con un botón en la punta para no herirse.",
+   "voStart": 463.93,
+   "voEnd": 469.54,
+   "expected": 5.82,
+   "start": 463.814,
+   "end": 469.92
+  },
+  {
+   "line": 131,
+   "text": "Quien hubiera visto la ciudad, dice Polibio, habría pensado que era un taller de guerra.",
+   "voStart": 470.04,
+   "voEnd": 474.63,
+   "expected": 5.18,
+   "start": 469.92,
+   "end": 475.46
+  },
+  {
+   "line": 132,
+   "text": "Dos mil artesanos trabajaron para Escipión.",
+   "voStart": 475.58,
+   "voEnd": 477.95,
+   "expected": 2.7,
+   "start": 475.46,
+   "end": 478.49
+  },
+  {
+   "line": 133,
+   "text": "En este canal somos bastantes menos, y no prometemos la libertad a nadie.",
+   "voStart": 478.61,
+   "voEnd": 482.81,
+   "expected": 4.21,
+   "start": 478.49,
+   "end": 483.13
+  },
+  {
+   "line": 134,
+   "text": "Pero sí tenemos un pequeño encargo para ti.",
+   "voStart": 483.25,
+   "voEnd": 485.38,
+   "expected": 2.59,
+   "start": 483.13,
+   "end": 485.8
+  },
+  {
+   "line": 135,
+   "text": "Si te está gustando esta historia, suscríbete y deja tu me gusta.",
+   "voStart": 485.92,
+   "voEnd": 488.95,
+   "expected": 3.83,
+   "start": 485.8,
+   "end": 489.17
+  },
+  {
+   "line": 136,
+   "text": "Es un golpe rápido, sin necesidad de entrenar cuatro días, y nos ayuda a seguir forjando vídeos como este.",
+   "voStart": 489.29,
+   "voEnd": 494.61,
+   "expected": 5.93,
+   "start": 489.17,
+   "end": 495.08
+  },
+  {
+   "line": 137,
+   "text": "¿Ya está?",
+   "voStart": 495.2,
+   "voEnd": 495.62,
+   "expected": 1.02,
+   "start": 495.08,
+   "end": 496.02
+  },
+  {
+   "line": 138,
+   "text": "Pues volvamos a la fragua.",
+   "voStart": 496.14,
+   "voEnd": 497.45,
+   "expected": 1.83,
+   "start": 496.02,
+   "end": 497.71
+  },
+  {
+   "line": 139,
+   "text": "Porque muchos especialistas creen que fue aquí, o muy cerca de aquí, donde todo cambió.",
+   "voStart": 497.83,
+   "voEnd": 502.96,
+   "expected": 5.12,
+   "start": 497.71,
+   "end": 503.4
+  },
+  {
+   "line": 140,
+   "text": "Polibio no nos dejó el día exacto.",
+   "voStart": 503.52,
+   "voEnd": 505.34,
+   "expected": 2.16,
+   "start": 503.4,
+   "end": 505.68
+  },
+  {
+   "line": 141,
+   "text": "Lo que tenemos es un fragmento, conservado en una enciclopedia bizantina del siglo diez, la Suda.",
+   "voStart": 505.8,
+   "voEnd": 511.47,
+   "expected": 5.61,
+   "start": 505.68,
+   "end": 511.97
+  },
+  {
+   "line": 142,
+   "text": "Es muy tardía, pero la mayoría de los estudiosos cree que copia a Polibio.",
+   "voStart": 512.09,
+   "voEnd": 516.7,
+   "expected": 4.21,
+   "start": 511.97,
+   "end": 517.08
+  },
+  {
+   "line": 143,
+   "text": "Y el texto es clarísimo.",
+   "voStart": 517.2,
+   "voEnd": 518.82,
+   "expected": 1.73,
+   "start": 517.08,
+   "end": 519.27
+  },
+  {
+   "line": 144,
+   "text": "Dice que los romanos abandonaron las espadas de sus antepasados en tiempos de la guerra contra Aníbal, y que las cambiaron por las de los iberos.",
+   "voStart": 519.39,
+   "voEnd": 526.92,
+   "expected": 7.39,
+   "start": 519.27,
+   "end": 527.81
+  },
+  {
+   "line": 145,
+   "text": "El arqueólogo Fernando Quesada, uno de los grandes expertos en armas antiguas de la Península, sitúa el cambio entre los años doscientos dieciséis y doscientos nueve antes de Cristo.",
+   "voStart": 527.93,
+   "voEnd": 537.91,
+   "expected": 9.49,
+   "start": 527.81,
+   "end": 538.33
+  },
+  {
+   "line": 146,
+   "text": "Es decir, entre Cannas y Cartago Nova.",
+   "voStart": 538.45,
+   "voEnd": 540.92,
+   "expected": 2.64,
+   "start": 538.33,
+   "end": 541.8
+  },
+  {
+   "line": 147,
+   "text": "Beattie está de acuerdo, y señala a Escipión como el candidato más probable.",
+   "voStart": 541.92,
+   "voEnd": 546.23,
+   "expected": 4.37,
+   "start": 541.8,
+   "end": 546.7
+  },
+  {
+   "line": 148,
+   "text": "Tenía el motivo, tenía los talleres y tenía a los hombres que conocían el oficio.",
+   "voStart": 546.82,
+   "voEnd": 551.22,
+   "expected": 4.53,
+   "start": 546.7,
+   "end": 552.06
+  },
+  {
+   "line": 149,
+   "text": "Pero no todos lo ven así.",
+   "voStart": 552.18,
+   "voEnd": 553.71,
+   "expected": 1.73,
+   "start": 552.06,
+   "end": 554.24
+  },
+  {
+   "line": 150,
+   "text": "Otros investigadores creen que el cambio fue lento, y que empezó antes de Aníbal.",
+   "voStart": 554.36,
+   "voEnd": 558.75,
+   "expected": 4.58,
+   "start": 554.24,
+   "end": 559.25
+  },
+  {
+   "line": 151,
+   "text": "Y también es posible que los soldados se adelantaran a su general.",
+   "voStart": 559.37,
+   "voEnd": 562.48,
+   "expected": 3.61,
+   "start": 559.25,
+   "end": 562.9
+  },
+  {
+   "line": 152,
+   "text": "Que alguno, después de un combate, recogiera la espada de un enemigo muerto, la probara y no quisiera devolverla nunca.",
+   "voStart": 563.02,
+   "voEnd": 570.57,
+   "expected": 6.85,
+   "start": 562.9,
+   "end": 571.36
+  },
+  {
+   "line": 153,
+   "text": "¿Y cómo pasa una espada de Hispania a todo un ejército?",
+   "voStart": 571.48,
+   "voEnd": 574.87,
+   "expected": 3.02,
+   "start": 571.36,
+   "end": 575.41
+  },
+  {
+   "line": 154,
+   "text": "Beattie propone varios caminos.",
+   "voStart": 575.53,
+   "voEnd": 577.22,
+   "expected": 2.16,
+   "start": 575.41,
+   "end": 577.67
+  },
+  {
+   "line": 155,
+   "text": "Los auxiliares hispanos que luchaban junto a los romanos.",
+   "voStart": 577.79,
+   "voEnd": 580.47,
+   "expected": 3.29,
+   "start": 577.67,
+   "end": 580.88
+  },
+  {
+   "line": 156,
+   "text": "Las armas de los soldados de Asdrúbal, el hermano de Aníbal, derrotado en Italia en el año doscientos siete.",
+   "voStart": 581.0,
+   "voEnd": 586.25,
+   "expected": 6.04,
+   "start": 580.88,
+   "end": 586.78
+  },
+  {
+   "line": 157,
+   "text": "Y los veteranos de Escipión, que volvieron a casa con una costumbre nueva colgada del costado.",
+   "voStart": 586.9,
+   "voEnd": 591.85,
+   "expected": 5.18,
+   "start": 586.78,
+   "end": 592.53
+  },
+  {
+   "line": 158,
+   "text": "No podemos demostrarlo.",
+   "voStart": 592.65,
+   "voEnd": 593.91,
+   "expected": 1.78,
+   "start": 592.53,
+   "end": 594.81
+  },
+  {
+   "line": 159,
+   "text": "Pero sí sabemos que, pocos años más tarde, aquella espada ya aterrorizaba a los macedonios.",
+   "voStart": 594.93,
+   "voEnd": 600.81,
+   "expected": 5.34,
+   "start": 594.81,
+   "end": 602.0
+  },
+  {
+   "line": 160,
+   "text": "Y ahora, olvida la espada que has visto en las películas.",
+   "voStart": 602.12,
+   "voEnd": 604.98,
+   "expected": 3.45,
+   "start": 602.0,
+   "end": 605.41
+  },
+  {
+   "line": 161,
+   "text": "Seguramente imaginas el gladius como una espada muy corta, casi un puñal grande.",
+   "voStart": 605.53,
+   "voEnd": 610.02,
+   "expected": 4.58,
+   "start": 605.41,
+   "end": 610.54
+  },
+  {
+   "line": 162,
+   "text": "Esa es la espada del Imperio, dos siglos posterior.",
+   "voStart": 610.66,
+   "voEnd": 613.74,
+   "expected": 3.24,
+   "start": 610.54,
+   "end": 614.23
+  },
+  {
+   "line": 163,
+   "text": "La que Roma copió en Hispania era distinta.",
+   "voStart": 614.35,
+   "voEnd": 616.71,
+   "expected": 2.59,
+   "start": 614.23,
+   "end": 617.01
+  },
+  {
+   "line": 164,
+   "text": "Su hoja medía entre sesenta y setenta centímetros.",
+   "voStart": 617.13,
+   "voEnd": 620.25,
+   "expected": 2.97,
+   "start": 617.01,
+   "end": 620.6
+  },
+  {
+   "line": 165,
+   "text": "Era recta, de doble filo, con una punta larga y afilada.",
+   "voStart": 620.72,
+   "voEnd": 624.49,
+   "expected": 3.67,
+   "start": 620.6,
+   "end": 624.91
+  },
+  {
+   "line": 166,
+   "text": "Quesada lo dice sin rodeos: era una espada relativamente larga.",
+   "voStart": 625.03,
+   "voEnd": 628.83,
+   "expected": 3.83,
+   "start": 624.91,
+   "end": 629.16
+  },
+  {
+   "line": 167,
+   "text": "Lo sabemos porque han aparecido.",
+   "voStart": 629.28,
+   "voEnd": 630.88,
+   "expected": 2.16,
+   "start": 629.16,
+   "end": 631.18
+  },
+  {
+   "line": 168,
+   "text": "Dos de las más antiguas salieron de Šmihel, en la actual Eslovenia, y se enterraron hacia el año ciento setenta y cinco antes de Cristo.",
+   "voStart": 631.3,
+   "voEnd": 638.39,
+   "expected": 7.23,
+   "start": 631.18,
+   "end": 638.74
+  },
+  {
+   "line": 169,
+   "text": "Otra apareció en la isla griega de Delos.",
+   "voStart": 638.86,
+   "voEnd": 641.02,
+   "expected": 2.48,
+   "start": 638.74,
+   "end": 641.23
+  },
+  {
+   "line": 170,
+   "text": "Y otras en Alfaro, en La Rioja.",
+   "voStart": 641.35,
+   "voEnd": 643.39,
+   "expected": 2.27,
+   "start": 641.23,
+   "end": 643.64
+  },
+  {
+   "line": 171,
+   "text": "Desde el Ebro hasta el Egeo, la misma idea de espada.",
+   "voStart": 643.76,
+   "voEnd": 647.17,
+   "expected": 3.24,
+   "start": 643.64,
+   "end": 647.51
+  },
+  {
+   "line": 172,
+   "text": "Hay otro error muy repetido: que la espada copiada fue la falcata, la famosa espada curva de los iberos.",
+   "voStart": 647.63,
+   "voEnd": 653.63,
+   "expected": 5.82,
+   "start": 647.51,
+   "end": 653.86
+  },
+  {
+   "line": 173,
+   "text": "Es preciosa, y es muy nuestra.",
+   "voStart": 653.98,
+   "voEnd": 656.14,
+   "expected": 2.27,
+   "start": 653.86,
+   "end": 656.42
+  },
+  {
+   "line": 174,
+   "text": "Pero no encaja.",
+   "voStart": 656.54,
+   "voEnd": 657.34,
+   "expected": 1.35,
+   "start": 656.42,
+   "end": 657.54
+  },
+  {
+   "line": 175,
+   "text": "La espada romana era recta.",
+   "voStart": 657.66,
+   "voEnd": 659.28,
+   "expected": 1.89,
+   "start": 657.54,
+   "end": 659.55
+  },
+  {
+   "line": 176,
+   "text": "Entonces, ¿de dónde venía?",
+   "voStart": 659.67,
+   "voEnd": 661.89,
+   "expected": 2.1,
+   "start": 659.55,
+   "end": 662.18
+  },
+  {
+   "line": 177,
+   "text": "Aquí está la gran sorpresa.",
+   "voStart": 662.3,
+   "voEnd": 663.97,
+   "expected": 1.89,
+   "start": 662.18,
+   "end": 664.25
+  },
+  {
+   "line": 178,
+   "text": "Según Quesada, su abuela era gala.",
+   "voStart": 664.37,
+   "voEnd": 666.54,
+   "expected": 2.48,
+   "start": 664.25,
+   "end": 666.81
+  },
+  {
+   "line": 179,
+   "text": "Los celtíberos conocieron las espadas galas, y en lugar de copiarlas tal cual, las cambiaron.",
+   "voStart": 666.93,
+   "voEnd": 671.8,
+   "expected": 5.45,
+   "start": 666.81,
+   "end": 672.12
+  },
+  {
+   "line": 180,
+   "text": "Hicieron la punta más útil.",
+   "voStart": 672.24,
+   "voEnd": 673.74,
+   "expected": 1.89,
+   "start": 672.12,
+   "end": 674.16
+  },
+  {
+   "line": 181,
+   "text": "Y las colgaron de otra manera, con una vaina reforzada con metal, unas anillas y un tahalí.",
+   "voStart": 674.28,
+   "voEnd": 679.83,
+   "expected": 5.23,
+   "start": 674.16,
+   "end": 680.28
+  },
+  {
+   "line": 182,
+   "text": "Así que la cadena es esta.",
+   "voStart": 680.4,
+   "voEnd": 682.55,
+   "expected": 1.78,
+   "start": 680.28,
+   "end": 682.95
+  },
+  {
+   "line": 183,
+   "text": "Los celtíberos mejoraron una espada gala.",
+   "voStart": 683.07,
+   "voEnd": 685.2,
+   "expected": 2.59,
+   "start": 682.95,
+   "end": 685.5
+  },
+  {
+   "line": 184,
+   "text": "Y los romanos copiaron la mejora.",
+   "voStart": 685.62,
+   "voEnd": 687.32,
+   "expected": 2.16,
+   "start": 685.5,
+   "end": 687.64
+  },
+  {
+   "line": 185,
+   "text": "Nadie inventó desde cero.",
+   "voStart": 687.76,
+   "voEnd": 689.13,
+   "expected": 1.83,
+   "start": 687.64,
+   "end": 689.41
+  },
+  {
+   "line": 186,
+   "text": "Todos aprendieron del vecino.",
+   "voStart": 689.53,
+   "voEnd": 691.03,
+   "expected": 2.05,
+   "start": 689.41,
+   "end": 692.51
+  },
+  {
+   "line": 187,
+   "text": "El fragmento de la Suda guarda una última frase, y es la más interesante de todas.",
+   "voStart": 692.63,
+   "voEnd": 697.27,
+   "expected": 4.53,
+   "start": 692.51,
+   "end": 697.71
+  },
+  {
+   "line": 188,
+   "text": "Dice que los romanos copiaron la forma de la espada.",
+   "voStart": 697.83,
+   "voEnd": 700.57,
+   "expected": 2.97,
+   "start": 697.71,
+   "end": 701.59
+  },
+  {
+   "line": 189,
+   "text": "Pero que nunca pudieron imitar la calidad del hierro, ni el cuidado con el que se fabricaba.",
+   "voStart": 701.71,
+   "voEnd": 706.45,
+   "expected": 5.02,
+   "start": 701.59,
+   "end": 707.0
+  },
+  {
+   "line": 190,
+   "text": "Imagina lo que significa eso.",
+   "voStart": 707.12,
+   "voEnd": 709.01,
+   "expected": 2.0,
+   "start": 707.0,
+   "end": 709.31
+  },
+  {
+   "line": 191,
+   "text": "El ejército más poderoso de su tiempo tenía el diseño, tenía el dinero y tenía a los artesanos.",
+   "voStart": 709.43,
+   "voEnd": 715.11,
+   "expected": 5.12,
+   "start": 709.31,
+   "end": 715.39
+  },
+  {
+   "line": 192,
+   "text": "Y aun así, según aquel autor, le faltaba algo.",
+   "voStart": 715.51,
+   "voEnd": 718.66,
+   "expected": 3.24,
+   "start": 715.39,
+   "end": 718.97
+  },
+  {
+   "line": 193,
+   "text": "Algo que no se podía capturar en una ciudad ni apuntar en una lista de esclavos: la paciencia y el oficio de generaciones de herreros.",
+   "voStart": 719.09,
+   "voEnd": 726.94,
+   "expected": 6.85,
+   "start": 718.97,
+   "end": 727.36
+  },
+  {
+   "line": 194,
+   "text": "La forma se copia en una tarde.",
+   "voStart": 727.48,
+   "voEnd": 729.2,
+   "expected": 2.0,
+   "start": 727.36,
+   "end": 729.73
+  },
+  {
+   "line": 195,
+   "text": "El oficio, no.",
+   "voStart": 729.85,
+   "voEnd": 731.15,
+   "expected": 1.56,
+   "start": 729.73,
+   "end": 731.55
+  },
+  {
+   "line": 196,
+   "text": "Con aquella arma, Roma cambió.",
+   "voStart": 731.67,
+   "voEnd": 733.5,
+   "expected": 2.32,
+   "start": 731.55,
+   "end": 733.91
+  },
+  {
+   "line": 197,
+   "text": "El legionario llegaba, lanzaba su jabalina, se cubría con un escudo de más de un metro y entraba en la distancia donde la espada mandaba.",
+   "voStart": 734.03,
+   "voEnd": 741.53,
+   "expected": 7.28,
+   "start": 733.91,
+   "end": 742.08
+  },
+  {
+   "line": 198,
+   "text": "Polibio la describe colgada en el muslo derecho, excelente de punta y con un golpe fuerte por los dos filos.",
+   "voStart": 742.2,
+   "voEnd": 748.37,
+   "expected": 5.72,
+   "start": 742.08,
+   "end": 749.12
+  },
+  {
+   "line": 199,
+   "text": "En Zama, el año doscientos dos, cuando Escipión venció por fin a Aníbal, Polibio cuenta la fuerza de esa espada entre las razones de la victoria.",
+   "voStart": 749.24,
+   "voEnd": 757.47,
+   "expected": 7.93,
+   "start": 749.12,
+   "end": 758.38
+  },
+  {
+   "line": 200,
+   "text": "Pero aquella espada pedía algo a cambio: sitio.",
+   "voStart": 758.5,
+   "voEnd": 761.55,
+   "expected": 3.07,
+   "start": 758.38,
+   "end": 762.18
+  },
+  {
+   "line": 201,
+   "text": "Quesada calcula que cada legionario necesitaba casi dos metros de frente, contando su propio cuerpo, para manejar bien el escudo y la espada.",
+   "voStart": 762.3,
+   "voEnd": 770.33,
+   "expected": 7.6,
+   "start": 762.18,
+   "end": 770.71
+  },
+  {
+   "line": 202,
+   "text": "Mucho más de lo que muestran las películas.",
+   "voStart": 770.83,
+   "voEnd": 772.89,
+   "expected": 2.59,
+   "start": 770.71,
+   "end": 773.8
+  },
+  {
+   "line": 203,
+   "text": "Siglo y medio después, Julio César tuvo que ordenar a sus hombres, en plena batalla, que se separaran.",
+   "voStart": 773.92,
+   "voEnd": 779.24,
+   "expected": 6.04,
+   "start": 773.8,
+   "end": 779.69
+  },
+  {
+   "line": 204,
+   "text": "Estaban tan juntos que no podían usar el gladius.",
+   "voStart": 779.81,
+   "voEnd": 782.57,
+   "expected": 2.86,
+   "start": 779.69,
+   "end": 783.12
+  },
+  {
+   "line": 205,
+   "text": "Era la vieja lección de Cannas: una gran espada, sin espacio, no sirve de nada.",
+   "voStart": 783.24,
+   "voEnd": 788.44,
+   "expected": 4.96,
+   "start": 783.12,
+   "end": 788.82
+  },
+  {
+   "line": 206,
+   "text": "Primero cayó Cartago.",
+   "voStart": 788.94,
+   "voEnd": 791.12,
+   "expected": 1.67,
+   "start": 788.82,
+   "end": 791.56
+  },
+  {
+   "line": 207,
+   "text": "Después, Macedonia.",
+   "voStart": 791.68,
+   "voEnd": 793.09,
+   "expected": 1.89,
+   "start": 791.56,
+   "end": 793.57
+  },
+  {
+   "line": 208,
+   "text": "Y entonces la espada volvió al lugar donde había nacido.",
+   "voStart": 793.69,
+   "voEnd": 796.86,
+   "expected": 3.18,
+   "start": 793.57,
+   "end": 797.46
+  },
+  {
+   "line": 209,
+   "text": "Esta es la parte amarga de la historia.",
+   "voStart": 797.58,
+   "voEnd": 799.46,
+   "expected": 2.37,
+   "start": 797.46,
+   "end": 799.94
+  },
+  {
+   "line": 210,
+   "text": "Durante el siglo siguiente, las legiones subieron a la Meseta para someter a los celtíberos.",
+   "voStart": 800.06,
+   "voEnd": 804.79,
+   "expected": 5.12,
+   "start": 799.94,
+   "end": 805.13
+  },
+  {
+   "line": 211,
+   "text": "A los mismos pueblos de los que habían aprendido.",
+   "voStart": 805.25,
+   "voEnd": 807.56,
+   "expected": 2.86,
+   "start": 805.13,
+   "end": 808.04
+  },
+  {
+   "line": 212,
+   "text": "Hispanos y romanos se mataron, frente a frente, con espadas hermanas.",
+   "voStart": 808.16,
+   "voEnd": 812.42,
+   "expected": 4.37,
+   "start": 808.04,
+   "end": 813.05
+  },
+  {
+   "line": 213,
+   "text": "Para un celtíbero, la espada no era una herramienta cualquiera.",
+   "voStart": 813.17,
+   "voEnd": 816.16,
+   "expected": 3.83,
+   "start": 813.05,
+   "end": 816.44
+  },
+  {
+   "line": 214,
+   "text": "Era parte de quien la llevaba.",
+   "voStart": 816.56,
+   "voEnd": 817.98,
+   "expected": 2.0,
+   "start": 816.44,
+   "end": 818.46
+  },
+  {
+   "line": 215,
+   "text": "Se cuenta que un romano llamado Quinto Occio venció en duelo a un noble celtíbero, delante de los dos ejércitos.",
+   "voStart": 818.58,
+   "voEnd": 824.7,
+   "expected": 5.93,
+   "start": 818.46,
+   "end": 825.0
+  },
+  {
+   "line": 216,
+   "text": "Y que el vencido le entregó su espada y su manto.",
+   "voStart": 825.12,
+   "voEnd": 827.7,
+   "expected": 2.75,
+   "start": 825.0,
+   "end": 828.1
+  },
+  {
+   "line": 217,
+   "text": "No había un regalo más grande.",
+   "voStart": 828.22,
+   "voEnd": 829.75,
+   "expected": 2.0,
+   "start": 828.1,
+   "end": 830.34
+  },
+  {
+   "line": 218,
+   "text": "Cuando Roma exigía a estos pueblos que entregaran sus armas, muchos se negaban, aunque eso significara seguir la guerra.",
+   "voStart": 830.46,
+   "voEnd": 836.35,
+   "expected": 6.69,
+   "start": 830.34,
+   "end": 836.75
+  },
+  {
+   "line": 219,
+   "text": "Pedirles la espada era pedirles el nombre.",
+   "voStart": 836.87,
+   "voEnd": 839.25,
+   "expected": 2.59,
+   "start": 836.75,
+   "end": 839.62
+  },
+  {
+   "line": 220,
+   "text": "En el año ciento treinta y tres antes de Cristo cayó Numancia.",
+   "voStart": 839.74,
+   "voEnd": 843.32,
+   "expected": 3.4,
+   "start": 839.62,
+   "end": 843.65
+  },
+  {
+   "line": 221,
+   "text": "La rindió otro Escipión, nieto adoptivo del que había tomado Cartago Nova.",
+   "voStart": 843.77,
+   "voEnd": 847.95,
+   "expected": 4.31,
+   "start": 843.65,
+   "end": 848.45
+  },
+  {
+   "line": 222,
+   "text": "El abuelo aprendió de los hispanos.",
+   "voStart": 848.57,
+   "voEnd": 850.49,
+   "expected": 2.27,
+   "start": 848.45,
+   "end": 850.84
+  },
+  {
+   "line": 223,
+   "text": "El nieto los venció.",
+   "voStart": 850.96,
+   "voEnd": 852.39,
+   "expected": 1.56,
+   "start": 850.84,
+   "end": 852.75
+  },
+  {
+   "line": 224,
+   "text": "Y hay una ironía más.",
+   "voStart": 852.87,
+   "voEnd": 854.1,
+   "expected": 1.56,
+   "start": 852.75,
+   "end": 854.44
+  },
+  {
+   "line": 225,
+   "text": "Durante aquella guerra, este segundo Escipión obligó a sus soldados a vestirse y a comer como los celtíberos.",
+   "voStart": 854.56,
+   "voEnd": 860.47,
+   "expected": 5.88,
+   "start": 854.44,
+   "end": 860.96
+  },
+  {
+   "line": 226,
+   "text": "Roma ya llevaba la espada de su enemigo.",
+   "voStart": 861.08,
+   "voEnd": 863.27,
+   "expected": 2.43,
+   "start": 860.96,
+   "end": 863.53
+  },
+  {
+   "line": 227,
+   "text": "Ahora se ponía también su ropa.",
+   "voStart": 863.65,
+   "voEnd": 865.57,
+   "expected": 2.05,
+   "start": 863.53,
+   "end": 866.71
+  },
+  {
+   "line": 228,
+   "text": "Entonces, ¿por qué Roma abandonó su espada por la de sus enemigos?",
+   "voStart": 866.83,
+   "voEnd": 870.87,
+   "expected": 3.83,
+   "start": 866.71,
+   "end": 871.7
+  },
+  {
+   "line": 229,
+   "text": "Porque la había sufrido.",
+   "voStart": 871.82,
+   "voEnd": 873.02,
+   "expected": 1.78,
+   "start": 871.7,
+   "end": 873.47
+  },
+  {
+   "line": 230,
+   "text": "Porque cortaba y clavaba, cuando las otras hacían bien una sola cosa.",
+   "voStart": 873.59,
+   "voEnd": 877.79,
+   "expected": 4.04,
+   "start": 873.47,
+   "end": 878.31
+  },
+  {
+   "line": 231,
+   "text": "Porque encontró una ciudad llena de manos que sabían trabajar el metal.",
+   "voStart": 878.43,
+   "voEnd": 881.79,
+   "expected": 3.88,
+   "start": 878.31,
+   "end": 882.35
+  },
+  {
+   "line": 232,
+   "text": "Y porque los romanos tenían una virtud incómoda: eran capaces de reconocer que el enemigo tenía algo mejor.",
+   "voStart": 882.47,
+   "voEnd": 888.97,
+   "expected": 5.77,
+   "start": 882.35,
+   "end": 889.79
+  },
+  {
+   "line": 233,
+   "text": "Pero me quedo con un detalle.",
+   "voStart": 889.91,
+   "voEnd": 891.48,
+   "expected": 1.94,
+   "start": 889.79,
+   "end": 892.02
+  },
+  {
+   "line": 234,
+   "text": "Pudieron cambiarle el nombre.",
+   "voStart": 892.14,
+   "voEnd": 893.42,
+   "expected": 2.05,
+   "start": 892.02,
+   "end": 893.76
+  },
+  {
+   "line": 235,
+   "text": "Pudieron llamarla espada romana y borrar su origen.",
+   "voStart": 893.88,
+   "voEnd": 896.83,
+   "expected": 3.02,
+   "start": 893.76,
+   "end": 897.43
+  },
+  {
+   "line": 236,
+   "text": "No lo hicieron.",
+   "voStart": 897.55,
+   "voEnd": 898.2,
+   "expected": 1.35,
+   "start": 897.43,
+   "end": 898.63
+  },
+  {
+   "line": 237,
+   "text": "Durante generaciones la siguieron llamando gladius hispaniensis, la espada hispana.",
+   "voStart": 898.75,
+   "voEnd": 903.77,
+   "expected": 4.91,
+   "start": 898.63,
+   "end": 904.2
+  },
+  {
+   "line": 238,
+   "text": "Y se acostumbraron tanto a ella que la metieron hasta en sus leyendas.",
+   "voStart": 904.32,
+   "voEnd": 907.76,
+   "expected": 3.78,
+   "start": 904.2,
+   "end": 908.11
+  },
+  {
+   "line": 239,
+   "text": "Un historiador romano, Claudio Cuadrigario, cuenta el duelo de un joven héroe, Manlio Torcuato, contra un galo gigantesco.",
+   "voStart": 908.23,
+   "voEnd": 915.58,
+   "expected": 7.39,
+   "start": 908.11,
+   "end": 915.89
+  },
+  {
+   "line": 240,
+   "text": "¿Y qué espada le pone en la mano?",
+   "voStart": 916.01,
+   "voEnd": 917.71,
+   "expected": 2.0,
+   "start": 915.89,
+   "end": 918.05
+  },
+  {
+   "line": 241,
+   "text": "La hispana.",
+   "voStart": 918.17,
+   "voEnd": 918.89,
+   "expected": 1.19,
+   "start": 918.05,
+   "end": 919.45
+  },
+  {
+   "line": 242,
+   "text": "Solo hay un problema.",
+   "voStart": 919.57,
+   "voEnd": 920.69,
+   "expected": 1.62,
+   "start": 919.45,
+   "end": 921.03
+  },
+  {
+   "line": 243,
+   "text": "Aquel duelo se situaba más de un siglo antes de la guerra contra Aníbal.",
+   "voStart": 921.15,
+   "voEnd": 924.77,
+   "expected": 3.83,
+   "start": 921.03,
+   "end": 925.26
+  },
+  {
+   "line": 244,
+   "text": "Los romanos ya no podían imaginar a un héroe suyo sin la espada de sus enemigos.",
+   "voStart": 925.38,
+   "voEnd": 929.82,
+   "expected": 4.15,
+   "start": 925.26,
+   "end": 930.67
+  },
+  {
+   "line": 245,
+   "text": "Los celtíberos perdieron la guerra, sus ciudades y su independencia.",
+   "voStart": 930.79,
+   "voEnd": 934.39,
+   "expected": 4.1,
+   "start": 930.67,
+   "end": 934.82
+  },
+  {
+   "line": 246,
+   "text": "Pero su nombre viajó en la cintura de cada legionario, de batalla en batalla, por todo el Mediterráneo.",
+   "voStart": 934.94,
+   "voEnd": 940.73,
+   "expected": 5.82,
+   "start": 934.82,
+   "end": 941.16
+  },
+  {
+   "line": 247,
+   "text": "Y ahora dime una cosa.",
+   "voStart": 941.28,
+   "voEnd": 942.35,
+   "expected": 1.62,
+   "start": 941.16,
+   "end": 942.71
+  },
+  {
+   "line": 248,
+   "text": "¿Quién ganó de verdad: el que conquistó la tierra, o el que dejó su nombre en la espada del vencedor?",
+   "voStart": 942.83,
+   "voEnd": 947.81,
+   "expected": 5.55,
+   "start": 942.71,
+   "end": 948.21
+  },
+  {
+   "line": 249,
+   "text": "Te leo en los comentarios.",
+   "voStart": 948.33,
+   "voEnd": 949.49,
+   "expected": 1.83,
+   "start": 948.21,
+   "end": 949.646
+  },
+  {
+   "line": 250,
+   "text": "Nos vemos en la próxima historia.",
+   "voStart": 949.75,
+   "voEnd": 951.12,
+   "expected": 2.16,
+   "start": 949.646,
+   "end": 951.29
+  }
+ ]
+}

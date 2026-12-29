@@ -1,0 +1,92 @@
+[
+ {
+  "id": "P0",
+  "title": "La lluvia de flechas",
+  "lines": [
+   1,
+   21
+  ],
+  "start": 0.0,
+  "end": 92.77
+ },
+ {
+  "id": "P1",
+  "title": "Qué era",
+  "lines": [
+   22,
+   50
+  ],
+  "start": 92.77,
+  "end": 232.68
+ },
+ {
+  "id": "P2",
+  "title": "El escudo",
+  "lines": [
+   51,
+   81
+  ],
+  "start": 232.68,
+  "end": 373.49
+ },
+ {
+  "id": "P3",
+  "title": "¿Rebotaban?",
+  "lines": [
+   82,
+   107
+  ],
+  "start": 373.49,
+  "end": 475.75
+ },
+ {
+  "id": "P4",
+  "title": "Marco Antonio, 36 a. C.",
+  "lines": [
+   108,
+   138
+  ],
+  "start": 475.75,
+  "end": 630.04
+ },
+ {
+  "id": "P5",
+  "title": "Carras, 53 a. C.",
+  "lines": [
+   139,
+   164
+  ],
+  "start": 630.04,
+  "end": 756.57
+ },
+ {
+  "id": "P6",
+  "title": "Los asedios",
+  "lines": [
+   165,
+   187
+  ],
+  "start": 756.57,
+  "end": 868.04
+ },
+ {
+  "id": "P7",
+  "title": "Después de Roma",
+  "lines": [
+   188,
+   200
+  ],
+  "start": 868.04,
+  "end": 955.54
+ },
+ {
+  "id": "P8",
+  "title": "La respuesta",
+  "lines": [
+   201,
+   212
+  ],
+  "start": 955.54,
+  "end": 1017.18
+ }
+]

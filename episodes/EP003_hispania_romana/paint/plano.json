@@ -1,0 +1,32 @@
+{
+ "seed": 2,
+ "items": [
+  {
+   "type": "sky",
+   "top": "#86AFCF",
+   "bottom": "#F0DDB0",
+   "clouds": 4,
+   "cloud_y": [
+    0.05,
+    0.22
+   ],
+   "seed": 5
+  },
+  {
+   "type": "mountains",
+   "y": 0.5,
+   "amp": 0.1,
+   "color": "#9AA6B2",
+   "haze": 0.55,
+   "seed": 2,
+   "blur": 2
+  },
+  {
+   "type": "ground",
+   "y": 0.56,
+   "color": "#B8A66C",
+   "color2": "#A08F58",
+   "seed": 3
+  }
+ ]
+}

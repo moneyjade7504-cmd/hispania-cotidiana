@@ -1,0 +1,335 @@
+{
+  "project": "demo01",
+  "era": "Roma antigua",
+  "region": "Mediterráneo",
+  "duration_ms": 27037,
+  "timing_status": "SRT_CUE_TIMED",
+  "scenes": [
+    {
+      "scene_id": "SC0001",
+      "batch": 1,
+      "start_ms": 0,
+      "end_ms": 2500,
+      "duration_ms": 2500,
+      "voice_text": "Al amanecer, el mercado comienza",
+      "timing_status": "SRT_CUE_TIMED",
+      "context_status": "LEXICAL_SUGGESTION",
+      "environment_id": 2,
+      "environment": "Chợ phố",
+      "environment_variant": "demo01-E02-S0001",
+      "camera_id": 13,
+      "camera": "Two shot",
+      "facing_deg": 0,
+      "palette": "dawn",
+      "palette_colors": [
+        "#e7ceaf",
+        "#b57e74",
+        "#9b9a87",
+        "#96adb5",
+        "#5a4b45"
+      ],
+      "role_hint": "Người bán",
+      "cast_ids": [
+        "C30",
+        "C51"
+      ],
+      "locked_main_id": null,
+      "expression": "neutral",
+      "motion": "offer",
+      "motion_status": "V6_PROTOTYPE",
+      "prop": "basket",
+      "environment_motion": "mái bạt, người mua",
+      "asset_requests": [
+        "demo01-E02-S0001",
+        "demo01-CAST-C30",
+        "demo01-CAST-C51"
+      ],
+      "shot_purpose": "new visual beat / cut; validate against actual narration",
+      "production_status": "PLANNED_NOT_RENDERED"
+    },
+    {
+      "scene_id": "SC0002",
+      "batch": 1,
+      "start_ms": 2500,
+      "end_ms": 5000,
+      "duration_ms": 2500,
+      "voice_text": "a llenarse de vendedores. En",
+      "timing_status": "SRT_CUE_TIMED",
+      "context_status": "CONTEXT_REVIEW_REQUIRED",
+      "environment_id": 2,
+      "environment": "Chợ phố",
+      "environment_variant": "demo01-E02-S0002",
+      "camera_id": 4,
+      "camera": "Medium",
+      "facing_deg": 315,
+      "palette": "dawn",
+      "palette_colors": [
+        "#e7ceaf",
+        "#b57e74",
+        "#9b9a87",
+        "#96adb5",
+        "#5a4b45"
+      ],
+      "role_hint": "Người bán",
+      "cast_ids": [
+        "C093",
+        "C116"
+      ],
+      "locked_main_id": null,
+      "expression": "neutral",
+      "motion": "listen",
+      "motion_status": "V6_PROTOTYPE",
+      "prop": "none",
+      "environment_motion": "mái bạt, người mua",
+      "asset_requests": [
+        "demo01-E02-S0002",
+        "demo01-CAST-C093",
+        "demo01-CAST-C116"
+      ],
+      "shot_purpose": "new visual beat / cut; validate against actual narration",
+      "production_status": "PLANNED_NOT_RENDERED"
+    },
+    {
+      "scene_id": "SC0003",
+      "batch": 1,
+      "start_ms": 5000,
+      "end_ms": 7500,
+      "duration_ms": 2500,
+      "voice_text": "la panadería, el panadero prepara la masa",
+      "timing_status": "SRT_CUE_TIMED",
+      "context_status": "LEXICAL_SUGGESTION",
+      "environment_id": 10,
+      "environment": "Tiệm bánh",
+      "environment_variant": "demo01-E10-S0003",
+      "camera_id": 6,
+      "camera": "Detail",
+      "facing_deg": 45,
+      "palette": "hearth",
+      "palette_colors": [
+        "#b08b63",
+        "#d6ab72",
+        "#a05137",
+        "#e3cb9d",
+        "#49342b"
+      ],
+      "role_hint": "Thợ bánh",
+      "cast_ids": [
+        "C03"
+      ],
+      "locked_main_id": null,
+      "expression": "neutral",
+      "motion": "work",
+      "motion_status": "V6_PROTOTYPE",
+      "prop": "bread",
+      "environment_motion": "hơi nóng, ánh lửa",
+      "asset_requests": [
+        "demo01-E10-S0003",
+        "demo01-CAST-C03"
+      ],
+      "shot_purpose": "new visual beat / cut; validate against actual narration",
+      "production_status": "PLANNED_NOT_RENDERED"
+    },
+    {
+      "scene_id": "SC0004",
+      "batch": 1,
+      "start_ms": 7500,
+      "end_ms": 10000,
+      "duration_ms": 2500,
+      "voice_text": "y enciende el horno. En el",
+      "timing_status": "SRT_CUE_TIMED",
+      "context_status": "CONTEXT_REVIEW_REQUIRED",
+      "environment_id": 10,
+      "environment": "Tiệm bánh",
+      "environment_variant": "demo01-E10-S0004",
+      "camera_id": 8,
+      "camera": "Three-quarter",
+      "facing_deg": 45,
+      "palette": "hearth",
+      "palette_colors": [
+        "#b08b63",
+        "#d6ab72",
+        "#a05137",
+        "#e3cb9d",
+        "#49342b"
+      ],
+      "role_hint": "Thợ bánh",
+      "cast_ids": [
+        "C098"
+      ],
+      "locked_main_id": null,
+      "expression": "neutral",
+      "motion": "listen",
+      "motion_status": "V6_PROTOTYPE",
+      "prop": "none",
+      "environment_motion": "hơi nóng, ánh lửa",
+      "asset_requests": [
+        "demo01-E10-S0004",
+        "demo01-CAST-C098"
+      ],
+      "shot_purpose": "new visual beat / cut; validate against actual narration",
+      "production_status": "PLANNED_NOT_RENDERED"
+    },
+    {
+      "scene_id": "SC0005",
+      "batch": 1,
+      "start_ms": 10000,
+      "end_ms": 13458,
+      "duration_ms": 3458,
+      "voice_text": "taller, el alfarero moldea la cerámica con paciencia.",
+      "timing_status": "SRT_CUE_TIMED",
+      "context_status": "LEXICAL_SUGGESTION",
+      "environment_id": 7,
+      "environment": "Xưởng gốm",
+      "environment_variant": "demo01-E07-S0005",
+      "camera_id": 3,
+      "camera": "Full body",
+      "facing_deg": 270,
+      "palette": "workshop",
+      "palette_colors": [
+        "#b49a7a",
+        "#8b6955",
+        "#838b8d",
+        "#c9b899",
+        "#4a3930"
+      ],
+      "role_hint": "Thợ gốm",
+      "cast_ids": [
+        "C07"
+      ],
+      "locked_main_id": null,
+      "expression": "neutral",
+      "motion": "work",
+      "motion_status": "V6_PROTOTYPE",
+      "prop": "pot",
+      "environment_motion": "bàn xoay, đất sét",
+      "asset_requests": [
+        "demo01-E07-S0005",
+        "demo01-CAST-C07"
+      ],
+      "shot_purpose": "new visual beat / cut; validate against actual narration",
+      "production_status": "PLANNED_NOT_RENDERED"
+    },
+    {
+      "scene_id": "SC0006",
+      "batch": 1,
+      "start_ms": 13458,
+      "end_ms": 17640,
+      "duration_ms": 4182,
+      "voice_text": "Una familia vuelve a casa y prepara la comida en la cocina.",
+      "timing_status": "SRT_CUE_TIMED",
+      "context_status": "LEXICAL_SUGGESTION",
+      "environment_id": 4,
+      "environment": "Bếp bình dân",
+      "environment_variant": "demo01-E04-S0006",
+      "camera_id": 20,
+      "camera": "Establishing interior",
+      "facing_deg": 45,
+      "palette": "hearth",
+      "palette_colors": [
+        "#b08b63",
+        "#d6ab72",
+        "#a05137",
+        "#e3cb9d",
+        "#49342b"
+      ],
+      "role_hint": "Người nội trợ",
+      "cast_ids": [
+        "C070"
+      ],
+      "locked_main_id": null,
+      "expression": "neutral",
+      "motion": "work",
+      "motion_status": "V6_PROTOTYPE",
+      "prop": "pot",
+      "environment_motion": "hơi nước, ánh lửa",
+      "asset_requests": [
+        "demo01-E04-S0006",
+        "demo01-CAST-C070"
+      ],
+      "shot_purpose": "new visual beat / cut; validate against actual narration",
+      "production_status": "PLANNED_NOT_RENDERED"
+    },
+    {
+      "scene_id": "SC0007",
+      "batch": 1,
+      "start_ms": 17640,
+      "end_ms": 22430,
+      "duration_ms": 4790,
+      "voice_text": "En el puerto, los trabajadores cargan los sacos junto al barco.",
+      "timing_status": "SRT_CUE_TIMED",
+      "context_status": "LEXICAL_SUGGESTION",
+      "environment_id": 15,
+      "environment": "Cảng",
+      "environment_variant": "demo01-E15-S0007",
+      "camera_id": 1,
+      "camera": "Extreme wide",
+      "facing_deg": 225,
+      "palette": "harbor",
+      "palette_colors": [
+        "#a7bec3",
+        "#607d89",
+        "#bda98c",
+        "#a56446",
+        "#4f4942"
+      ],
+      "role_hint": "Người khuân vác",
+      "cast_ids": [
+        "C107",
+        "C148"
+      ],
+      "locked_main_id": null,
+      "expression": "neutral",
+      "motion": "heavy_carry",
+      "motion_status": "V6_PROTOTYPE",
+      "prop": "sack",
+      "environment_motion": "nước, dây, buồm",
+      "asset_requests": [
+        "demo01-E15-S0007",
+        "demo01-CAST-C107",
+        "demo01-CAST-C148"
+      ],
+      "shot_purpose": "new visual beat / cut; validate against actual narration",
+      "production_status": "PLANNED_NOT_RENDERED"
+    },
+    {
+      "scene_id": "SC0008",
+      "batch": 1,
+      "start_ms": 22430,
+      "end_ms": 27037,
+      "duration_ms": 4607,
+      "voice_text": "Al caer la noche, la gente camina por la calle hacia sus hogares.",
+      "timing_status": "SRT_CUE_TIMED",
+      "context_status": "LEXICAL_SUGGESTION",
+      "environment_id": 3,
+      "environment": "Hẻm dân cư",
+      "environment_variant": "demo01-E03-S0008",
+      "camera_id": 7,
+      "camera": "Profile",
+      "facing_deg": 90,
+      "palette": "night",
+      "palette_colors": [
+        "#353747",
+        "#59637d",
+        "#a78659",
+        "#c8b78f",
+        "#252329"
+      ],
+      "role_hint": "Khách đi đường",
+      "cast_ids": [
+        "C14"
+      ],
+      "locked_main_id": null,
+      "expression": "neutral",
+      "motion": "walk",
+      "motion_status": "V6_PROTOTYPE",
+      "prop": "none",
+      "environment_motion": "người qua, bụi",
+      "asset_requests": [
+        "demo01-E03-S0008",
+        "demo01-CAST-C14"
+      ],
+      "shot_purpose": "new visual beat / cut; validate against actual narration",
+      "production_status": "PLANNED_NOT_RENDERED"
+    }
+  ]
+}

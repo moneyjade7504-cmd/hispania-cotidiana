@@ -1,0 +1,5548 @@
+[
+ {
+  "id": "A001",
+  "start": 0.0,
+  "end": 5.37,
+  "text": "Amanece el 24 de febrero de 1525, en el norte de Italia.",
+  "bg": "land_meseta_1@dawn",
+  "key": "dawn",
+  "actors": [
+   {
+    "who": "campesino_02",
+    "x": 543,
+    "g": 930,
+    "h": 370,
+    "d": 1,
+    "act": "look_far",
+    "view": "front34"
+   }
+  ],
+  "camera": {
+   "size": "medium_close",
+   "move": null,
+   "angle": null,
+   "focus": [
+    0.2828125,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A002",
+  "start": 5.37,
+  "end": 8.83,
+  "text": "Entre la niebla, un caballo blanco cae al suelo.",
+  "bg": "land_sierra_1@fog",
+  "key": "fog",
+  "actors": [
+   {
+    "who": "campesino_03",
+    "x": 529,
+    "g": 930,
+    "h": 370,
+    "d": 1,
+    "act": "look_far",
+    "view": "front34"
+   }
+  ],
+  "camera": {
+   "size": "wide",
+   "move": null,
+   "angle": null,
+   "focus": [
+    0.5,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A003",
+  "start": 8.83,
+  "end": 13.07,
+  "text": "Su jinete lleva una armadura dorada y una capa con lirios de oro.",
+  "bg": "land_valle_1@morning",
+  "key": "morning",
+  "actors": [
+   {
+    "who": "campesino_04",
+    "x": 520,
+    "g": 930,
+    "h": 370,
+    "d": 1,
+    "act": "pray",
+    "view": "side"
+   },
+   {
+    "who": "mujer_08",
+    "x": 802,
+    "g": 990,
+    "h": 370,
+    "d": -1,
+    "act": "pray",
+    "view": "side"
+   }
+  ],
+  "camera": {
+   "size": "close",
+   "move": "push",
+   "angle": null,
+   "focus": [
+    0.34427083333333336,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A004",
+  "start": 13.07,
+  "end": 17.26,
+  "text": "A su alrededor, varios soldados españoles levantan sus armas.",
+  "bg": "land_meseta_1@morning",
+  "key": "morning",
+  "actors": [
+   {
+    "who": "campesino_05",
+    "x": 120,
+    "g": 888.0,
+    "h": 320,
+    "d": 1,
+    "act": "go",
+    "route": [
+     [
+      120,
+      888.0
+     ],
+     [
+      2240,
+      888.0
+     ]
+    ],
+    "horizon": 560,
+    "run": false,
+    "t0": 0.0
+   },
+   {
+    "who": "mujer_09",
+    "x": 270,
+    "g": 972.0,
+    "h": 320,
+    "d": 1,
+    "act": "go",
+    "route": [
+     [
+      270,
+      972.0
+     ],
+     [
+      2240,
+      972.0
+     ]
+    ],
+    "horizon": 560,
+    "run": false,
+    "t0": 0.15
+   },
+   {
+    "who": "campesino_06",
+    "x": 420,
+    "g": 888.0,
+    "h": 320,
+    "d": 1,
+    "act": "go",
+    "route": [
+     [
+      420,
+      888.0
+     ],
+     [
+      2240,
+      888.0
+     ]
+    ],
+    "horizon": 560,
+    "run": false,
+    "t0": 0.3
+   },
+   {
+    "who": "mujer_10",
+    "x": 570,
+    "g": 972.0,
+    "h": 320,
+    "d": 1,
+    "act": "go",
+    "route": [
+     [
+      570,
+      972.0
+     ],
+     [
+      2240,
+      972.0
+     ]
+    ],
+    "horizon": 560,
+    "run": false,
+    "t0": 0.44999999999999996
+   },
+   {
+    "who": "campesino_07",
+    "x": 720,
+    "g": 888.0,
+    "h": 320,
+    "d": 1,
+    "act": "go",
+    "route": [
+     [
+      720,
+      888.0
+     ],
+     [
+      2240,
+      888.0
+     ]
+    ],
+    "horizon": 560,
+    "run": false,
+    "t0": 0.6
+   }
+  ],
+  "camera": {
+   "size": "medium",
+   "move": "pan_l",
+   "angle": null,
+   "focus": [
+    0.21875,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A005",
+  "start": 17.26,
+  "end": 20.64,
+  "text": "No saben todavía a quién acaban de derribar.",
+  "bg": "land_sierra_1@morning",
+  "key": "morning",
+  "actors": [],
+  "camera": {
+   "size": "wide",
+   "move": "pull",
+   "angle": null,
+   "focus": [
+    0.5,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A006",
+  "start": 20.64,
+  "end": 27.62,
+  "text": "Ese hombre es Francisco primero, rey de Francia, uno de los monarcas más poderosos de Europa.",
+  "bg": "land_valle_1@morning",
+  "key": "morning",
+  "actors": [
+   {
+    "who": "campesino_08",
+    "x": 760,
+    "g": 950,
+    "h": 420,
+    "d": 1,
+    "act": "talk",
+    "view": "side"
+   },
+   {
+    "who": "mujer_11",
+    "x": 1160,
+    "g": 950,
+    "h": 410,
+    "d": -1,
+    "act": "listen",
+    "view": "front34"
+   }
+  ],
+  "camera": {
+   "size": "extreme_wide",
+   "move": "pan_r",
+   "angle": null,
+   "focus": [
+    0.5,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A007",
+  "start": 27.62,
+  "end": 33.1,
+  "text": "Y en unos minutos se convertirá en prisionero de unos simples soldados españoles.",
+  "bg": "land_meseta_1@morning",
+  "key": "morning",
+  "actors": [
+   {
+    "who": "campesino_09",
+    "x": 495,
+    "g": 930,
+    "h": 370,
+    "d": 1,
+    "act": "lift_stone",
+    "view": "front"
+   },
+   {
+    "who": "mujer_12",
+    "x": 842,
+    "g": 990,
+    "h": 370,
+    "d": -1,
+    "act": "lift_stone",
+    "view": "front"
+   },
+   {
+    "who": "campesino_10",
+    "x": 1184,
+    "g": 930,
+    "h": 370,
+    "d": 1,
+    "act": "lift_stone",
+    "view": "front34"
+   }
+  ],
+  "camera": {
+   "size": "close",
+   "move": null,
+   "angle": null,
+   "focus": [
+    0.43767361111111114,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A008",
+  "start": 33.1,
+  "end": 44.48,
+  "text": "Hoy vamos a contar cómo ocurrió la batalla de Pavía, el día en que los españoles capturaron al rey de Francia, y por qué aquella mañana nació la leyenda de la infantería española.",
+  "bg": "land_sierra_1@morning",
+  "key": "morning",
+  "actors": [
+   {
+    "who": "campesino_11",
+    "x": 260,
+    "g": 900,
+    "h": 330,
+    "d": 1,
+    "act": "strike"
+   },
+   {
+    "who": "campesino_12",
+    "x": 430,
+    "g": 970,
+    "h": 360,
+    "d": 1,
+    "act": "block"
+   },
+   {
+    "who": "campesino_13",
+    "x": 600,
+    "g": 900,
+    "h": 330,
+    "d": 1,
+    "act": "strike"
+   },
+   {
+    "who": "mujer_13",
+    "x": 1660,
+    "g": 900,
+    "h": 330,
+    "d": -1,
+    "act": "thrust"
+   },
+   {
+    "who": "mujer_14",
+    "x": 1490,
+    "g": 970,
+    "h": 360,
+    "d": -1,
+    "act": "strike"
+   },
+   {
+    "who": "mujer_15",
+    "x": 1320,
+    "g": 900,
+    "h": 330,
+    "d": -1,
+    "act": "thrust"
+   }
+  ],
+  "camera": {
+   "size": "wide",
+   "move": "handheld",
+   "angle": "low",
+   "focus": [
+    0.5,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A009",
+  "start": 44.48,
+  "end": 47.34,
+  "text": "Dos reyes jóvenes y un solo premio: Italia",
+  "bg": "land_valle_1@day",
+  "key": "day",
+  "actors": [
+   {
+    "who": "campesino_14",
+    "x": 550,
+    "g": 930,
+    "h": 370,
+    "d": 1,
+    "act": "hoe",
+    "view": "front"
+   },
+   {
+    "who": "mujer_16",
+    "x": 847,
+    "g": 990,
+    "h": 370,
+    "d": -1,
+    "act": "idle",
+    "view": "side"
+   },
+   {
+    "who": "campesino_15",
+    "x": 1176,
+    "g": 930,
+    "h": 370,
+    "d": 1,
+    "act": "idle",
+    "view": "front"
+   }
+  ],
+  "camera": {
+   "size": "close",
+   "move": "push",
+   "angle": null,
+   "focus": [
+    0.4467013888888889,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A010",
+  "start": 47.34,
+  "end": 52.63,
+  "text": "Para entender esta historia, hay que conocer a sus dos protagonistas.",
+  "bg": "land_meseta_1@day",
+  "key": "day",
+  "actors": [
+   {
+    "who": "campesino_16",
+    "x": 483,
+    "g": 930,
+    "h": 370,
+    "d": 1,
+    "act": "look_far",
+    "view": "front34"
+   }
+  ],
+  "camera": {
+   "size": "wide",
+   "move": "drift",
+   "angle": null,
+   "focus": [
+    0.5,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A011",
+  "start": 52.63,
+  "end": 62.52,
+  "text": "De un lado, Carlos primero de España y quinto de Alemania: rey de Castilla y de Aragón, señor de los Países Bajos y emperador del Sacro Imperio.",
+  "bg": "land_sierra_1@day",
+  "key": "day",
+  "actors": [
+   {
+    "who": "campesino_17",
+    "x": 481,
+    "g": 930,
+    "h": 370,
+    "d": 1,
+    "act": "pray",
+    "view": "side"
+   },
+   {
+    "who": "mujer_17",
+    "x": 869,
+    "g": 990,
+    "h": 370,
+    "d": -1,
+    "act": "pray",
+    "view": "front"
+   }
+  ],
+  "camera": {
+   "size": "full",
+   "move": "pan_l",
+   "angle": null,
+   "focus": [
+    0.5,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A012",
+  "start": 62.52,
+  "end": 69.85,
+  "text": "Del otro, Francisco primero de Francia: elegante, valiente, amante del arte y de la guerra.",
+  "bg": "land_valle_1@day",
+  "key": "day",
+  "actors": [
+   {
+    "who": "campesino_18",
+    "x": 760.0,
+    "g": 1040,
+    "h": 320,
+    "d": 1,
+    "act": "go",
+    "route": [
+     [
+      760.0,
+      1040
+     ],
+     [
+      840.0,
+      780
+     ]
+    ],
+    "horizon": 560,
+    "run": false,
+    "t0": 0.0
+   },
+   {
+    "who": "mujer_18",
+    "x": 900.0,
+    "g": 1040,
+    "h": 320,
+    "d": 1,
+    "act": "go",
+    "route": [
+     [
+      900.0,
+      1040
+     ],
+     [
+      940.0,
+      780
+     ]
+    ],
+    "horizon": 560,
+    "run": false,
+    "t0": 0.15
+   },
+   {
+    "who": "campesino_19",
+    "x": 1040.0,
+    "g": 1040,
+    "h": 320,
+    "d": 1,
+    "act": "go",
+    "route": [
+     [
+      1040.0,
+      1040
+     ],
+     [
+      1040.0,
+      780
+     ]
+    ],
+    "horizon": 560,
+    "run": false,
+    "t0": 0.3
+   },
+   {
+    "who": "mujer_19",
+    "x": 1180.0,
+    "g": 1040,
+    "h": 320,
+    "d": 1,
+    "act": "go",
+    "route": [
+     [
+      1180.0,
+      1040
+     ],
+     [
+      1140.0,
+      780
+     ]
+    ],
+    "horizon": 560,
+    "run": false,
+    "t0": 0.44999999999999996
+   }
+  ],
+  "camera": {
+   "size": "medium",
+   "move": null,
+   "angle": null,
+   "focus": [
+    0.5052083333333334,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A013",
+  "start": 69.85,
+  "end": 82.11,
+  "text": "Diez años antes, en 1515, Francisco había ganado en Marignano una gran batalla en Italia, y desde entonces se veía a sí mismo como un rey guerrero, un caballero invencible.",
+  "bg": "land_costa_1@day",
+  "key": "day",
+  "actors": [
+   {
+    "who": "pastor_38",
+    "x": 1120,
+    "g": 900,
+    "h": 330,
+    "d": 1,
+    "act": "strike"
+   },
+   {
+    "who": "pastor_39",
+    "x": 1203.8666666666666,
+    "g": 970,
+    "h": 360,
+    "d": 1,
+    "act": "strike"
+   },
+   {
+    "who": "pastor_40",
+    "x": 1287.7333333333333,
+    "g": 900,
+    "h": 330,
+    "d": 1,
+    "act": "strike"
+   },
+   {
+    "who": "guerrero_c_38",
+    "x": 1810.6666666666665,
+    "g": 900,
+    "h": 330,
+    "d": -1,
+    "act": "thrust"
+   },
+   {
+    "who": "guerrero_c_39",
+    "x": 1726.8,
+    "g": 970,
+    "h": 360,
+    "d": -1,
+    "act": "thrust"
+   }
+  ],
+  "camera": {
+   "size": "full",
+   "move": "handheld",
+   "angle": "low",
+   "focus": [
+    0.5,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A014",
+  "start": 82.11,
+  "end": 88.34,
+  "text": "Los dos eran jóvenes y ambiciosos, y los dos querían lo mismo: Italia.",
+  "bg": "land_meseta_1@day",
+  "key": "day",
+  "actors": [
+   {
+    "who": "campesino_20",
+    "x": 760,
+    "g": 950,
+    "h": 420,
+    "d": 1,
+    "act": "talk",
+    "view": "side"
+   },
+   {
+    "who": "mujer_20",
+    "x": 1160,
+    "g": 950,
+    "h": 410,
+    "d": -1,
+    "act": "listen",
+    "view": "front34"
+   }
+  ],
+  "camera": {
+   "size": "close",
+   "move": "pan_l",
+   "angle": null,
+   "focus": [
+    0.5,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A015",
+  "start": 88.34,
+  "end": 95.95,
+  "text": "En aquella época, Italia estaba dividida en pequeños estados ricos, con ciudades como Milán, Génova o Nápoles.",
+  "bg": "land_sierra_1@day",
+  "key": "day",
+  "actors": [
+   {
+    "who": "campesino_21",
+    "x": 548,
+    "g": 930,
+    "h": 370,
+    "d": 1,
+    "act": "carry_stone",
+    "view": "front"
+   },
+   {
+    "who": "mujer_21",
+    "x": 879,
+    "g": 990,
+    "h": 370,
+    "d": -1,
+    "act": "idle",
+    "view": "front"
+   }
+  ],
+  "camera": {
+   "size": "full",
+   "move": "pan_l",
+   "angle": null,
+   "focus": [
+    0.5,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A016",
+  "start": 95.95,
+  "end": 100.48,
+  "text": "Quien dominara Italia dominaría el comercio y el prestigio de Europa.",
+  "bg": "land_valle_1@day",
+  "key": "day",
+  "actors": [
+   {
+    "who": "mercader_07",
+    "x": 550,
+    "g": 930,
+    "h": 370,
+    "d": 1,
+    "act": "eat",
+    "view": "front"
+   },
+   {
+    "who": "mercader_08",
+    "x": 823,
+    "g": 990,
+    "h": 370,
+    "d": -1,
+    "act": "idle",
+    "view": "side"
+   }
+  ],
+  "camera": {
+   "size": "close",
+   "move": "drift",
+   "angle": null,
+   "focus": [
+    0.3575520833333333,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A017",
+  "start": 100.48,
+  "end": 107.03,
+  "text": "Durante años, franceses y españoles se disputaron aquellas tierras en las llamadas Guerras de Italia.",
+  "bg": "land_meseta_1@day",
+  "key": "day",
+  "actors": [
+   {
+    "who": "campesino_22",
+    "x": 481,
+    "g": 930,
+    "h": 370,
+    "d": 1,
+    "act": "hoe",
+    "view": "front34"
+   },
+   {
+    "who": "mujer_22",
+    "x": 831,
+    "g": 990,
+    "h": 370,
+    "d": -1,
+    "act": "idle",
+    "view": "front34"
+   },
+   {
+    "who": "campesino_23",
+    "x": 1134,
+    "g": 930,
+    "h": 370,
+    "d": 1,
+    "act": "idle",
+    "view": "front"
+   }
+  ],
+  "camera": {
+   "size": "medium",
+   "move": "drift",
+   "angle": null,
+   "focus": [
+    0.4246527777777778,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A018",
+  "start": 107.03,
+  "end": 112.09,
+  "text": "En el otoño de 1524, Francisco decidió dar el golpe definitivo.",
+  "bg": "land_sierra_1@day",
+  "key": "day",
+  "actors": [
+   {
+    "who": "campesino_24",
+    "x": 547,
+    "g": 930,
+    "h": 370,
+    "d": 1,
+    "act": "look_far",
+    "view": "side"
+   }
+  ],
+  "camera": {
+   "size": "medium_close",
+   "move": null,
+   "angle": null,
+   "focus": [
+    0.28489583333333335,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A019",
+  "start": 112.09,
+  "end": 121.13,
+  "text": "Cruzó los Alpes con un gran ejército, entró en Milán casi sin resistencia y puso sus ojos en la siguiente ciudad: Pavía.",
+  "bg": "land_valle_1@day",
+  "key": "day",
+  "actors": [
+   {
+    "who": "campesino_25",
+    "x": 760.0,
+    "g": 780,
+    "h": 320,
+    "d": 1,
+    "act": "go",
+    "route": [
+     [
+      760.0,
+      780
+     ],
+     [
+      780.0,
+      1040
+     ]
+    ],
+    "horizon": 560,
+    "run": false,
+    "t0": 0.0
+   },
+   {
+    "who": "mujer_23",
+    "x": 900.0,
+    "g": 780,
+    "h": 320,
+    "d": 1,
+    "act": "go",
+    "route": [
+     [
+      900.0,
+      780
+     ],
+     [
+      940.0,
+      1040
+     ]
+    ],
+    "horizon": 560,
+    "run": false,
+    "t0": 0.15
+   },
+   {
+    "who": "campesino_26",
+    "x": 1040.0,
+    "g": 780,
+    "h": 320,
+    "d": 1,
+    "act": "go",
+    "route": [
+     [
+      1040.0,
+      780
+     ],
+     [
+      1100.0,
+      1040
+     ]
+    ],
+    "horizon": 560,
+    "run": false,
+    "t0": 0.3
+   },
+   {
+    "who": "mujer_24",
+    "x": 1180.0,
+    "g": 780,
+    "h": 320,
+    "d": 1,
+    "act": "go",
+    "route": [
+     [
+      1180.0,
+      780
+     ],
+     [
+      1260.0,
+      1040
+     ]
+    ],
+    "horizon": 560,
+    "run": false,
+    "t0": 0.44999999999999996
+   },
+   {
+    "who": "campesino_27",
+    "x": 1320.0,
+    "g": 780,
+    "h": 320,
+    "d": 1,
+    "act": "go",
+    "route": [
+     [
+      1320.0,
+      780
+     ],
+     [
+      1420.0,
+      1040
+     ]
+    ],
+    "horizon": 560,
+    "run": false,
+    "t0": 0.6
+   }
+  ],
+  "camera": {
+   "size": "extreme_wide",
+   "move": "pan_l",
+   "angle": null,
+   "focus": [
+    0.5,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A020",
+  "start": 121.13,
+  "end": 128.85,
+  "text": "Antes de seguir, una cosa. Este vídeo forma parte de nuestra serie sobre los Tercios, la infantería que dominó Europa.",
+  "bg": "land_meseta_1@day",
+  "key": "day",
+  "actors": [
+   {
+    "who": "campesino_28",
+    "x": 760.0,
+    "g": 1040,
+    "h": 320,
+    "d": 1,
+    "act": "go",
+    "route": [
+     [
+      760.0,
+      1040
+     ],
+     [
+      840.0,
+      780
+     ]
+    ],
+    "horizon": 560,
+    "run": false,
+    "t0": 0.0
+   },
+   {
+    "who": "mujer_25",
+    "x": 900.0,
+    "g": 1040,
+    "h": 320,
+    "d": 1,
+    "act": "go",
+    "route": [
+     [
+      900.0,
+      1040
+     ],
+     [
+      940.0,
+      780
+     ]
+    ],
+    "horizon": 560,
+    "run": false,
+    "t0": 0.15
+   },
+   {
+    "who": "campesino_29",
+    "x": 1040.0,
+    "g": 1040,
+    "h": 320,
+    "d": 1,
+    "act": "go",
+    "route": [
+     [
+      1040.0,
+      1040
+     ],
+     [
+      1040.0,
+      780
+     ]
+    ],
+    "horizon": 560,
+    "run": false,
+    "t0": 0.3
+   },
+   {
+    "who": "mujer_26",
+    "x": 1180.0,
+    "g": 1040,
+    "h": 320,
+    "d": 1,
+    "act": "go",
+    "route": [
+     [
+      1180.0,
+      1040
+     ],
+     [
+      1140.0,
+      780
+     ]
+    ],
+    "horizon": 560,
+    "run": false,
+    "t0": 0.44999999999999996
+   }
+  ],
+  "camera": {
+   "size": "full",
+   "move": "pan_l",
+   "angle": null,
+   "focus": [
+    0.5,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A021",
+  "start": 128.85,
+  "end": 137.55,
+  "text": "Si te gusta descubrir cómo se vivió de verdad nuestra historia, suscríbete a Hispania Cotidiana y activa la campanita, así no te perderás el próximo capítulo.",
+  "bg": "land_sierra_1@day",
+  "key": "day",
+  "actors": [
+   {
+    "who": "campesino_30",
+    "x": 545,
+    "g": 930,
+    "h": 370,
+    "d": 1,
+    "act": "surrender",
+    "view": "side"
+   },
+   {
+    "who": "mujer_27",
+    "x": 877,
+    "g": 990,
+    "h": 370,
+    "d": -1,
+    "act": "idle",
+    "view": "front34"
+   },
+   {
+    "who": "campesino_31",
+    "x": 1122,
+    "g": 930,
+    "h": 370,
+    "d": 1,
+    "act": "idle",
+    "view": "side"
+   }
+  ],
+  "camera": {
+   "size": "wide",
+   "move": "pan_l",
+   "angle": "high",
+   "focus": [
+    0.5,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A022",
+  "start": 137.55,
+  "end": 139.7,
+  "text": "Y ahora sí, vamos a Pavía.",
+  "bg": "land_valle_1@day",
+  "key": "day",
+  "actors": [
+   {
+    "who": "campesino_32",
+    "x": 760,
+    "g": 950,
+    "h": 420,
+    "d": 1,
+    "act": "talk",
+    "view": "front34"
+   },
+   {
+    "who": "mujer_28",
+    "x": 1160,
+    "g": 950,
+    "h": 410,
+    "d": -1,
+    "act": "listen",
+    "view": "front34"
+   }
+  ],
+  "camera": {
+   "size": "close",
+   "move": "pull",
+   "angle": null,
+   "focus": [
+    0.5,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A023",
+  "start": 139.7,
+  "end": 142.52,
+  "text": "Una ciudad que no se rinde",
+  "bg": "land_meseta_1@golden",
+  "key": "golden",
+  "actors": [
+   {
+    "who": "campesino_33",
+    "x": 530,
+    "g": 930,
+    "h": 370,
+    "d": 1,
+    "act": "lift_stone",
+    "view": "front"
+   },
+   {
+    "who": "mujer_29",
+    "x": 873,
+    "g": 990,
+    "h": 370,
+    "d": -1,
+    "act": "lift_stone",
+    "view": "front34"
+   }
+  ],
+  "camera": {
+   "size": "extreme_wide",
+   "move": "push",
+   "angle": null,
+   "focus": [
+    0.5,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A024",
+  "start": 142.52,
+  "end": 148.04,
+  "text": "Pavía era una ciudad amurallada, junto al río Tesino, a unos treinta kilómetros de Milán.",
+  "bg": "land_valle_3@golden",
+  "key": "golden",
+  "actors": [
+   {
+    "who": "campesino_34",
+    "x": 760,
+    "g": 950,
+    "h": 420,
+    "d": 1,
+    "act": "talk",
+    "view": "side"
+   },
+   {
+    "who": "mujer_30",
+    "x": 1160,
+    "g": 950,
+    "h": 410,
+    "d": -1,
+    "act": "listen",
+    "view": "front34"
+   }
+  ],
+  "camera": {
+   "size": "full",
+   "move": "push",
+   "angle": null,
+   "focus": [
+    0.5,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A025",
+  "start": 148.04,
+  "end": 153.96,
+  "text": "Dentro había una pequeña guarnición de soldados españoles y alemanes, unos seis mil hombres.",
+  "bg": "land_valle_1@golden",
+  "key": "golden",
+  "actors": [
+   {
+    "who": "campesino_35",
+    "x": 533,
+    "g": 930,
+    "h": 370,
+    "d": 1,
+    "act": "carry_stone",
+    "view": "front"
+   },
+   {
+    "who": "mujer_31",
+    "x": 832,
+    "g": 990,
+    "h": 370,
+    "d": -1,
+    "act": "idle",
+    "view": "side"
+   }
+  ],
+  "camera": {
+   "size": "wide",
+   "move": "pan_r",
+   "angle": null,
+   "focus": [
+    0.5,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A026",
+  "start": 153.96,
+  "end": 158.62,
+  "text": "Su jefe era un veterano de las guerras de Italia llamado Antonio de Leyva.",
+  "bg": "land_meseta_1@golden",
+  "key": "golden",
+  "actors": [
+   {
+    "who": "noble_c_37",
+    "x": 501,
+    "g": 930,
+    "h": 370,
+    "d": 1,
+    "act": "look_far",
+    "view": "front"
+   }
+  ],
+  "camera": {
+   "size": "close",
+   "move": "pan_r",
+   "angle": null,
+   "focus": [
+    0.2609375,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A027",
+  "start": 158.62,
+  "end": 161.92,
+  "text": "Leyva tenía un problema serio: el dinero.",
+  "bg": "land_sierra_1@golden",
+  "key": "golden",
+  "actors": [
+   {
+    "who": "campesino_36",
+    "x": 506,
+    "g": 930,
+    "h": 370,
+    "d": 1,
+    "act": "pray",
+    "view": "front"
+   },
+   {
+    "who": "mujer_32",
+    "x": 855,
+    "g": 990,
+    "h": 370,
+    "d": -1,
+    "act": "pray",
+    "view": "front"
+   }
+  ],
+  "camera": {
+   "size": "medium",
+   "move": "pan_l",
+   "angle": null,
+   "focus": [
+    0.35442708333333334,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A028",
+  "start": 161.92,
+  "end": 168.73,
+  "text": "Sus soldados eran, en gran parte, mercenarios alemanes, y un mercenario sin paga deja de luchar.",
+  "bg": "land_valle_1@golden",
+  "key": "golden",
+  "actors": [
+   {
+    "who": "campesino_37",
+    "x": 260,
+    "g": 900,
+    "h": 330,
+    "d": 1,
+    "act": "strike"
+   },
+   {
+    "who": "campesino_38",
+    "x": 430,
+    "g": 970,
+    "h": 360,
+    "d": 1,
+    "act": "block"
+   },
+   {
+    "who": "campesino_39",
+    "x": 600,
+    "g": 900,
+    "h": 330,
+    "d": 1,
+    "act": "strike"
+   },
+   {
+    "who": "mujer_33",
+    "x": 1660,
+    "g": 900,
+    "h": 330,
+    "d": -1,
+    "act": "block"
+   },
+   {
+    "who": "mujer_34",
+    "x": 1490,
+    "g": 970,
+    "h": 360,
+    "d": -1,
+    "act": "strike"
+   },
+   {
+    "who": "mujer_35",
+    "x": 1320,
+    "g": 900,
+    "h": 330,
+    "d": -1,
+    "act": "thrust"
+   }
+  ],
+  "camera": {
+   "size": "extreme_wide",
+   "move": "handheld",
+   "angle": null,
+   "focus": [
+    0.5,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A029",
+  "start": 168.73,
+  "end": 175.82,
+  "text": "Para mantenerlos, Leyva llegó a fundir objetos de plata de las iglesias y de su propia casa, y convertirlos en monedas.",
+  "bg": "land_meseta_1@golden",
+  "key": "golden",
+  "actors": [
+   {
+    "who": "campesino_40",
+    "x": 760.0,
+    "g": 780,
+    "h": 320,
+    "d": 1,
+    "act": "go",
+    "route": [
+     [
+      760.0,
+      780
+     ],
+     [
+      780.0,
+      1040
+     ]
+    ],
+    "horizon": 560,
+    "run": false,
+    "t0": 0.0
+   },
+   {
+    "who": "mujer_36",
+    "x": 900.0,
+    "g": 780,
+    "h": 320,
+    "d": 1,
+    "act": "go",
+    "route": [
+     [
+      900.0,
+      780
+     ],
+     [
+      940.0,
+      1040
+     ]
+    ],
+    "horizon": 560,
+    "run": false,
+    "t0": 0.15
+   },
+   {
+    "who": "campesino_01",
+    "x": 1040.0,
+    "g": 780,
+    "h": 320,
+    "d": 1,
+    "act": "go",
+    "route": [
+     [
+      1040.0,
+      780
+     ],
+     [
+      1100.0,
+      1040
+     ]
+    ],
+    "horizon": 560,
+    "run": false,
+    "t0": 0.3
+   }
+  ],
+  "camera": {
+   "size": "close",
+   "move": "pull",
+   "angle": null,
+   "focus": [
+    0.46875,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A030",
+  "start": 175.82,
+  "end": 180.62,
+  "text": "Además, estaba enfermo de gota y a veces tenía que dar órdenes desde una silla.",
+  "bg": "land_sierra_1@golden",
+  "key": "golden",
+  "actors": [
+   {
+    "who": "campesino_02",
+    "x": 492,
+    "g": 930,
+    "h": 370,
+    "d": 1,
+    "act": "weak",
+    "view": "front34"
+   },
+   {
+    "who": "mujer_37",
+    "x": 870,
+    "g": 990,
+    "h": 370,
+    "d": -1,
+    "act": "weak",
+    "view": "front34"
+   },
+   {
+    "who": "campesino_03",
+    "x": 1188,
+    "g": 930,
+    "h": 370,
+    "d": 1,
+    "act": "weak",
+    "view": "front34"
+   }
+  ],
+  "camera": {
+   "size": "medium",
+   "move": "push",
+   "angle": null,
+   "focus": [
+    0.4427083333333333,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A031",
+  "start": 180.62,
+  "end": 192.23,
+  "text": "Aun así, resistió. Durante el otoño y el invierno, los franceses bombardearon las murallas, intentaron asaltos y hasta trataron de desviar el río para dejar la ciudad sin defensa.",
+  "bg": "numancia_snow@overcast",
+  "key": "overcast",
+  "actors": [
+   {
+    "who": "campesino_04",
+    "x": 260,
+    "g": 900,
+    "h": 330,
+    "d": 1,
+    "act": "block"
+   },
+   {
+    "who": "campesino_05",
+    "x": 430,
+    "g": 970,
+    "h": 360,
+    "d": 1,
+    "act": "charge"
+   },
+   {
+    "who": "mujer_38",
+    "x": 1660,
+    "g": 900,
+    "h": 330,
+    "d": -1,
+    "act": "thrust"
+   },
+   {
+    "who": "mujer_39",
+    "x": 1490,
+    "g": 970,
+    "h": 360,
+    "d": -1,
+    "act": "block"
+   }
+  ],
+  "camera": {
+   "size": "medium",
+   "move": "handheld",
+   "angle": null,
+   "focus": [
+    0.5,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A032",
+  "start": 192.23,
+  "end": 197.51,
+  "text": "Nada funcionó. Pavía aguantaba, mes tras mes.",
+  "bg": "land_valle_1@golden",
+  "key": "golden",
+  "actors": [
+   {
+    "who": "campesino_06",
+    "x": 960,
+    "g": 1000,
+    "h": 600,
+    "d": 1,
+    "act": "address",
+    "view": "front"
+   }
+  ],
+  "camera": {
+   "size": "close",
+   "move": null,
+   "angle": null,
+   "focus": [
+    0.5,
+    0.45391737891737893
+   ]
+  }
+ },
+ {
+  "id": "A033",
+  "start": 197.51,
+  "end": 201.83,
+  "text": "El rey Francisco decidió entonces esperar a que el hambre hiciera el trabajo.",
+  "bg": "land_sierra_1@golden",
+  "key": "golden",
+  "actors": [
+   {
+    "who": "campesino_07",
+    "x": 521,
+    "g": 930,
+    "h": 370,
+    "d": 1,
+    "act": "guard",
+    "view": "side"
+   },
+   {
+    "who": "mujer_40",
+    "x": 852,
+    "g": 990,
+    "h": 370,
+    "d": -1,
+    "act": "idle",
+    "view": "side"
+   }
+  ],
+  "camera": {
+   "size": "extreme_wide",
+   "move": "pull",
+   "angle": null,
+   "focus": [
+    0.5,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A034",
+  "start": 201.83,
+  "end": 213.93,
+  "text": "Instaló a su ejército alrededor de la ciudad y, sobre todo, en un lugar muy especial: el parque de Mirabello, un enorme coto de caza rodeado por un muro de varios kilómetros, al norte de Pavía.",
+  "bg": "land_meseta_1@golden",
+  "key": "golden",
+  "actors": [
+   {
+    "who": "campesino_08",
+    "x": 489,
+    "g": 930,
+    "h": 370,
+    "d": 1,
+    "act": "look_far",
+    "view": "front"
+   }
+  ],
+  "camera": {
+   "size": "close",
+   "move": "pull",
+   "angle": null,
+   "focus": [
+    0.2546875,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A035",
+  "start": 213.93,
+  "end": 218.59,
+  "text": "Allí, protegido por las paredes, el rey francés se sentía seguro.",
+  "bg": "land_valle_1@golden",
+  "key": "golden",
+  "actors": [
+   {
+    "who": "campesino_09",
+    "x": 260,
+    "g": 900,
+    "h": 330,
+    "d": 1,
+    "act": "block"
+   },
+   {
+    "who": "campesino_10",
+    "x": 430,
+    "g": 970,
+    "h": 360,
+    "d": 1,
+    "act": "block"
+   },
+   {
+    "who": "campesino_11",
+    "x": 600,
+    "g": 900,
+    "h": 330,
+    "d": 1,
+    "act": "block"
+   },
+   {
+    "who": "mujer_01",
+    "x": 1660,
+    "g": 900,
+    "h": 330,
+    "d": -1,
+    "act": "strike"
+   },
+   {
+    "who": "mujer_02",
+    "x": 1490,
+    "g": 970,
+    "h": 360,
+    "d": -1,
+    "act": "strike"
+   }
+  ],
+  "camera": {
+   "size": "wide",
+   "move": "handheld",
+   "angle": null,
+   "focus": [
+    0.5,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A036",
+  "start": 218.59,
+  "end": 221.17,
+  "text": "Llega el ejército de socorro",
+  "bg": "land_sierra_1@day",
+  "key": "day",
+  "actors": [
+   {
+    "who": "campesino_12",
+    "x": 120,
+    "g": 888.0,
+    "h": 320,
+    "d": 1,
+    "act": "go",
+    "route": [
+     [
+      120,
+      888.0
+     ],
+     [
+      2240,
+      888.0
+     ]
+    ],
+    "horizon": 560,
+    "run": false,
+    "t0": 0.0
+   },
+   {
+    "who": "mujer_03",
+    "x": 270,
+    "g": 972.0,
+    "h": 320,
+    "d": 1,
+    "act": "go",
+    "route": [
+     [
+      270,
+      972.0
+     ],
+     [
+      2240,
+      972.0
+     ]
+    ],
+    "horizon": 560,
+    "run": false,
+    "t0": 0.15
+   }
+  ],
+  "camera": {
+   "size": "medium",
+   "move": "pan_l",
+   "angle": null,
+   "focus": [
+    0.2,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A037",
+  "start": 221.17,
+  "end": 225.45,
+  "text": "Mientras tanto, el emperador Carlos estaba en España, lejos del frente.",
+  "bg": "land_meseta_1@day",
+  "key": "day",
+  "actors": [],
+  "camera": {
+   "size": "extreme_wide",
+   "move": "pan_r",
+   "angle": null,
+   "focus": [
+    0.5,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A038",
+  "start": 225.45,
+  "end": 229.57,
+  "text": "Pero sus generales en Italia reunieron un ejército para salvar Pavía.",
+  "bg": "land_valle_1@day",
+  "key": "day",
+  "actors": [
+   {
+    "who": "hastatus_33",
+    "x": 960,
+    "g": 1000,
+    "h": 600,
+    "d": 1,
+    "act": "address",
+    "view": "front"
+   }
+  ],
+  "camera": {
+   "size": "close",
+   "move": "push",
+   "angle": null,
+   "focus": [
+    0.5,
+    0.45391737891737893
+   ]
+  }
+ },
+ {
+  "id": "A039",
+  "start": 229.57,
+  "end": 247.1,
+  "text": "Al mando estaban el virrey de Nápoles, Carlos de Lannoy; un noble francés que había traicionado a su rey y se había pasado al bando imperial, el duque de Borbón; y, sobre todo, un brillante militar nacido en Nápoles, de familia española: Fernando de Ávalos, marqués de Pescara.",
+  "bg": "land_costa_1@day",
+  "key": "day",
+  "actors": [
+   {
+    "who": "noble_c_38",
+    "x": 1263.0666666666666,
+    "g": 930,
+    "h": 370,
+    "d": 1,
+    "act": "shout",
+    "view": "front34"
+   },
+   {
+    "who": "noble_c_39",
+    "x": 1416.4933333333333,
+    "g": 990,
+    "h": 370,
+    "d": -1,
+    "act": "idle",
+    "view": "front34"
+   }
+  ],
+  "camera": {
+   "size": "wide",
+   "move": "crash_zoom",
+   "angle": "low",
+   "focus": [
+    0.5,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A040",
+  "start": 247.1,
+  "end": 268.8,
+  "text": "Con ellos marchaban miles de lansquenetes alemanes, piqueros famosos por su disciplina, al mando de Georg von Frundsberg, un veterano al que sus hombres llamaban «el padre de los lansquenetes», y la infantería española, con un arma que iba a cambiar la guerra: el arcabuz, un arma de fuego pesada pero capaz de atravesar armaduras a corta distancia.",
+  "bg": "numancia_burnt",
+  "key": "day",
+  "actors": [
+   {
+    "who": "campesino_13",
+    "x": 280,
+    "g": 928.0,
+    "h": 320,
+    "d": 1,
+    "act": "go",
+    "route": [
+     [
+      280,
+      928.0
+     ],
+     [
+      2080,
+      928.0
+     ]
+    ],
+    "horizon": 560,
+    "run": false,
+    "t0": 0.0
+   },
+   {
+    "who": "mujer_04",
+    "x": 430,
+    "g": 1012.0,
+    "h": 320,
+    "d": 1,
+    "act": "go",
+    "route": [
+     [
+      430,
+      1012.0
+     ],
+     [
+      2080,
+      1012.0
+     ]
+    ],
+    "horizon": 560,
+    "run": false,
+    "t0": 0.15
+   }
+  ],
+  "camera": {
+   "size": "medium",
+   "move": "drift",
+   "angle": null,
+   "focus": [
+    0.2,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A041",
+  "start": 268.8,
+  "end": 274.13,
+  "text": "A finales de enero de 1525, el ejército imperial llegó frente a Pavía.",
+  "bg": "land_sierra_1@day",
+  "key": "day",
+  "actors": [
+   {
+    "who": "campesino_14",
+    "x": 760.0,
+    "g": 1040,
+    "h": 320,
+    "d": 1,
+    "act": "go",
+    "route": [
+     [
+      760.0,
+      1040
+     ],
+     [
+      840.0,
+      780
+     ]
+    ],
+    "horizon": 560,
+    "run": false,
+    "t0": 0.0
+   },
+   {
+    "who": "mujer_05",
+    "x": 900.0,
+    "g": 1040,
+    "h": 320,
+    "d": 1,
+    "act": "go",
+    "route": [
+     [
+      900.0,
+      1040
+     ],
+     [
+      940.0,
+      780
+     ]
+    ],
+    "horizon": 560,
+    "run": false,
+    "t0": 0.15
+   },
+   {
+    "who": "campesino_15",
+    "x": 1040.0,
+    "g": 1040,
+    "h": 320,
+    "d": 1,
+    "act": "go",
+    "route": [
+     [
+      1040.0,
+      1040
+     ],
+     [
+      1040.0,
+      780
+     ]
+    ],
+    "horizon": 560,
+    "run": false,
+    "t0": 0.3
+   },
+   {
+    "who": "mujer_06",
+    "x": 1180.0,
+    "g": 1040,
+    "h": 320,
+    "d": 1,
+    "act": "go",
+    "route": [
+     [
+      1180.0,
+      1040
+     ],
+     [
+      1140.0,
+      780
+     ]
+    ],
+    "horizon": 560,
+    "run": false,
+    "t0": 0.44999999999999996
+   }
+  ],
+  "camera": {
+   "size": "extreme_wide",
+   "move": "drift",
+   "angle": null,
+   "focus": [
+    0.5,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A042",
+  "start": 274.13,
+  "end": 281.52,
+  "text": "Pero los franceses estaban bien atrincherados, y durante semanas los dos ejércitos se observaron sin atreverse a atacar.",
+  "bg": "land_valle_1@day",
+  "key": "day",
+  "actors": [
+   {
+    "who": "campesino_16",
+    "x": 556,
+    "g": 930,
+    "h": 370,
+    "d": 1,
+    "act": "look_far",
+    "view": "front34"
+   }
+  ],
+  "camera": {
+   "size": "wide",
+   "move": "drift",
+   "angle": null,
+   "focus": [
+    0.5,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A043",
+  "start": 281.52,
+  "end": 285.21,
+  "text": "Cada día que pasaba, el dinero de los imperiales se acababa.",
+  "bg": "land_meseta_1@day",
+  "key": "day",
+  "actors": [
+   {
+    "who": "campesino_17",
+    "x": 525,
+    "g": 930,
+    "h": 370,
+    "d": 1,
+    "act": "pray",
+    "view": "front34"
+   },
+   {
+    "who": "mujer_07",
+    "x": 823,
+    "g": 990,
+    "h": 370,
+    "d": -1,
+    "act": "pray",
+    "view": "front"
+   },
+   {
+    "who": "campesino_18",
+    "x": 1146,
+    "g": 930,
+    "h": 370,
+    "d": 1,
+    "act": "pray",
+    "view": "front34"
+   }
+  ],
+  "camera": {
+   "size": "full",
+   "move": "pull",
+   "angle": null,
+   "focus": [
+    0.5,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A044",
+  "start": 285.21,
+  "end": 289.77,
+  "text": "Pronto no podrían pagar a sus soldados, y el ejército se desharía solo.",
+  "bg": "land_sierra_1@day",
+  "key": "day",
+  "actors": [
+   {
+    "who": "campesino_19",
+    "x": 120,
+    "g": 888.0,
+    "h": 320,
+    "d": 1,
+    "act": "go",
+    "route": [
+     [
+      120,
+      888.0
+     ],
+     [
+      2240,
+      888.0
+     ]
+    ],
+    "horizon": 560,
+    "run": false,
+    "t0": 0.0
+   },
+   {
+    "who": "mujer_08",
+    "x": 270,
+    "g": 972.0,
+    "h": 320,
+    "d": 1,
+    "act": "go",
+    "route": [
+     [
+      270,
+      972.0
+     ],
+     [
+      2240,
+      972.0
+     ]
+    ],
+    "horizon": 560,
+    "run": false,
+    "t0": 0.15
+   },
+   {
+    "who": "campesino_20",
+    "x": 420,
+    "g": 888.0,
+    "h": 320,
+    "d": 1,
+    "act": "go",
+    "route": [
+     [
+      420,
+      888.0
+     ],
+     [
+      2240,
+      888.0
+     ]
+    ],
+    "horizon": 560,
+    "run": false,
+    "t0": 0.3
+   },
+   {
+    "who": "mujer_09",
+    "x": 570,
+    "g": 972.0,
+    "h": 320,
+    "d": 1,
+    "act": "go",
+    "route": [
+     [
+      570,
+      972.0
+     ],
+     [
+      2240,
+      972.0
+     ]
+    ],
+    "horizon": 560,
+    "run": false,
+    "t0": 0.44999999999999996
+   }
+  ],
+  "camera": {
+   "size": "extreme_wide",
+   "move": "push",
+   "angle": null,
+   "focus": [
+    0.5,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A045",
+  "start": 289.77,
+  "end": 293.39,
+  "text": "Había que hacer algo. Y había que hacerlo ya.",
+  "bg": "land_valle_1@day",
+  "key": "day",
+  "actors": [],
+  "camera": {
+   "size": "wide",
+   "move": "push",
+   "angle": null,
+   "focus": [
+    0.5,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A046",
+  "start": 293.39,
+  "end": 296.056,
+  "text": "La noche del 23 al 24 de febrero",
+  "bg": "land_meseta_1@night",
+  "key": "night",
+  "actors": [
+   {
+    "who": "campesino_21",
+    "x": 960,
+    "g": 1000,
+    "h": 600,
+    "d": 1,
+    "act": "address",
+    "view": "front"
+   }
+  ],
+  "camera": {
+   "size": "close",
+   "move": "drift",
+   "angle": null,
+   "focus": [
+    0.5,
+    0.45391737891737893
+   ]
+  }
+ },
+ {
+  "id": "A047",
+  "start": 296.056,
+  "end": 306.06,
+  "text": "Los generales imperiales tomaron una decisión arriesgada: atacar de noche, entrando por donde nadie lo esperaba, a través del muro del parque de Mirabello.",
+  "bg": "land_sierra_1@night",
+  "key": "night",
+  "actors": [
+   {
+    "who": "hastatus_34",
+    "x": 260,
+    "g": 900,
+    "h": 330,
+    "d": 1,
+    "act": "charge"
+   },
+   {
+    "who": "hastatus_35",
+    "x": 430,
+    "g": 970,
+    "h": 360,
+    "d": 1,
+    "act": "guard"
+   },
+   {
+    "who": "guerrero_c_40",
+    "x": 1660,
+    "g": 900,
+    "h": 330,
+    "d": -1,
+    "act": "block"
+   },
+   {
+    "who": "guerrero_c_01",
+    "x": 1490,
+    "g": 970,
+    "h": 360,
+    "d": -1,
+    "act": "block"
+   }
+  ],
+  "camera": {
+   "size": "wide",
+   "move": "handheld",
+   "angle": "dutch",
+   "focus": [
+    0.5,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A048",
+  "start": 306.06,
+  "end": 312.12,
+  "text": "En la oscuridad del 23 de febrero, grupos de zapadores se acercaron al muro con picos y arietes.",
+  "bg": "land_valle_1@night",
+  "key": "night",
+  "actors": [
+   {
+    "who": "campesino_22",
+    "x": 760,
+    "g": 950,
+    "h": 420,
+    "d": 1,
+    "act": "talk",
+    "view": "side"
+   },
+   {
+    "who": "mujer_10",
+    "x": 1160,
+    "g": 950,
+    "h": 410,
+    "d": -1,
+    "act": "listen",
+    "view": "front34"
+   }
+  ],
+  "camera": {
+   "size": "medium",
+   "move": "push",
+   "angle": null,
+   "focus": [
+    0.5,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A049",
+  "start": 312.12,
+  "end": 316.69,
+  "text": "Trabajaron en silencio durante horas, abriendo varias brechas en la pared.",
+  "bg": "land_meseta_1@overcast",
+  "key": "overcast",
+  "actors": [
+   {
+    "who": "campesino_23",
+    "x": 540,
+    "g": 930,
+    "h": 370,
+    "d": 1,
+    "act": "hammer",
+    "view": "side"
+   },
+   {
+    "who": "mujer_11",
+    "x": 812,
+    "g": 990,
+    "h": 370,
+    "d": -1,
+    "act": "idle",
+    "view": "front"
+   },
+   {
+    "who": "campesino_24",
+    "x": 1161,
+    "g": 930,
+    "h": 370,
+    "d": 1,
+    "act": "idle",
+    "view": "side"
+   }
+  ],
+  "camera": {
+   "size": "close",
+   "move": null,
+   "angle": null,
+   "focus": [
+    0.4362847222222222,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A050",
+  "start": 316.69,
+  "end": 323.89,
+  "text": "Para engañar a los franceses, otras tropas hacían ruido y disparaban en otra parte, como si prepararan un ataque distinto.",
+  "bg": "land_sierra_1@overcast",
+  "key": "overcast",
+  "actors": [
+   {
+    "who": "campesino_25",
+    "x": 260,
+    "g": 900,
+    "h": 330,
+    "d": 1,
+    "act": "throw"
+   },
+   {
+    "who": "campesino_26",
+    "x": 430,
+    "g": 970,
+    "h": 360,
+    "d": 1,
+    "act": "throw"
+   },
+   {
+    "who": "mujer_12",
+    "x": 1660,
+    "g": 900,
+    "h": 330,
+    "d": -1,
+    "act": "strike"
+   },
+   {
+    "who": "mujer_13",
+    "x": 1490,
+    "g": 970,
+    "h": 360,
+    "d": -1,
+    "act": "strike"
+   }
+  ],
+  "camera": {
+   "size": "wide",
+   "move": "handheld",
+   "angle": null,
+   "focus": [
+    0.5,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A051",
+  "start": 323.89,
+  "end": 326.36,
+  "text": "Y había un detalle curioso en la fecha.",
+  "bg": "land_valle_1@overcast",
+  "key": "overcast",
+  "actors": [
+   {
+    "who": "campesino_27",
+    "x": 520,
+    "g": 930,
+    "h": 370,
+    "d": 1,
+    "act": "pray",
+    "view": "front"
+   },
+   {
+    "who": "mujer_14",
+    "x": 870,
+    "g": 990,
+    "h": 370,
+    "d": -1,
+    "act": "pray",
+    "view": "front"
+   }
+  ],
+  "camera": {
+   "size": "full",
+   "move": "pull",
+   "angle": null,
+   "focus": [
+    0.5,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A052",
+  "start": 326.36,
+  "end": 330.33,
+  "text": "El 24 de febrero era el cumpleaños del emperador Carlos.",
+  "bg": "land_meseta_1@overcast",
+  "key": "overcast",
+  "actors": [
+   {
+    "who": "campesino_28",
+    "x": 120,
+    "g": 888.0,
+    "h": 320,
+    "d": 1,
+    "act": "go",
+    "route": [
+     [
+      120,
+      888.0
+     ],
+     [
+      2240,
+      888.0
+     ]
+    ],
+    "horizon": 560,
+    "run": false,
+    "t0": 0.0
+   },
+   {
+    "who": "mujer_15",
+    "x": 270,
+    "g": 972.0,
+    "h": 320,
+    "d": 1,
+    "act": "go",
+    "route": [
+     [
+      270,
+      972.0
+     ],
+     [
+      2240,
+      972.0
+     ]
+    ],
+    "horizon": 560,
+    "run": false,
+    "t0": 0.15
+   },
+   {
+    "who": "campesino_29",
+    "x": 420,
+    "g": 888.0,
+    "h": 320,
+    "d": 1,
+    "act": "go",
+    "route": [
+     [
+      420,
+      888.0
+     ],
+     [
+      2240,
+      888.0
+     ]
+    ],
+    "horizon": 560,
+    "run": false,
+    "t0": 0.3
+   }
+  ],
+  "camera": {
+   "size": "medium",
+   "move": "drift",
+   "angle": null,
+   "focus": [
+    0.2,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A053",
+  "start": 330.33,
+  "end": 332.86,
+  "text": "Ese día cumplía veinticinco años.",
+  "bg": "land_sierra_1@overcast",
+  "key": "overcast",
+  "actors": [],
+  "camera": {
+   "size": "wide",
+   "move": "pan_r",
+   "angle": null,
+   "focus": [
+    0.5,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A054",
+  "start": 332.86,
+  "end": 338.03,
+  "text": "Él no lo sabía, pero estaba a punto de recibir el regalo más increíble de su vida.",
+  "bg": "land_valle_1@overcast",
+  "key": "overcast",
+  "actors": [
+   {
+    "who": "campesino_30",
+    "x": 760,
+    "g": 950,
+    "h": 420,
+    "d": 1,
+    "act": "talk",
+    "view": "front34"
+   },
+   {
+    "who": "mujer_16",
+    "x": 1160,
+    "g": 950,
+    "h": 410,
+    "d": -1,
+    "act": "listen",
+    "view": "front34"
+   }
+  ],
+  "camera": {
+   "size": "medium_close",
+   "move": "pull",
+   "angle": null,
+   "focus": [
+    0.5,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A055",
+  "start": 338.03,
+  "end": 345.3,
+  "text": "Antes del amanecer, miles de soldados imperiales empezaron a entrar por las brechas, en medio de una niebla espesa.",
+  "bg": "land_meseta_1@dawn",
+  "key": "dawn",
+  "actors": [
+   {
+    "who": "campesino_31",
+    "x": 120,
+    "g": 888.0,
+    "h": 320,
+    "d": 1,
+    "act": "go",
+    "route": [
+     [
+      120,
+      888.0
+     ],
+     [
+      2240,
+      888.0
+     ]
+    ],
+    "horizon": 560,
+    "run": false,
+    "t0": 0.0
+   },
+   {
+    "who": "mujer_17",
+    "x": 270,
+    "g": 972.0,
+    "h": 320,
+    "d": 1,
+    "act": "go",
+    "route": [
+     [
+      270,
+      972.0
+     ],
+     [
+      2240,
+      972.0
+     ]
+    ],
+    "horizon": 560,
+    "run": false,
+    "t0": 0.15
+   },
+   {
+    "who": "campesino_32",
+    "x": 420,
+    "g": 888.0,
+    "h": 320,
+    "d": 1,
+    "act": "go",
+    "route": [
+     [
+      420,
+      888.0
+     ],
+     [
+      2240,
+      888.0
+     ]
+    ],
+    "horizon": 560,
+    "run": false,
+    "t0": 0.3
+   },
+   {
+    "who": "mujer_18",
+    "x": 570,
+    "g": 972.0,
+    "h": 320,
+    "d": 1,
+    "act": "go",
+    "route": [
+     [
+      570,
+      972.0
+     ],
+     [
+      2240,
+      972.0
+     ]
+    ],
+    "horizon": 560,
+    "run": false,
+    "t0": 0.44999999999999996
+   },
+   {
+    "who": "campesino_33",
+    "x": 720,
+    "g": 888.0,
+    "h": 320,
+    "d": 1,
+    "act": "go",
+    "route": [
+     [
+      720,
+      888.0
+     ],
+     [
+      2240,
+      888.0
+     ]
+    ],
+    "horizon": 560,
+    "run": false,
+    "t0": 0.6
+   }
+  ],
+  "camera": {
+   "size": "extreme_wide",
+   "move": "pan_r",
+   "angle": null,
+   "focus": [
+    0.5,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A056",
+  "start": 345.3,
+  "end": 350.7,
+  "text": "Los franceses tardaron en darse cuenta de lo que estaba ocurriendo dentro de su propio campamento.",
+  "bg": "land_sierra_1@overcast",
+  "key": "overcast",
+  "actors": [
+   {
+    "who": "campesino_34",
+    "x": 760,
+    "g": 950,
+    "h": 420,
+    "d": 1,
+    "act": "talk",
+    "view": "side"
+   },
+   {
+    "who": "mujer_19",
+    "x": 1160,
+    "g": 950,
+    "h": 410,
+    "d": -1,
+    "act": "listen",
+    "view": "front34"
+   }
+  ],
+  "camera": {
+   "size": "close",
+   "move": "pull",
+   "angle": null,
+   "focus": [
+    0.5,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A057",
+  "start": 350.7,
+  "end": 354.56,
+  "text": "La batalla: la carga del rey y los arcabuces",
+  "bg": "land_valle_1@sunset",
+  "key": "sunset",
+  "actors": [
+   {
+    "who": "campesino_35",
+    "x": 260,
+    "g": 900,
+    "h": 330,
+    "d": 1,
+    "act": "strike"
+   },
+   {
+    "who": "campesino_36",
+    "x": 430,
+    "g": 970,
+    "h": 360,
+    "d": 1,
+    "act": "block"
+   },
+   {
+    "who": "campesino_37",
+    "x": 600,
+    "g": 900,
+    "h": 330,
+    "d": 1,
+    "act": "strike"
+   },
+   {
+    "who": "mujer_20",
+    "x": 1660,
+    "g": 900,
+    "h": 330,
+    "d": -1,
+    "act": "block"
+   },
+   {
+    "who": "mujer_21",
+    "x": 1490,
+    "g": 970,
+    "h": 360,
+    "d": -1,
+    "act": "thrust"
+   },
+   {
+    "who": "mujer_22",
+    "x": 1320,
+    "g": 900,
+    "h": 330,
+    "d": -1,
+    "act": "block"
+   }
+  ],
+  "camera": {
+   "size": "medium",
+   "move": "handheld",
+   "angle": "low",
+   "focus": [
+    0.5,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A058",
+  "start": 354.56,
+  "end": 361.43,
+  "text": "Cuando la niebla empezó a levantarse, la artillería francesa abrió fuego y causó muchas bajas entre los imperiales.",
+  "bg": "numancia_burnt",
+  "key": "fog",
+  "actors": [
+   {
+    "who": "campesino_38",
+    "x": 508,
+    "g": 930,
+    "h": 370,
+    "d": 1,
+    "act": "lift_stone",
+    "view": "side"
+   },
+   {
+    "who": "mujer_23",
+    "x": 840,
+    "g": 990,
+    "h": 370,
+    "d": -1,
+    "act": "lift_stone",
+    "view": "front34"
+   },
+   {
+    "who": "campesino_39",
+    "x": 1181,
+    "g": 930,
+    "h": 370,
+    "d": 1,
+    "act": "lift_stone",
+    "view": "side"
+   }
+  ],
+  "camera": {
+   "size": "extreme_wide",
+   "move": "drift",
+   "angle": null,
+   "focus": [
+    0.5,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A059",
+  "start": 361.43,
+  "end": 365.43,
+  "text": "Por un momento, parecía que la batalla iba a ser una victoria francesa.",
+  "bg": "land_sierra_1@sunset",
+  "key": "sunset",
+  "actors": [
+   {
+    "who": "campesino_40",
+    "x": 260,
+    "g": 900,
+    "h": 330,
+    "d": 1,
+    "act": "strike"
+   },
+   {
+    "who": "campesino_01",
+    "x": 430,
+    "g": 970,
+    "h": 360,
+    "d": 1,
+    "act": "strike"
+   },
+   {
+    "who": "mujer_24",
+    "x": 1660,
+    "g": 900,
+    "h": 330,
+    "d": -1,
+    "act": "thrust"
+   },
+   {
+    "who": "mujer_25",
+    "x": 1490,
+    "g": 970,
+    "h": 360,
+    "d": -1,
+    "act": "thrust"
+   }
+  ],
+  "camera": {
+   "size": "full",
+   "move": "handheld",
+   "angle": "low",
+   "focus": [
+    0.5,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A060",
+  "start": 365.43,
+  "end": 378.44,
+  "text": "Entonces el rey Francisco hizo lo que se esperaba de un rey caballero: se puso al frente de su caballería pesada, los famosos gendarmes, jinetes cubiertos de acero de pies a cabeza, y cargó contra el enemigo.",
+  "bg": "land_meseta_1@sunset",
+  "key": "sunset",
+  "actors": [
+   {
+    "who": "campesino_02",
+    "x": 550,
+    "g": 930,
+    "h": 370,
+    "d": 1,
+    "act": "guard",
+    "view": "front34"
+   },
+   {
+    "who": "mujer_26",
+    "x": 821,
+    "g": 990,
+    "h": 370,
+    "d": -1,
+    "act": "idle",
+    "view": "front"
+   },
+   {
+    "who": "campesino_03",
+    "x": 1179,
+    "g": 930,
+    "h": 370,
+    "d": 1,
+    "act": "idle",
+    "view": "front"
+   }
+  ],
+  "camera": {
+   "size": "wide",
+   "move": "push",
+   "angle": null,
+   "focus": [
+    0.5,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A061",
+  "start": 378.44,
+  "end": 383.14,
+  "text": "La carga fue espectacular y rompió las primeras líneas imperiales.",
+  "bg": "land_valle_1@sunset",
+  "key": "sunset",
+  "actors": [
+   {
+    "who": "campesino_04",
+    "x": 260,
+    "g": 900,
+    "h": 330,
+    "d": 1,
+    "act": "charge"
+   },
+   {
+    "who": "campesino_05",
+    "x": 430,
+    "g": 970,
+    "h": 360,
+    "d": 1,
+    "act": "charge"
+   },
+   {
+    "who": "mujer_27",
+    "x": 1660,
+    "g": 900,
+    "h": 330,
+    "d": -1,
+    "act": "block"
+   },
+   {
+    "who": "mujer_28",
+    "x": 1490,
+    "g": 970,
+    "h": 360,
+    "d": -1,
+    "act": "block"
+   },
+   {
+    "who": "mujer_29",
+    "x": 1320,
+    "g": 900,
+    "h": 330,
+    "d": -1,
+    "act": "block"
+   }
+  ],
+  "camera": {
+   "size": "extreme_wide",
+   "move": "handheld",
+   "angle": "low",
+   "focus": [
+    0.5,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A062",
+  "start": 383.14,
+  "end": 391.79,
+  "text": "Pero tuvo un efecto inesperado: al avanzar, los jinetes franceses se pusieron delante de sus propios cañones, que tuvieron que dejar de disparar.",
+  "bg": "land_sierra_1@sunset",
+  "key": "sunset",
+  "actors": [
+   {
+    "who": "campesino_06",
+    "x": 760.0,
+    "g": 1040,
+    "h": 320,
+    "d": 1,
+    "act": "go",
+    "route": [
+     [
+      760.0,
+      1040
+     ],
+     [
+      840.0,
+      780
+     ]
+    ],
+    "horizon": 560,
+    "run": false,
+    "t0": 0.0
+   },
+   {
+    "who": "mujer_30",
+    "x": 900.0,
+    "g": 1040,
+    "h": 320,
+    "d": 1,
+    "act": "go",
+    "route": [
+     [
+      900.0,
+      1040
+     ],
+     [
+      940.0,
+      780
+     ]
+    ],
+    "horizon": 560,
+    "run": false,
+    "t0": 0.15
+   },
+   {
+    "who": "campesino_07",
+    "x": 1040.0,
+    "g": 1040,
+    "h": 320,
+    "d": 1,
+    "act": "go",
+    "route": [
+     [
+      1040.0,
+      1040
+     ],
+     [
+      1040.0,
+      780
+     ]
+    ],
+    "horizon": 560,
+    "run": false,
+    "t0": 0.3
+   },
+   {
+    "who": "mujer_31",
+    "x": 1180.0,
+    "g": 1040,
+    "h": 320,
+    "d": 1,
+    "act": "go",
+    "route": [
+     [
+      1180.0,
+      1040
+     ],
+     [
+      1140.0,
+      780
+     ]
+    ],
+    "horizon": 560,
+    "run": false,
+    "t0": 0.44999999999999996
+   },
+   {
+    "who": "campesino_08",
+    "x": 1320.0,
+    "g": 1040,
+    "h": 320,
+    "d": 1,
+    "act": "go",
+    "route": [
+     [
+      1320.0,
+      1040
+     ],
+     [
+      1240.0,
+      780
+     ]
+    ],
+    "horizon": 560,
+    "run": false,
+    "t0": 0.6
+   }
+  ],
+  "camera": {
+   "size": "full",
+   "move": "pan_l",
+   "angle": null,
+   "focus": [
+    0.5,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A063",
+  "start": 391.79,
+  "end": 395.83,
+  "text": "Y en ese momento entraron en acción los arcabuceros españoles.",
+  "bg": "land_meseta_1@sunset",
+  "key": "sunset",
+  "actors": [
+   {
+    "who": "campesino_09",
+    "x": 120,
+    "g": 888.0,
+    "h": 320,
+    "d": 1,
+    "act": "go",
+    "route": [
+     [
+      120,
+      888.0
+     ],
+     [
+      2240,
+      888.0
+     ]
+    ],
+    "horizon": 560,
+    "run": false,
+    "t0": 0.0
+   },
+   {
+    "who": "mujer_32",
+    "x": 270,
+    "g": 972.0,
+    "h": 320,
+    "d": 1,
+    "act": "go",
+    "route": [
+     [
+      270,
+      972.0
+     ],
+     [
+      2240,
+      972.0
+     ]
+    ],
+    "horizon": 560,
+    "run": false,
+    "t0": 0.15
+   }
+  ],
+  "camera": {
+   "size": "medium_close",
+   "move": null,
+   "angle": null,
+   "focus": [
+    0.2,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A064",
+  "start": 395.83,
+  "end": 401.22,
+  "text": "El marqués de Pescara los había dispuesto en pequeños grupos, entre los árboles y los setos del parque.",
+  "bg": "land_costa_1@sunset",
+  "key": "sunset",
+  "actors": [
+   {
+    "who": "campesino_10",
+    "x": 1366.6666666666667,
+    "g": 950,
+    "h": 420,
+    "d": 1,
+    "act": "talk",
+    "view": "side"
+   },
+   {
+    "who": "mujer_33",
+    "x": 1564.0,
+    "g": 950,
+    "h": 410,
+    "d": -1,
+    "act": "listen",
+    "view": "front34"
+   }
+  ],
+  "camera": {
+   "size": "medium",
+   "move": "pan_r",
+   "angle": null,
+   "focus": [
+    0.7631944444444445,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A065",
+  "start": 401.22,
+  "end": 406.54,
+  "text": "Desde allí disparaban, se retiraban, recargaban y volvían a disparar.",
+  "bg": "land_valle_1@sunset",
+  "key": "sunset",
+  "actors": [
+   {
+    "who": "campesino_11",
+    "x": 260,
+    "g": 900,
+    "h": 330,
+    "d": 1,
+    "act": "throw"
+   },
+   {
+    "who": "campesino_12",
+    "x": 430,
+    "g": 970,
+    "h": 360,
+    "d": 1,
+    "act": "throw"
+   },
+   {
+    "who": "campesino_13",
+    "x": 600,
+    "g": 900,
+    "h": 330,
+    "d": 1,
+    "act": "block"
+   },
+   {
+    "who": "mujer_34",
+    "x": 1660,
+    "g": 900,
+    "h": 330,
+    "d": -1,
+    "act": "strike"
+   },
+   {
+    "who": "mujer_35",
+    "x": 1490,
+    "g": 970,
+    "h": 360,
+    "d": -1,
+    "act": "block"
+   },
+   {
+    "who": "mujer_36",
+    "x": 1320,
+    "g": 900,
+    "h": 330,
+    "d": -1,
+    "act": "strike"
+   }
+  ],
+  "camera": {
+   "size": "extreme_wide",
+   "move": "handheld",
+   "angle": null,
+   "focus": [
+    0.5,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A066",
+  "start": 406.54,
+  "end": 412.93,
+  "text": "Los caballeros franceses, hundidos en el barro y atrapados entre la vegetación, no podían alcanzarlos.",
+  "bg": "land_sierra_1@sunset",
+  "key": "sunset",
+  "actors": [
+   {
+    "who": "campesino_14",
+    "x": 495,
+    "g": 930,
+    "h": 370,
+    "d": 1,
+    "act": "look_far",
+    "view": "front"
+   }
+  ],
+  "camera": {
+   "size": "full",
+   "move": "drift",
+   "angle": null,
+   "focus": [
+    0.5,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A067",
+  "start": 412.93,
+  "end": 416.25,
+  "text": "Uno tras otro, caballos y jinetes caían.",
+  "bg": "land_meseta_1@sunset",
+  "key": "sunset",
+  "actors": [
+   {
+    "who": "campesino_15",
+    "x": 504,
+    "g": 930,
+    "h": 370,
+    "d": 1,
+    "act": "pray",
+    "view": "front"
+   },
+   {
+    "who": "mujer_37",
+    "x": 856,
+    "g": 990,
+    "h": 370,
+    "d": -1,
+    "act": "pray",
+    "view": "front"
+   }
+  ],
+  "camera": {
+   "size": "wide",
+   "move": "push",
+   "angle": null,
+   "focus": [
+    0.5,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A068",
+  "start": 416.25,
+  "end": 426.55,
+  "text": "El terreno, empapado por las lluvias del invierno, se convirtió en una trampa: un caballero caído, con más de veinte kilos de armadura, apenas podía levantarse.",
+  "bg": "calle_n_snow@storm",
+  "key": "storm",
+  "actors": [
+   {
+    "who": "campesino_16",
+    "x": 516,
+    "g": 930,
+    "h": 370,
+    "d": 1,
+    "act": "lift_stone",
+    "view": "side"
+   },
+   {
+    "who": "mujer_38",
+    "x": 869,
+    "g": 990,
+    "h": 370,
+    "d": -1,
+    "act": "lift_stone",
+    "view": "side"
+   }
+  ],
+  "camera": {
+   "size": "medium_close",
+   "move": "drift",
+   "angle": null,
+   "focus": [
+    0.3606770833333333,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A069",
+  "start": 426.55,
+  "end": 437.26,
+  "text": "Al mismo tiempo, los lansquenetes imperiales derrotaban a la infantería mercenaria del rey francés, y la guarnición de Antonio de Leyva salía por fin de Pavía para atacar por la espalda.",
+  "bg": "land_sierra_1@sunset",
+  "key": "sunset",
+  "actors": [
+   {
+    "who": "campesino_17",
+    "x": 260,
+    "g": 900,
+    "h": 330,
+    "d": 1,
+    "act": "charge"
+   },
+   {
+    "who": "campesino_18",
+    "x": 430,
+    "g": 970,
+    "h": 360,
+    "d": 1,
+    "act": "charge"
+   },
+   {
+    "who": "campesino_19",
+    "x": 600,
+    "g": 900,
+    "h": 330,
+    "d": 1,
+    "act": "strike"
+   },
+   {
+    "who": "mujer_39",
+    "x": 1660,
+    "g": 900,
+    "h": 330,
+    "d": -1,
+    "act": "block"
+   },
+   {
+    "who": "mujer_40",
+    "x": 1490,
+    "g": 970,
+    "h": 360,
+    "d": -1,
+    "act": "block"
+   },
+   {
+    "who": "mujer_01",
+    "x": 1320,
+    "g": 900,
+    "h": 330,
+    "d": -1,
+    "act": "block"
+   }
+  ],
+  "camera": {
+   "size": "extreme_wide",
+   "move": "handheld",
+   "angle": "low",
+   "focus": [
+    0.5,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A070",
+  "start": 437.26,
+  "end": 441.51,
+  "text": "En unas cuatro horas, el gran ejército de Francia se había hundido.",
+  "bg": "land_meseta_1@sunset",
+  "key": "sunset",
+  "actors": [
+   {
+    "who": "campesino_20",
+    "x": 760,
+    "g": 950,
+    "h": 420,
+    "d": 1,
+    "act": "talk",
+    "view": "front34"
+   },
+   {
+    "who": "mujer_02",
+    "x": 1160,
+    "g": 950,
+    "h": 410,
+    "d": -1,
+    "act": "listen",
+    "view": "front34"
+   }
+  ],
+  "camera": {
+   "size": "medium",
+   "move": "drift",
+   "angle": null,
+   "focus": [
+    0.5,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A071",
+  "start": 441.51,
+  "end": 443.69,
+  "text": "La captura del rey",
+  "bg": "land_valle_1@bluehour",
+  "key": "bluehour",
+  "actors": [
+   {
+    "who": "campesino_21",
+    "x": 549,
+    "g": 930,
+    "h": 370,
+    "d": 1,
+    "act": "hoe",
+    "view": "front34"
+   },
+   {
+    "who": "mujer_03",
+    "x": 817,
+    "g": 990,
+    "h": 370,
+    "d": -1,
+    "act": "idle",
+    "view": "side"
+   }
+  ],
+  "camera": {
+   "size": "close",
+   "move": "drift",
+   "angle": null,
+   "focus": [
+    0.35572916666666665,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A072",
+  "start": 443.69,
+  "end": 450.45,
+  "text": "En medio del caos, el rey Francisco seguía luchando, rodeado de los pocos nobles que quedaban a su lado.",
+  "bg": "land_sierra_1@bluehour",
+  "key": "bluehour",
+  "actors": [
+   {
+    "who": "noble_c_40",
+    "x": 260,
+    "g": 900,
+    "h": 330,
+    "d": 1,
+    "act": "strike"
+   },
+   {
+    "who": "noble_c_01",
+    "x": 430,
+    "g": 970,
+    "h": 360,
+    "d": 1,
+    "act": "strike"
+   },
+   {
+    "who": "noble_c_02",
+    "x": 600,
+    "g": 900,
+    "h": 330,
+    "d": 1,
+    "act": "strike"
+   },
+   {
+    "who": "hastatus_36",
+    "x": 1660,
+    "g": 900,
+    "h": 330,
+    "d": -1,
+    "act": "thrust"
+   },
+   {
+    "who": "hastatus_37",
+    "x": 1490,
+    "g": 970,
+    "h": 360,
+    "d": -1,
+    "act": "strike"
+   },
+   {
+    "who": "hastatus_38",
+    "x": 1320,
+    "g": 900,
+    "h": 330,
+    "d": -1,
+    "act": "block"
+   }
+  ],
+  "camera": {
+   "size": "wide",
+   "move": "handheld",
+   "angle": "low",
+   "focus": [
+    0.5,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A073",
+  "start": 450.45,
+  "end": 454.5,
+  "text": "Muchos de los grandes señores de Francia ya habían muerto en el combate.",
+  "bg": "land_meseta_1@bluehour",
+  "key": "bluehour",
+  "actors": [
+   {
+    "who": "campesino_22",
+    "x": 523,
+    "g": 930,
+    "h": 370,
+    "d": 1,
+    "act": "collapse",
+    "view": "front"
+   },
+   {
+    "who": "mujer_04",
+    "x": 873,
+    "g": 990,
+    "h": 370,
+    "d": -1,
+    "act": "idle",
+    "view": "front34"
+   },
+   {
+    "who": "campesino_23",
+    "x": 1134,
+    "g": 930,
+    "h": 370,
+    "d": 1,
+    "act": "idle",
+    "view": "front"
+   }
+  ],
+  "camera": {
+   "size": "extreme_wide",
+   "move": "crash_zoom",
+   "angle": "high",
+   "focus": [
+    0.5,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A074",
+  "start": 454.5,
+  "end": 459.48,
+  "text": "Su caballo cayó herido y el rey quedó en el suelo, con su pesada armadura.",
+  "bg": "land_valle_1@bluehour",
+  "key": "bluehour",
+  "actors": [
+   {
+    "who": "campesino_24",
+    "x": 539,
+    "g": 930,
+    "h": 370,
+    "d": 1,
+    "act": "collapse",
+    "view": "front"
+   },
+   {
+    "who": "mujer_05",
+    "x": 866,
+    "g": 990,
+    "h": 370,
+    "d": -1,
+    "act": "idle",
+    "view": "front34"
+   }
+  ],
+  "camera": {
+   "size": "full",
+   "move": "crash_zoom",
+   "angle": null,
+   "focus": [
+    0.5,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A075",
+  "start": 459.48,
+  "end": 461.9,
+  "text": "Varios soldados se lanzaron sobre él.",
+  "bg": "land_sierra_1@bluehour",
+  "key": "bluehour",
+  "actors": [
+   {
+    "who": "campesino_25",
+    "x": 260,
+    "g": 900,
+    "h": 330,
+    "d": 1,
+    "act": "throw"
+   },
+   {
+    "who": "campesino_26",
+    "x": 430,
+    "g": 970,
+    "h": 360,
+    "d": 1,
+    "act": "block"
+   },
+   {
+    "who": "mujer_06",
+    "x": 1660,
+    "g": 900,
+    "h": 330,
+    "d": -1,
+    "act": "thrust"
+   },
+   {
+    "who": "mujer_07",
+    "x": 1490,
+    "g": 970,
+    "h": 360,
+    "d": -1,
+    "act": "strike"
+   }
+  ],
+  "camera": {
+   "size": "medium",
+   "move": "handheld",
+   "angle": "dutch",
+   "focus": [
+    0.5,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A076",
+  "start": 461.9,
+  "end": 473.01,
+  "text": "La tradición recuerda los nombres de algunos de ellos: un vasco de Hernani llamado Juan de Urbieta, un granadino llamado Diego Dávila y un gallego, Alonso Pita da Veiga.",
+  "bg": "land_meseta_1@bluehour",
+  "key": "bluehour",
+  "actors": [
+   {
+    "who": "campesino_27",
+    "x": 760.0,
+    "g": 1040,
+    "h": 320,
+    "d": 1,
+    "act": "go",
+    "route": [
+     [
+      760.0,
+      1040
+     ],
+     [
+      840.0,
+      780
+     ]
+    ],
+    "horizon": 560,
+    "run": false,
+    "t0": 0.0
+   },
+   {
+    "who": "mujer_08",
+    "x": 900.0,
+    "g": 1040,
+    "h": 320,
+    "d": 1,
+    "act": "go",
+    "route": [
+     [
+      900.0,
+      1040
+     ],
+     [
+      940.0,
+      780
+     ]
+    ],
+    "horizon": 560,
+    "run": false,
+    "t0": 0.15
+   }
+  ],
+  "camera": {
+   "size": "full",
+   "move": null,
+   "angle": null,
+   "focus": [
+    0.5,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A077",
+  "start": 473.01,
+  "end": 477.48,
+  "text": "Hombres de armas sin título de nobleza, frente al rey de Francia.",
+  "bg": "land_valle_1@bluehour",
+  "key": "bluehour",
+  "actors": [],
+  "camera": {
+   "size": "extreme_wide",
+   "move": null,
+   "angle": null,
+   "focus": [
+    0.5,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A078",
+  "start": 477.48,
+  "end": 480.7,
+  "text": "Según se cuenta, al principio no sabían quién era.",
+  "bg": "land_sierra_1@bluehour",
+  "key": "bluehour",
+  "actors": [
+   {
+    "who": "campesino_28",
+    "x": 760,
+    "g": 950,
+    "h": 420,
+    "d": 1,
+    "act": "talk",
+    "view": "side"
+   },
+   {
+    "who": "mujer_09",
+    "x": 1160,
+    "g": 950,
+    "h": 410,
+    "d": -1,
+    "act": "listen",
+    "view": "front34"
+   }
+  ],
+  "camera": {
+   "size": "close",
+   "move": "push",
+   "angle": null,
+   "focus": [
+    0.5,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A079",
+  "start": 480.7,
+  "end": 485.25,
+  "text": "Pero la armadura, las joyas y la capa con lirios lo delataban.",
+  "bg": "land_meseta_1@bluehour",
+  "key": "bluehour",
+  "actors": [
+   {
+    "who": "campesino_29",
+    "x": 499,
+    "g": 930,
+    "h": 370,
+    "d": 1,
+    "act": "carry_stone",
+    "view": "front34"
+   },
+   {
+    "who": "mujer_10",
+    "x": 833,
+    "g": 990,
+    "h": 370,
+    "d": -1,
+    "act": "idle",
+    "view": "front34"
+   },
+   {
+    "who": "campesino_30",
+    "x": 1141,
+    "g": 930,
+    "h": 370,
+    "d": 1,
+    "act": "idle",
+    "view": "front34"
+   }
+  ],
+  "camera": {
+   "size": "wide",
+   "move": "drift",
+   "angle": null,
+   "focus": [
+    0.5,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A080",
+  "start": 485.25,
+  "end": 489.5,
+  "text": "Según las crónicas, Diego Dávila le quitó la manopla y el estoque.",
+  "bg": "land_valle_1@bluehour",
+  "key": "bluehour",
+  "actors": [
+   {
+    "who": "campesino_31",
+    "x": 488,
+    "g": 930,
+    "h": 370,
+    "d": 1,
+    "act": "write",
+    "view": "front34"
+   }
+  ],
+  "camera": {
+   "size": "medium",
+   "move": null,
+   "angle": null,
+   "focus": [
+    0.25416666666666665,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A081",
+  "start": 489.5,
+  "end": 494.57,
+  "text": "Después, el rey se rindió formalmente ante el virrey Carlos de Lannoy.",
+  "bg": "land_sierra_1@bluehour",
+  "key": "bluehour",
+  "actors": [
+   {
+    "who": "campesino_32",
+    "x": 491,
+    "g": 930,
+    "h": 370,
+    "d": 1,
+    "act": "surrender",
+    "view": "front34"
+   },
+   {
+    "who": "mujer_11",
+    "x": 835,
+    "g": 990,
+    "h": 370,
+    "d": -1,
+    "act": "idle",
+    "view": "front"
+   }
+  ],
+  "camera": {
+   "size": "medium_close",
+   "move": "pull",
+   "angle": "high",
+   "focus": [
+    0.3453125,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A082",
+  "start": 494.57,
+  "end": 499.11,
+  "text": "Esa misma noche, ya prisionero, el rey escribió una carta a su madre.",
+  "bg": "land_meseta_1@night",
+  "key": "night",
+  "actors": [
+   {
+    "who": "mujer_12",
+    "x": 489,
+    "g": 930,
+    "h": 370,
+    "d": 1,
+    "act": "write",
+    "view": "front"
+   }
+  ],
+  "camera": {
+   "size": "full",
+   "move": "pan_l",
+   "angle": null,
+   "focus": [
+    0.5,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A083",
+  "start": 499.11,
+  "end": 508.56,
+  "text": "De ella viene una frase que se haría famosa, aunque la versión popular es más corta que la original: «Todo se ha perdido, menos el honor».",
+  "bg": "land_valle_1@bluehour",
+  "key": "bluehour",
+  "actors": [
+   {
+    "who": "campesino_33",
+    "x": 525,
+    "g": 930,
+    "h": 370,
+    "d": 1,
+    "act": "pray",
+    "view": "front"
+   },
+   {
+    "who": "mujer_13",
+    "x": 829,
+    "g": 990,
+    "h": 370,
+    "d": -1,
+    "act": "pray",
+    "view": "front34"
+   },
+   {
+    "who": "campesino_34",
+    "x": 1191,
+    "g": 930,
+    "h": 370,
+    "d": 1,
+    "act": "pray",
+    "view": "front34"
+   }
+  ],
+  "camera": {
+   "size": "medium",
+   "move": "pan_l",
+   "angle": null,
+   "focus": [
+    0.4418402777777778,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A084",
+  "start": 508.56,
+  "end": 510.7,
+  "text": "Prisionero en Madrid",
+  "bg": "land_sierra_1@night",
+  "key": "night",
+  "actors": [
+   {
+    "who": "campesino_35",
+    "x": 120,
+    "g": 888.0,
+    "h": 320,
+    "d": 1,
+    "act": "go",
+    "route": [
+     [
+      120,
+      888.0
+     ],
+     [
+      2240,
+      888.0
+     ]
+    ],
+    "horizon": 560,
+    "run": false,
+    "t0": 0.0
+   },
+   {
+    "who": "mujer_14",
+    "x": 270,
+    "g": 972.0,
+    "h": 320,
+    "d": 1,
+    "act": "go",
+    "route": [
+     [
+      270,
+      972.0
+     ],
+     [
+      2240,
+      972.0
+     ]
+    ],
+    "horizon": 560,
+    "run": false,
+    "t0": 0.15
+   },
+   {
+    "who": "campesino_36",
+    "x": 420,
+    "g": 888.0,
+    "h": 320,
+    "d": 1,
+    "act": "go",
+    "route": [
+     [
+      420,
+      888.0
+     ],
+     [
+      2240,
+      888.0
+     ]
+    ],
+    "horizon": 560,
+    "run": false,
+    "t0": 0.3
+   },
+   {
+    "who": "mujer_15",
+    "x": 570,
+    "g": 972.0,
+    "h": 320,
+    "d": 1,
+    "act": "go",
+    "route": [
+     [
+      570,
+      972.0
+     ],
+     [
+      2240,
+      972.0
+     ]
+    ],
+    "horizon": 560,
+    "run": false,
+    "t0": 0.44999999999999996
+   }
+  ],
+  "camera": {
+   "size": "medium",
+   "move": "pan_r",
+   "angle": null,
+   "focus": [
+    0.2,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A085",
+  "start": 510.7,
+  "end": 513.54,
+  "text": "La noticia tardó días en llegar a España.",
+  "bg": "land_meseta_1@night",
+  "key": "night",
+  "actors": [
+   {
+    "who": "campesino_37",
+    "x": 760.0,
+    "g": 1040,
+    "h": 320,
+    "d": 1,
+    "act": "go",
+    "route": [
+     [
+      760.0,
+      1040
+     ],
+     [
+      840.0,
+      780
+     ]
+    ],
+    "horizon": 560,
+    "run": false,
+    "t0": 0.0
+   },
+   {
+    "who": "mujer_16",
+    "x": 900.0,
+    "g": 1040,
+    "h": 320,
+    "d": 1,
+    "act": "go",
+    "route": [
+     [
+      900.0,
+      1040
+     ],
+     [
+      940.0,
+      780
+     ]
+    ],
+    "horizon": 560,
+    "run": false,
+    "t0": 0.15
+   }
+  ],
+  "camera": {
+   "size": "medium_close",
+   "move": "pan_l",
+   "angle": null,
+   "focus": [
+    0.4322916666666667,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A086",
+  "start": 513.54,
+  "end": 520.3,
+  "text": "Cuando el emperador Carlos se enteró, en Madrid, la tradición dice que no celebró la victoria con grandes fiestas.",
+  "bg": "land_valle_1@night",
+  "key": "night",
+  "actors": [
+   {
+    "who": "campesino_38",
+    "x": 760,
+    "g": 950,
+    "h": 420,
+    "d": 1,
+    "act": "talk",
+    "view": "side"
+   },
+   {
+    "who": "mujer_17",
+    "x": 1160,
+    "g": 950,
+    "h": 410,
+    "d": -1,
+    "act": "listen",
+    "view": "front34"
+   }
+  ],
+  "camera": {
+   "size": "wide",
+   "move": null,
+   "angle": null,
+   "focus": [
+    0.5,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A087",
+  "start": 520.3,
+  "end": 526.46,
+  "text": "Se retiró a rezar y pidió moderación, porque se había vencido a otro rey cristiano.",
+  "bg": "land_sierra_1@night",
+  "key": "night",
+  "actors": [
+   {
+    "who": "campesino_39",
+    "x": 557,
+    "g": 930,
+    "h": 370,
+    "d": 1,
+    "act": "pray",
+    "view": "front34"
+   },
+   {
+    "who": "mujer_18",
+    "x": 858,
+    "g": 990,
+    "h": 370,
+    "d": -1,
+    "act": "pray",
+    "view": "front"
+   }
+  ],
+  "camera": {
+   "size": "full",
+   "move": "pull",
+   "angle": null,
+   "focus": [
+    0.5,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A088",
+  "start": 526.46,
+  "end": 532.31,
+  "text": "Francisco fue llevado a España por mar y llegó a Madrid en agosto de 1525.",
+  "bg": "land_costa_1@night",
+  "key": "night",
+  "actors": [
+   {
+    "who": "campesino_40",
+    "x": 1290.0,
+    "g": 680,
+    "h": 320,
+    "d": 1,
+    "act": "go",
+    "route": [
+     [
+      1290.0,
+      680
+     ],
+     [
+      1310.0,
+      1040
+     ]
+    ],
+    "horizon": 560,
+    "run": false,
+    "t0": 0.0
+   },
+   {
+    "who": "mujer_19",
+    "x": 1430.0,
+    "g": 680,
+    "h": 320,
+    "d": 1,
+    "act": "go",
+    "route": [
+     [
+      1430.0,
+      680
+     ],
+     [
+      1470.0,
+      1040
+     ]
+    ],
+    "horizon": 560,
+    "run": false,
+    "t0": 0.15
+   },
+   {
+    "who": "campesino_01",
+    "x": 1570.0,
+    "g": 680,
+    "h": 320,
+    "d": 1,
+    "act": "go",
+    "route": [
+     [
+      1570.0,
+      680
+     ],
+     [
+      1630.0,
+      1040
+     ]
+    ],
+    "horizon": 560,
+    "run": false,
+    "t0": 0.3
+   },
+   {
+    "who": "mujer_20",
+    "x": 1710.0,
+    "g": 680,
+    "h": 320,
+    "d": 1,
+    "act": "go",
+    "route": [
+     [
+      1710.0,
+      680
+     ],
+     [
+      1790.0,
+      1040
+     ]
+    ],
+    "horizon": 560,
+    "run": false,
+    "t0": 0.44999999999999996
+   },
+   {
+    "who": "campesino_02",
+    "x": 1850.0,
+    "g": 680,
+    "h": 320,
+    "d": 1,
+    "act": "go",
+    "route": [
+     [
+      1850.0,
+      680
+     ],
+     [
+      1950.0,
+      1040
+     ]
+    ],
+    "horizon": 560,
+    "run": false,
+    "t0": 0.6
+   }
+  ],
+  "camera": {
+   "size": "medium",
+   "move": "pan_l",
+   "angle": null,
+   "focus": [
+    0.8,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A089",
+  "start": 532.31,
+  "end": 543.42,
+  "text": "La tradición popular dice que estuvo preso en la torre de los Lujanes, en la actual plaza de la Villa, aunque muchos historiadores creen que en realidad se alojó en el antiguo alcázar de la ciudad.",
+  "bg": "land_meseta_1@night",
+  "key": "night",
+  "actors": [
+   {
+    "who": "campesino_03",
+    "x": 960,
+    "g": 1000,
+    "h": 600,
+    "d": 1,
+    "act": "address",
+    "view": "front"
+   }
+  ],
+  "camera": {
+   "size": "extreme_close",
+   "move": "drift",
+   "angle": null,
+   "focus": [
+    0.5,
+    0.44537037037037036
+   ]
+  }
+ },
+ {
+  "id": "A090",
+  "start": 543.42,
+  "end": 546.8,
+  "text": "En total, su cautiverio duró más de un año.",
+  "bg": "land_valle_1@night",
+  "key": "night",
+  "actors": [
+   {
+    "who": "campesino_04",
+    "x": 543,
+    "g": 930,
+    "h": 370,
+    "d": 1,
+    "act": "look_far",
+    "view": "side"
+   }
+  ],
+  "camera": {
+   "size": "medium",
+   "move": "push",
+   "angle": null,
+   "focus": [
+    0.2828125,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A091",
+  "start": 546.8,
+  "end": 553.78,
+  "text": "Allí enfermó gravemente, y su hermana Margarita viajó desde Francia para visitarlo y negociar su libertad.",
+  "bg": "land_costa_1@night",
+  "key": "night",
+  "actors": [
+   {
+    "who": "campesino_05",
+    "x": 1230.5066666666667,
+    "g": 930,
+    "h": 370,
+    "d": 1,
+    "act": "weak",
+    "view": "front34"
+   },
+   {
+    "who": "mujer_21",
+    "x": 1419.4533333333334,
+    "g": 990,
+    "h": 370,
+    "d": -1,
+    "act": "weak",
+    "view": "front"
+   }
+  ],
+  "camera": {
+   "size": "close",
+   "move": "pan_l",
+   "angle": "high",
+   "focus": [
+    0.6900937500000001,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A092",
+  "start": 553.78,
+  "end": 557.91,
+  "text": "En enero de 1526 firmó el Tratado de Madrid.",
+  "bg": "land_sierra_1@night",
+  "key": "night",
+  "actors": [
+   {
+    "who": "campesino_06",
+    "x": 120,
+    "g": 888.0,
+    "h": 320,
+    "d": 1,
+    "act": "go",
+    "route": [
+     [
+      120,
+      888.0
+     ],
+     [
+      2240,
+      888.0
+     ]
+    ],
+    "horizon": 560,
+    "run": false,
+    "t0": 0.0
+   },
+   {
+    "who": "mujer_22",
+    "x": 270,
+    "g": 972.0,
+    "h": 320,
+    "d": 1,
+    "act": "go",
+    "route": [
+     [
+      270,
+      972.0
+     ],
+     [
+      2240,
+      972.0
+     ]
+    ],
+    "horizon": 560,
+    "run": false,
+    "t0": 0.15
+   },
+   {
+    "who": "campesino_07",
+    "x": 420,
+    "g": 888.0,
+    "h": 320,
+    "d": 1,
+    "act": "go",
+    "route": [
+     [
+      420,
+      888.0
+     ],
+     [
+      2240,
+      888.0
+     ]
+    ],
+    "horizon": 560,
+    "run": false,
+    "t0": 0.3
+   }
+  ],
+  "camera": {
+   "size": "medium",
+   "move": "pan_l",
+   "angle": null,
+   "focus": [
+    0.2,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A093",
+  "start": 557.91,
+  "end": 562.42,
+  "text": "Francisco renunciaba a Italia y entregaba a Carlos el ducado de Borgoña.",
+  "bg": "land_meseta_1@night",
+  "key": "night",
+  "actors": [
+   {
+    "who": "campesino_08",
+    "x": 501,
+    "g": 930,
+    "h": 370,
+    "d": 1,
+    "act": "surrender",
+    "view": "side"
+   },
+   {
+    "who": "mujer_23",
+    "x": 830,
+    "g": 990,
+    "h": 370,
+    "d": -1,
+    "act": "idle",
+    "view": "front34"
+   },
+   {
+    "who": "campesino_09",
+    "x": 1179,
+    "g": 930,
+    "h": 370,
+    "d": 1,
+    "act": "idle",
+    "view": "front"
+   }
+  ],
+  "camera": {
+   "size": "close",
+   "move": "pan_l",
+   "angle": "high",
+   "focus": [
+    0.4357638888888889,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A094",
+  "start": 562.42,
+  "end": 567.76,
+  "text": "Para garantizar el acuerdo, sus dos hijos pequeños tuvieron que venir a España como rehenes.",
+  "bg": "land_valle_1@night",
+  "key": "night",
+  "actors": [
+   {
+    "who": "nino_01",
+    "x": 760,
+    "g": 950,
+    "h": 420,
+    "d": 1,
+    "act": "talk",
+    "view": "side"
+   },
+   {
+    "who": "nino_02",
+    "x": 1160,
+    "g": 950,
+    "h": 410,
+    "d": -1,
+    "act": "listen",
+    "view": "front34"
+   }
+  ],
+  "camera": {
+   "size": "medium",
+   "move": "push",
+   "angle": null,
+   "focus": [
+    0.5,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A095",
+  "start": 567.76,
+  "end": 575.21,
+  "text": "El intercambio se hizo en medio del río Bidasoa, en la frontera: el rey cruzó hacia Francia y sus hijos hacia España.",
+  "bg": "land_valle_2@night",
+  "key": "night",
+  "actors": [
+   {
+    "who": "nino_03",
+    "x": 120,
+    "g": 888.0,
+    "h": 320,
+    "d": 1,
+    "act": "go",
+    "route": [
+     [
+      120,
+      888.0
+     ],
+     [
+      2240,
+      888.0
+     ]
+    ],
+    "horizon": 560,
+    "run": false,
+    "t0": 0.0
+   },
+   {
+    "who": "nino_04",
+    "x": 270,
+    "g": 972.0,
+    "h": 320,
+    "d": 1,
+    "act": "go",
+    "route": [
+     [
+      270,
+      972.0
+     ],
+     [
+      2240,
+      972.0
+     ]
+    ],
+    "horizon": 560,
+    "run": false,
+    "t0": 0.15
+   }
+  ],
+  "camera": {
+   "size": "extreme_wide",
+   "move": "drift",
+   "angle": null,
+   "focus": [
+    0.5,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A096",
+  "start": 575.21,
+  "end": 581.78,
+  "text": "Pero en cuanto pisó su tierra, Francisco declaró que había firmado obligado y que no pensaba cumplir el tratado.",
+  "bg": "land_sierra_1@night",
+  "key": "night",
+  "actors": [
+   {
+    "who": "campesino_10",
+    "x": 960,
+    "g": 1000,
+    "h": 600,
+    "d": 1,
+    "act": "address",
+    "view": "front"
+   }
+  ],
+  "camera": {
+   "size": "close",
+   "move": null,
+   "angle": null,
+   "focus": [
+    0.5,
+    0.45391737891737893
+   ]
+  }
+ },
+ {
+  "id": "A097",
+  "start": 581.78,
+  "end": 586.08,
+  "text": "La guerra entre los dos reyes continuaría durante muchos años más.",
+  "bg": "land_meseta_1@night",
+  "key": "night",
+  "actors": [
+   {
+    "who": "campesino_11",
+    "x": 549,
+    "g": 930,
+    "h": 370,
+    "d": 1,
+    "act": "hoe",
+    "view": "side"
+   },
+   {
+    "who": "mujer_24",
+    "x": 872,
+    "g": 990,
+    "h": 370,
+    "d": -1,
+    "act": "idle",
+    "view": "front34"
+   }
+  ],
+  "camera": {
+   "size": "full",
+   "move": "pull",
+   "angle": null,
+   "focus": [
+    0.5,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A098",
+  "start": 586.08,
+  "end": 589.68,
+  "text": "Quienes más pagaron aquella promesa rota fueron sus hijos.",
+  "bg": "land_valle_1@night",
+  "key": "night",
+  "actors": [
+   {
+    "who": "nino_05",
+    "x": 484,
+    "g": 930,
+    "h": 370,
+    "d": 1,
+    "act": "look_far",
+    "view": "front"
+   }
+  ],
+  "camera": {
+   "size": "wide",
+   "move": "pan_r",
+   "angle": null,
+   "focus": [
+    0.5,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A099",
+  "start": 589.68,
+  "end": 605.28,
+  "text": "Los dos príncipes, de ocho y siete años, pasaron cerca de cuatro años en España, lejos de su familia, hasta que un nuevo acuerdo de paz, firmado en 1529, permitió por fin su regreso a Francia a cambio de un enorme rescate.",
+  "bg": "land_sierra_1@night",
+  "key": "night",
+  "actors": [
+   {
+    "who": "campesino_12",
+    "x": 491,
+    "g": 930,
+    "h": 370,
+    "d": 1,
+    "act": "pray",
+    "view": "side"
+   },
+   {
+    "who": "mujer_25",
+    "x": 803,
+    "g": 990,
+    "h": 370,
+    "d": -1,
+    "act": "pray",
+    "view": "front34"
+   },
+   {
+    "who": "campesino_13",
+    "x": 1136,
+    "g": 930,
+    "h": 370,
+    "d": 1,
+    "act": "pray",
+    "view": "front"
+   }
+  ],
+  "camera": {
+   "size": "medium_close",
+   "move": null,
+   "angle": null,
+   "focus": [
+    0.421875,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A100",
+  "start": 605.28,
+  "end": 607.98,
+  "text": "El nacimiento de una leyenda",
+  "bg": "land_meseta_1@dawn",
+  "key": "dawn",
+  "actors": [
+   {
+    "who": "campesino_14",
+    "x": 760.0,
+    "g": 780,
+    "h": 320,
+    "d": 1,
+    "act": "go",
+    "route": [
+     [
+      760.0,
+      780
+     ],
+     [
+      780.0,
+      1040
+     ]
+    ],
+    "horizon": 560,
+    "run": false,
+    "t0": 0.0
+   },
+   {
+    "who": "mujer_26",
+    "x": 900.0,
+    "g": 780,
+    "h": 320,
+    "d": 1,
+    "act": "go",
+    "route": [
+     [
+      900.0,
+      780
+     ],
+     [
+      940.0,
+      1040
+     ]
+    ],
+    "horizon": 560,
+    "run": false,
+    "t0": 0.15
+   },
+   {
+    "who": "campesino_15",
+    "x": 1040.0,
+    "g": 780,
+    "h": 320,
+    "d": 1,
+    "act": "go",
+    "route": [
+     [
+      1040.0,
+      780
+     ],
+     [
+      1100.0,
+      1040
+     ]
+    ],
+    "horizon": 560,
+    "run": false,
+    "t0": 0.3
+   },
+   {
+    "who": "mujer_27",
+    "x": 1180.0,
+    "g": 780,
+    "h": 320,
+    "d": 1,
+    "act": "go",
+    "route": [
+     [
+      1180.0,
+      780
+     ],
+     [
+      1260.0,
+      1040
+     ]
+    ],
+    "horizon": 560,
+    "run": false,
+    "t0": 0.44999999999999996
+   },
+   {
+    "who": "campesino_16",
+    "x": 1320.0,
+    "g": 780,
+    "h": 320,
+    "d": 1,
+    "act": "go",
+    "route": [
+     [
+      1320.0,
+      780
+     ],
+     [
+      1420.0,
+      1040
+     ]
+    ],
+    "horizon": 560,
+    "run": false,
+    "t0": 0.6
+   }
+  ],
+  "camera": {
+   "size": "full",
+   "move": "drift",
+   "angle": null,
+   "focus": [
+    0.5,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A101",
+  "start": 607.98,
+  "end": 610.37,
+  "text": "¿Por qué es tan importante Pavía?",
+  "bg": "land_valle_1@dawn",
+  "key": "dawn",
+  "actors": [],
+  "camera": {
+   "size": "extreme_wide",
+   "move": "drift",
+   "angle": null,
+   "focus": [
+    0.5,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A102",
+  "start": 610.37,
+  "end": 613.19,
+  "text": "Porque fue mucho más que la captura de un rey.",
+  "bg": "land_sierra_1@dawn",
+  "key": "dawn",
+  "actors": [
+   {
+    "who": "campesino_17",
+    "x": 760,
+    "g": 950,
+    "h": 420,
+    "d": 1,
+    "act": "talk",
+    "view": "side"
+   },
+   {
+    "who": "mujer_28",
+    "x": 1160,
+    "g": 950,
+    "h": 410,
+    "d": -1,
+    "act": "listen",
+    "view": "front34"
+   }
+  ],
+  "camera": {
+   "size": "full",
+   "move": "pan_r",
+   "angle": null,
+   "focus": [
+    0.5,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A103",
+  "start": 613.19,
+  "end": 625.39,
+  "text": "Aquella mañana se vio algo nuevo en los campos de batalla de Europa: la caballería pesada, que había dominado la guerra durante siglos, había sido derrotada por soldados de a pie con armas de fuego.",
+  "bg": "llanura@morning",
+  "key": "morning",
+  "actors": [
+   {
+    "who": "campesino_18",
+    "x": 488,
+    "g": 930,
+    "h": 370,
+    "d": 1,
+    "act": "hoe",
+    "view": "front"
+   },
+   {
+    "who": "mujer_29",
+    "x": 834,
+    "g": 990,
+    "h": 370,
+    "d": -1,
+    "act": "idle",
+    "view": "front"
+   },
+   {
+    "who": "campesino_19",
+    "x": 1198,
+    "g": 930,
+    "h": 370,
+    "d": 1,
+    "act": "idle",
+    "view": "front"
+   }
+  ],
+  "camera": {
+   "size": "wide",
+   "move": "drift",
+   "angle": null,
+   "focus": [
+    0.5,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A104",
+  "start": 625.39,
+  "end": 632.77,
+  "text": "La combinación de picas y arcabuces, bien organizada y disciplinada, se convirtió en la base de la infantería española.",
+  "bg": "land_meseta_1@dawn",
+  "key": "dawn",
+  "actors": [
+   {
+    "who": "campesino_20",
+    "x": 960,
+    "g": 1000,
+    "h": 600,
+    "d": 1,
+    "act": "address",
+    "view": "front"
+   }
+  ],
+  "camera": {
+   "size": "close",
+   "move": "push",
+   "angle": null,
+   "focus": [
+    0.5,
+    0.45391737891737893
+   ]
+  }
+ },
+ {
+  "id": "A105",
+  "start": 632.77,
+  "end": 638.69,
+  "text": "En Pavía, los soldados españoles todavía se organizaban en unidades llamadas coronelías.",
+  "bg": "land_valle_1@dawn",
+  "key": "dawn",
+  "actors": [
+   {
+    "who": "campesino_21",
+    "x": 492,
+    "g": 930,
+    "h": 370,
+    "d": 1,
+    "act": "look_far",
+    "view": "front34"
+   }
+  ],
+  "camera": {
+   "size": "wide",
+   "move": "pull",
+   "angle": null,
+   "focus": [
+    0.5,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A106",
+  "start": 638.69,
+  "end": 650.16,
+  "text": "Pero pocos años después, en la década de 1530, esas unidades se reorganizaron y recibieron un nombre que haría temblar a Europa durante más de un siglo: los Tercios.",
+  "bg": "land_sierra_1@dawn",
+  "key": "dawn",
+  "actors": [
+   {
+    "who": "campesino_22",
+    "x": 537,
+    "g": 930,
+    "h": 370,
+    "d": 1,
+    "act": "look_far",
+    "view": "side"
+   }
+  ],
+  "camera": {
+   "size": "close",
+   "move": "drift",
+   "angle": null,
+   "focus": [
+    0.2796875,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A107",
+  "start": 650.16,
+  "end": 654.33,
+  "text": "Pavía fue, en cierto modo, su bautismo de fuego.",
+  "bg": "numancia_burnt",
+  "key": "dawn",
+  "actors": [
+   {
+    "who": "campesino_23",
+    "x": 484,
+    "g": 930,
+    "h": 370,
+    "d": 1,
+    "act": "pray",
+    "view": "front34"
+   },
+   {
+    "who": "mujer_30",
+    "x": 807,
+    "g": 990,
+    "h": 370,
+    "d": -1,
+    "act": "pray",
+    "view": "front"
+   },
+   {
+    "who": "campesino_24",
+    "x": 1153,
+    "g": 930,
+    "h": 370,
+    "d": 1,
+    "act": "pray",
+    "view": "front34"
+   }
+  ],
+  "camera": {
+   "size": "medium",
+   "move": "drift",
+   "angle": null,
+   "focus": [
+    0.42430555555555555,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A108",
+  "start": 654.33,
+  "end": 661.43,
+  "text": "Hoy, en las afueras de Pavía, todavía se puede pasear por lo que queda del parque de Mirabello y ver restos de sus muros.",
+  "bg": "land_valle_1@dawn",
+  "key": "dawn",
+  "actors": [
+   {
+    "who": "campesino_25",
+    "x": 492,
+    "g": 930,
+    "h": 370,
+    "d": 1,
+    "act": "look_far",
+    "view": "front34"
+   }
+  ],
+  "camera": {
+   "size": "full",
+   "move": "pan_r",
+   "angle": null,
+   "focus": [
+    0.5,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A109",
+  "start": 661.43,
+  "end": 667.49,
+  "text": "Y en Madrid sigue en pie la torre de los Lujanes, que la leyenda asocia con el rey prisionero.",
+  "bg": "land_meseta_1@dawn",
+  "key": "dawn",
+  "actors": [],
+  "camera": {
+   "size": "wide",
+   "move": "pan_r",
+   "angle": null,
+   "focus": [
+    0.5,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A110",
+  "start": 667.49,
+  "end": 671.82,
+  "text": "Y ahora cuéntanos tú: ¿conocías la historia de la batalla de Pavía?",
+  "bg": "land_sierra_1@dawn",
+  "key": "dawn",
+  "actors": [
+   {
+    "who": "campesino_26",
+    "x": 260,
+    "g": 900,
+    "h": 330,
+    "d": 1,
+    "act": "strike"
+   },
+   {
+    "who": "campesino_27",
+    "x": 430,
+    "g": 970,
+    "h": 360,
+    "d": 1,
+    "act": "strike"
+   },
+   {
+    "who": "mujer_31",
+    "x": 1660,
+    "g": 900,
+    "h": 330,
+    "d": -1,
+    "act": "thrust"
+   },
+   {
+    "who": "mujer_32",
+    "x": 1490,
+    "g": 970,
+    "h": 360,
+    "d": -1,
+    "act": "thrust"
+   },
+   {
+    "who": "mujer_33",
+    "x": 1320,
+    "g": 900,
+    "h": 330,
+    "d": -1,
+    "act": "thrust"
+   }
+  ],
+  "camera": {
+   "size": "medium",
+   "move": "handheld",
+   "angle": null,
+   "focus": [
+    0.5375,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A111",
+  "start": 671.82,
+  "end": 675.0,
+  "text": "¿Habías oído hablar de los soldados que capturaron al rey?",
+  "bg": "land_valle_1@dawn",
+  "key": "dawn",
+  "actors": [
+   {
+    "who": "campesino_28",
+    "x": 760,
+    "g": 950,
+    "h": 420,
+    "d": 1,
+    "act": "talk",
+    "view": "side"
+   },
+   {
+    "who": "mujer_34",
+    "x": 1160,
+    "g": 950,
+    "h": 410,
+    "d": -1,
+    "act": "listen",
+    "view": "front34"
+   }
+  ],
+  "camera": {
+   "size": "medium_close",
+   "move": "pan_l",
+   "angle": null,
+   "focus": [
+    0.5,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A112",
+  "start": 675.0,
+  "end": 676.88,
+  "text": "Te leemos en los comentarios.",
+  "bg": "land_meseta_1@dawn",
+  "key": "dawn",
+  "actors": [
+   {
+    "who": "campesino_29",
+    "x": 760,
+    "g": 950,
+    "h": 420,
+    "d": 1,
+    "act": "talk",
+    "view": "side"
+   },
+   {
+    "who": "mujer_35",
+    "x": 1160,
+    "g": 950,
+    "h": 410,
+    "d": -1,
+    "act": "listen",
+    "view": "front34"
+   }
+  ],
+  "camera": {
+   "size": "wide",
+   "move": "push",
+   "angle": null,
+   "focus": [
+    0.5,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A113",
+  "start": 676.88,
+  "end": 679.86,
+  "text": "Si te ha gustado, suscríbete a Hispania Cotidiana.",
+  "bg": "land_sierra_1@dawn",
+  "key": "dawn",
+  "actors": [
+   {
+    "who": "campesino_30",
+    "x": 520,
+    "g": 930,
+    "h": 370,
+    "d": 1,
+    "act": "look_far",
+    "view": "front34"
+   }
+  ],
+  "camera": {
+   "size": "medium_close",
+   "move": "drift",
+   "angle": null,
+   "focus": [
+    0.2708333333333333,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A114",
+  "start": 679.86,
+  "end": 690.02,
+  "text": "En el próximo capítulo de nuestra serie sobre los Tercios viajaremos a Rocroi, en 1643, la batalla que, según se dice, puso fin a su leyenda.",
+  "bg": "land_valle_1@dawn",
+  "key": "dawn",
+  "actors": [
+   {
+    "who": "campesino_31",
+    "x": 520,
+    "g": 930,
+    "h": 370,
+    "d": 1,
+    "act": "surrender",
+    "view": "front"
+   },
+   {
+    "who": "mujer_36",
+    "x": 841,
+    "g": 990,
+    "h": 370,
+    "d": -1,
+    "act": "idle",
+    "view": "front34"
+   }
+  ],
+  "camera": {
+   "size": "wide",
+   "move": "pan_l",
+   "angle": null,
+   "focus": [
+    0.5,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A115",
+  "start": 690.02,
+  "end": 690.94,
+  "text": "Nos vemos allí.",
+  "bg": "land_meseta_1@dawn",
+  "key": "dawn",
+  "actors": [
+   {
+    "who": "campesino_32",
+    "x": 490,
+    "g": 930,
+    "h": 370,
+    "d": 1,
+    "act": "pray",
+    "view": "front"
+   },
+   {
+    "who": "mujer_37",
+    "x": 807,
+    "g": 990,
+    "h": 370,
+    "d": -1,
+    "act": "pray",
+    "view": "side"
+   },
+   {
+    "who": "campesino_33",
+    "x": 1126,
+    "g": 930,
+    "h": 370,
+    "d": 1,
+    "act": "pray",
+    "view": "front"
+   }
+  ],
+  "camera": {
+   "size": "extreme_wide",
+   "move": "pan_r",
+   "angle": null,
+   "focus": [
+    0.5,
+    0.62
+   ]
+  }
+ }
+]

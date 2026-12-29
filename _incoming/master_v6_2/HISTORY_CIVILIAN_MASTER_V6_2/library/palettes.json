@@ -1,0 +1,178 @@
+[
+  {
+    "id": "linen_day",
+    "colors": [
+      "#e9d9ae",
+      "#bd8153",
+      "#81906b",
+      "#b2cbd1",
+      "#514136"
+    ],
+    "usage": "art direction; apply per scene not global filter"
+  },
+  {
+    "id": "market",
+    "colors": [
+      "#dec89b",
+      "#aa6045",
+      "#637f8c",
+      "#c3a350",
+      "#574232"
+    ],
+    "usage": "art direction; apply per scene not global filter"
+  },
+  {
+    "id": "dawn",
+    "colors": [
+      "#e7ceaf",
+      "#b57e74",
+      "#9b9a87",
+      "#96adb5",
+      "#5a4b45"
+    ],
+    "usage": "art direction; apply per scene not global filter"
+  },
+  {
+    "id": "dusk",
+    "colors": [
+      "#d1a873",
+      "#a06c59",
+      "#646f86",
+      "#c69f80",
+      "#443f48"
+    ],
+    "usage": "art direction; apply per scene not global filter"
+  },
+  {
+    "id": "night",
+    "colors": [
+      "#353747",
+      "#59637d",
+      "#a78659",
+      "#c8b78f",
+      "#252329"
+    ],
+    "usage": "art direction; apply per scene not global filter"
+  },
+  {
+    "id": "hearth",
+    "colors": [
+      "#b08b63",
+      "#d6ab72",
+      "#a05137",
+      "#e3cb9d",
+      "#49342b"
+    ],
+    "usage": "art direction; apply per scene not global filter"
+  },
+  {
+    "id": "winter",
+    "colors": [
+      "#d4d5cd",
+      "#8b9b9d",
+      "#7d756e",
+      "#c2b092",
+      "#454746"
+    ],
+    "usage": "art direction; apply per scene not global filter"
+  },
+  {
+    "id": "wealth",
+    "colors": [
+      "#ede2c9",
+      "#98546a",
+      "#747c56",
+      "#c6a15f",
+      "#5c4337"
+    ],
+    "usage": "art direction; apply per scene not global filter"
+  },
+  {
+    "id": "poverty",
+    "colors": [
+      "#c8b49a",
+      "#997c65",
+      "#796452",
+      "#9b503e",
+      "#493a32"
+    ],
+    "usage": "art direction; apply per scene not global filter"
+  },
+  {
+    "id": "harbor",
+    "colors": [
+      "#a7bec3",
+      "#607d89",
+      "#bda98c",
+      "#a56446",
+      "#4f4942"
+    ],
+    "usage": "art direction; apply per scene not global filter"
+  },
+  {
+    "id": "farm",
+    "colors": [
+      "#a5a374",
+      "#c4ad76",
+      "#ba845b",
+      "#e0d2ab",
+      "#60533b"
+    ],
+    "usage": "art direction; apply per scene not global filter"
+  },
+  {
+    "id": "festival",
+    "colors": [
+      "#d4b46f",
+      "#ad5140",
+      "#5b7e8c",
+      "#a286a3",
+      "#e9dcb9"
+    ],
+    "usage": "art direction; apply per scene not global filter"
+  },
+  {
+    "id": "rain",
+    "colors": [
+      "#9ca9a9",
+      "#66787d",
+      "#948576",
+      "#c0b9a4",
+      "#4d4c48"
+    ],
+    "usage": "art direction; apply per scene not global filter"
+  },
+  {
+    "id": "desert",
+    "colors": [
+      "#e5c797",
+      "#c08754",
+      "#b6a16d",
+      "#8ca9ac",
+      "#72503b"
+    ],
+    "usage": "art direction; apply per scene not global filter"
+  },
+  {
+    "id": "forest",
+    "colors": [
+      "#a9ad80",
+      "#687a58",
+      "#ab835a",
+      "#d6c39f",
+      "#4d4c38"
+    ],
+    "usage": "art direction; apply per scene not global filter"
+  },
+  {
+    "id": "workshop",
+    "colors": [
+      "#b49a7a",
+      "#8b6955",
+      "#838b8d",
+      "#c9b899",
+      "#4a3930"
+    ],
+    "usage": "art direction; apply per scene not global filter"
+  }
+]

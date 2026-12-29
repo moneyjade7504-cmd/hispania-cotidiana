@@ -1,0 +1,2786 @@
+{
+ "total": 988.67,
+ "lines": [
+  {
+   "line": 1,
+   "text": "Un hombre lleva horas golpeando un palo.",
+   "voStart": 0.15,
+   "voEnd": 2.37,
+   "expected": 2.45,
+   "start": 0.0,
+   "end": 2.8
+  },
+  {
+   "line": 2,
+   "text": "No es un castigo.",
+   "voStart": 2.92,
+   "voEnd": 3.91,
+   "expected": 1.38,
+   "start": 2.8,
+   "end": 4.09
+  },
+  {
+   "line": 3,
+   "text": "No se ha vuelto loco.",
+   "voStart": 4.21,
+   "voEnd": 5.29,
+   "expected": 1.54,
+   "start": 4.09,
+   "end": 5.83
+  },
+  {
+   "line": 4,
+   "text": "Delante de él hay un poste de madera clavado en el suelo, más o menos de su altura.",
+   "voStart": 5.95,
+   "voEnd": 10.11,
+   "expected": 4.41,
+   "start": 5.83,
+   "end": 10.66
+  },
+  {
+   "line": 5,
+   "text": "En la mano derecha sostiene una espada.",
+   "voStart": 10.78,
+   "voEnd": 12.5,
+   "expected": 2.39,
+   "start": 10.66,
+   "end": 12.8
+  },
+  {
+   "line": 6,
+   "text": "En la izquierda, un escudo.",
+   "voStart": 12.92,
+   "voEnd": 14.34,
+   "expected": 2.13,
+   "start": 12.8,
+   "end": 14.85
+  },
+  {
+   "line": 7,
+   "text": "Golpea, retrocede, se cubre y vuelve a golpear.",
+   "voStart": 14.97,
+   "voEnd": 18.59,
+   "expected": 3.3,
+   "start": 14.85,
+   "end": 19.19
+  },
+  {
+   "line": 8,
+   "text": "Ha empezado por la mañana.",
+   "voStart": 19.31,
+   "voEnd": 20.47,
+   "expected": 1.81,
+   "start": 19.19,
+   "end": 20.83
+  },
+  {
+   "line": 9,
+   "text": "Y por la tarde le toca otra vez.",
+   "voStart": 20.95,
+   "voEnd": 22.58,
+   "expected": 1.97,
+   "start": 20.83,
+   "end": 23.05
+  },
+  {
+   "line": 10,
+   "text": "Los brazos le arden.",
+   "voStart": 23.17,
+   "voEnd": 24.35,
+   "expected": 1.54,
+   "start": 23.05,
+   "end": 24.89
+  },
+  {
+   "line": 11,
+   "text": "Pero hay algo que todavía no sabe.",
+   "voStart": 25.01,
+   "voEnd": 26.86,
+   "expected": 2.13,
+   "start": 24.89,
+   "end": 27.36
+  },
+  {
+   "line": 12,
+   "text": "Le han hecho trampa.",
+   "voStart": 27.48,
+   "voEnd": 28.52,
+   "expected": 1.54,
+   "start": 27.36,
+   "end": 28.99
+  },
+  {
+   "line": 13,
+   "text": "Esa espada de madera pesa el doble que una de verdad.",
+   "voStart": 29.11,
+   "voEnd": 31.64,
+   "expected": 2.92,
+   "start": 28.99,
+   "end": 32.02
+  },
+  {
+   "line": 14,
+   "text": "Y el escudo también.",
+   "voStart": 32.14,
+   "voEnd": 33.09,
+   "expected": 1.54,
+   "start": 32.02,
+   "end": 33.66
+  },
+  {
+   "line": 15,
+   "text": "El día que le entreguen las armas auténticas, le van a parecer ligeras.",
+   "voStart": 33.78,
+   "voEnd": 37.61,
+   "expected": 4.04,
+   "start": 33.66,
+   "end": 38.22
+  },
+  {
+   "line": 16,
+   "text": "Así fabricaba Roma a sus soldados.",
+   "voStart": 38.34,
+   "voEnd": 40.22,
+   "expected": 2.18,
+   "start": 38.22,
+   "end": 40.43
+  },
+  {
+   "line": 17,
+   "text": "Y lo hacía tan bien que un hombre que había luchado contra ellos escribió una frase asombrosa.",
+   "voStart": 40.55,
+   "voEnd": 45.54,
+   "expected": 4.79,
+   "start": 40.43,
+   "end": 45.99
+  },
+  {
+   "line": 18,
+   "text": "Dijo que el cansancio no podía con ellos.",
+   "voStart": 46.11,
+   "voEnd": 48.7,
+   "expected": 2.45,
+   "start": 45.99,
+   "end": 49.45
+  },
+  {
+   "line": 19,
+   "text": "Aquel hombre se llamaba Flavio Josefo.",
+   "voStart": 49.57,
+   "voEnd": 51.51,
+   "expected": 2.39,
+   "start": 49.45,
+   "end": 51.81
+  },
+  {
+   "line": 20,
+   "text": "Era judío, combatió contra las legiones en el siglo primero, fue capturado y acabó viviendo entre los romanos.",
+   "voStart": 51.93,
+   "voEnd": 57.91,
+   "expected": 6.12,
+   "start": 51.81,
+   "end": 58.21
+  },
+  {
+   "line": 21,
+   "text": "Los había visto desde los dos lados.",
+   "voStart": 58.33,
+   "voEnd": 60.19,
+   "expected": 2.23,
+   "start": 58.21,
+   "end": 60.52
+  },
+  {
+   "line": 22,
+   "text": "Y cuando intentó explicar por qué ganaban, no habló de suerte.",
+   "voStart": 60.64,
+   "voEnd": 63.72,
+   "expected": 3.67,
+   "start": 60.52,
+   "end": 64.27
+  },
+  {
+   "line": 23,
+   "text": "Habló de entrenamiento.",
+   "voStart": 64.39,
+   "voEnd": 65.6,
+   "expected": 1.75,
+   "start": 64.27,
+   "end": 66.11
+  },
+  {
+   "line": 24,
+   "text": "Hoy vamos a ver cómo se construía un soldado que parecía no cansarse nunca.",
+   "voStart": 66.23,
+   "voEnd": 70.41,
+   "expected": 3.93,
+   "start": 66.11,
+   "end": 70.75
+  },
+  {
+   "line": 25,
+   "text": "Pasaremos por un campo de entrenamiento en Cartagena, por una marcha de locos en la Galia y por un muro levantado en un solo día en el norte de África.",
+   "voStart": 70.87,
+   "voEnd": 78.95,
+   "expected": 7.39,
+   "start": 70.75,
+   "end": 79.29
+  },
+  {
+   "line": 26,
+   "text": "Pero al final escucharemos también a los propios soldados.",
+   "voStart": 79.41,
+   "voEnd": 82.67,
+   "expected": 3.3,
+   "start": 79.29,
+   "end": 83.0
+  },
+  {
+   "line": 27,
+   "text": "Porque hubo un día en que algunos de ellos cogieron la mano de su general, fingieron besarla y se la metieron en la boca.",
+   "voStart": 83.12,
+   "voEnd": 89.9,
+   "expected": 6.12,
+   "start": 83.0,
+   "end": 90.45
+  },
+  {
+   "line": 28,
+   "text": "Querían que tocara algo.",
+   "voStart": 90.57,
+   "voEnd": 91.84,
+   "expected": 1.75,
+   "start": 90.45,
+   "end": 92.7
+  },
+  {
+   "line": 29,
+   "text": "Y lo que tocó aquel general desmonta la mitad de esta leyenda.",
+   "voStart": 92.82,
+   "voEnd": 96.45,
+   "expected": 3.35,
+   "start": 92.7,
+   "end": 97.89
+  },
+  {
+   "line": 30,
+   "text": "Empecemos por el poste.",
+   "voStart": 98.01,
+   "voEnd": 99.11,
+   "expected": 1.7,
+   "start": 97.89,
+   "end": 99.63
+  },
+  {
+   "line": 31,
+   "text": "Casi todo lo que sabemos sobre el entrenamiento de los reclutas nos lo cuenta Vegecio.",
+   "voStart": 99.75,
+   "voEnd": 105.65,
+   "expected": 4.47,
+   "start": 99.63,
+   "end": 106.07
+  },
+  {
+   "line": 32,
+   "text": "Hay que presentarlo con honestidad.",
+   "voStart": 106.19,
+   "voEnd": 108.4,
+   "expected": 2.29,
+   "start": 106.07,
+   "end": 108.69
+  },
+  {
+   "line": 33,
+   "text": "Vegecio escribió hacia el final del Imperio, cuando el ejército ya no era el de antes, y su libro es en parte un lamento: miren lo que hacíamos, y miren lo que hemos dejado de hacer.",
+   "voStart": 108.81,
+   "voEnd": 117.71,
+   "expected": 9.52,
+   "start": 108.69,
+   "end": 118.17
+  },
+  {
+   "line": 34,
+   "text": "Así que describe un ideal.",
+   "voStart": 118.29,
+   "voEnd": 119.94,
+   "expected": 1.81,
+   "start": 118.17,
+   "end": 120.58
+  },
+  {
+   "line": 35,
+   "text": "Pero lo sacó de autores más antiguos, y en algunos puntos coincide con otros testigos.",
+   "voStart": 120.7,
+   "voEnd": 125.45,
+   "expected": 4.73,
+   "start": 120.58,
+   "end": 126.01
+  },
+  {
+   "line": 36,
+   "text": "Según él, cada recluta practicaba contra un poste de unos seis pies de alto.",
+   "voStart": 126.13,
+   "voEnd": 130.59,
+   "expected": 4.25,
+   "start": 126.01,
+   "end": 130.98
+  },
+  {
+   "line": 37,
+   "text": "Y tenía que tratarlo como a un enemigo.",
+   "voStart": 131.1,
+   "voEnd": 133.1,
+   "expected": 2.34,
+   "start": 130.98,
+   "end": 133.47
+  },
+  {
+   "line": 38,
+   "text": "Ahora la cara.",
+   "voStart": 133.59,
+   "voEnd": 134.35,
+   "expected": 1.28,
+   "start": 133.47,
+   "end": 134.66
+  },
+  {
+   "line": 39,
+   "text": "Ahora los costados.",
+   "voStart": 134.78,
+   "voEnd": 135.89,
+   "expected": 1.54,
+   "start": 134.66,
+   "end": 136.1
+  },
+  {
+   "line": 40,
+   "text": "Ahora las piernas.",
+   "voStart": 136.22,
+   "voEnd": 137.29,
+   "expected": 1.49,
+   "start": 136.1,
+   "end": 137.54
+  },
+  {
+   "line": 41,
+   "text": "Avanzar, saltar, retirarse, y todo sin dejar al descubierto el propio cuerpo.",
+   "voStart": 137.66,
+   "voEnd": 143.09,
+   "expected": 4.95,
+   "start": 137.54,
+   "end": 143.41
+  },
+  {
+   "line": 42,
+   "text": "Mañana y tarde.",
+   "voStart": 143.53,
+   "voEnd": 144.74,
+   "expected": 1.33,
+   "start": 143.41,
+   "end": 145.02
+  },
+  {
+   "line": 43,
+   "text": "Con el doble de peso.",
+   "voStart": 145.14,
+   "voEnd": 146.21,
+   "expected": 1.54,
+   "start": 145.02,
+   "end": 146.83
+  },
+  {
+   "line": 44,
+   "text": "La idea es muy sencilla, y cualquiera que haya cargado bolsas pesadas la entiende.",
+   "voStart": 146.95,
+   "voEnd": 150.95,
+   "expected": 4.57,
+   "start": 146.83,
+   "end": 151.46
+  },
+  {
+   "line": 45,
+   "text": "Cuando las sueltas, parece que los brazos suben solos.",
+   "voStart": 151.58,
+   "voEnd": 154.42,
+   "expected": 3.35,
+   "start": 151.46,
+   "end": 154.93
+  },
+  {
+   "line": 46,
+   "text": "Roma convirtió esa sensación en un método.",
+   "voStart": 155.05,
+   "voEnd": 157.69,
+   "expected": 2.55,
+   "start": 154.93,
+   "end": 158.3
+  },
+  {
+   "line": 47,
+   "text": "Y había otro detalle que también ahorraba fuerzas.",
+   "voStart": 158.42,
+   "voEnd": 160.92,
+   "expected": 2.92,
+   "start": 158.3,
+   "end": 161.27
+  },
+  {
+   "line": 48,
+   "text": "A los reclutas les enseñaban a clavar la punta, no a dar tajos.",
+   "voStart": 161.39,
+   "voEnd": 165.23,
+   "expected": 3.62,
+   "start": 161.27,
+   "end": 165.58
+  },
+  {
+   "line": 49,
+   "text": "Un golpe de filo es amplio, vistoso y agotador.",
+   "voStart": 165.7,
+   "voEnd": 169.26,
+   "expected": 2.98,
+   "start": 165.58,
+   "end": 169.69
+  },
+  {
+   "line": 50,
+   "text": "Una estocada es corta.",
+   "voStart": 169.81,
+   "voEnd": 171.27,
+   "expected": 1.65,
+   "start": 169.69,
+   "end": 171.84
+  },
+  {
+   "line": 51,
+   "text": "Vegecio da otra razón, más oscura: la punta mata mejor.",
+   "voStart": 171.96,
+   "voEnd": 176.75,
+   "expected": 3.62,
+   "start": 171.84,
+   "end": 177.32
+  },
+  {
+   "line": 52,
+   "text": "Pero piensa también en el cansancio.",
+   "voStart": 177.44,
+   "voEnd": 179.17,
+   "expected": 2.29,
+   "start": 177.32,
+   "end": 179.54
+  },
+  {
+   "line": 53,
+   "text": "En un combate largo, el que mueve menos el brazo aguanta más.",
+   "voStart": 179.66,
+   "voEnd": 183.17,
+   "expected": 3.56,
+   "start": 179.54,
+   "end": 184.01
+  },
+  {
+   "line": 54,
+   "text": "Luego estaba todo lo demás.",
+   "voStart": 184.13,
+   "voEnd": 185.87,
+   "expected": 1.86,
+   "start": 184.01,
+   "end": 186.17
+  },
+  {
+   "line": 55,
+   "text": "Correr.",
+   "voStart": 186.29,
+   "voEnd": 186.85,
+   "expected": 1.01,
+   "start": 186.17,
+   "end": 186.97
+  },
+  {
+   "line": 56,
+   "text": "Saltar zanjas.",
+   "voStart": 187.05,
+   "voEnd": 188.01,
+   "expected": 1.33,
+   "start": 186.97,
+   "end": 188.21
+  },
+  {
+   "line": 57,
+   "text": "Nadar, en verano, porque no siempre hay un puente.",
+   "voStart": 188.33,
+   "voEnd": 190.91,
+   "expected": 3.4,
+   "start": 188.21,
+   "end": 191.42
+  },
+  {
+   "line": 58,
+   "text": "Subirse de un salto a un caballo de madera, primero sin armas y después con ellas, por la derecha y por la izquierda.",
+   "voStart": 191.54,
+   "voEnd": 197.71,
+   "expected": 6.22,
+   "start": 191.42,
+   "end": 198.24
+  },
+  {
+   "line": 59,
+   "text": "Y tres veces al mes, una marcha completa.",
+   "voStart": 198.36,
+   "voEnd": 200.72,
+   "expected": 2.71,
+   "start": 198.24,
+   "end": 201.02
+  },
+  {
+   "line": 60,
+   "text": "Diez millas de ida y diez de vuelta, con todo el equipo.",
+   "voStart": 201.14,
+   "voEnd": 204.44,
+   "expected": 3.3,
+   "start": 201.02,
+   "end": 204.7
+  },
+  {
+   "line": 61,
+   "text": "Casi treinta kilómetros en total.",
+   "voStart": 204.82,
+   "voEnd": 206.66,
+   "expected": 2.18,
+   "start": 204.7,
+   "end": 207.3
+  },
+  {
+   "line": 62,
+   "text": "¿Y si llovía?",
+   "voStart": 207.42,
+   "voEnd": 208.11,
+   "expected": 1.17,
+   "start": 207.3,
+   "end": 208.5
+  },
+  {
+   "line": 63,
+   "text": "¿Y si nevaba?",
+   "voStart": 208.62,
+   "voEnd": 209.27,
+   "expected": 1.17,
+   "start": 208.5,
+   "end": 209.85
+  },
+  {
+   "line": 64,
+   "text": "Tampoco había excusa.",
+   "voStart": 209.97,
+   "voEnd": 211.11,
+   "expected": 1.65,
+   "start": 209.85,
+   "end": 211.53
+  },
+  {
+   "line": 65,
+   "text": "Para el invierno se levantaban grandes salas cubiertas, con techos de teja, de tablillas o, si no había otra cosa, de juncos y paja.",
+   "voStart": 211.65,
+   "voEnd": 219.16,
+   "expected": 7.5,
+   "start": 211.53,
+   "end": 219.53
+  },
+  {
+   "line": 66,
+   "text": "Allí dentro seguían golpeando.",
+   "voStart": 219.65,
+   "voEnd": 221.43,
+   "expected": 2.07,
+   "start": 219.53,
+   "end": 221.86
+  },
+  {
+   "line": 67,
+   "text": "Y en cuanto el cielo se abría, otra vez al campo.",
+   "voStart": 221.98,
+   "voEnd": 224.42,
+   "expected": 2.98,
+   "start": 221.86,
+   "end": 224.97
+  },
+  {
+   "line": 68,
+   "text": "Tampoco se libraban los veteranos.",
+   "voStart": 225.09,
+   "voEnd": 226.87,
+   "expected": 2.23,
+   "start": 224.97,
+   "end": 227.17
+  },
+  {
+   "line": 69,
+   "text": "Los reclutas entrenaban dos veces al día.",
+   "voStart": 227.29,
+   "voEnd": 229.64,
+   "expected": 2.5,
+   "start": 227.17,
+   "end": 229.95
+  },
+  {
+   "line": 70,
+   "text": "Los soldados con años de experiencia, una.",
+   "voStart": 230.07,
+   "voEnd": 232.52,
+   "expected": 2.82,
+   "start": 229.95,
+   "end": 232.99
+  },
+  {
+   "line": 71,
+   "text": "Todos los días.",
+   "voStart": 233.11,
+   "voEnd": 234.25,
+   "expected": 1.33,
+   "start": 232.99,
+   "end": 234.74
+  },
+  {
+   "line": 72,
+   "text": "¿Y qué pasaba con el que no daba la talla?",
+   "voStart": 234.86,
+   "voEnd": 237.16,
+   "expected": 2.34,
+   "start": 234.74,
+   "end": 237.54
+  },
+  {
+   "line": 73,
+   "text": "Aquí los romanos fueron muy prácticos.",
+   "voStart": 237.66,
+   "voEnd": 239.68,
+   "expected": 2.39,
+   "start": 237.54,
+   "end": 239.91
+  },
+  {
+   "line": 74,
+   "text": "No siempre hacía falta un látigo.",
+   "voStart": 240.03,
+   "voEnd": 241.53,
+   "expected": 2.13,
+   "start": 239.91,
+   "end": 241.83
+  },
+  {
+   "line": 75,
+   "text": "Bastaba con el plato.",
+   "voStart": 241.95,
+   "voEnd": 242.93,
+   "expected": 1.6,
+   "start": 241.83,
+   "end": 243.33
+  },
+  {
+   "line": 76,
+   "text": "El que se quedaba atrás en los ejercicios de armas recibía su ración en cebada, en lugar de trigo.",
+   "voStart": 243.45,
+   "voEnd": 248.74,
+   "expected": 5.16,
+   "start": 243.33,
+   "end": 249.04
+  },
+  {
+   "line": 77,
+   "text": "La cebada se veía como comida de animales.",
+   "voStart": 249.16,
+   "voEnd": 251.46,
+   "expected": 2.5,
+   "start": 249.04,
+   "end": 251.81
+  },
+  {
+   "line": 78,
+   "text": "En cambio, los instructores cobraban ración doble.",
+   "voStart": 251.93,
+   "voEnd": 254.79,
+   "expected": 3.24,
+   "start": 251.81,
+   "end": 255.23
+  },
+  {
+   "line": 79,
+   "text": "Imagina la escena a la hora de comer.",
+   "voStart": 255.35,
+   "voEnd": 257.13,
+   "expected": 2.23,
+   "start": 255.23,
+   "end": 257.56
+  },
+  {
+   "line": 80,
+   "text": "Tus compañeros muelen su trigo.",
+   "voStart": 257.68,
+   "voEnd": 259.35,
+   "expected": 2.07,
+   "start": 257.56,
+   "end": 259.76
+  },
+  {
+   "line": 81,
+   "text": "Tú, tu cebada.",
+   "voStart": 259.88,
+   "voEnd": 261.15,
+   "expected": 1.54,
+   "start": 259.76,
+   "end": 261.63
+  },
+  {
+   "line": 82,
+   "text": "Nadie tiene que decir nada.",
+   "voStart": 261.75,
+   "voEnd": 263.27,
+   "expected": 1.86,
+   "start": 261.63,
+   "end": 265.11
+  },
+  {
+   "line": 83,
+   "text": "Bien.",
+   "voStart": 265.23,
+   "voEnd": 265.65,
+   "expected": 0.9,
+   "start": 265.11,
+   "end": 266.06
+  },
+  {
+   "line": 84,
+   "text": "Eso es lo que cuentan los libros.",
+   "voStart": 266.18,
+   "voEnd": 267.84,
+   "expected": 2.07,
+   "start": 266.06,
+   "end": 268.18
+  },
+  {
+   "line": 85,
+   "text": "Pero ¿se hacía de verdad?",
+   "voStart": 268.3,
+   "voEnd": 269.9,
+   "expected": 1.7,
+   "start": 268.18,
+   "end": 270.44
+  },
+  {
+   "line": 86,
+   "text": "Para saberlo hay que viajar a Hispania.",
+   "voStart": 270.56,
+   "voEnd": 272.53,
+   "expected": 2.39,
+   "start": 270.44,
+   "end": 273.1
+  },
+  {
+   "line": 87,
+   "text": "Es el año doscientos nueve antes de Cristo.",
+   "voStart": 273.22,
+   "voEnd": 275.65,
+   "expected": 2.55,
+   "start": 273.1,
+   "end": 275.98
+  },
+  {
+   "line": 88,
+   "text": "Un general de unos veintiséis años acaba de hacer algo que nadie esperaba.",
+   "voStart": 276.1,
+   "voEnd": 280.05,
+   "expected": 3.93,
+   "start": 275.98,
+   "end": 280.35
+  },
+  {
+   "line": 89,
+   "text": "Ha tomado Cartago Nova, la actual Cartagena, la gran base de los cartagineses en la península.",
+   "voStart": 280.47,
+   "voEnd": 286.11,
+   "expected": 5.37,
+   "start": 280.35,
+   "end": 286.48
+  },
+  {
+   "line": 90,
+   "text": "Se llama Publio Cornelio Escipión.",
+   "voStart": 286.6,
+   "voEnd": 288.7,
+   "expected": 2.23,
+   "start": 286.48,
+   "end": 289.1
+  },
+  {
+   "line": 91,
+   "text": "Todavía no es el Africano.",
+   "voStart": 289.22,
+   "voEnd": 290.67,
+   "expected": 1.81,
+   "start": 289.1,
+   "end": 291.19
+  },
+  {
+   "line": 92,
+   "text": "Cualquiera habría celebrado la victoria durante semanas.",
+   "voStart": 291.31,
+   "voEnd": 294.19,
+   "expected": 3.3,
+   "start": 291.19,
+   "end": 294.54
+  },
+  {
+   "line": 93,
+   "text": "Escipión hizo otra cosa.",
+   "voStart": 294.66,
+   "voEnd": 296.22,
+   "expected": 1.75,
+   "start": 294.54,
+   "end": 296.6
+  },
+  {
+   "line": 94,
+   "text": "Se quedó un tiempo en la ciudad y puso a todo el mundo a entrenar.",
+   "voStart": 296.72,
+   "voEnd": 300.02,
+   "expected": 3.4,
+   "start": 296.6,
+   "end": 300.56
+  },
+  {
+   "line": 95,
+   "text": "El historiador griego Polibio nos ha dejado el programa.",
+   "voStart": 300.68,
+   "voEnd": 303.54,
+   "expected": 3.19,
+   "start": 300.56,
+   "end": 303.89
+  },
+  {
+   "line": 96,
+   "text": "Y es una pequeña maravilla, porque se parece bastante a lo que haría hoy un buen preparador físico.",
+   "voStart": 304.01,
+   "voEnd": 309.26,
+   "expected": 5.26,
+   "start": 303.89,
+   "end": 310.12
+  },
+  {
+   "line": 97,
+   "text": "Primer día.",
+   "voStart": 310.24,
+   "voEnd": 310.79,
+   "expected": 1.17,
+   "start": 310.12,
+   "end": 311.2
+  },
+  {
+   "line": 98,
+   "text": "Correr treinta estadios con todo el equipo encima.",
+   "voStart": 311.32,
+   "voEnd": 314.1,
+   "expected": 2.92,
+   "start": 311.2,
+   "end": 314.36
+  },
+  {
+   "line": 99,
+   "text": "Son más de cinco kilómetros.",
+   "voStart": 314.48,
+   "voEnd": 316.1,
+   "expected": 1.91,
+   "start": 314.36,
+   "end": 316.37
+  },
+  {
+   "line": 100,
+   "text": "Con casco, con escudo, con armadura.",
+   "voStart": 316.49,
+   "voEnd": 318.92,
+   "expected": 2.82,
+   "start": 316.37,
+   "end": 319.68
+  },
+  {
+   "line": 101,
+   "text": "Segundo día.",
+   "voStart": 319.8,
+   "voEnd": 320.46,
+   "expected": 1.22,
+   "start": 319.68,
+   "end": 320.8
+  },
+  {
+   "line": 102,
+   "text": "Nada de carreras.",
+   "voStart": 320.92,
+   "voEnd": 321.96,
+   "expected": 1.44,
+   "start": 320.8,
+   "end": 322.18
+  },
+  {
+   "line": 103,
+   "text": "Limpiar las armas, repararlas y revisarlas a la vista de todos.",
+   "voStart": 322.3,
+   "voEnd": 326.04,
+   "expected": 3.72,
+   "start": 322.18,
+   "end": 326.93
+  },
+  {
+   "line": 104,
+   "text": "Tercer día.",
+   "voStart": 327.05,
+   "voEnd": 327.67,
+   "expected": 1.17,
+   "start": 326.93,
+   "end": 328.42
+  },
+  {
+   "line": 105,
+   "text": "Descanso.",
+   "voStart": 328.54,
+   "voEnd": 329.21,
+   "expected": 1.12,
+   "start": 328.42,
+   "end": 329.57
+  },
+  {
+   "line": 106,
+   "text": "Sí, has oído bien.",
+   "voStart": 329.69,
+   "voEnd": 331.18,
+   "expected": 1.7,
+   "start": 329.57,
+   "end": 331.354
+  },
+  {
+   "line": 107,
+   "text": "Descanso.",
+   "voStart": 331.47,
+   "voEnd": 332.34,
+   "expected": 1.12,
+   "start": 331.354,
+   "end": 332.59
+  },
+  {
+   "line": 108,
+   "text": "En mitad de una guerra contra Cartago.",
+   "voStart": 332.71,
+   "voEnd": 334.76,
+   "expected": 2.34,
+   "start": 332.59,
+   "end": 335.65
+  },
+  {
+   "line": 109,
+   "text": "Cuarto día.",
+   "voStart": 335.77,
+   "voEnd": 336.33,
+   "expected": 1.17,
+   "start": 335.65,
+   "end": 336.69
+  },
+  {
+   "line": 110,
+   "text": "Combate.",
+   "voStart": 336.81,
+   "voEnd": 337.28,
+   "expected": 1.06,
+   "start": 336.69,
+   "end": 337.66
+  },
+  {
+   "line": 111,
+   "text": "Unos con espadas de madera, forradas de cuero y con un botón en la punta.",
+   "voStart": 337.78,
+   "voEnd": 341.57,
+   "expected": 4.04,
+   "start": 337.66,
+   "end": 341.93
+  },
+  {
+   "line": 112,
+   "text": "Otros con jabalinas, también con botón, para no matarse entre ellos.",
+   "voStart": 342.05,
+   "voEnd": 345.87,
+   "expected": 4.25,
+   "start": 341.93,
+   "end": 346.71
+  },
+  {
+   "line": 113,
+   "text": "Y el quinto día, vuelta a empezar.",
+   "voStart": 346.83,
+   "voEnd": 348.9,
+   "expected": 2.39,
+   "start": 346.71,
+   "end": 349.28
+  },
+  {
+   "line": 114,
+   "text": "A correr.",
+   "voStart": 349.4,
+   "voEnd": 350.03,
+   "expected": 1.06,
+   "start": 349.28,
+   "end": 350.51
+  },
+  {
+   "line": 115,
+   "text": "Fíjate en el orden.",
+   "voStart": 350.63,
+   "voEnd": 351.71,
+   "expected": 1.49,
+   "start": 350.51,
+   "end": 352.08
+  },
+  {
+   "line": 116,
+   "text": "Esfuerzo, trabajo suave, descanso, esfuerzo.",
+   "voStart": 352.2,
+   "voEnd": 356.28,
+   "expected": 3.56,
+   "start": 352.08,
+   "end": 357.01
+  },
+  {
+   "line": 117,
+   "text": "Escipión no hacía sufrir a sus hombres sin parar.",
+   "voStart": 357.13,
+   "voEnd": 359.54,
+   "expected": 2.82,
+   "start": 357.01,
+   "end": 359.85
+  },
+  {
+   "line": 118,
+   "text": "Los apretaba y los soltaba.",
+   "voStart": 359.97,
+   "voEnd": 361.66,
+   "expected": 1.86,
+   "start": 359.85,
+   "end": 361.87
+  },
+  {
+   "line": 119,
+   "text": "Los apretaba y los soltaba.",
+   "voStart": 361.99,
+   "voEnd": 363.95,
+   "expected": 1.86,
+   "start": 361.87,
+   "end": 364.41
+  },
+  {
+   "line": 120,
+   "text": "Ahí está uno de los secretos de esta historia.",
+   "voStart": 364.53,
+   "voEnd": 366.65,
+   "expected": 2.66,
+   "start": 364.41,
+   "end": 366.91
+  },
+  {
+   "line": 121,
+   "text": "Un soldado que nunca descansa no se vuelve incansable.",
+   "voStart": 367.03,
+   "voEnd": 370.21,
+   "expected": 3.08,
+   "start": 366.91,
+   "end": 370.52
+  },
+  {
+   "line": 122,
+   "text": "Se rompe.",
+   "voStart": 370.64,
+   "voEnd": 371.33,
+   "expected": 1.06,
+   "start": 370.52,
+   "end": 372.22
+  },
+  {
+   "line": 123,
+   "text": "Mientras tanto, la ciudad entera trabajaba.",
+   "voStart": 372.34,
+   "voEnd": 374.84,
+   "expected": 2.92,
+   "start": 372.22,
+   "end": 375.12
+  },
+  {
+   "line": 124,
+   "text": "Los barcos practicaban en el mar.",
+   "voStart": 375.24,
+   "voEnd": 376.85,
+   "expected": 2.13,
+   "start": 375.12,
+   "end": 377.12
+  },
+  {
+   "line": 125,
+   "text": "En los talleres se afilaban espadas y se trabajaba el bronce y la madera.",
+   "voStart": 377.24,
+   "voEnd": 380.94,
+   "expected": 3.83,
+   "start": 377.12,
+   "end": 381.36
+  },
+  {
+   "line": 126,
+   "text": "Escipión pasaba cada día por allí y entregaba los materiales en persona.",
+   "voStart": 381.48,
+   "voEnd": 385.21,
+   "expected": 3.88,
+   "start": 381.36,
+   "end": 385.69
+  },
+  {
+   "line": 127,
+   "text": "Polibio, al recordarlo, usa una expresión de otro autor griego, Jenofonte.",
+   "voStart": 385.81,
+   "voEnd": 390.15,
+   "expected": 4.84,
+   "start": 385.69,
+   "end": 390.58
+  },
+  {
+   "line": 128,
+   "text": "Dice que aquella ciudad era un taller de guerra.",
+   "voStart": 390.7,
+   "voEnd": 393.3,
+   "expected": 2.77,
+   "start": 390.58,
+   "end": 394.05
+  },
+  {
+   "line": 129,
+   "text": "Tres años después, los cartagineses habían perdido Hispania.",
+   "voStart": 394.17,
+   "voEnd": 397.4,
+   "expected": 3.72,
+   "start": 394.05,
+   "end": 397.72
+  },
+  {
+   "line": 130,
+   "text": "No fue solo por correr cinco kilómetros, claro.",
+   "voStart": 397.84,
+   "voEnd": 400.05,
+   "expected": 3.03,
+   "start": 397.72,
+   "end": 400.38
+  },
+  {
+   "line": 131,
+   "text": "Pero el ejército que salió de Cartagena era un ejército mucho mejor preparado.",
+   "voStart": 400.5,
+   "voEnd": 404.58,
+   "expected": 4.15,
+   "start": 400.38,
+   "end": 406.63
+  },
+  {
+   "line": 132,
+   "text": "Ahora demos un salto de cien años.",
+   "voStart": 406.75,
+   "voEnd": 409.02,
+   "expected": 2.13,
+   "start": 406.63,
+   "end": 409.37
+  },
+  {
+   "line": 133,
+   "text": "Roma tiene miedo.",
+   "voStart": 409.49,
+   "voEnd": 410.78,
+   "expected": 1.44,
+   "start": 409.37,
+   "end": 411.16
+  },
+  {
+   "line": 134,
+   "text": "Unos pueblos del norte, los cimbrios y los teutones, han destrozado varios ejércitos romanos.",
+   "voStart": 411.28,
+   "voEnd": 416.88,
+   "expected": 5.42,
+   "start": 411.16,
+   "end": 417.33
+  },
+  {
+   "line": 135,
+   "text": "Se elige a un general duro y con muy mal carácter.",
+   "voStart": 417.45,
+   "voEnd": 420.44,
+   "expected": 2.77,
+   "start": 417.33,
+   "end": 420.89
+  },
+  {
+   "line": 136,
+   "text": "Cayo Mario.",
+   "voStart": 421.01,
+   "voEnd": 421.67,
+   "expected": 1.17,
+   "start": 420.89,
+   "end": 422.51
+  },
+  {
+   "line": 137,
+   "text": "Mario tiene una suerte inesperada.",
+   "voStart": 422.63,
+   "voEnd": 424.48,
+   "expected": 2.23,
+   "start": 422.51,
+   "end": 424.93
+  },
+  {
+   "line": 138,
+   "text": "En lugar de atacar Italia, los enemigos se desvían hacia Hispania.",
+   "voStart": 425.05,
+   "voEnd": 428.46,
+   "expected": 3.88,
+   "start": 424.93,
+   "end": 428.9
+  },
+  {
+   "line": 139,
+   "text": "Le regalan tiempo.",
+   "voStart": 429.02,
+   "voEnd": 429.92,
+   "expected": 1.49,
+   "start": 428.9,
+   "end": 430.32
+  },
+  {
+   "line": 140,
+   "text": "Y él sabe perfectamente en qué gastarlo.",
+   "voStart": 430.44,
+   "voEnd": 433.49,
+   "expected": 2.45,
+   "start": 430.32,
+   "end": 434.35
+  },
+  {
+   "line": 141,
+   "text": "Plutarco cuenta que entrenaba a sus hombres por el camino.",
+   "voStart": 434.47,
+   "voEnd": 437.18,
+   "expected": 3.24,
+   "start": 434.35,
+   "end": 437.57
+  },
+  {
+   "line": 142,
+   "text": "Carreras de todo tipo y marchas larguísimas.",
+   "voStart": 437.69,
+   "voEnd": 440.63,
+   "expected": 2.66,
+   "start": 437.57,
+   "end": 440.97
+  },
+  {
+   "line": 143,
+   "text": "Y les impuso dos obligaciones: cada uno llevaría su propio equipaje y cada uno se prepararía su propia comida.",
+   "voStart": 441.09,
+   "voEnd": 447.91,
+   "expected": 5.8,
+   "start": 440.97,
+   "end": 448.34
+  },
+  {
+   "line": 144,
+   "text": "Todo a la espalda del soldado.",
+   "voStart": 448.46,
+   "voEnd": 450.0,
+   "expected": 1.97,
+   "start": 448.34,
+   "end": 450.56
+  },
+  {
+   "line": 145,
+   "text": "A los que aguantaban sin protestar les pusieron un mote.",
+   "voStart": 450.68,
+   "voEnd": 453.28,
+   "expected": 3.14,
+   "start": 450.56,
+   "end": 453.67
+  },
+  {
+   "line": 146,
+   "text": "Las mulas de Mario.",
+   "voStart": 453.79,
+   "voEnd": 455.02,
+   "expected": 1.49,
+   "start": 453.67,
+   "end": 455.46
+  },
+  {
+   "line": 147,
+   "text": "Aunque Plutarco es honesto y reconoce que había otra versión.",
+   "voStart": 455.58,
+   "voEnd": 458.86,
+   "expected": 3.4,
+   "start": 455.46,
+   "end": 459.35
+  },
+  {
+   "line": 148,
+   "text": "Según algunos, el mote venía de Numancia.",
+   "voStart": 459.47,
+   "voEnd": 461.89,
+   "expected": 2.77,
+   "start": 459.35,
+   "end": 462.34
+  },
+  {
+   "line": 149,
+   "text": "Allí, siendo joven, Mario presentó en una inspección una mula tan sana, tan dócil y tan fuerte que se hizo famosa.",
+   "voStart": 462.46,
+   "voEnd": 470.28,
+   "expected": 6.43,
+   "start": 462.34,
+   "end": 470.64
+  },
+  {
+   "line": 150,
+   "text": "Desde entonces, a quien trabajaba mucho y se quejaba poco lo llamaban, medio en broma, mula de Mario.",
+   "voStart": 470.76,
+   "voEnd": 476.94,
+   "expected": 5.9,
+   "start": 470.64,
+   "end": 477.34
+  },
+  {
+   "line": 151,
+   "text": "No sabemos cuál es la verdadera.",
+   "voStart": 477.46,
+   "voEnd": 478.96,
+   "expected": 2.07,
+   "start": 477.34,
+   "end": 479.34
+  },
+  {
+   "line": 152,
+   "text": "Pero las dos dicen lo mismo.",
+   "voStart": 479.46,
+   "voEnd": 480.66,
+   "expected": 1.86,
+   "start": 479.34,
+   "end": 481.02
+  },
+  {
+   "line": 153,
+   "text": "El soldado ideal de Roma no era un león.",
+   "voStart": 481.14,
+   "voEnd": 483.44,
+   "expected": 2.34,
+   "start": 481.02,
+   "end": 483.82
+  },
+  {
+   "line": 154,
+   "text": "Era una mula.",
+   "voStart": 483.94,
+   "voEnd": 484.6,
+   "expected": 1.22,
+   "start": 483.82,
+   "end": 485.01
+  },
+  {
+   "line": 155,
+   "text": "Come lo que hay, carga con lo que le echan y sigue andando.",
+   "voStart": 485.13,
+   "voEnd": 488.45,
+   "expected": 3.4,
+   "start": 485.01,
+   "end": 488.9
+  },
+  {
+   "line": 156,
+   "text": "¿Y qué comía esa mula?",
+   "voStart": 489.02,
+   "voEnd": 490.66,
+   "expected": 1.54,
+   "start": 488.9,
+   "end": 491.17
+  },
+  {
+   "line": 157,
+   "text": "Sobre todo, trigo.",
+   "voStart": 491.29,
+   "voEnd": 492.48,
+   "expected": 1.75,
+   "start": 491.17,
+   "end": 492.88
+  },
+  {
+   "line": 158,
+   "text": "Pan, galleta dura o gachas.",
+   "voStart": 493.0,
+   "voEnd": 495.2,
+   "expected": 2.13,
+   "start": 492.88,
+   "end": 495.55
+  },
+  {
+   "line": 159,
+   "text": "A eso se sumaban tocino, queso y una bebida que hoy nos haría torcer la cara: agua con vinagre.",
+   "voStart": 495.67,
+   "voEnd": 502.54,
+   "expected": 5.26,
+   "start": 495.55,
+   "end": 502.99
+  },
+  {
+   "line": 160,
+   "text": "Los romanos la llamaban posca.",
+   "voStart": 503.11,
+   "voEnd": 504.87,
+   "expected": 2.02,
+   "start": 502.99,
+   "end": 505.23
+  },
+  {
+   "line": 161,
+   "text": "Lo sabemos, entre otras cosas, por un emperador.",
+   "voStart": 505.35,
+   "voEnd": 507.86,
+   "expected": 3.35,
+   "start": 505.23,
+   "end": 508.27
+  },
+  {
+   "line": 162,
+   "text": "La Historia Augusta, una colección de biografías que hay que leer con cuidado, cuenta que Adriano comía al aire libre lo mismo que la tropa.",
+   "voStart": 508.39,
+   "voEnd": 515.89,
+   "expected": 7.34,
+   "start": 508.27,
+   "end": 516.22
+  },
+  {
+   "line": 163,
+   "text": "Tocino, queso y vinagre.",
+   "voStart": 516.34,
+   "voEnd": 518.27,
+   "expected": 2.02,
+   "start": 516.22,
+   "end": 518.61
+  },
+  {
+   "line": 164,
+   "text": "Y que caminaba hasta veinte millas con la armadura puesta para dar ejemplo.",
+   "voStart": 518.73,
+   "voEnd": 522.38,
+   "expected": 3.99,
+   "start": 518.61,
+   "end": 522.83
+  },
+  {
+   "line": 165,
+   "text": "No era un banquete.",
+   "voStart": 522.95,
+   "voEnd": 523.91,
+   "expected": 1.49,
+   "start": 522.83,
+   "end": 524.29
+  },
+  {
+   "line": 166,
+   "text": "Era combustible.",
+   "voStart": 524.41,
+   "voEnd": 525.43,
+   "expected": 1.44,
+   "start": 524.29,
+   "end": 525.79
+  },
+  {
+   "line": 167,
+   "text": "Pero de nada sirve un cuerpo entrenado si está enfermo.",
+   "voStart": 525.91,
+   "voEnd": 528.64,
+   "expected": 3.08,
+   "start": 525.79,
+   "end": 528.99
+  },
+  {
+   "line": 168,
+   "text": "Y en un campamento con miles de hombres, la enfermedad mataba sin espada.",
+   "voStart": 529.11,
+   "voEnd": 533.16,
+   "expected": 4.15,
+   "start": 528.99,
+   "end": 533.7
+  },
+  {
+   "line": 169,
+   "text": "Por eso Vegecio insiste en cosas que parecen pequeñas.",
+   "voStart": 533.82,
+   "voEnd": 536.69,
+   "expected": 3.08,
+   "start": 533.7,
+   "end": 537.09
+  },
+  {
+   "line": 170,
+   "text": "No acampar junto a un pantano.",
+   "voStart": 537.21,
+   "voEnd": 538.57,
+   "expected": 1.97,
+   "start": 537.09,
+   "end": 538.93
+  },
+  {
+   "line": 171,
+   "text": "No beber agua mala, que él compara con un veneno.",
+   "voStart": 539.05,
+   "voEnd": 541.56,
+   "expected": 3.03,
+   "start": 538.93,
+   "end": 542.04
+  },
+  {
+   "line": 172,
+   "text": "En verano, empezar a andar al amanecer, antes de que apriete el calor.",
+   "voStart": 542.16,
+   "voEnd": 545.77,
+   "expected": 4.25,
+   "start": 542.04,
+   "end": 546.22
+  },
+  {
+   "line": 173,
+   "text": "Y añade una observación que parece escrita ayer.",
+   "voStart": 546.34,
+   "voEnd": 548.82,
+   "expected": 2.82,
+   "start": 546.22,
+   "end": 549.19
+  },
+  {
+   "line": 174,
+   "text": "Dice que los expertos confiaban más en el ejercicio diario que en las medicinas para mantener sano a un ejército.",
+   "voStart": 549.31,
+   "voEnd": 555.25,
+   "expected": 5.64,
+   "start": 549.19,
+   "end": 557.14
+  },
+  {
+   "line": 175,
+   "text": "Ya tenemos las piezas.",
+   "voStart": 557.26,
+   "voEnd": 558.36,
+   "expected": 1.65,
+   "start": 557.14,
+   "end": 558.76
+  },
+  {
+   "line": 176,
+   "text": "Peso, repetición, descanso y comida sencilla.",
+   "voStart": 558.88,
+   "voEnd": 562.19,
+   "expected": 3.3,
+   "start": 558.76,
+   "end": 562.67
+  },
+  {
+   "line": 177,
+   "text": "Vamos a ver qué ocurría cuando todo eso se ponía a prueba de verdad.",
+   "voStart": 562.79,
+   "voEnd": 566.1,
+   "expected": 3.56,
+   "start": 562.67,
+   "end": 566.65
+  },
+  {
+   "line": 178,
+   "text": "Año cincuenta y dos antes de Cristo.",
+   "voStart": 566.77,
+   "voEnd": 568.87,
+   "expected": 2.23,
+   "start": 566.65,
+   "end": 569.38
+  },
+  {
+   "line": 179,
+   "text": "Julio César está frente a Gergovia, una ciudad gala en lo alto de una montaña.",
+   "voStart": 569.5,
+   "voEnd": 573.66,
+   "expected": 4.31,
+   "start": 569.38,
+   "end": 574.07
+  },
+  {
+   "line": 180,
+   "text": "Casi a medianoche recibe una noticia terrible.",
+   "voStart": 574.19,
+   "voEnd": 576.75,
+   "expected": 2.77,
+   "start": 574.07,
+   "end": 577.12
+  },
+  {
+   "line": 181,
+   "text": "Diez mil aliados galos, los eduos, vienen de camino.",
+   "voStart": 577.24,
+   "voEnd": 580.5,
+   "expected": 3.51,
+   "start": 577.12,
+   "end": 580.92
+  },
+  {
+   "line": 182,
+   "text": "Pero su jefe los ha engañado y van a pasarse al enemigo.",
+   "voStart": 581.04,
+   "voEnd": 583.87,
+   "expected": 3.03,
+   "start": 580.92,
+   "end": 584.28
+  },
+  {
+   "line": 183,
+   "text": "César no pierde un momento.",
+   "voStart": 584.4,
+   "voEnd": 585.97,
+   "expected": 1.86,
+   "start": 584.28,
+   "end": 586.39
+  },
+  {
+   "line": 184,
+   "text": "Coge cuatro legiones, sin equipaje pesado, y sale a cortarles el paso.",
+   "voStart": 586.51,
+   "voEnd": 590.65,
+   "expected": 4.31,
+   "start": 586.39,
+   "end": 591.14
+  },
+  {
+   "line": 185,
+   "text": "Les pide que no se desanimen por la dureza de la marcha.",
+   "voStart": 591.26,
+   "voEnd": 593.75,
+   "expected": 3.03,
+   "start": 591.14,
+   "end": 594.27
+  },
+  {
+   "line": 186,
+   "text": "Recorren veinticinco millas.",
+   "voStart": 594.39,
+   "voEnd": 596.57,
+   "expected": 2.02,
+   "start": 594.27,
+   "end": 596.79
+  },
+  {
+   "line": 187,
+   "text": "Unos treinta y siete kilómetros.",
+   "voStart": 596.91,
+   "voEnd": 598.63,
+   "expected": 2.13,
+   "start": 596.79,
+   "end": 598.95
+  },
+  {
+   "line": 188,
+   "text": "Alcanzan a los eduos y consiguen detenerlos sin una batalla.",
+   "voStart": 599.07,
+   "voEnd": 602.36,
+   "expected": 3.35,
+   "start": 598.95,
+   "end": 602.71
+  },
+  {
+   "line": 189,
+   "text": "Misión cumplida.",
+   "voStart": 602.83,
+   "voEnd": 603.73,
+   "expected": 1.44,
+   "start": 602.71,
+   "end": 604.03
+  },
+  {
+   "line": 190,
+   "text": "Cualquiera se echaría a dormir.",
+   "voStart": 604.15,
+   "voEnd": 605.53,
+   "expected": 2.07,
+   "start": 604.03,
+   "end": 606.47
+  },
+  {
+   "line": 191,
+   "text": "César les da tres horas.",
+   "voStart": 606.59,
+   "voEnd": 608.47,
+   "expected": 1.7,
+   "start": 606.47,
+   "end": 608.91
+  },
+  {
+   "line": 192,
+   "text": "Tres horas de descanso, de noche.",
+   "voStart": 609.03,
+   "voEnd": 611.09,
+   "expected": 2.39,
+   "start": 608.91,
+   "end": 611.46
+  },
+  {
+   "line": 193,
+   "text": "Y después, en pie.",
+   "voStart": 611.58,
+   "voEnd": 612.81,
+   "expected": 1.7,
+   "start": 611.46,
+   "end": 613.13
+  },
+  {
+   "line": 194,
+   "text": "Hay que volver.",
+   "voStart": 613.25,
+   "voEnd": 613.84,
+   "expected": 1.33,
+   "start": 613.13,
+   "end": 614.42
+  },
+  {
+   "line": 195,
+   "text": "A mitad de camino llegan unos jinetes al galope.",
+   "voStart": 614.54,
+   "voEnd": 616.79,
+   "expected": 2.77,
+   "start": 614.42,
+   "end": 617.07
+  },
+  {
+   "line": 196,
+   "text": "El campamento ha sido atacado.",
+   "voStart": 617.19,
+   "voEnd": 618.92,
+   "expected": 2.02,
+   "start": 617.07,
+   "end": 619.19
+  },
+  {
+   "line": 197,
+   "text": "Solo han quedado dos legiones para defenderlo, y los galos mandan sin parar hombres frescos contra soldados que siguen en el muro sin que nadie los releve.",
+   "voStart": 619.31,
+   "voEnd": 627.43,
+   "expected": 7.76,
+   "start": 619.19,
+   "end": 627.88
+  },
+  {
+   "line": 198,
+   "text": "Los que marchan aprietan el paso.",
+   "voStart": 628.0,
+   "voEnd": 629.67,
+   "expected": 2.13,
+   "start": 627.88,
+   "end": 629.95
+  },
+  {
+   "line": 199,
+   "text": "Y antes de que salga el sol, están de vuelta.",
+   "voStart": 630.07,
+   "voEnd": 632.3,
+   "expected": 2.82,
+   "start": 629.95,
+   "end": 632.82
+  },
+  {
+   "line": 200,
+   "text": "Haz la cuenta.",
+   "voStart": 632.94,
+   "voEnd": 633.54,
+   "expected": 1.28,
+   "start": 632.82,
+   "end": 633.83
+  },
+  {
+   "line": 201,
+   "text": "Unos setenta y cuatro kilómetros, entre ida y vuelta, en poco más de un día.",
+   "voStart": 633.95,
+   "voEnd": 638.21,
+   "expected": 4.47,
+   "start": 633.83,
+   "end": 638.41
+  },
+  {
+   "line": 202,
+   "text": "Con armas.",
+   "voStart": 638.53,
+   "voEnd": 639.26,
+   "expected": 1.12,
+   "start": 638.41,
+   "end": 639.434
+  },
+  {
+   "line": 203,
+   "text": "Con tres horas de descanso.",
+   "voStart": 639.55,
+   "voEnd": 641.07,
+   "expected": 1.86,
+   "start": 639.434,
+   "end": 641.48
+  },
+  {
+   "line": 204,
+   "text": "Pero ahora mira la escena desde el otro lado, desde el muro.",
+   "voStart": 641.6,
+   "voEnd": 644.75,
+   "expected": 3.51,
+   "start": 641.48,
+   "end": 645.18
+  },
+  {
+   "line": 205,
+   "text": "Allí también había legionarios.",
+   "voStart": 645.3,
+   "voEnd": 646.96,
+   "expected": 2.13,
+   "start": 645.18,
+   "end": 647.104
+  },
+  {
+   "line": 206,
+   "text": "Con el mismo entrenamiento y la misma comida.",
+   "voStart": 647.2,
+   "voEnd": 649.67,
+   "expected": 2.66,
+   "start": 647.104,
+   "end": 649.97
+  },
+  {
+   "line": 207,
+   "text": "Y César dice que estaban agotados.",
+   "voStart": 650.09,
+   "voEnd": 651.82,
+   "expected": 2.18,
+   "start": 649.97,
+   "end": 652.05
+  },
+  {
+   "line": 208,
+   "text": "¿Por qué?",
+   "voStart": 652.17,
+   "voEnd": 652.49,
+   "expected": 1.01,
+   "start": 652.05,
+   "end": 652.9
+  },
+  {
+   "line": 209,
+   "text": "Porque nadie podía sustituirlos.",
+   "voStart": 653.02,
+   "voEnd": 655.15,
+   "expected": 2.18,
+   "start": 652.9,
+   "end": 655.53
+  },
+  {
+   "line": 210,
+   "text": "Ese es otro de los secretos.",
+   "voStart": 655.65,
+   "voEnd": 657.53,
+   "expected": 1.86,
+   "start": 655.53,
+   "end": 657.81
+  },
+  {
+   "line": 211,
+   "text": "La resistencia de Roma no estaba solo dentro de cada hombre.",
+   "voStart": 657.93,
+   "voEnd": 660.9,
+   "expected": 3.3,
+   "start": 657.81,
+   "end": 661.21
+  },
+  {
+   "line": 212,
+   "text": "Estaba en el turno.",
+   "voStart": 661.33,
+   "voEnd": 662.47,
+   "expected": 1.49,
+   "start": 661.21,
+   "end": 662.76
+  },
+  {
+   "line": 213,
+   "text": "En que hubiera alguien detrás para ocupar tu sitio.",
+   "voStart": 662.88,
+   "voEnd": 665.21,
+   "expected": 2.92,
+   "start": 662.76,
+   "end": 665.58
+  },
+  {
+   "line": 214,
+   "text": "Y en aquella misma campaña quedó muy claro.",
+   "voStart": 665.7,
+   "voEnd": 667.89,
+   "expected": 2.55,
+   "start": 665.58,
+   "end": 668.2
+  },
+  {
+   "line": 215,
+   "text": "Cuando los romanos se lanzaron por fin contra Gergovia, subieron corriendo la montaña y pelearon demasiado tiempo.",
+   "voStart": 668.32,
+   "voEnd": 674.33,
+   "expected": 6.12,
+   "start": 668.2,
+   "end": 674.58
+  },
+  {
+   "line": 216,
+   "text": "El propio César lo escribe: estaban agotados por la carrera y por la duración del combate, y no podían resistir a unos galos recién llegados.",
+   "voStart": 674.7,
+   "voEnd": 682.41,
+   "expected": 7.39,
+   "start": 674.58,
+   "end": 682.67
+  },
+  {
+   "line": 217,
+   "text": "Aquel día faltaron casi setecientos soldados.",
+   "voStart": 682.79,
+   "voEnd": 685.6,
+   "expected": 2.77,
+   "start": 682.67,
+   "end": 685.81
+  },
+  {
+   "line": 218,
+   "text": "Y cayeron cuarenta y seis centuriones.",
+   "voStart": 685.93,
+   "voEnd": 688.08,
+   "expected": 2.39,
+   "start": 685.81,
+   "end": 688.4
+  },
+  {
+   "line": 219,
+   "text": "Sin relevo, el soldado incansable se cansaba como cualquiera.",
+   "voStart": 688.52,
+   "voEnd": 692.0,
+   "expected": 3.72,
+   "start": 688.4,
+   "end": 692.51
+  },
+  {
+   "line": 220,
+   "text": "Y ya que hablamos de relevos, te toca a ti.",
+   "voStart": 692.63,
+   "voEnd": 694.79,
+   "expected": 2.71,
+   "start": 692.51,
+   "end": 695.21
+  },
+  {
+   "line": 221,
+   "text": "Llevas un buen rato con nosotros, sin escudo y sin quejarte, como una auténtica mula de Mario.",
+   "voStart": 695.33,
+   "voEnd": 701.12,
+   "expected": 5.32,
+   "start": 695.21,
+   "end": 701.52
+  },
+  {
+   "line": 222,
+   "text": "Así que vamos a repartir la ración.",
+   "voStart": 701.64,
+   "voEnd": 703.43,
+   "expected": 2.18,
+   "start": 701.52,
+   "end": 703.85
+  },
+  {
+   "line": 223,
+   "text": "Para los que se suscriban al canal, trigo y ración doble.",
+   "voStart": 703.97,
+   "voEnd": 706.82,
+   "expected": 3.4,
+   "start": 703.85,
+   "end": 707.11
+  },
+  {
+   "line": 224,
+   "text": "Para los que no, cebada.",
+   "voStart": 707.23,
+   "voEnd": 708.66,
+   "expected": 1.97,
+   "start": 707.11,
+   "end": 709.1
+  },
+  {
+   "line": 225,
+   "text": "No es una amenaza, es la tradición.",
+   "voStart": 709.22,
+   "voEnd": 711.05,
+   "expected": 2.45,
+   "start": 709.1,
+   "end": 711.5
+  },
+  {
+   "line": 226,
+   "text": "Y ahora, ajústate las correas, que cruzamos el mar.",
+   "voStart": 711.62,
+   "voEnd": 714.77,
+   "expected": 3.46,
+   "start": 711.5,
+   "end": 716.3
+  },
+  {
+   "line": 227,
+   "text": "Verano del año ciento veintiocho después de Cristo.",
+   "voStart": 716.42,
+   "voEnd": 719.18,
+   "expected": 2.98,
+   "start": 716.3,
+   "end": 719.62
+  },
+  {
+   "line": 228,
+   "text": "Estamos en Lambaesis, en la actual Argelia, en la base de una legión romana.",
+   "voStart": 719.74,
+   "voEnd": 724.14,
+   "expected": 4.52,
+   "start": 719.62,
+   "end": 724.64
+  },
+  {
+   "line": 229,
+   "text": "En el campo de entrenamiento hay un invitado especial.",
+   "voStart": 724.76,
+   "voEnd": 727.27,
+   "expected": 3.08,
+   "start": 724.64,
+   "end": 727.76
+  },
+  {
+   "line": 230,
+   "text": "El emperador Adriano ha venido a ver a sus tropas.",
+   "voStart": 727.88,
+   "voEnd": 730.54,
+   "expected": 2.82,
+   "start": 727.76,
+   "end": 731.03
+  },
+  {
+   "line": 231,
+   "text": "Y no se limita a saludar.",
+   "voStart": 731.15,
+   "voEnd": 732.39,
+   "expected": 1.7,
+   "start": 731.03,
+   "end": 732.79
+  },
+  {
+   "line": 232,
+   "text": "Observa los ejercicios y después habla a las unidades, una por una.",
+   "voStart": 732.91,
+   "voEnd": 737.37,
+   "expected": 3.88,
+   "start": 732.79,
+   "end": 737.88
+  },
+  {
+   "line": 233,
+   "text": "El ejército hizo grabar sus palabras en piedra.",
+   "voStart": 738.0,
+   "voEnd": 740.42,
+   "expected": 2.77,
+   "start": 737.88,
+   "end": 740.86
+  },
+  {
+   "line": 234,
+   "text": "Y una parte de aquella piedra ha llegado hasta nosotros.",
+   "voStart": 740.98,
+   "voEnd": 743.93,
+   "expected": 3.14,
+   "start": 740.86,
+   "end": 744.41
+  },
+  {
+   "line": 235,
+   "text": "¿Y qué había visto el emperador?",
+   "voStart": 744.53,
+   "voEnd": 746.08,
+   "expected": 2.02,
+   "start": 744.41,
+   "end": 746.54
+  },
+  {
+   "line": 236,
+   "text": "A unos hombres que habían levantado un muro en un solo día.",
+   "voStart": 746.66,
+   "voEnd": 749.92,
+   "expected": 3.19,
+   "start": 746.54,
+   "end": 750.39
+  },
+  {
+   "line": 237,
+   "text": "Otros, les dice, habrían repartido ese trabajo en varios.",
+   "voStart": 750.51,
+   "voEnd": 753.92,
+   "expected": 3.78,
+   "start": 750.39,
+   "end": 754.24
+  },
+  {
+   "line": 238,
+   "text": "Y no era un muro fácil.",
+   "voStart": 754.36,
+   "voEnd": 755.63,
+   "expected": 1.6,
+   "start": 754.24,
+   "end": 755.96
+  },
+  {
+   "line": 239,
+   "text": "Las piedras eran grandes, pesadas y desiguales.",
+   "voStart": 756.08,
+   "voEnd": 759.11,
+   "expected": 3.08,
+   "start": 755.96,
+   "end": 759.6
+  },
+  {
+   "line": 240,
+   "text": "También habían abierto un foso en una grava dura y áspera.",
+   "voStart": 759.72,
+   "voEnd": 762.53,
+   "expected": 3.19,
+   "start": 759.6,
+   "end": 763.04
+  },
+  {
+   "line": 241,
+   "text": "¿Y al terminar, a descansar?",
+   "voStart": 763.16,
+   "voEnd": 764.82,
+   "expected": 2.13,
+   "start": 763.04,
+   "end": 765.17
+  },
+  {
+   "line": 242,
+   "text": "No.",
+   "voStart": 765.29,
+   "voEnd": 765.62,
+   "expected": 0.8,
+   "start": 765.17,
+   "end": 766.02
+  },
+  {
+   "line": 243,
+   "text": "Volvieron deprisa al campamento, cogieron la comida y las armas y salieron otra vez, detrás de la caballería.",
+   "voStart": 766.14,
+   "voEnd": 771.99,
+   "expected": 6.06,
+   "start": 766.02,
+   "end": 772.31
+  },
+  {
+   "line": 244,
+   "text": "Primero albañiles.",
+   "voStart": 772.43,
+   "voEnd": 773.38,
+   "expected": 1.54,
+   "start": 772.31,
+   "end": 773.59
+  },
+  {
+   "line": 245,
+   "text": "Después soldados.",
+   "voStart": 773.71,
+   "voEnd": 774.98,
+   "expected": 1.49,
+   "start": 773.59,
+   "end": 775.43
+  },
+  {
+   "line": 246,
+   "text": "Eso era un buen día en el ejército romano.",
+   "voStart": 775.55,
+   "voEnd": 777.76,
+   "expected": 2.45,
+   "start": 775.43,
+   "end": 778.64
+  },
+  {
+   "line": 247,
+   "text": "Adriano, por cierto, también criticaba.",
+   "voStart": 778.76,
+   "voEnd": 781.08,
+   "expected": 3.03,
+   "start": 778.64,
+   "end": 781.48
+  },
+  {
+   "line": 248,
+   "text": "A una unidad le reprochó que cerraba las filas demasiado despacio.",
+   "voStart": 781.6,
+   "voEnd": 784.91,
+   "expected": 3.62,
+   "start": 781.48,
+   "end": 785.18
+  },
+  {
+   "line": 249,
+   "text": "Y eso también quedó grabado en la piedra.",
+   "voStart": 785.3,
+   "voEnd": 787.39,
+   "expected": 2.45,
+   "start": 785.18,
+   "end": 787.81
+  },
+  {
+   "line": 250,
+   "text": "Hay jefes que no olvidan nada.",
+   "voStart": 787.93,
+   "voEnd": 789.57,
+   "expected": 1.97,
+   "start": 787.81,
+   "end": 790.22
+  },
+  {
+   "line": 251,
+   "text": "Josefo lo había resumido unas décadas antes con una idea redonda.",
+   "voStart": 790.34,
+   "voEnd": 793.7,
+   "expected": 3.56,
+   "start": 790.22,
+   "end": 794.11
+  },
+  {
+   "line": 252,
+   "text": "Los ejercicios de los romanos eran batallas sin sangre.",
+   "voStart": 794.23,
+   "voEnd": 797.16,
+   "expected": 3.14,
+   "start": 794.11,
+   "end": 797.5
+  },
+  {
+   "line": 253,
+   "text": "Y sus batallas, ejercicios con sangre.",
+   "voStart": 797.62,
+   "voEnd": 800.19,
+   "expected": 2.66,
+   "start": 797.5,
+   "end": 801.02
+  },
+  {
+   "line": 254,
+   "text": "Y con esto podríamos terminar.",
+   "voStart": 801.14,
+   "voEnd": 802.7,
+   "expected": 2.02,
+   "start": 801.02,
+   "end": 803.09
+  },
+  {
+   "line": 255,
+   "text": "Roma entrenó, Roma venció y sus soldados nunca se cansaron.",
+   "voStart": 803.21,
+   "voEnd": 807.43,
+   "expected": 3.56,
+   "start": 803.09,
+   "end": 807.88
+  },
+  {
+   "line": 256,
+   "text": "Una historia perfecta.",
+   "voStart": 808.0,
+   "voEnd": 809.43,
+   "expected": 1.7,
+   "start": 807.88,
+   "end": 810.86
+  },
+  {
+   "line": 257,
+   "text": "Solo que no es verdad.",
+   "voStart": 810.98,
+   "voEnd": 812.85,
+   "expected": 1.6,
+   "start": 810.86,
+   "end": 814.43
+  },
+  {
+   "line": 258,
+   "text": "Volvamos al año catorce.",
+   "voStart": 814.55,
+   "voEnd": 816.11,
+   "expected": 1.75,
+   "start": 814.43,
+   "end": 816.46
+  },
+  {
+   "line": 259,
+   "text": "Acaba de morir el emperador Augusto.",
+   "voStart": 816.58,
+   "voEnd": 818.57,
+   "expected": 2.29,
+   "start": 816.46,
+   "end": 819.14
+  },
+  {
+   "line": 260,
+   "text": "Y en las fronteras del norte, junto al Danubio y junto al Rin, varias legiones hacen lo impensable.",
+   "voStart": 819.26,
+   "voEnd": 825.03,
+   "expected": 5.53,
+   "start": 819.14,
+   "end": 825.74
+  },
+  {
+   "line": 261,
+   "text": "Se niegan a obedecer.",
+   "voStart": 825.86,
+   "voEnd": 827.43,
+   "expected": 1.6,
+   "start": 825.74,
+   "end": 827.83
+  },
+  {
+   "line": 262,
+   "text": "El historiador Tácito nos deja oír sus quejas.",
+   "voStart": 827.95,
+   "voEnd": 830.7,
+   "expected": 2.71,
+   "start": 827.83,
+   "end": 831.43
+  },
+  {
+   "line": 263,
+   "text": "Llevan treinta años de campañas.",
+   "voStart": 831.55,
+   "voEnd": 833.74,
+   "expected": 2.13,
+   "start": 831.43,
+   "end": 834.24
+  },
+  {
+   "line": 264,
+   "text": "Algunos, cuarenta.",
+   "voStart": 834.36,
+   "voEnd": 835.7,
+   "expected": 1.81,
+   "start": 834.24,
+   "end": 836.35
+  },
+  {
+   "line": 265,
+   "text": "Tienen el pelo blanco.",
+   "voStart": 836.47,
+   "voEnd": 837.74,
+   "expected": 1.65,
+   "start": 836.35,
+   "end": 838.16
+  },
+  {
+   "line": 266,
+   "text": "Tienen el cuerpo lleno de heridas y de marcas de golpes.",
+   "voStart": 838.28,
+   "voEnd": 841.17,
+   "expected": 3.08,
+   "start": 838.16,
+   "end": 841.95
+  },
+  {
+   "line": 267,
+   "text": "Y cuando por fin los licencian, dicen, les dan como premio un pantano o una ladera estéril.",
+   "voStart": 842.07,
+   "voEnd": 848.64,
+   "expected": 5.16,
+   "start": 841.95,
+   "end": 849.71
+  },
+  {
+   "line": 268,
+   "text": "Había incluso un centurión al que llamaban «tráeme otra».",
+   "voStart": 849.83,
+   "voEnd": 852.92,
+   "expected": 3.14,
+   "start": 849.71,
+   "end": 853.59
+  },
+  {
+   "line": 269,
+   "text": "Porque cuando rompía la vara en la espalda de un soldado, pedía a gritos la siguiente.",
+   "voStart": 853.71,
+   "voEnd": 858.14,
+   "expected": 4.68,
+   "start": 853.59,
+   "end": 858.66
+  },
+  {
+   "line": 270,
+   "text": "Y luego otra más.",
+   "voStart": 858.78,
+   "voEnd": 860.05,
+   "expected": 1.38,
+   "start": 858.66,
+   "end": 860.88
+  },
+  {
+   "line": 271,
+   "text": "En el Danubio, los amotinados agarraron a un jefe del campamento, lo bajaron de su carro y lo cargaron con equipaje.",
+   "voStart": 861.0,
+   "voEnd": 867.22,
+   "expected": 6.27,
+   "start": 860.88,
+   "end": 867.83
+  },
+  {
+   "line": 272,
+   "text": "Lo hicieron caminar delante de todos.",
+   "voStart": 867.95,
+   "voEnd": 869.84,
+   "expected": 2.34,
+   "start": 867.83,
+   "end": 870.28
+  },
+  {
+   "line": 273,
+   "text": "Y le preguntaban, riéndose, si le gustaban los pesos y las marchas largas.",
+   "voStart": 870.4,
+   "voEnd": 874.94,
+   "expected": 4.47,
+   "start": 870.28,
+   "end": 875.32
+  },
+  {
+   "line": 274,
+   "text": "Ahí las tienes.",
+   "voStart": 875.44,
+   "voEnd": 876.41,
+   "expected": 1.33,
+   "start": 875.32,
+   "end": 876.86
+  },
+  {
+   "line": 275,
+   "text": "Las mulas de Mario, un siglo después, hablando por fin.",
+   "voStart": 876.98,
+   "voEnd": 880.44,
+   "expected": 3.62,
+   "start": 876.86,
+   "end": 880.94
+  },
+  {
+   "line": 276,
+   "text": "Y ahora, la mano.",
+   "voStart": 881.06,
+   "voEnd": 882.35,
+   "expected": 1.65,
+   "start": 880.94,
+   "end": 883.02
+  },
+  {
+   "line": 277,
+   "text": "En el Rin, Germánico, sobrino del nuevo emperador, llega al campamento para calmar a sus hombres.",
+   "voStart": 883.14,
+   "voEnd": 888.9,
+   "expected": 5.8,
+   "start": 883.02,
+   "end": 889.2
+  },
+  {
+   "line": 278,
+   "text": "Lo rodean.",
+   "voStart": 889.32,
+   "voEnd": 889.93,
+   "expected": 1.12,
+   "start": 889.2,
+   "end": 890.35
+  },
+  {
+   "line": 279,
+   "text": "Algunos le toman la mano, como si fueran a besarla.",
+   "voStart": 890.47,
+   "voEnd": 893.03,
+   "expected": 3.14,
+   "start": 890.35,
+   "end": 893.47
+  },
+  {
+   "line": 280,
+   "text": "Y en lugar de eso, se meten los dedos del general en la boca.",
+   "voStart": 893.59,
+   "voEnd": 896.91,
+   "expected": 3.46,
+   "start": 893.47,
+   "end": 897.37
+  },
+  {
+   "line": 281,
+   "text": "Quieren que toque sus encías.",
+   "voStart": 897.49,
+   "voEnd": 899.15,
+   "expected": 1.97,
+   "start": 897.37,
+   "end": 899.56
+  },
+  {
+   "line": 282,
+   "text": "No les quedan dientes.",
+   "voStart": 899.68,
+   "voEnd": 900.91,
+   "expected": 1.65,
+   "start": 899.56,
+   "end": 901.45
+  },
+  {
+   "line": 283,
+   "text": "Otros le enseñan los brazos y las piernas, torcidos por la edad.",
+   "voStart": 901.57,
+   "voEnd": 905.26,
+   "expected": 3.72,
+   "start": 901.45,
+   "end": 905.88
+  },
+  {
+   "line": 284,
+   "text": "Y los más veteranos le piden una sola cosa.",
+   "voStart": 906.0,
+   "voEnd": 908.52,
+   "expected": 2.5,
+   "start": 905.88,
+   "end": 908.97
+  },
+  {
+   "line": 285,
+   "text": "Descanso.",
+   "voStart": 909.09,
+   "voEnd": 909.71,
+   "expected": 1.12,
+   "start": 908.97,
+   "end": 910.13
+  },
+  {
+   "line": 286,
+   "text": "No morir allí, haciendo lo mismo de siempre.",
+   "voStart": 910.25,
+   "voEnd": 912.8,
+   "expected": 2.87,
+   "start": 910.13,
+   "end": 913.58
+  },
+  {
+   "line": 287,
+   "text": "Ese es el soldado que nunca se cansaba.",
+   "voStart": 913.7,
+   "voEnd": 916.16,
+   "expected": 2.34,
+   "start": 913.58,
+   "end": 916.64
+  },
+  {
+   "line": 288,
+   "text": "Para calmarlos se escribió a toda prisa una carta en nombre del emperador.",
+   "voStart": 916.76,
+   "voEnd": 920.34,
+   "expected": 3.93,
+   "start": 916.64,
+   "end": 920.63
+  },
+  {
+   "line": 289,
+   "text": "Prometía la licencia completa a los veinte años de servicio.",
+   "voStart": 920.75,
+   "voEnd": 923.85,
+   "expected": 3.35,
+   "start": 920.63,
+   "end": 925.12
+  },
+  {
+   "line": 290,
+   "text": "Entonces, ¿mentía Josefo?",
+   "voStart": 925.24,
+   "voEnd": 927.39,
+   "expected": 2.07,
+   "start": 925.12,
+   "end": 927.84
+  },
+  {
+   "line": 291,
+   "text": "No exactamente.",
+   "voStart": 927.96,
+   "voEnd": 929.14,
+   "expected": 1.38,
+   "start": 927.84,
+   "end": 929.51
+  },
+  {
+   "line": 292,
+   "text": "Josefo vio a las legiones en campaña, y quería explicar por qué era tan difícil vencerlas.",
+   "voStart": 929.63,
+   "voEnd": 934.66,
+   "expected": 4.89,
+   "start": 929.51,
+   "end": 934.93
+  },
+  {
+   "line": 293,
+   "text": "Lo que contó tenía una base real.",
+   "voStart": 935.05,
+   "voEnd": 936.91,
+   "expected": 2.07,
+   "start": 934.93,
+   "end": 937.35
+  },
+  {
+   "line": 294,
+   "text": "Pero era la parte que se veía desde fuera.",
+   "voStart": 937.47,
+   "voEnd": 939.52,
+   "expected": 2.45,
+   "start": 937.35,
+   "end": 939.85
+  },
+  {
+   "line": 295,
+   "text": "La verdad es menos mágica y mucho más interesante.",
+   "voStart": 939.97,
+   "voEnd": 943.11,
+   "expected": 2.87,
+   "start": 939.85,
+   "end": 943.93
+  },
+  {
+   "line": 296,
+   "text": "Roma nunca creó soldados que no se cansaran.",
+   "voStart": 944.05,
+   "voEnd": 946.51,
+   "expected": 2.61,
+   "start": 943.93,
+   "end": 946.86
+  },
+  {
+   "line": 297,
+   "text": "Creó soldados que sabían seguir estando cansados.",
+   "voStart": 946.98,
+   "voEnd": 949.8,
+   "expected": 2.92,
+   "start": 946.86,
+   "end": 950.26
+  },
+  {
+   "line": 298,
+   "text": "Lo logró con armas de madera que pesaban el doble, con un día de descanso bien puesto, con trigo, con tocino y con un compañero dispuesto a ocupar tu sitio.",
+   "voStart": 950.38,
+   "voEnd": 958.97,
+   "expected": 8.19,
+   "start": 950.26,
+   "end": 959.45
+  },
+  {
+   "line": 299,
+   "text": "Y cuando faltaban el descanso y el relevo, ni el mejor entrenamiento del mundo bastaba.",
+   "voStart": 959.57,
+   "voEnd": 964.13,
+   "expected": 4.79,
+   "start": 959.45,
+   "end": 964.63
+  },
+  {
+   "line": 300,
+   "text": "Quizá esa sea la lección que mejor ha envejecido.",
+   "voStart": 964.75,
+   "voEnd": 967.26,
+   "expected": 2.82,
+   "start": 964.63,
+   "end": 968.09
+  },
+  {
+   "line": 301,
+   "text": "Hasta una mula necesita parar.",
+   "voStart": 968.21,
+   "voEnd": 970.16,
+   "expected": 2.02,
+   "start": 968.09,
+   "end": 970.66
+  },
+  {
+   "line": 302,
+   "text": "Ahora cuéntanos tú.",
+   "voStart": 970.78,
+   "voEnd": 971.56,
+   "expected": 1.54,
+   "start": 970.66,
+   "end": 971.92
+  },
+  {
+   "line": 303,
+   "text": "¿Qué parte del entrenamiento te habría resultado más difícil?",
+   "voStart": 972.04,
+   "voEnd": 974.78,
+   "expected": 3.4,
+   "start": 971.92,
+   "end": 975.14
+  },
+  {
+   "line": 304,
+   "text": "¿El poste, la carrera con armadura o la cebada?",
+   "voStart": 975.26,
+   "voEnd": 978.23,
+   "expected": 2.92,
+   "start": 975.14,
+   "end": 978.65
+  },
+  {
+   "line": 305,
+   "text": "Te leemos en los comentarios.",
+   "voStart": 978.77,
+   "voEnd": 979.97,
+   "expected": 1.97,
+   "start": 978.65,
+   "end": 980.22
+  },
+  {
+   "line": 306,
+   "text": "En la descripción tienes todas las fuentes con sus enlaces.",
+   "voStart": 980.34,
+   "voEnd": 983.17,
+   "expected": 3.3,
+   "start": 980.22,
+   "end": 983.41
+  },
+  {
+   "line": 307,
+   "text": "Gracias por estar aquí.",
+   "voStart": 983.53,
+   "voEnd": 984.51,
+   "expected": 1.7,
+   "start": 983.41,
+   "end": 984.76
+  },
+  {
+   "line": 308,
+   "text": "Descansa un poco, que te lo has ganado.",
+   "voStart": 984.88,
+   "voEnd": 986.73,
+   "expected": 2.61,
+   "start": 984.76,
+   "end": 987.01
+  },
+  {
+   "line": 309,
+   "text": "Nos vemos en la próxima historia.",
+   "voStart": 987.13,
+   "voEnd": 988.52,
+   "expected": 2.13,
+   "start": 987.01,
+   "end": 988.67
+  }
+ ]
+}

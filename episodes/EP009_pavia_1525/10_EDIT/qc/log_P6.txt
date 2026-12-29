@@ -1,0 +1,16 @@
+still S089 c6 441.5 2.21
+still S090 sigue_luchando 443.7 6.75
+still S091 senores 450.5 4.04
+still S092 cae_rey 454.5 5.0
+still S093 se_lanzan 459.5 2.42
+still S094 urbieta 461.9 6.12
+still S095 davila 468.0 2.12
+still S096 pita 470.2 2.83
+still S097 frente_al_rey 473.0 4.5
+still S098 no_sabian 477.5 3.21
+still S099 lo_delataban 480.7 4.54
+still S100 manopla 485.2 4.25
+still S101 rendicion 489.5 5.08
+still S102 carta 494.6 4.54
+still S103 madre 499.1 6.17
+still S104 honor 505.3 3.25

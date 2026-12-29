@@ -1,0 +1,191 @@
+{
+  "note": "Proposed normalized keyframe specs, not .ffx or native presets. Times in seconds; adjust to scene and fps.",
+  "presets": [
+    {
+      "id": "POP",
+      "property": "scale_pct",
+      "keys": [
+        [
+          0,
+          0
+        ],
+        [
+          0.18,
+          108
+        ],
+        [
+          0.32,
+          100
+        ]
+      ],
+      "easing": "ease_out"
+    },
+    {
+      "id": "REACTION",
+      "property": "scale_pct",
+      "keys": [
+        [
+          0,
+          100
+        ],
+        [
+          0.18,
+          120
+        ],
+        [
+          0.55,
+          120
+        ],
+        [
+          0.85,
+          100
+        ]
+      ],
+      "easing": "ease_out"
+    },
+    {
+      "id": "IDLE",
+      "property": "position_y_px",
+      "keys": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          -2
+        ],
+        [
+          2,
+          0
+        ]
+      ],
+      "easing": "ease_in_out"
+    },
+    {
+      "id": "HEAD_TURN",
+      "property": "rotation_deg",
+      "keys": [
+        [
+          0,
+          0
+        ],
+        [
+          0.25,
+          8
+        ],
+        [
+          0.65,
+          0
+        ]
+      ],
+      "easing": "ease_in_out"
+    },
+    {
+      "id": "PUSH",
+      "property": "scale_pct",
+      "keys": [
+        [
+          0,
+          100
+        ],
+        [
+          4,
+          110
+        ]
+      ],
+      "easing": "ease_in_out"
+    },
+    {
+      "id": "MAP_REVEAL",
+      "property": "opacity_pct",
+      "keys": [
+        [
+          0,
+          0
+        ],
+        [
+          0.6,
+          70
+        ]
+      ],
+      "easing": "ease_in_out"
+    },
+    {
+      "id": "TEXT_POP",
+      "property": "scale_pct",
+      "keys": [
+        [
+          0,
+          85
+        ],
+        [
+          0.2,
+          105
+        ],
+        [
+          0.35,
+          100
+        ]
+      ],
+      "easing": "ease_out"
+    },
+    {
+      "id": "FADE",
+      "property": "opacity_pct",
+      "keys": [
+        [
+          0,
+          0
+        ],
+        [
+          0.35,
+          100
+        ]
+      ],
+      "easing": "linear"
+    },
+    {
+      "id": "SLIDE",
+      "property": "position_x_px",
+      "keys": [
+        [
+          0,
+          -220
+        ],
+        [
+          0.45,
+          0
+        ]
+      ],
+      "easing": "ease_out"
+    },
+    {
+      "id": "SHAKE",
+      "property": "position_x_px",
+      "keys": [
+        [
+          0,
+          0
+        ],
+        [
+          0.04,
+          6
+        ],
+        [
+          0.08,
+          -6
+        ],
+        [
+          0.12,
+          4
+        ],
+        [
+          0.16,
+          0
+        ]
+      ],
+      "easing": "linear"
+    }
+  ]
+}

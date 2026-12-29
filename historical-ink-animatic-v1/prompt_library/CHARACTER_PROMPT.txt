@@ -1,0 +1,16 @@
+Create a reusable historical 2D ink animatic character model sheet.
+
+Character ID: [ID]
+Name: [Name]
+Historical period/year: [Period]
+Region/culture: [Region]
+Role: [Role]
+Appearance: [Face, hair, beard, silhouette]
+Clothing: [Historically appropriate clothing]
+Accessories: [Accessories]
+Personality: [Traits]
+Distinctive identity markers: [2–4 features]
+
+Use organic charcoal ink outlines, subtle hand-drawn imperfections, restrained grayscale with selective muted sepia/indigo accents, simple expressive face, limited-animation-friendly body and limbs.
+
+Show front, three-quarter, side and back views. Keep identity, proportions, costume and palette identical across views. Transparent background, isolated elements, no text, no labels, no watermark.

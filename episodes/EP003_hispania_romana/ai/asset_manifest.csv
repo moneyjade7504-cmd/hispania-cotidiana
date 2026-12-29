@@ -1,0 +1,22 @@
+asset_id,file_raw,file_cut,type,part,description,model,credits,license_note,qc
+CHR_CESAR,raw/CHR_CESAR.jpg,cut/CHR_CESAR.png,character,P0;P8,Julio César 58 a.C. señalando,gpt_image_2_6 (vidIQ),12,AI-generated via vidIQ; check vidIQ terms,PASS
+CHR_CNEO_ESCIPION,raw/CHR_CNEO_ESCIPION.jpg,cut/CHR_CNEO_ESCIPION.png,character,P2,Cneo Cornelio Escipión 218 a.C. casco Montefortino,gpt_image_2_6 (vidIQ),12,idem,PASS
+CHR_ESCIPION_AFRICANO,raw/CHR_ESCIPION_AFRICANO.jpg,cut/CHR_ESCIPION_AFRICANO.png,character,P2,Escipión el Africano joven,gpt_image_2_6 (vidIQ),12,idem,PASS
+CHR_CATON,raw/CHR_CATON.jpg,cut/CHR_CATON.png,character,P4,Catón con carta sellada,gpt_image_2_6 (vidIQ),12,idem,PASS
+CHR_GRACO,raw/CHR_GRACO.jpg,cut/CHR_GRACO.png,character,P4,Tiberio Sempronio Graco toga praetexta,gpt_image_2_6 (vidIQ),12,idem,PASS (recortado con tolerancia baja)
+CHR_LUCULO,raw/CHR_LUCULO.jpg,cut/CHR_LUCULO.png,character,P5,Lúculo con bolsa de monedas,gpt_image_2_6 (vidIQ),12,idem,PASS
+CHR_CEPION,raw/CHR_CEPION.jpg,cut/CHR_CEPION.png,character,P6,Servilio Cepión ofreciendo soborno,gpt_image_2_6 (vidIQ),12,idem,PASS
+CHR_ESCIPION_EMILIANO,raw/CHR_ESCIPION_EMILIANO.jpg,cut/CHR_ESCIPION_EMILIANO.png,character,P7,Escipión Emiliano con plano de asedio,gpt_image_2_6 (vidIQ),12,idem,PASS
+CHR_SERTORIO,raw/CHR_SERTORIO.jpg,cut/CHR_SERTORIO.png,character,P8,Quinto Sertorio tuerto con tablilla,gpt_image_2_6 (vidIQ),12,idem,PASS
+CHR_POMPEYO,raw/CHR_POMPEYO.jpg,cut/CHR_POMPEYO.png,character,P8,Pompeyo brazos cruzados (mira de frente),gpt_image_2_6 (vidIQ),12,idem,PASS minor (pedido mirando a la izquierda; usar flip)
+CHR_AUGUSTO,raw/CHR_AUGUSTO.jpg,cut/CHR_AUGUSTO.png,character,P8,Augusto 26 a.C.,gpt_image_2_6 (vidIQ),12,idem,PASS
+CHR_TRAJANO,raw/CHR_TRAJANO.jpg,cut/CHR_TRAJANO.png,character,P9,Trajano con corona de laurel,gpt_image_2_6 (vidIQ),12,idem,PASS
+CHR_VIRIATO_LEADER,raw/CHR_VIRIATO_LEADER.jpg,cut/CHR_VIRIATO_LEADER.png,character,P6,Viriato caudillo con falcata y caetra,gpt_image_2_6 (vidIQ),12,idem,PASS (referencia de estilo)
+CHR_VIRIATO_PASTOR,raw/CHR_VIRIATO_PASTOR.jpg,cut/CHR_VIRIATO_PASTOR.png,character,P5;P6,Viriato pastor con cayado,gpt_image_2_6 (vidIQ),12,idem,PASS (misma cara que la referencia)
+SCN_VIRIATO_TIENDA,raw/SCN_VIRIATO_TIENDA.jpg,,scene,P6,Viriato dormido en la tienda; tres siluetas (sin violencia),gpt_image_2_6 (vidIQ),12,idem,PASS
+SCN_EMPORION_218,raw/SCN_EMPORION_218.jpg,,scene,P2,Desembarco en Emporion 218 a.C.,gpt_image_2_6 (vidIQ),12,idem,PASS
+SCN_ANIBAL_ELEFANTES,raw/SCN_ANIBAL_ELEFANTES.jpg,,scene,P2,Aníbal sale de Cartago Nova con elefantes,gpt_image_2_6 (vidIQ),12,idem,PASS
+SCN_NUMANCIA_ASEDIO,raw/SCN_NUMANCIA_ASEDIO.jpg,,scene,P7,Numancia y el cerco romano,gpt_image_2_6 (vidIQ),12,idem,PASS
+SCN_NUMANCIA_CAIDA,raw/SCN_NUMANCIA_CAIDA.jpg,,scene,P7,Caída de Numancia (sin violencia),gpt_image_2_6 (vidIQ),12,idem,PASS
+SCN_SENADO,raw/SCN_SENADO.jpg,,scene,P4;P7,Curia del Senado romano,gpt_image_2_6 (vidIQ),12,idem,PASS
+SCN_EMERITA,raw/SCN_EMERITA.jpg,,scene,P9,Emerita Augusta: puente sobre el Guadiana,gpt_image_2_6 (vidIQ),12,idem,PASS minor (anfiteatro posterior a 15 a.C.; no rotular año)

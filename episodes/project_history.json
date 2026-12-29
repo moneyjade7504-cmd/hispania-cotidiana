@@ -1,0 +1,1349 @@
+{
+  "projects": {
+    "EP007_castilla_1200": {
+      "status": "PLANNING_HISTORY_NOT_ASSET_APPROVAL",
+      "scenes": [
+        {
+          "cast_ids": [
+            "C32",
+            "C28"
+          ],
+          "environment_variant": "EP007_castilla_1200-E01-S0001",
+          "camera_id": 1
+        },
+        {
+          "cast_ids": [
+            "C090",
+            "C160"
+          ],
+          "environment_variant": "EP007_castilla_1200-E01-S0002",
+          "camera_id": 4
+        },
+        {
+          "cast_ids": [
+            "C07",
+            "C135"
+          ],
+          "environment_variant": "EP007_castilla_1200-E01-S0003",
+          "camera_id": 6
+        },
+        {
+          "cast_ids": [
+            "C074",
+            "C084"
+          ],
+          "environment_variant": "EP007_castilla_1200-E01-S0004",
+          "camera_id": 8
+        },
+        {
+          "cast_ids": [
+            "C119",
+            "C59"
+          ],
+          "environment_variant": "EP007_castilla_1200-E01-S0005",
+          "camera_id": 3
+        },
+        {
+          "cast_ids": [
+            "C071",
+            "C140"
+          ],
+          "environment_variant": "EP007_castilla_1200-E01-S0006",
+          "camera_id": 12
+        },
+        {
+          "cast_ids": [
+            "C072",
+            "C099"
+          ],
+          "environment_variant": "EP007_castilla_1200-E01-S0007",
+          "camera_id": 4
+        },
+        {
+          "cast_ids": [
+            "C40",
+            "C11"
+          ],
+          "environment_variant": "EP007_castilla_1200-E01-S0008",
+          "camera_id": 6
+        },
+        {
+          "cast_ids": [
+            "C159",
+            "C127"
+          ],
+          "environment_variant": "EP007_castilla_1200-E01-S0009",
+          "camera_id": 8
+        },
+        {
+          "cast_ids": [
+            "C15",
+            "C144"
+          ],
+          "environment_variant": "EP007_castilla_1200-E01-S0010",
+          "camera_id": 3
+        },
+        {
+          "cast_ids": [
+            "C30",
+            "C20"
+          ],
+          "environment_variant": "EP007_castilla_1200-E01-S0011",
+          "camera_id": 12
+        },
+        {
+          "cast_ids": [
+            "C079",
+            "C151"
+          ],
+          "environment_variant": "EP007_castilla_1200-E01-S0012",
+          "camera_id": 4
+        },
+        {
+          "cast_ids": [
+            "C48",
+            "C63"
+          ],
+          "environment_variant": "EP007_castilla_1200-E01-S0013",
+          "camera_id": 6
+        },
+        {
+          "cast_ids": [
+            "C39",
+            "C095"
+          ],
+          "environment_variant": "EP007_castilla_1200-E01-S0014",
+          "camera_id": 8
+        },
+        {
+          "cast_ids": [
+            "C148",
+            "C27"
+          ],
+          "environment_variant": "EP007_castilla_1200-E01-S0015",
+          "camera_id": 3
+        },
+        {
+          "cast_ids": [
+            "C134",
+            "C147"
+          ],
+          "environment_variant": "EP007_castilla_1200-E01-S0016",
+          "camera_id": 12
+        },
+        {
+          "cast_ids": [
+            "C38",
+            "C091"
+          ],
+          "environment_variant": "EP007_castilla_1200-E01-S0017",
+          "camera_id": 4
+        },
+        {
+          "cast_ids": [
+            "C142",
+            "C47"
+          ],
+          "environment_variant": "EP007_castilla_1200-E01-S0018",
+          "camera_id": 6
+        },
+        {
+          "cast_ids": [
+            "C60",
+            "C136"
+          ],
+          "environment_variant": "EP007_castilla_1200-E01-S0019",
+          "camera_id": 8
+        },
+        {
+          "cast_ids": [
+            "C04",
+            "C12"
+          ],
+          "environment_variant": "EP007_castilla_1200-E01-S0020",
+          "camera_id": 3
+        },
+        {
+          "cast_ids": [
+            "C158",
+            "C116"
+          ],
+          "environment_variant": "EP007_castilla_1200-E01-S0021",
+          "camera_id": 12
+        },
+        {
+          "cast_ids": [
+            "C35",
+            "C156"
+          ],
+          "environment_variant": "EP007_castilla_1200-E01-S0022",
+          "camera_id": 4
+        },
+        {
+          "cast_ids": [
+            "C114",
+            "C115"
+          ],
+          "environment_variant": "EP007_castilla_1200-E01-S0023",
+          "camera_id": 6
+        },
+        {
+          "cast_ids": [
+            "C50",
+            "C31"
+          ],
+          "environment_variant": "EP007_castilla_1200-E01-S0024",
+          "camera_id": 8
+        },
+        {
+          "cast_ids": [
+            "C080",
+            "C087"
+          ],
+          "environment_variant": "EP007_castilla_1200-E01-S0025",
+          "camera_id": 3
+        },
+        {
+          "cast_ids": [
+            "C082",
+            "C51"
+          ],
+          "environment_variant": "EP007_castilla_1200-E01-S0026",
+          "camera_id": 12
+        },
+        {
+          "cast_ids": [
+            "C118",
+            "C075"
+          ],
+          "environment_variant": "EP007_castilla_1200-E01-S0027",
+          "camera_id": 4
+        },
+        {
+          "cast_ids": [
+            "C56",
+            "C131"
+          ],
+          "environment_variant": "EP007_castilla_1200-E01-S0028",
+          "camera_id": 6
+        },
+        {
+          "cast_ids": [
+            "C146",
+            "C092"
+          ],
+          "environment_variant": "EP007_castilla_1200-E01-S0029",
+          "camera_id": 8
+        },
+        {
+          "cast_ids": [
+            "C123",
+            "C43"
+          ],
+          "environment_variant": "EP007_castilla_1200-E01-S0030",
+          "camera_id": 3
+        },
+        {
+          "cast_ids": [
+            "C108",
+            "C107"
+          ],
+          "environment_variant": "EP007_castilla_1200-E01-S0031",
+          "camera_id": 12
+        },
+        {
+          "cast_ids": [
+            "C100",
+            "C103"
+          ],
+          "environment_variant": "EP007_castilla_1200-E01-S0032",
+          "camera_id": 4
+        },
+        {
+          "cast_ids": [
+            "C138",
+            "C096"
+          ],
+          "environment_variant": "EP007_castilla_1200-E01-S0033",
+          "camera_id": 6
+        },
+        {
+          "cast_ids": [
+            "C23",
+            "C104"
+          ],
+          "environment_variant": "EP007_castilla_1200-E01-S0034",
+          "camera_id": 8
+        },
+        {
+          "cast_ids": [
+            "C067",
+            "C083"
+          ],
+          "environment_variant": "EP007_castilla_1200-E01-S0035",
+          "camera_id": 3
+        },
+        {
+          "cast_ids": [
+            "C102",
+            "C152"
+          ],
+          "environment_variant": "EP007_castilla_1200-E01-S0036",
+          "camera_id": 12
+        },
+        {
+          "cast_ids": [
+            "C36",
+            "C128"
+          ],
+          "environment_variant": "EP007_castilla_1200-E01-S0037",
+          "camera_id": 4
+        },
+        {
+          "cast_ids": [
+            "C02",
+            "C068"
+          ],
+          "environment_variant": "EP007_castilla_1200-E01-S0038",
+          "camera_id": 6
+        },
+        {
+          "cast_ids": [
+            "C076"
+          ],
+          "environment_variant": "EP007_castilla_1200-E05-S0039",
+          "camera_id": 20
+        },
+        {
+          "cast_ids": [
+            "C111"
+          ],
+          "environment_variant": "EP007_castilla_1200-E05-S0040",
+          "camera_id": 8
+        },
+        {
+          "cast_ids": [
+            "C094"
+          ],
+          "environment_variant": "EP007_castilla_1200-E05-S0041",
+          "camera_id": 3
+        },
+        {
+          "cast_ids": [
+            "C126"
+          ],
+          "environment_variant": "EP007_castilla_1200-E05-S0042",
+          "camera_id": 4
+        },
+        {
+          "cast_ids": [
+            "C26"
+          ],
+          "environment_variant": "EP007_castilla_1200-E05-S0043",
+          "camera_id": 6
+        },
+        {
+          "cast_ids": [
+            "C54"
+          ],
+          "environment_variant": "EP007_castilla_1200-E05-S0044",
+          "camera_id": 12
+        },
+        {
+          "cast_ids": [
+            "C122"
+          ],
+          "environment_variant": "EP007_castilla_1200-E05-S0045",
+          "camera_id": 8
+        },
+        {
+          "cast_ids": [
+            "C154"
+          ],
+          "environment_variant": "EP007_castilla_1200-E05-S0046",
+          "camera_id": 20
+        },
+        {
+          "cast_ids": [
+            "C078"
+          ],
+          "environment_variant": "EP007_castilla_1200-E05-S0047",
+          "camera_id": 13
+        },
+        {
+          "cast_ids": [
+            "C44"
+          ],
+          "environment_variant": "EP007_castilla_1200-E05-S0048",
+          "camera_id": 5
+        },
+        {
+          "cast_ids": [
+            "C24"
+          ],
+          "environment_variant": "EP007_castilla_1200-E05-S0049",
+          "camera_id": 4
+        },
+        {
+          "cast_ids": [
+            "C13"
+          ],
+          "environment_variant": "EP007_castilla_1200-E17-S0050",
+          "camera_id": 3
+        },
+        {
+          "cast_ids": [
+            "C18"
+          ],
+          "environment_variant": "EP007_castilla_1200-E17-S0051",
+          "camera_id": 6
+        },
+        {
+          "cast_ids": [
+            "C070"
+          ],
+          "environment_variant": "EP007_castilla_1200-E17-S0052",
+          "camera_id": 8
+        },
+        {
+          "cast_ids": [
+            "C34"
+          ],
+          "environment_variant": "EP007_castilla_1200-E17-S0053",
+          "camera_id": 12
+        },
+        {
+          "cast_ids": [
+            "C13"
+          ],
+          "environment_variant": "EP007_castilla_1200-E17-S0054",
+          "camera_id": 4
+        },
+        {
+          "cast_ids": [
+            "C58"
+          ],
+          "environment_variant": "EP007_castilla_1200-E17-S0055",
+          "camera_id": 3
+        },
+        {
+          "cast_ids": [
+            "C08"
+          ],
+          "environment_variant": "EP007_castilla_1200-E11-S0056",
+          "camera_id": 1
+        },
+        {
+          "cast_ids": [
+            "C120"
+          ],
+          "environment_variant": "EP007_castilla_1200-E11-S0057",
+          "camera_id": 6
+        },
+        {
+          "cast_ids": [
+            "C086"
+          ],
+          "environment_variant": "EP007_castilla_1200-E11-S0058",
+          "camera_id": 8
+        },
+        {
+          "cast_ids": [
+            "C088"
+          ],
+          "environment_variant": "EP007_castilla_1200-E11-S0059",
+          "camera_id": 4
+        },
+        {
+          "cast_ids": [
+            "C08"
+          ],
+          "environment_variant": "EP007_castilla_1200-E11-S0060",
+          "camera_id": 3
+        },
+        {
+          "cast_ids": [
+            "C46"
+          ],
+          "environment_variant": "EP007_castilla_1200-E11-S0061",
+          "camera_id": 12
+        },
+        {
+          "cast_ids": [
+            "C14"
+          ],
+          "environment_variant": "EP007_castilla_1200-E11-S0062",
+          "camera_id": 6
+        },
+        {
+          "cast_ids": [
+            "C110"
+          ],
+          "environment_variant": "EP007_castilla_1200-E11-S0063",
+          "camera_id": 8
+        },
+        {
+          "cast_ids": [
+            "C08"
+          ],
+          "environment_variant": "EP007_castilla_1200-E11-S0064",
+          "camera_id": 4
+        },
+        {
+          "cast_ids": [
+            "C150"
+          ],
+          "environment_variant": "EP007_castilla_1200-E11-S0065",
+          "camera_id": 3
+        },
+        {
+          "cast_ids": [
+            "C19"
+          ],
+          "environment_variant": "EP007_castilla_1200-E11-S0066",
+          "camera_id": 12
+        },
+        {
+          "cast_ids": [
+            "C06"
+          ],
+          "environment_variant": "EP007_castilla_1200-E11-S0067",
+          "camera_id": 6
+        },
+        {
+          "cast_ids": [
+            "C112"
+          ],
+          "environment_variant": "EP007_castilla_1200-E05-S0068",
+          "camera_id": 20
+        },
+        {
+          "cast_ids": [
+            "C42"
+          ],
+          "environment_variant": "EP007_castilla_1200-E05-S0069",
+          "camera_id": 4
+        },
+        {
+          "cast_ids": [
+            "C130"
+          ],
+          "environment_variant": "EP007_castilla_1200-E05-S0070",
+          "camera_id": 8
+        },
+        {
+          "cast_ids": [
+            "C124"
+          ],
+          "environment_variant": "EP007_castilla_1200-E05-S0071",
+          "camera_id": 3
+        },
+        {
+          "cast_ids": [
+            "C066"
+          ],
+          "environment_variant": "EP007_castilla_1200-E05-S0072",
+          "camera_id": 6
+        },
+        {
+          "cast_ids": [
+            "C155"
+          ],
+          "environment_variant": "EP007_castilla_1200-E05-S0073",
+          "camera_id": 12
+        },
+        {
+          "cast_ids": [
+            "C143"
+          ],
+          "environment_variant": "EP007_castilla_1200-E05-S0074",
+          "camera_id": 4
+        },
+        {
+          "cast_ids": [
+            "C106"
+          ],
+          "environment_variant": "EP007_castilla_1200-E05-S0075",
+          "camera_id": 20
+        },
+        {
+          "cast_ids": [
+            "C62"
+          ],
+          "environment_variant": "EP007_castilla_1200-E05-S0076",
+          "camera_id": 8
+        },
+        {
+          "cast_ids": [
+            "C16"
+          ],
+          "environment_variant": "EP007_castilla_1200-E05-S0077",
+          "camera_id": 6
+        },
+        {
+          "cast_ids": [
+            "C10"
+          ],
+          "environment_variant": "EP007_castilla_1200-E05-S0078",
+          "camera_id": 3
+        },
+        {
+          "cast_ids": [
+            "C64"
+          ],
+          "environment_variant": "EP007_castilla_1200-E04-S0079",
+          "camera_id": 4
+        },
+        {
+          "cast_ids": [
+            "C22"
+          ],
+          "environment_variant": "EP007_castilla_1200-E04-S0080",
+          "camera_id": 12
+        },
+        {
+          "cast_ids": [
+            "C55"
+          ],
+          "environment_variant": "EP007_castilla_1200-E04-S0081",
+          "camera_id": 8
+        },
+        {
+          "cast_ids": [
+            "C139"
+          ],
+          "environment_variant": "EP007_castilla_1200-E04-S0082",
+          "camera_id": 6
+        },
+        {
+          "cast_ids": [
+            "C52"
+          ],
+          "environment_variant": "EP007_castilla_1200-E04-S0083",
+          "camera_id": 3
+        },
+        {
+          "cast_ids": [
+            "C03"
+          ],
+          "environment_variant": "EP007_castilla_1200-E04-S0084",
+          "camera_id": 4
+        },
+        {
+          "cast_ids": [
+            "C098"
+          ],
+          "environment_variant": "EP007_castilla_1200-E04-S0085",
+          "camera_id": 12
+        },
+        {
+          "cast_ids": [
+            "C132"
+          ],
+          "environment_variant": "EP007_castilla_1200-E04-S0086",
+          "camera_id": 8
+        },
+        {
+          "cast_ids": [
+            "C54"
+          ],
+          "environment_variant": "EP007_castilla_1200-E04-S0087",
+          "camera_id": 6
+        },
+        {
+          "cast_ids": [
+            "C070"
+          ],
+          "environment_variant": "EP007_castilla_1200-E04-S0088",
+          "camera_id": 3
+        },
+        {
+          "cast_ids": [
+            "C59"
+          ],
+          "environment_variant": "EP007_castilla_1200-E04-S0089",
+          "camera_id": 4
+        },
+        {
+          "cast_ids": [
+            "C55"
+          ],
+          "environment_variant": "EP007_castilla_1200-E04-S0090",
+          "camera_id": 12
+        },
+        {
+          "cast_ids": [
+            "C084"
+          ],
+          "environment_variant": "EP007_castilla_1200-E05-S0091",
+          "camera_id": 20
+        },
+        {
+          "cast_ids": [
+            "C39"
+          ],
+          "environment_variant": "EP007_castilla_1200-E05-S0092",
+          "camera_id": 13
+        },
+        {
+          "cast_ids": [
+            "C155"
+          ],
+          "environment_variant": "EP007_castilla_1200-E05-S0093",
+          "camera_id": 6
+        },
+        {
+          "cast_ids": [
+            "C32"
+          ],
+          "environment_variant": "EP007_castilla_1200-E05-S0094",
+          "camera_id": 4
+        },
+        {
+          "cast_ids": [
+            "C102"
+          ],
+          "environment_variant": "EP007_castilla_1200-E05-S0095",
+          "camera_id": 8
+        },
+        {
+          "cast_ids": [
+            "C28"
+          ],
+          "environment_variant": "EP007_castilla_1200-E05-S0096",
+          "camera_id": 3
+        },
+        {
+          "cast_ids": [
+            "C147"
+          ],
+          "environment_variant": "EP007_castilla_1200-E05-S0097",
+          "camera_id": 12
+        },
+        {
+          "cast_ids": [
+            "C60"
+          ],
+          "environment_variant": "EP007_castilla_1200-E05-S0098",
+          "camera_id": 6
+        },
+        {
+          "cast_ids": [
+            "C107"
+          ],
+          "environment_variant": "EP007_castilla_1200-E05-S0099",
+          "camera_id": 4
+        },
+        {
+          "cast_ids": [
+            "C04"
+          ],
+          "environment_variant": "EP007_castilla_1200-E21-S0100",
+          "camera_id": 6
+        },
+        {
+          "cast_ids": [
+            "C50"
+          ],
+          "environment_variant": "EP007_castilla_1200-E21-S0101",
+          "camera_id": 8
+        },
+        {
+          "cast_ids": [
+            "C104"
+          ],
+          "environment_variant": "EP007_castilla_1200-E21-S0102",
+          "camera_id": 3
+        },
+        {
+          "cast_ids": [
+            "C143"
+          ],
+          "environment_variant": "EP007_castilla_1200-E21-S0103",
+          "camera_id": 12
+        },
+        {
+          "cast_ids": [
+            "C04"
+          ],
+          "environment_variant": "EP007_castilla_1200-E21-S0104",
+          "camera_id": 4
+        },
+        {
+          "cast_ids": [
+            "C41"
+          ],
+          "environment_variant": "EP007_castilla_1200-E08-S0105",
+          "camera_id": 6
+        },
+        {
+          "cast_ids": [
+            "C17"
+          ],
+          "environment_variant": "EP007_castilla_1200-E08-S0106",
+          "camera_id": 8
+        },
+        {
+          "cast_ids": [
+            "C15"
+          ],
+          "environment_variant": "EP007_castilla_1200-E09-S0107",
+          "camera_id": 19
+        },
+        {
+          "cast_ids": [
+            "C08"
+          ],
+          "environment_variant": "EP007_castilla_1200-E11-S0108",
+          "camera_id": 1
+        },
+        {
+          "cast_ids": [
+            "C150"
+          ],
+          "environment_variant": "EP007_castilla_1200-E11-S0109",
+          "camera_id": 3
+        },
+        {
+          "cast_ids": [
+            "C119"
+          ],
+          "environment_variant": "EP007_castilla_1200-E11-S0110",
+          "camera_id": 4
+        },
+        {
+          "cast_ids": [
+            "C135"
+          ],
+          "environment_variant": "EP007_castilla_1200-E11-S0111",
+          "camera_id": 6
+        },
+        {
+          "cast_ids": [
+            "C152"
+          ],
+          "environment_variant": "EP007_castilla_1200-E04-S0112",
+          "camera_id": 20
+        },
+        {
+          "cast_ids": [
+            "C130"
+          ],
+          "environment_variant": "EP007_castilla_1200-E04-S0113",
+          "camera_id": 8
+        },
+        {
+          "cast_ids": [
+            "C52"
+          ],
+          "environment_variant": "EP007_castilla_1200-E04-S0114",
+          "camera_id": 3
+        },
+        {
+          "cast_ids": [
+            "C094"
+          ],
+          "environment_variant": "EP007_castilla_1200-E04-S0115",
+          "camera_id": 4
+        },
+        {
+          "cast_ids": [
+            "C079"
+          ],
+          "environment_variant": "EP007_castilla_1200-E04-S0116",
+          "camera_id": 6
+        },
+        {
+          "cast_ids": [
+            "C02"
+          ],
+          "environment_variant": "EP007_castilla_1200-E05-S0117",
+          "camera_id": 20
+        },
+        {
+          "cast_ids": [
+            "C159"
+          ],
+          "environment_variant": "EP007_castilla_1200-E05-S0118",
+          "camera_id": 8
+        },
+        {
+          "cast_ids": [
+            "C158"
+          ],
+          "environment_variant": "EP007_castilla_1200-E05-S0119",
+          "camera_id": 3
+        },
+        {
+          "cast_ids": [
+            "C076"
+          ],
+          "environment_variant": "EP007_castilla_1200-E05-S0120",
+          "camera_id": 4
+        },
+        {
+          "cast_ids": [
+            "C140"
+          ],
+          "environment_variant": "EP007_castilla_1200-E05-S0121",
+          "camera_id": 6
+        },
+        {
+          "cast_ids": [
+            "C18"
+          ],
+          "environment_variant": "EP007_castilla_1200-E05-S0122",
+          "camera_id": 12
+        },
+        {
+          "cast_ids": [
+            "C074"
+          ],
+          "environment_variant": "EP007_castilla_1200-E05-S0123",
+          "camera_id": 20
+        },
+        {
+          "cast_ids": [
+            "C08"
+          ],
+          "environment_variant": "EP007_castilla_1200-E11-S0124",
+          "camera_id": 1
+        },
+        {
+          "cast_ids": [
+            "C35"
+          ],
+          "environment_variant": "EP007_castilla_1200-E11-S0125",
+          "camera_id": 4
+        },
+        {
+          "cast_ids": [
+            "C098"
+          ],
+          "environment_variant": "EP007_castilla_1200-E11-S0126",
+          "camera_id": 6
+        },
+        {
+          "cast_ids": [
+            "C075"
+          ],
+          "environment_variant": "EP007_castilla_1200-E11-S0127",
+          "camera_id": 8
+        },
+        {
+          "cast_ids": [
+            "C08"
+          ],
+          "environment_variant": "EP007_castilla_1200-E11-S0128",
+          "camera_id": 3
+        },
+        {
+          "cast_ids": [
+            "C099"
+          ],
+          "environment_variant": "EP007_castilla_1200-E11-S0129",
+          "camera_id": 12
+        },
+        {
+          "cast_ids": [
+            "C14"
+          ],
+          "environment_variant": "EP007_castilla_1200-E11-S0130",
+          "camera_id": 4
+        },
+        {
+          "cast_ids": [
+            "C071"
+          ],
+          "environment_variant": "EP007_castilla_1200-E11-S0131",
+          "camera_id": 6
+        },
+        {
+          "cast_ids": [
+            "C08"
+          ],
+          "environment_variant": "EP007_castilla_1200-E11-S0132",
+          "camera_id": 8
+        },
+        {
+          "cast_ids": [
+            "C46"
+          ],
+          "environment_variant": "EP007_castilla_1200-E11-S0133",
+          "camera_id": 3
+        },
+        {
+          "cast_ids": [
+            "C110"
+          ],
+          "environment_variant": "EP007_castilla_1200-E11-S0134",
+          "camera_id": 12
+        },
+        {
+          "cast_ids": [
+            "C092"
+          ],
+          "environment_variant": "EP007_castilla_1200-E11-S0135",
+          "camera_id": 4
+        },
+        {
+          "cast_ids": [
+            "C08"
+          ],
+          "environment_variant": "EP007_castilla_1200-E11-S0136",
+          "camera_id": 6
+        },
+        {
+          "cast_ids": [
+            "C160"
+          ],
+          "environment_variant": "EP007_castilla_1200-E11-S0137",
+          "camera_id": 8
+        },
+        {
+          "cast_ids": [
+            "C096"
+          ],
+          "environment_variant": "EP007_castilla_1200-E11-S0138",
+          "camera_id": 3
+        },
+        {
+          "cast_ids": [
+            "C16"
+          ],
+          "environment_variant": "EP007_castilla_1200-E11-S0139",
+          "camera_id": 12
+        },
+        {
+          "cast_ids": [
+            "C08"
+          ],
+          "environment_variant": "EP007_castilla_1200-E11-S0140",
+          "camera_id": 1
+        },
+        {
+          "cast_ids": [
+            "C106"
+          ],
+          "environment_variant": "EP007_castilla_1200-E11-S0141",
+          "camera_id": 4
+        },
+        {
+          "cast_ids": [
+            "C111"
+          ],
+          "environment_variant": "EP007_castilla_1200-E11-S0142",
+          "camera_id": 6
+        },
+        {
+          "cast_ids": [
+            "C03"
+          ],
+          "environment_variant": "EP007_castilla_1200-E05-S0143",
+          "camera_id": 20
+        },
+        {
+          "cast_ids": [
+            "C066"
+          ],
+          "environment_variant": "EP007_castilla_1200-E05-S0144",
+          "camera_id": 8
+        },
+        {
+          "cast_ids": [
+            "C26"
+          ],
+          "environment_variant": "EP007_castilla_1200-E05-S0145",
+          "camera_id": 3
+        },
+        {
+          "cast_ids": [
+            "C36"
+          ],
+          "environment_variant": "EP007_castilla_1200-E05-S0146",
+          "camera_id": 4
+        },
+        {
+          "cast_ids": [
+            "C089",
+            "C11"
+          ],
+          "environment_variant": "EP007_castilla_1200-E19-S0147",
+          "camera_id": 13
+        },
+        {
+          "cast_ids": [
+            "C121",
+            "C156"
+          ],
+          "environment_variant": "EP007_castilla_1200-E19-S0148",
+          "camera_id": 6
+        },
+        {
+          "cast_ids": [
+            "C153",
+            "C088"
+          ],
+          "environment_variant": "EP007_castilla_1200-E19-S0149",
+          "camera_id": 8
+        },
+        {
+          "cast_ids": [
+            "C133",
+            "C07"
+          ],
+          "environment_variant": "EP007_castilla_1200-E02-S0150",
+          "camera_id": 2
+        },
+        {
+          "cast_ids": [
+            "C141",
+            "C068"
+          ],
+          "environment_variant": "EP007_castilla_1200-E02-S0151",
+          "camera_id": 4
+        },
+        {
+          "cast_ids": [
+            "C157",
+            "C136"
+          ],
+          "environment_variant": "EP007_castilla_1200-E02-S0152",
+          "camera_id": 3
+        },
+        {
+          "cast_ids": [
+            "C093",
+            "C20"
+          ],
+          "environment_variant": "EP007_castilla_1200-E02-S0153",
+          "camera_id": 6
+        },
+        {
+          "cast_ids": [
+            "C49",
+            "C091"
+          ],
+          "environment_variant": "EP007_castilla_1200-E02-S0154",
+          "camera_id": 8
+        },
+        {
+          "cast_ids": [
+            "C129",
+            "C115"
+          ],
+          "environment_variant": "EP007_castilla_1200-E02-S0155",
+          "camera_id": 12
+        },
+        {
+          "cast_ids": [
+            "C125",
+            "C43"
+          ],
+          "environment_variant": "EP007_castilla_1200-E02-S0156",
+          "camera_id": 4
+        },
+        {
+          "cast_ids": [
+            "C077",
+            "C128"
+          ],
+          "environment_variant": "EP007_castilla_1200-E02-S0157",
+          "camera_id": 3
+        },
+        {
+          "cast_ids": [
+            "C101",
+            "C24"
+          ],
+          "environment_variant": "EP007_castilla_1200-E02-S0158",
+          "camera_id": 6
+        },
+        {
+          "cast_ids": [
+            "C149",
+            "C067"
+          ],
+          "environment_variant": "EP007_castilla_1200-E02-S0159",
+          "camera_id": 8
+        },
+        {
+          "cast_ids": [
+            "C085",
+            "C56"
+          ],
+          "environment_variant": "EP007_castilla_1200-E02-S0160",
+          "camera_id": 12
+        },
+        {
+          "cast_ids": [
+            "C25",
+            "C124"
+          ],
+          "environment_variant": "EP007_castilla_1200-E02-S0161",
+          "camera_id": 4
+        },
+        {
+          "cast_ids": [
+            "C109",
+            "C148"
+          ],
+          "environment_variant": "EP007_castilla_1200-E02-S0162",
+          "camera_id": 3
+        },
+        {
+          "cast_ids": [
+            "C097",
+            "C23"
+          ],
+          "environment_variant": "EP007_castilla_1200-E02-S0163",
+          "camera_id": 6
+        },
+        {
+          "cast_ids": [
+            "C117",
+            "C48"
+          ],
+          "environment_variant": "EP007_castilla_1200-E02-S0164",
+          "camera_id": 8
+        },
+        {
+          "cast_ids": [
+            "C069",
+            "C12"
+          ],
+          "environment_variant": "EP007_castilla_1200-E02-S0165",
+          "camera_id": 12
+        },
+        {
+          "cast_ids": [
+            "C065",
+            "C51"
+          ],
+          "environment_variant": "EP007_castilla_1200-E02-S0166",
+          "camera_id": 4
+        },
+        {
+          "cast_ids": [
+            "C49",
+            "C44"
+          ],
+          "environment_variant": "EP007_castilla_1200-E02-S0167",
+          "camera_id": 3
+        },
+        {
+          "cast_ids": [
+            "C085",
+            "C100"
+          ],
+          "environment_variant": "EP007_castilla_1200-E02-S0168",
+          "camera_id": 6
+        },
+        {
+          "cast_ids": [
+            "C101",
+            "C144"
+          ],
+          "environment_variant": "EP007_castilla_1200-E02-S0169",
+          "camera_id": 8
+        },
+        {
+          "cast_ids": [
+            "C087",
+            "C103"
+          ],
+          "environment_variant": "EP007_castilla_1200-E02-S0170",
+          "camera_id": 12
+        },
+        {
+          "cast_ids": [
+            "C151",
+            "C63"
+          ],
+          "environment_variant": "EP007_castilla_1200-E02-S0171",
+          "camera_id": 4
+        },
+        {
+          "cast_ids": [
+            "C065",
+            "C116"
+          ],
+          "environment_variant": "EP007_castilla_1200-E02-S0172",
+          "camera_id": 3
+        },
+        {
+          "cast_ids": [
+            "C141",
+            "C27"
+          ],
+          "environment_variant": "EP007_castilla_1200-E02-S0173",
+          "camera_id": 6
+        },
+        {
+          "cast_ids": [
+            "C069",
+            "C083"
+          ],
+          "environment_variant": "EP007_castilla_1200-E02-S0174",
+          "camera_id": 8
+        },
+        {
+          "cast_ids": [
+            "C133",
+            "C123"
+          ],
+          "environment_variant": "EP007_castilla_1200-E02-S0175",
+          "camera_id": 12
+        },
+        {
+          "cast_ids": [
+            "C077",
+            "C31"
+          ],
+          "environment_variant": "EP007_castilla_1200-E02-S0176",
+          "camera_id": 4
+        },
+        {
+          "cast_ids": [
+            "C30",
+            "C47"
+          ],
+          "environment_variant": "EP007_castilla_1200-E02-S0177",
+          "camera_id": 3
+        },
+        {
+          "cast_ids": [
+            "C097",
+            "C64"
+          ],
+          "environment_variant": "EP007_castilla_1200-E02-S0178",
+          "camera_id": 6
+        },
+        {
+          "cast_ids": [
+            "C19",
+            "C112"
+          ],
+          "environment_variant": "EP007_castilla_1200-E02-S0179",
+          "camera_id": 8
+        },
+        {
+          "cast_ids": [
+            "C25",
+            "C080"
+          ],
+          "environment_variant": "EP007_castilla_1200-E02-S0180",
+          "camera_id": 12
+        },
+        {
+          "cast_ids": [
+            "C109",
+            "C120"
+          ],
+          "environment_variant": "EP007_castilla_1200-E02-S0181",
+          "camera_id": 4
+        }
+      ]
+    }
+  }
+}

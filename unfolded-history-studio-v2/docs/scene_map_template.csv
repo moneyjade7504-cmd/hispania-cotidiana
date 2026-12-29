@@ -1,0 +1,2 @@
+scene_id,start_sec,end_sec,narration_es,claim_ids,mode,character_ids,outfit_version,location,year,background,framing,emotion,speaker,gesture,camera,overlay_es,sfx,music,source_license,qc
+S001,0,2.5,REPLACE_WITH_EXACT_SRT,CLAIM_001,character,CHAR_001,V1,verified_location,verified_year,BG_001,medium,serious,CHAR_001,1,zoom,REPLACE,,,REPLACE,pending

@@ -1,0 +1,21 @@
+﻿fact_id;claim_es;source_ids;status;note
+F01;La nao San Pedro salió de Cebú el 1 de junio de 1565 con Urdaneta a bordo.;SRC03;SRC05;CONFIRMED_MAJORITY;Una fuente da 9 de junio; la mayoría da 1 de junio.
+F02;Llegó a Acapulco el 8 de octubre de 1565.;SRC03;SRC05;CONFIRMED_MAJORITY;New Advent da 3 de octubre. No se dice la fecha de llegada en la narración del piloto.
+F03;Ruta: hacia el norte, cerca de la latitud de Japón, luego al este hasta la costa de California y al sur hasta Acapulco.;SRC03;SRC05;CONFIRMED;
+F04;Intentos fallidos de regreso: Trinidad 1522, Saavedra 1528 y 1529, Bernardo de la Torre 1543, Ortiz de Retes 1545.;SRC01;CONFIRMED;Trinidad volvió a las Molucas (no se hundió en el intento).
+F05;Felipe II ordenó la expedición y quiso que Urdaneta participara; Luis de Velasco, virrey, la organizó.;SRC01;SRC04;PARTIAL;La fecha 1559 de la real cédula NO quedó confirmada en la búsqueda → narración dice 'hacia 1559'. Verificar en SRC04 antes de grabar.
+F06;Urdaneta no fue jefe; el mando lo tuvo Miguel López de Legazpi, guipuzcoano.;SRC01;SRC05;CONFIRMED;
+F07;La flota zarpó del puerto de la Navidad (actual Jalisco) en noviembre de 1564.;SRC02;DISPUTED_DETAIL;Día 19, 20 o 21 según la fuente; nº de naves 4 o 5 (pataches). Narración evita día y número.
+F08;Llegaron a Filipinas en unos tres meses (febrero de 1565).;SRC01;UNVERIFIED;Verificar fecha de llegada a Samar antes de grabar.
+F09;Urdaneta: nacido en Gipuzkoa (Ordizia) c. 1508; con la expedición de Loaísa (1525) pasó casi diez años en las Molucas; agustino en México hacia 1553.;SRC05;SRC06;CONFIRMED_TERTIARY;Confirmar en fuente secundaria.
+F10;El comercio del Galeón de Manila duró de 1565 a 1815 (~250 años).;SRC07;CONFIRMED_TERTIARY;
+F11;Alonso de Arellano, en el patache San Lucas, llegó a Nueva España antes que Urdaneta (agosto 1565).;SRC05;UNVERIFIED;No se menciona en el piloto; tratar en capítulo 2 como 'disputa de prioridad' con lenguaje neutral.
+
+source_id;title;url;kind;access
+SRC01;O.H.K. Spate, The Spanish Lake, ch.4 (ANU Press) — Saavedra; Grijalva & Villalobos; Legazpi & Urdaneta;https://press-files.anu.edu.au/downloads/press/p66561/pdf/c04.pdf;secondary, academic;SEARCH_SUMMARY_ONLY — full text not yet read
+SRC02;Historia Mexicana (El Colegio de México) — artículo sobre la partida de Legazpi desde la Navidad;https://historiamexicana.colmex.mx/index.php/RHM/article/download/1016/907/1213;secondary, academic;SEARCH_SUMMARY_ONLY
+SRC03;Cuadernos del Instituto de Historia y Cultura Naval nº 84, cap. 4 (Armada Española);https://armada.defensa.gob.es/archivo/mardigitalrevistas/cuadernosihcn/84cuaderno/cap04.pdf;secondary, naval history;SEARCH_SUMMARY_ONLY
+SRC04;Blair & Robertson, The Philippine Islands 1493–1803, vol. 2 (documentos de la expedición de Legazpi);https://www.gutenberg.org/cache/epub/13280/pg13280.html;primary documents in translation;NOT_READ — to consult for dates and the 1559 royal order
+SRC05;Andrés de Urdaneta (enciclopedia);https://www.wikipedia.com/wiki/Andres_Urdaneta;tertiary;SEARCH_SUMMARY_ONLY — orientation only
+SRC06;Loaísa expedition (enciclopedia);https://en.wikipedia.com/wiki/Loaisa_Expedition;tertiary;SEARCH_SUMMARY_ONLY — orientation only
+SRC07;Manila galleon (enciclopedia);https://wikiwand.com/en/Manila_galleon;tertiary;SEARCH_SUMMARY_ONLY — orientation only

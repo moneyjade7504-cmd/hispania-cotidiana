@@ -1,0 +1,1642 @@
+[
+{
+"t": 0.0,
+"file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/whoosh.wav",
+"db": -16
+},
+{
+"t": 0.4,
+"file": "sfx/clack.wav",
+"db": -8
+},
+{
+"t": 2.5,
+"file": "sfx/wind.wav",
+"db": -16
+},
+{
+"t": 2.6,
+"file": "sfx/tramp.wav",
+"db": -14
+},
+{
+"t": 5.6,
+"file": "sfx/swell.wav",
+"db": -20
+},
+{
+"t": 8.65,
+"file": "sfx/cloth.wav",
+"db": -16
+},
+{
+"t": 11.0,
+"file": "sfx/surf.wav",
+"db": -14
+},
+{
+"t": 12.8,
+"file": "sfx/splash.wav",
+"db": -12
+},
+{
+"t": 13.4,
+"file": "sfx/splash.wav",
+"db": -13
+},
+{
+"t": 14.0,
+"file": "sfx/splash.wav",
+"db": -12
+},
+{
+"t": 15.3,
+"file": "sfx/swell.wav",
+"db": -20
+},
+{
+"t": 19.8,
+"file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/tick.wav",
+"db": -14
+},
+{
+"t": 20.45,
+"file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/tick.wav",
+"db": -14
+},
+{
+"t": 21.25,
+"file": "sfx/clack.wav",
+"db": -16
+},
+{
+"t": 21.57,
+"file": "sfx/clack.wav",
+"db": -16
+},
+{
+"t": 21.89,
+"file": "sfx/clack.wav",
+"db": -16
+},
+{
+"t": 22.21,
+"file": "sfx/clack.wav",
+"db": -16
+},
+{
+"t": 22.53,
+"file": "sfx/clack.wav",
+"db": -16
+},
+{
+"t": 22.85,
+"file": "sfx/clack.wav",
+"db": -16
+},
+{
+"t": 25.2,
+"file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/thud.wav",
+"db": -9
+},
+{
+"t": 26.6,
+"file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/thud.wav",
+"db": -9
+},
+{
+"t": 27.4,
+"file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/thud.wav",
+"db": -9
+},
+{
+"t": 32.0,
+"file": "sfx/room.wav",
+"db": -14
+},
+{
+"t": 35.3,
+"file": "sfx/wind.wav",
+"db": -16
+},
+{
+"t": 38.9,
+"file": "sfx/cloth.wav",
+"db": -10
+},
+{
+"t": 40.05,
+"file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/thud.wav",
+"db": -8
+},
+{
+"t": 41.85,
+"file": "sfx/cloth.wav",
+"db": -12
+},
+{
+"t": 43.4,
+"file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/steam.wav",
+"db": -18
+},
+{
+"t": 45.0,
+"file": "sfx/wind.wav",
+"db": -14
+},
+{
+"t": 47.85,
+"file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/tick.wav",
+"db": -14
+},
+{
+"t": 48.2,
+"file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/tick.wav",
+"db": -14
+},
+{
+"t": 49.6,
+"file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/thud.wav",
+"db": -10
+},
+{
+"t": 49.88,
+"file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/thud.wav",
+"db": -10
+},
+{
+"t": 50.16,
+"file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/thud.wav",
+"db": -10
+},
+{
+"t": 50.44,
+"file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/thud.wav",
+"db": -10
+},
+{
+"t": 50.72,
+"file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/thud.wav",
+"db": -8
+},
+{
+"t": 51.3,
+"file": "sfx/room.wav",
+"db": -16
+},
+{
+"t": 53.9,
+"file": "sfx/scrape.wav",
+"db": -10
+},
+{
+"t": 55.6,
+"file": "sfx/wind.wav",
+"db": -18
+},
+{
+"t": 55.8,
+"file": "sfx/swell.wav",
+"db": -16
+},
+{
+"t": 61.55,
+"file": "sfx/wind.wav",
+"db": -21
+},
+{
+"t": 61.55,
+"file": "sfx/surf.wav",
+"db": -16
+},
+{
+"t": 61.65,
+"file": "sfx/clack.wav",
+"db": -18
+},
+{
+"t": 65.04,
+"file": "sfx/cloth.wav",
+"db": -22
+},
+{
+"t": 65.34,
+"file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/tick.wav",
+"db": -16
+},
+{
+"t": 68.42,
+"file": "sfx/wind.wav",
+"db": -21
+},
+{
+"t": 68.42,
+"file": "sfx/surf.wav",
+"db": -16
+},
+{
+"t": 68.42,
+"file": "sfx/surf.wav",
+"db": -16
+},
+{
+"t": 73.1,
+"file": "sfx/room.wav",
+"db": -20
+},
+{
+"t": 75.78,
+"file": "sfx/wind.wav",
+"db": -21
+},
+{
+"t": 79.58,
+"file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/thud.wav",
+"db": -9
+},
+{
+"t": 80.94,
+"file": "sfx/wind.wav",
+"db": -18
+},
+{
+"t": 81.04,
+"file": "sfx/tramp.wav",
+"db": -17
+},
+{
+"t": 81.24,
+"file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/boom.wav",
+"db": -22
+},
+{
+"t": 84.74,
+"file": "sfx/cloth.wav",
+"db": -22
+},
+{
+"t": 85.14,
+"file": "sfx/swell.wav",
+"db": -22
+},
+{
+"t": 85.94,
+"file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/tick.wav",
+"db": -20
+},
+{
+"t": 90.64,
+"file": "sfx/wind.wav",
+"db": -17
+},
+{
+"t": 91.04,
+"file": "sfx/clack.wav",
+"db": -22
+},
+{
+"t": 91.94,
+"file": "sfx/clack.wav",
+"db": -22
+},
+{
+"t": 92.84,
+"file": "sfx/clack.wav",
+"db": -22
+},
+{
+"t": 93.74,
+"file": "sfx/clack.wav",
+"db": -22
+},
+{
+"t": 94.64,
+"file": "sfx/clack.wav",
+"db": -22
+},
+{
+"t": 95.54,
+"file": "sfx/clack.wav",
+"db": -22
+},
+{
+"t": 96.72,
+"file": "sfx/wind.wav",
+"db": -21
+},
+{
+"t": 96.82,
+"file": "sfx/tramp.wav",
+"db": -17
+},
+{
+"t": 97.02,
+"file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/boom.wav",
+"db": -22
+},
+{
+"t": 97.02,
+"file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/boom.wav",
+"db": -22
+},
+{
+"t": 100.51,
+"file": "sfx/cloth.wav",
+"db": -22
+},
+{
+"t": 100.71,
+"file": "sfx/cloth.wav",
+"db": -18
+},
+{
+"t": 101.11,
+"file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/thud.wav",
+"db": -9
+},
+{
+"t": 102.01,
+"file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/thud.wav",
+"db": -9
+},
+{
+"t": 102.91,
+"file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/thud.wav",
+"db": -9
+},
+{
+"t": 104.48,
+"file": "sfx/wind.wav",
+"db": -18
+},
+{
+"t": 104.58,
+"file": "sfx/tramp.wav",
+"db": -17
+},
+{
+"t": 108.53,
+"file": "sfx/room.wav",
+"db": -20
+},
+{
+"t": 115.9,
+"file": "sfx/wind.wav",
+"db": -19
+},
+{
+"t": 116.0,
+"file": "sfx/tramp.wav",
+"db": -17
+},
+{
+"t": 116.0,
+"file": "sfx/clack.wav",
+"db": -18
+},
+{
+"t": 120.72,
+"file": "sfx/cloth.wav",
+"db": -22
+},
+{
+"t": 120.82,
+"file": "sfx/clack.wav",
+"db": -18
+},
+{
+"t": 121.12,
+"file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/thud.wav",
+"db": -16
+},
+{
+"t": 123.32,
+"file": "sfx/cloth.wav",
+"db": -18
+},
+{
+"t": 127.74,
+"file": "sfx/surf.wav",
+"db": -20
+},
+{
+"t": 132.47,
+"file": "sfx/cloth.wav",
+"db": -22
+},
+{
+"t": 132.77,
+"file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/tick.wav",
+"db": -16
+},
+{
+"t": 138.37,
+"file": "sfx/wind.wav",
+"db": -21
+},
+{
+"t": 138.37,
+"file": "sfx/surf.wav",
+"db": -16
+},
+{
+"t": 138.37,
+"file": "sfx/surf.wav",
+"db": -16
+},
+{
+"t": 142.59,
+"file": "sfx/cloth.wav",
+"db": -22
+},
+{
+"t": 142.69,
+"file": "sfx/clack.wav",
+"db": -18
+},
+{
+"t": 144.19,
+"file": "sfx/swell.wav",
+"db": -22
+},
+{
+"t": 144.99,
+"file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/tick.wav",
+"db": -20
+},
+{
+"t": 145.89,
+"file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/tick.wav",
+"db": -20
+},
+{
+"t": 147.99,
+"file": "sfx/swell.wav",
+"db": -22
+},
+{
+"t": 148.59,
+"file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/tick.wav",
+"db": -20
+},
+{
+"t": 149.39,
+"file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/tick.wav",
+"db": -20
+},
+{
+"t": 152.51,
+"file": "sfx/room.wav",
+"db": -15
+},
+{
+"t": 154.66,
+"file": "sfx/wind.wav",
+"db": -22
+},
+{
+"t": 154.76,
+"file": "sfx/tramp.wav",
+"db": -17
+},
+{
+"t": 158.2,
+"file": "sfx/cloth.wav",
+"db": -22
+},
+{
+"t": 160.23,
+"file": "sfx/cloth.wav",
+"db": -22
+},
+{
+"t": 160.43,
+"file": "sfx/swell.wav",
+"db": -22
+},
+{
+"t": 163.74,
+"file": "sfx/cloth.wav",
+"db": -22
+},
+{
+"t": 164.14,
+"file": "sfx/swell.wav",
+"db": -22
+},
+{
+"t": 165.34,
+"file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/tick.wav",
+"db": -20
+},
+{
+"t": 171.74,
+"file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/thud.wav",
+"db": -8
+},
+{
+"t": 174.2,
+"file": "sfx/wind.wav",
+"db": -16
+},
+{
+"t": 174.3,
+"file": "sfx/tramp.wav",
+"db": -17
+},
+{
+"t": 177.82,
+"file": "sfx/wind.wav",
+"db": -19
+},
+{
+"t": 183.2,
+"file": "sfx/cloth.wav",
+"db": -22
+},
+{
+"t": 183.7,
+"file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/tick.wav",
+"db": -20
+},
+{
+"t": 185.2,
+"file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/tick.wav",
+"db": -20
+},
+{
+"t": 186.8,
+"file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/tick.wav",
+"db": -20
+},
+{
+"t": 188.6,
+"file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/tick.wav",
+"db": -20
+},
+{
+"t": 190.55,
+"file": "sfx/wind.wav",
+"db": -21
+},
+{
+"t": 194.39,
+"file": "sfx/wind.wav",
+"db": -17
+},
+{
+"t": 194.49,
+"file": "sfx/tramp.wav",
+"db": -17
+},
+{
+"t": 199.92,
+"file": "sfx/wind.wav",
+"db": -17
+},
+{
+"t": 204.51,
+"file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/thud.wav",
+"db": -8
+},
+{
+"t": 207.53,
+"file": "sfx/wind.wav",
+"db": -21
+},
+{
+"t": 210.14,
+"file": "sfx/cloth.wav",
+"db": -22
+},
+{
+"t": 210.54,
+"file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/thud.wav",
+"db": -16
+},
+{
+"t": 211.34,
+"file": "sfx/swell.wav",
+"db": -22
+},
+{
+"t": 214.41,
+"file": "sfx/cloth.wav",
+"db": -22
+},
+{
+"t": 214.61,
+"file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/thud.wav",
+"db": -16
+},
+{
+"t": 214.71,
+"file": "sfx/swell.wav",
+"db": -22
+},
+{
+"t": 218.46,
+"file": "sfx/cloth.wav",
+"db": -22
+},
+{
+"t": 220.79,
+"file": "sfx/cloth.wav",
+"db": -22
+},
+{
+"t": 221.29,
+"file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/tick.wav",
+"db": -20
+},
+{
+"t": 222.54,
+"file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/tick.wav",
+"db": -20
+},
+{
+"t": 223.79,
+"file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/tick.wav",
+"db": -20
+},
+{
+"t": 225.04,
+"file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/tick.wav",
+"db": -20
+},
+{
+"t": 226.29,
+"file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/tick.wav",
+"db": -20
+},
+{
+"t": 227.54,
+"file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/tick.wav",
+"db": -20
+},
+{
+"t": 229.72,
+"file": "sfx/wind.wav",
+"db": -19
+},
+{
+"t": 235.49,
+"file": "sfx/room.wav",
+"db": -20
+},
+{
+"t": 238.76,
+"file": "sfx/cloth.wav",
+"db": -22
+},
+{
+"t": 239.06,
+"file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/thud.wav",
+"db": -16
+},
+{
+"t": 239.96,
+"file": "sfx/cloth.wav",
+"db": -18
+},
+{
+"t": 241.16,
+"file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/tick.wav",
+"db": -16
+},
+{
+"t": 243.08,
+"file": "sfx/cloth.wav",
+"db": -22
+},
+{
+"t": 247.21,
+"file": "sfx/room.wav",
+"db": -20
+},
+{
+"t": 260.18,
+"file": "sfx/wind.wav",
+"db": -19
+},
+{
+"t": 260.58,
+"file": "sfx/clack.wav",
+"db": -22
+},
+{
+"t": 261.48,
+"file": "sfx/clack.wav",
+"db": -22
+},
+{
+"t": 262.38,
+"file": "sfx/clack.wav",
+"db": -22
+},
+{
+"t": 263.79,
+"file": "sfx/cloth.wav",
+"db": -22
+},
+{
+"t": 265.39,
+"file": "sfx/room.wav",
+"db": -20
+},
+{
+"t": 274.78,
+"file": "sfx/wind.wav",
+"db": -22
+},
+{
+"t": 275.18,
+"file": "sfx/clack.wav",
+"db": -22
+},
+{
+"t": 276.08,
+"file": "sfx/clack.wav",
+"db": -22
+},
+{
+"t": 276.98,
+"file": "sfx/clack.wav",
+"db": -22
+},
+{
+"t": 278.24,
+"file": "sfx/cloth.wav",
+"db": -22
+},
+{
+"t": 283.79,
+"file": "sfx/wind.wav",
+"db": -22
+},
+{
+"t": 284.19,
+"file": "sfx/clack.wav",
+"db": -22
+},
+{
+"t": 285.09,
+"file": "sfx/clack.wav",
+"db": -22
+},
+{
+"t": 285.99,
+"file": "sfx/clack.wav",
+"db": -22
+},
+{
+"t": 287.13,
+"file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/thud.wav",
+"db": -8
+},
+{
+"t": 289.84,
+"file": "sfx/room.wav",
+"db": -15
+},
+{
+"t": 292.34,
+"file": "sfx/room.wav",
+"db": -20
+},
+{
+"t": 292.44,
+"file": "sfx/tramp.wav",
+"db": -17
+},
+{
+"t": 297.83,
+"file": "sfx/room.wav",
+"db": -20
+},
+{
+"t": 301.51,
+"file": "sfx/room.wav",
+"db": -20
+},
+{
+"t": 308.51,
+"file": "sfx/cloth.wav",
+"db": -22
+},
+{
+"t": 308.81,
+"file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/tick.wav",
+"db": -16
+},
+{
+"t": 311.63,
+"file": "sfx/wind.wav",
+"db": -19
+},
+{
+"t": 311.73,
+"file": "sfx/tramp.wav",
+"db": -17
+},
+{
+"t": 315.94,
+"file": "sfx/room.wav",
+"db": -15
+},
+{
+"t": 321.65,
+"file": "sfx/wind.wav",
+"db": -21
+},
+{
+"t": 328.11,
+"file": "sfx/room.wav",
+"db": -15
+},
+{
+"t": 333.34,
+"file": "sfx/cloth.wav",
+"db": -22
+},
+{
+"t": 334.76,
+"file": "sfx/room.wav",
+"db": -15
+},
+{
+"t": 337.71,
+"file": "sfx/wind.wav",
+"db": -16
+},
+{
+"t": 337.81,
+"file": "sfx/tramp.wav",
+"db": -17
+},
+{
+"t": 341.15,
+"file": "sfx/wind.wav",
+"db": -20
+},
+{
+"t": 343.38,
+"file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/thud.wav",
+"db": -8
+},
+{
+"t": 349.04,
+"file": "sfx/wind.wav",
+"db": -17
+},
+{
+"t": 353.5,
+"file": "sfx/wind.wav",
+"db": -17
+},
+{
+"t": 353.6,
+"file": "sfx/tramp.wav",
+"db": -17
+},
+{
+"t": 357.19,
+"file": "sfx/wind.wav",
+"db": -21
+},
+{
+"t": 359.36,
+"file": "sfx/cloth.wav",
+"db": -22
+},
+{
+"t": 359.56,
+"file": "sfx/cloth.wav",
+"db": -18
+},
+{
+"t": 362.36,
+"file": "sfx/wind.wav",
+"db": -20
+},
+{
+"t": 370.41,
+"file": "sfx/wind.wav",
+"db": -21
+},
+{
+"t": 370.51,
+"file": "sfx/clack.wav",
+"db": -18
+},
+{
+"t": 374.7,
+"file": "sfx/room.wav",
+"db": -20
+},
+{
+"t": 382.25,
+"file": "sfx/cloth.wav",
+"db": -22
+},
+{
+"t": 383.48,
+"file": "sfx/room.wav",
+"db": -20
+},
+{
+"t": 386.99,
+"file": "sfx/room.wav",
+"db": -15
+},
+{
+"t": 394.52,
+"file": "sfx/room.wav",
+"db": -14
+},
+{
+"t": 394.52,
+"file": "sfx/tramp.wav",
+"db": -24
+},
+{
+"t": 394.62,
+"file": "sfx/clack.wav",
+"db": -18
+},
+{
+"t": 399.15,
+"file": "sfx/room.wav",
+"db": -20
+},
+{
+"t": 405.55,
+"file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/thud.wav",
+"db": -9
+},
+{
+"t": 407.82,
+"file": "sfx/wind.wav",
+"db": -19
+},
+{
+"t": 416.1,
+"file": "sfx/wind.wav",
+"db": -19
+},
+{
+"t": 416.1,
+"file": "sfx/tramp.wav",
+"db": -24
+},
+{
+"t": 421.92,
+"file": "sfx/wind.wav",
+"db": -19
+},
+{
+"t": 422.02,
+"file": "sfx/clack.wav",
+"db": -18
+},
+{
+"t": 422.32,
+"file": "sfx/clack.wav",
+"db": -22
+},
+{
+"t": 423.22,
+"file": "sfx/clack.wav",
+"db": -22
+},
+{
+"t": 424.12,
+"file": "sfx/clack.wav",
+"db": -22
+},
+{
+"t": 425.02,
+"file": "sfx/clack.wav",
+"db": -22
+},
+{
+"t": 425.92,
+"file": "sfx/clack.wav",
+"db": -22
+},
+{
+"t": 426.82,
+"file": "sfx/clack.wav",
+"db": -22
+},
+{
+"t": 427.72,
+"file": "sfx/clack.wav",
+"db": -22
+},
+{
+"t": 428.62,
+"file": "sfx/clack.wav",
+"db": -22
+},
+{
+"t": 429.52,
+"file": "sfx/clack.wav",
+"db": -22
+},
+{
+"t": 430.32,
+"file": "sfx/room.wav",
+"db": -15
+},
+{
+"t": 433.5,
+"file": "sfx/room.wav",
+"db": -15
+},
+{
+"t": 433.9,
+"file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/thud.wav",
+"db": -9
+},
+{
+"t": 437.88,
+"file": "sfx/room.wav",
+"db": -15
+},
+{
+"t": 442.11,
+"file": "sfx/wind.wav",
+"db": -21
+},
+{
+"t": 442.21,
+"file": "sfx/tramp.wav",
+"db": -17
+},
+{
+"t": 445.33,
+"file": "sfx/clack.wav",
+"db": -18
+},
+{
+"t": 460.54,
+"file": "sfx/cloth.wav",
+"db": -22
+},
+{
+"t": 465.93,
+"file": "sfx/cloth.wav",
+"db": -22
+},
+{
+"t": 471.26,
+"file": "sfx/cloth.wav",
+"db": -22
+},
+{
+"t": 471.56,
+"file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/tick.wav",
+"db": -16
+},
+{
+"t": 476.3,
+"file": "sfx/wind.wav",
+"db": -18
+},
+{
+"t": 478.53,
+"file": "sfx/wind.wav",
+"db": -21
+},
+{
+"t": 478.63,
+"file": "sfx/tramp.wav",
+"db": -17
+},
+{
+"t": 482.24,
+"file": "sfx/cloth.wav",
+"db": -22
+},
+{
+"t": 482.74,
+"file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/tick.wav",
+"db": -16
+},
+{
+"t": 484.24,
+"file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/tick.wav",
+"db": -16
+},
+{
+"t": 485.64,
+"file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/tick.wav",
+"db": -16
+},
+{
+"t": 487.04,
+"file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/tick.wav",
+"db": -16
+},
+{
+"t": 488.44,
+"file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/tick.wav",
+"db": -16
+},
+{
+"t": 491.06,
+"file": "sfx/room.wav",
+"db": -15
+},
+{
+"t": 491.16,
+"file": "sfx/clack.wav",
+"db": -18
+},
+{
+"t": 497.79,
+"file": "sfx/room.wav",
+"db": -15
+},
+{
+"t": 503.62,
+"file": "sfx/cloth.wav",
+"db": -22
+},
+{
+"t": 506.49,
+"file": "sfx/wind.wav",
+"db": -18
+},
+{
+"t": 513.96,
+"file": "sfx/room.wav",
+"db": -15
+},
+{
+"t": 519.04,
+"file": "sfx/wind.wav",
+"db": -18
+},
+{
+"t": 521.37,
+"file": "sfx/room.wav",
+"db": -20
+},
+{
+"t": 527.9,
+"file": "sfx/tramp.wav",
+"db": -18
+},
+{
+"t": 532.57,
+"file": "sfx/tramp.wav",
+"db": -18
+},
+{
+"t": 532.97,
+"file": "sfx/clack.wav",
+"db": -22
+},
+{
+"t": 533.87,
+"file": "sfx/clack.wav",
+"db": -22
+},
+{
+"t": 534.77,
+"file": "sfx/clack.wav",
+"db": -22
+},
+{
+"t": 536.3,
+"file": "sfx/clack.wav",
+"db": -18
+},
+{
+"t": 536.65,
+"file": "sfx/clack.wav",
+"db": -18
+},
+{
+"t": 537.0,
+"file": "sfx/clack.wav",
+"db": -18
+},
+{
+"t": 537.35,
+"file": "sfx/clack.wav",
+"db": -18
+},
+{
+"t": 537.7,
+"file": "sfx/clack.wav",
+"db": -18
+},
+{
+"t": 538.05,
+"file": "sfx/clack.wav",
+"db": -18
+},
+{
+"t": 538.4,
+"file": "sfx/clack.wav",
+"db": -18
+},
+{
+"t": 539.73,
+"file": "sfx/clack.wav",
+"db": -18
+},
+{
+"t": 540.08,
+"file": "sfx/clack.wav",
+"db": -18
+},
+{
+"t": 540.43,
+"file": "sfx/clack.wav",
+"db": -18
+},
+{
+"t": 540.78,
+"file": "sfx/clack.wav",
+"db": -18
+},
+{
+"t": 541.13,
+"file": "sfx/clack.wav",
+"db": -18
+},
+{
+"t": 541.48,
+"file": "sfx/clack.wav",
+"db": -18
+},
+{
+"t": 541.83,
+"file": "sfx/clack.wav",
+"db": -18
+},
+{
+"t": 542.31,
+"file": "sfx/room.wav",
+"db": -15
+},
+{
+"t": 542.41,
+"file": "sfx/clack.wav",
+"db": -18
+},
+{
+"t": 549.57,
+"file": "sfx/room.wav",
+"db": -15
+},
+{
+"t": 555.21,
+"file": "sfx/cloth.wav",
+"db": -22
+},
+{
+"t": 560.59,
+"file": "sfx/wind.wav",
+"db": -18
+},
+{
+"t": 567.7,
+"file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/thud.wav",
+"db": -8
+},
+{
+"t": 570.48,
+"file": "sfx/room.wav",
+"db": -20
+},
+{
+"t": 570.88,
+"file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/thud.wav",
+"db": -9
+},
+{
+"t": 576.73,
+"file": "sfx/wind.wav",
+"db": -18
+},
+{
+"t": 576.83,
+"file": "sfx/clack.wav",
+"db": -18
+},
+{
+"t": 584.08,
+"file": "sfx/room.wav",
+"db": -20
+},
+{
+"t": 592.97,
+"file": "sfx/room.wav",
+"db": -20
+},
+{
+"t": 602.16,
+"file": "sfx/room.wav",
+"db": -15
+},
+{
+"t": 607.55,
+"file": "sfx/room.wav",
+"db": -20
+},
+{
+"t": 614.52,
+"file": "sfx/cloth.wav",
+"db": -22
+},
+{
+"t": 614.82,
+"file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/thud.wav",
+"db": -16
+},
+{
+"t": 616.72,
+"file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/thud.wav",
+"db": -16
+},
+{
+"t": 621.5,
+"file": "sfx/cloth.wav",
+"db": -22
+},
+{
+"t": 621.9,
+"file": "sfx/swell.wav",
+"db": -22
+},
+{
+"t": 622.7,
+"file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/tick.wav",
+"db": -20
+},
+{
+"t": 627.07,
+"file": "sfx/cloth.wav",
+"db": -22
+},
+{
+"t": 627.17,
+"file": "sfx/clack.wav",
+"db": -18
+},
+{
+"t": 627.27,
+"file": "sfx/swell.wav",
+"db": -22
+},
+{
+"t": 631.65,
+"file": "sfx/wind.wav",
+"db": -16
+},
+{
+"t": 636.14,
+"file": "sfx/wind.wav",
+"db": -20
+},
+{
+"t": 642.29,
+"file": "sfx/wind.wav",
+"db": -21
+},
+{
+"t": 642.39,
+"file": "sfx/tramp.wav",
+"db": -17
+},
+{
+"t": 646.45,
+"file": "sfx/wind.wav",
+"db": -21
+},
+{
+"t": 646.45,
+"file": "sfx/surf.wav",
+"db": -16
+},
+{
+"t": 646.45,
+"file": "sfx/surf.wav",
+"db": -16
+},
+{
+"t": 649.39,
+"file": "sfx/wind.wav",
+"db": -16
+},
+{
+"t": 649.49,
+"file": "sfx/tramp.wav",
+"db": -17
+},
+{
+"t": 652.34,
+"file": "sfx/wind.wav",
+"db": -20
+},
+{
+"t": 657.07,
+"file": "sfx/tramp.wav",
+"db": -18
+},
+{
+"t": 661.85,
+"file": "sfx/cloth.wav",
+"db": -22
+},
+{
+"t": 662.85,
+"file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/tick.wav",
+"db": -16
+},
+{
+"t": 672.1,
+"file": "sfx/cloth.wav",
+"db": -22
+},
+{
+"t": 675.94,
+"file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/thud.wav",
+"db": -8
+},
+{
+"t": 677.66,
+"file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/thud.wav",
+"db": -8
+},
+{
+"t": 680.71,
+"file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/thud.wav",
+"db": -8
+},
+{
+"t": 683.82,
+"file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/thud.wav",
+"db": -8
+},
+{
+"t": 686.63,
+"file": "sfx/room.wav",
+"db": -20
+},
+{
+"t": 686.83,
+"file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/thud.wav",
+"db": -9
+},
+{
+"t": 692.29,
+"file": "sfx/wind.wav",
+"db": -22
+},
+{
+"t": 692.69,
+"file": "sfx/clack.wav",
+"db": -22
+},
+{
+"t": 693.59,
+"file": "sfx/clack.wav",
+"db": -22
+},
+{
+"t": 694.49,
+"file": "sfx/clack.wav",
+"db": -22
+},
+{
+"t": 695.39,
+"file": "sfx/clack.wav",
+"db": -22
+},
+{
+"t": 696.29,
+"file": "sfx/clack.wav",
+"db": -22
+},
+{
+"t": 697.19,
+"file": "sfx/clack.wav",
+"db": -22
+},
+{
+"t": 698.17,
+"file": "sfx/cloth.wav",
+"db": -22
+},
+{
+"t": 698.57,
+"file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/tick.wav",
+"db": -16
+},
+{
+"t": 699.57,
+"file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/tick.wav",
+"db": -16
+},
+{
+"t": 700.57,
+"file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/tick.wav",
+"db": -16
+},
+{
+"t": 703.25,
+"file": "sfx/cloth.wav",
+"db": -22
+},
+{
+"t": 705.82,
+"file": "sfx/room.wav",
+"db": -20
+},
+{
+"t": 713.12,
+"file": "sfx/room.wav",
+"db": -20
+},
+{
+"t": 718.29,
+"file": "sfx/cloth.wav",
+"db": -22
+},
+{
+"t": 721.95,
+"file": "sfx/cloth.wav",
+"db": -22
+},
+{
+"t": 722.25,
+"file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/tick.wav",
+"db": -16
+},
+{
+"t": 727.05,
+"file": "sfx/room.wav",
+"db": -20
+},
+{
+"t": 736.29,
+"file": "sfx/cloth.wav",
+"db": -22
+},
+{
+"t": 742.33,
+"file": "sfx/cloth.wav",
+"db": -22
+},
+{
+"t": 745.06,
+"file": "sfx/cloth.wav",
+"db": -22
+},
+{
+"t": 745.36,
+"file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/tick.wav",
+"db": -20
+},
+{
+"t": 745.86,
+"file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/tick.wav",
+"db": -20
+},
+{
+"t": 746.36,
+"file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/tick.wav",
+"db": -20
+},
+{
+"t": 746.86,
+"file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/tick.wav",
+"db": -20
+},
+{
+"t": 747.36,
+"file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/tick.wav",
+"db": -20
+},
+{
+"t": 747.86,
+"file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/tick.wav",
+"db": -20
+},
+{
+"t": 750.42,
+"file": "sfx/wind.wav",
+"db": -18
+},
+{
+"t": 750.62,
+"file": "sfx/swell.wav",
+"db": -16
+}
+]

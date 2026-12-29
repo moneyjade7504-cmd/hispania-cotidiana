@@ -1,0 +1,4 @@
+{"bbox": [6.0, 37.4, 18.8, 46.8], "relief": 0.85, "rivers": ["Po","Tiber"],
+ "labels": [{"text": "Ducado de Milán", "lon": 10.6, "lat": 45.95, "size": 22, "style": "region"}, {"text": "Mar Tirreno", "lon": 11.6, "lat": 39.9, "size": 26, "style": "sea"}],
+ "places": [{"name": "Milán", "lon": 9.19, "lat": 45.46, "kind": "city"}, {"name": "Génova", "lon": 8.93, "lat": 44.41, "kind": "port"}, {"name": "Ceriñola", "lon": 15.90, "lat": 41.26, "kind": "battle"}, {"name": "Bari", "lon": 16.87, "lat": 41.12, "kind": "port"}, {"name": "Seminara", "lon": 15.87, "lat": 38.33, "kind": "battle"}, {"name": "Nápoles", "lon": 14.27, "lat": 40.85, "kind": "port"}, {"name": "Roma", "lon": 12.49, "lat": 41.90, "kind": "city"}],
+ "title": ["Italia", "1495–1536"], "compass": true}

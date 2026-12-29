@@ -1,0 +1,18 @@
+scene_id,line,background,camera,fx,label,extra
+S001,1,../../batch_02/001.jpg,push,sea birds,ABRIL DE 1453,
+S002,2,../../batch_02/002.jpg,,harbor birds,,
+S003,3,../../batch_02/003.jpg,push_right,harbor,,
+S004,4,../../batch_02/004.jpg,push_right,motes,,
+S005,5,../../batch_02/005.jpg,pan_lr,smoke@0.22:0.575;0.47:0.585;0.735:0.58;0.915:0.575 birds,,
+S006,6,../../render/maps_v2/base.png,map_zoom,harbor,,"{""focus_x"":0.62,""layers"":[{""image"":""../../render/maps_v2/fleet_bosphorus.png"",""full"":true},{""image"":""../../render/maps_v2/chain.png"",""full"":true,""appear"":1.4,""wipe"":""down""}]}"
+S007,7,../../batch_02/006.jpg,,lamp@0.045:0.75,MEHMED II,
+S008,8,../../batch_02/007.jpg,push,lamp@0.15:0.5 motes,,
+S009,9,../../batch_02/008.jpg,,trees birds,,
+S010,10,../../batch_02/009.jpg,push_left,trees dust,,
+S010b,10,../../batch_01/009.jpg,pan_rl,trees,,
+S011,11,../../batch_02/010.jpg,,trees dust,,
+S012,12,../../render/maps_v2/base.png,pull,harbor,C. 22 DE ABRIL,"{""layers"":[{""image"":""../../render/maps_v2/chain.png"",""full"":true},{""line"":[[0.657,0.278],[0.6,0.228],[0.52,0.218],[0.465,0.268],[0.437,0.335],[0.417,0.418]],""dash"":[0.022,0.012],""draw"":1.8},{""image"":""../../render/maps_v2/fleet_horn.png"",""full"":true,""appear"":2.2,""fade"":0.5},{""image"":""../../render/maps_v2/note_70.png"",""full"":true,""appear"":2.9,""fade"":0.3}]}"
+S013,13,../../batch_02/011.jpg,push_left,harbor birds,CONSTANTINO XI,
+S014,14,../../batch_02/012.jpg,pan_lr,sea birds,,
+S015,15,../../batch_02/013.jpg,push,citysmoke@0.2:0.45;0.43:0.42;0.82:0.38 sea,29 DE MAYO DE 1453,
+S016,16,../../batch_02/014.jpg,static,,,

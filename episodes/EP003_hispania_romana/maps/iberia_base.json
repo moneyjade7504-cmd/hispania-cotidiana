@@ -1,0 +1,182 @@
+{
+ "bbox": [
+  -10.2,
+  35.6,
+  4.6,
+  44.2
+ ],
+ "relief": 0.9,
+ "rivers": [
+  "Ebro",
+  "Duero",
+  "Tajo",
+  "Tejo",
+  "Guadiana",
+  "Guadalquivir",
+  "Minho",
+  "Mio",
+  "Segre",
+  "Esla",
+  "Douro"
+ ],
+ "river_labels": {
+  "Ebro": [
+   -0.2,
+   41.55,
+   38,
+   20
+  ],
+  "Duero": [
+   -4.3,
+   41.42,
+   6,
+   20
+  ],
+  "Tajo": [
+   -4.6,
+   39.72,
+   8,
+   20
+  ],
+  "Guadiana": [
+   -4.4,
+   38.88,
+   4,
+   18
+  ],
+  "Guadalquivir": [
+   -4.9,
+   37.72,
+   22,
+   18
+  ]
+ },
+ "labels": [
+  {
+   "text": "HISPANIA",
+   "lon": -3.8,
+   "lat": 40.3,
+   "size": 62,
+   "style": "region",
+   "spacing": 3
+  },
+  {
+   "text": "Mar Mediterráneo",
+   "lon": 2.4,
+   "lat": 38.6,
+   "size": 34,
+   "style": "sea"
+  },
+  {
+   "text": "Océano Atlántico",
+   "lon": -11.4,
+   "lat": 39.4,
+   "size": 34,
+   "style": "sea",
+   "angle": 90
+  },
+  {
+   "text": "Mar Cantábrico",
+   "lon": -6.6,
+   "lat": 43.85,
+   "size": 28,
+   "style": "sea"
+  },
+  {
+   "text": "Pirineos",
+   "lon": 0.6,
+   "lat": 42.75,
+   "size": 22,
+   "style": "range",
+   "angle": -6
+  },
+  {
+   "text": "Sierra Morena",
+   "lon": -5.0,
+   "lat": 38.25,
+   "size": 20,
+   "style": "range",
+   "angle": 6
+  },
+  {
+   "text": "Sistema Ibérico",
+   "lon": -1.9,
+   "lat": 41.15,
+   "size": 20,
+   "style": "range",
+   "angle": -38
+  },
+  {
+   "text": "Montes Cantábricos",
+   "lon": -5.4,
+   "lat": 42.95,
+   "size": 20,
+   "style": "range"
+  },
+  {
+   "text": "Meseta",
+   "lon": -3.2,
+   "lat": 39.3,
+   "size": 24,
+   "style": "range"
+  },
+  {
+   "text": "África",
+   "lon": -3.0,
+   "lat": 35.85,
+   "size": 26,
+   "style": "region"
+  }
+ ],
+ "places": [
+  {
+   "name": "Emporion",
+   "lon": 3.12,
+   "lat": 42.13,
+   "sub": "Ampurias",
+   "dx": 1,
+   "dy": 0,
+   "kind": "port"
+  },
+  {
+   "name": "Tarraco",
+   "lon": 1.25,
+   "lat": 41.12,
+   "dx": 1,
+   "dy": 0
+  },
+  {
+   "name": "Cartago Nova",
+   "lon": -0.98,
+   "lat": 37.6,
+   "dx": 1,
+   "dy": 1
+  },
+  {
+   "name": "Gades",
+   "lon": -6.29,
+   "lat": 36.53,
+   "dx": -1,
+   "dy": 0
+  },
+  {
+   "name": "Itálica",
+   "lon": -6.04,
+   "lat": 37.44,
+   "dx": -1,
+   "dy": 0
+  },
+  {
+   "name": "Numancia",
+   "lon": -2.44,
+   "lat": 41.81,
+   "dx": 1,
+   "dy": -1
+  }
+ ],
+ "title": [
+  "Hispania",
+  "218 antes de Cristo"
+ ],
+ "note": "Costa y ríos actuales · ubicaciones antiguas aproximadas"
+}

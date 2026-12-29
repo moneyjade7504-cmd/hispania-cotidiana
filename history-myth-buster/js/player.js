@@ -1,0 +1,14 @@
+/* player.js — G.Film(show): picks the shot for time t, draws it, finishes the page. Exposes renderAt, READY, DUR, SHOTS, CUES.
+   G.Voice(TIMING): at('phrase', after) -> start time of a spoken phrase, end('phrase', after) -> end time. Throws when the phrase was not spoken. */
+(function (G) {
+  const T = G.Toon, FX = G.FX, norm = s => s.toLowerCase().replace(/’/g, "'").replace(/[^\p{L}\p{N}' ]/gu, ' ').split(/\s+/).filter(Boolean);
+  G.Voice = TM => { const W = TM.words.map(w => ({ ...w, n: norm(w.w).join(' ') })).filter(w => w.n); const find = (s, after = 0) => { const q = norm(s); for (let i = 0; i + q.length <= W.length; i++) if (W[i].t0 >= after - .001 && q.every((x, k) => W[i + k].n === x)) return [W[i], W[i + q.length - 1]]; throw new Error(`Phrase not in the voice-over: "${s}" after ${after}`); }; return { words: W, dur: TM.dur, at: (s, a) => find(s, a)[0].t0, end: (s, a) => find(s, a)[1].t1 }; };
+  G.Film = show => {
+    const cv = document.createElement('canvas'); cv.width = 1920; cv.height = 1080; document.body.prepend(cv); const ctx = cv.getContext('2d', { willReadFrequently: true }), S = show.shots.map((s, i) => ({ ...s, t1: show.shots[i + 1]?.t0 ?? show.dur }));
+    S.forEach((s, i) => { if (i && s.t0 <= S[i - 1].t0) throw new Error(`Shot order: ${s.id} starts before ${S[i - 1].id}`); });
+    G.DUR = show.dur; G.SHOTS = S.map(s => ({ id: s.id, t0: s.t0, t1: s.t1 })); G.CUES = { sfx: show.sfx, moods: show.moods, dur: show.dur, voice: show.voice, voiceGain: show.voiceGain };
+    G.renderAt = t => { let i = 0; while (i < S.length - 1 && t >= S[i + 1].t0 - 1e-6) i++; const s = S[i]; ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.globalAlpha = 1; ctx.clearRect(0, 0, 1920, 1080); ctx.save(); s.draw(ctx, t, { u: (t - s.t0) / (s.t1 - s.t0), e: t - s.t0, t0: s.t0, t1: s.t1 }); ctx.restore(); FX.finish(ctx, t, s.fin); return s.id; };
+    G.READY = Promise.all(['500 40px Fredoka', '600 40px Fredoka', '700 40px Fredoka', '40px "Luckiest Guy"'].map(f => document.fonts.load(f))).then(r => { if (r.some(x => !x.length)) throw new Error('A font did not load'); G.renderAt(0); });
+    if (!navigator.webdriver && !/Headless/.test(navigator.userAgent)) { cv.style.cssText = 'display:block;margin:auto;max-width:100vw;max-height:calc(100vh - 60px)'; const a = new Audio(show.voice), b = document.createElement('div'); b.innerHTML = '<button>▶ / ❚❚</button> <input type=range min=0 step=.01 style="width:70vw"> <span></span>'; b.style.cssText = 'color:#fff;font:16px sans-serif;text-align:center;padding:12px'; document.body.append(b); const [p, r, l] = b.children; r.max = show.dur; r.value = 0; p.onclick = () => a.paused ? a.play() : a.pause(); r.oninput = () => { a.currentTime = +r.value; }; const go = () => { const t = Math.min(a.currentTime, show.dur - .01); l.textContent = t.toFixed(2) + ' ' + G.renderAt(t); if (!a.paused) r.value = t; requestAnimationFrame(go); }; G.READY.then(go); }
+  };
+})(globalThis);

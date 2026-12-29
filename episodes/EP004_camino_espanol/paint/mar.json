@@ -1,0 +1,23 @@
+{
+ "seed": 3,
+ "items": [
+  {
+   "type": "sky",
+   "top": "#86AFCB",
+   "bottom": "#E6E2D0",
+   "clouds": 4,
+   "cloud_y": [
+    0.05,
+    0.3
+   ]
+  },
+  {
+   "type": "sea",
+   "y": 0.5,
+   "top": "#4F8DAA",
+   "bottom": "#2F6A8A",
+   "waves": 8,
+   "sparkle": true
+  }
+ ]
+}

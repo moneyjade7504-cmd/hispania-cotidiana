@@ -1,0 +1,84 @@
+{
+ "bbox": [
+  -10.2,
+  35.6,
+  4.6,
+  44.2
+ ],
+ "relief": 0.9,
+ "rivers": [
+  "Ebro",
+  "Duero",
+  "Tajo",
+  "Tejo",
+  "Guadiana",
+  "Guadalquivir",
+  "Minho",
+  "Mio",
+  "Segre",
+  "Esla",
+  "Douro"
+ ],
+ "river_labels": {},
+ "labels": [
+  {
+   "text": "Mar Mediterráneo",
+   "lon": 2.4,
+   "lat": 38.6,
+   "size": 34,
+   "style": "sea"
+  },
+  {
+   "text": "Océano Atlántico",
+   "lon": -11.4,
+   "lat": 39.4,
+   "size": 34,
+   "style": "sea",
+   "angle": 90
+  },
+  {
+   "text": "Mar Cantábrico",
+   "lon": -6.6,
+   "lat": 43.85,
+   "size": 28,
+   "style": "sea"
+  },
+  {
+   "text": "África",
+   "lon": -3.0,
+   "lat": 35.85,
+   "size": 26,
+   "style": "region"
+  }
+ ],
+ "places": [
+  {
+   "name": "Emporion",
+   "lon": 3.12,
+   "lat": 42.13,
+   "sub": "Ampurias",
+   "dx": 1,
+   "dy": 0,
+   "kind": "port"
+  },
+  {
+   "name": "Cartago Nova",
+   "lon": -0.98,
+   "lat": 37.6,
+   "dx": 1,
+   "dy": 1
+  },
+  {
+   "name": "Numancia",
+   "lon": -2.44,
+   "lat": 41.81,
+   "dx": 1,
+   "dy": -1
+  }
+ ],
+ "title": [
+  "Hispania",
+  "218 antes de Cristo"
+ ],
+ "note": "Costa y ríos actuales · ubicaciones antiguas aproximadas"
+}

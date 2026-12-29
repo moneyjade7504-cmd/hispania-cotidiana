@@ -1,0 +1,11 @@
+cue_id,start_s,end_s,track,asset_id,action,mix_note,status
+AUD_VO,0,60,narrator,AUD_VO_ES_v001,"Voz ES enérgica y clara, ~2,5 palabras/s",voz al frente; -16 a -14 LUFS integrado; pico <= -1 dBTP,PENDING (sin voz grabada)
+AUD_MUS_01,0,10,music,AUD_MUS_TENSION_LIB,"Drone bajo + motivo de pregunta en S004",-20 dB bajo la voz (ducking),PENDING (licencia por elegir)
+AUD_MUS_02,10,42,music,AUD_MUS_MARCH_LIB,"Pulso de tensión → ritmo de marcha en S011",ducking bajo la voz,PENDING
+AUD_MUS_03,42,55,music,AUD_MUS_SOLEMN_LIB,"Cello solemne; silencio 0,3 s tras 'cayó'",sin efectos cómicos,PENDING
+AUD_MUS_04,55,60,music,AUD_STING_ORIG,Sting del canal (original o licenciado),,PENDING
+AUD_SFX_01,5.2,5.8,sfx,AUD_SFX_STAB,golpe de cuerdas en la reacción,corto,PENDING
+AUD_SFX_02,14.3,15.3,sfx,AUD_SFX_CHAIN,choque metálico de cadena,,PENDING
+AUD_SFX_03,28.4,28.8,sfx,AUD_SFX_WOODTHUNK,golpe de madera ligero (humor leve),único momento cómico,PENDING
+AUD_SFX_04,33.5,37,sfx,AUD_SFX_CREAK_OXEN,crujidos de madera + bueyes + esfuerzo,,PENDING
+AUD_SFX_05,37.6,39.1,sfx,AUD_SFX_SPLASH,3 chapoteos escalonados,,PENDING

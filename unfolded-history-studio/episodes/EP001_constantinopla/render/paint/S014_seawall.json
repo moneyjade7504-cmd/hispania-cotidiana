@@ -1,0 +1,108 @@
+{
+ "seed": 14,
+ "items": [
+  {
+   "type": "sky",
+   "top": "#7D8B97",
+   "bottom": "#CFCBC0",
+   "overcast": 3,
+   "cloud": "#8E979E",
+   "cloud_y": [
+    0.0,
+    0.32
+   ],
+   "seed": 4
+  },
+  {
+   "type": "hills",
+   "y": 0.36,
+   "amp": 0.08,
+   "color": "#6F7F62",
+   "haze": 0.5,
+   "trees": 140,
+   "seed": 3,
+   "blur": 1.5
+  },
+  {
+   "type": "city",
+   "x0": 0.28,
+   "x1": 1.0,
+   "y": 0.4,
+   "height": 0.06,
+   "domes": 2,
+   "haze": 0.45,
+   "seed": 21,
+   "blur": 1.2
+  },
+  {
+   "type": "sea",
+   "y": 0.42,
+   "top": "#7E929C",
+   "bottom": "#5B7383",
+   "waves": 10,
+   "seed": 2
+  },
+  {
+   "type": "wall",
+   "x0": 0.0,
+   "x1": 0.86,
+   "y_top": [
+    0.47,
+    0.5
+   ],
+   "y_base": [
+    0.6,
+    0.73
+   ],
+   "towers": [
+    0.04,
+    0.3
+   ],
+   "tower_w": 0.075,
+   "tower_h": 0.13,
+   "seed": 5
+  },
+  {
+   "type": "rocks",
+   "line": [
+    [
+     0.0,
+     0.615
+    ],
+    [
+     0.86,
+     0.74
+    ]
+   ],
+   "n": 140,
+   "size": 0.028,
+   "color": "#8E8474",
+   "seed": 11
+  },
+  {
+   "type": "tower",
+   "x": 0.93,
+   "w": 0.15,
+   "y_top": 0.08,
+   "y_base": 0.76,
+   "roof": "flat"
+  },
+  {
+   "type": "sea",
+   "y": 0.745,
+   "top": "#6B8594",
+   "bottom": "#3E586A",
+   "waves": 0,
+   "seed": 7
+  },
+  {
+   "type": "reflect",
+   "y": 0.745,
+   "depth": 0.26,
+   "tint": "#4F6878",
+   "strength": 0.6,
+   "ripple": 0.003,
+   "glints": 60
+  }
+ ]
+}

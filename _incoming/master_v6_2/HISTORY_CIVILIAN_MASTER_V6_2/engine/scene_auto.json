@@ -1,0 +1,113 @@
+{
+  "duration": 6,
+  "background": "plaza.jpg",
+  "camera_zoom": 0,
+  "effects": [
+    {
+      "type": "birds",
+      "x": 100,
+      "y": 90
+    }
+  ],
+  "actors": [
+    {
+      "id": "C09",
+      "x": 200.0,
+      "y": 620,
+      "scale": 0.6,
+      "direction": 1,
+      "speed": 28,
+      "phase": 0.1120245790841361,
+      "action": "walk",
+      "expression": "worried"
+    },
+    {
+      "id": "C60",
+      "x": 870.0,
+      "y": 655,
+      "scale": 0.74,
+      "direction": -1,
+      "speed": 31,
+      "phase": 0.7777654765442895,
+      "action": "walk",
+      "expression": "worried"
+    },
+    {
+      "id": "C64",
+      "x": 200.0,
+      "y": 700,
+      "scale": 0.92,
+      "direction": 1,
+      "speed": 28,
+      "phase": 0.358270808978828,
+      "action": "walk",
+      "expression": "happy"
+    },
+    {
+      "id": "C05",
+      "x": 312.0,
+      "y": 620,
+      "scale": 0.6,
+      "direction": 1,
+      "speed": 28,
+      "phase": 0.49527143774639215,
+      "action": "walk",
+      "expression": "worried"
+    },
+    {
+      "id": "C04",
+      "x": 741.2,
+      "y": 655,
+      "scale": 0.74,
+      "direction": -1,
+      "speed": 31,
+      "phase": 0.7630169498914973,
+      "action": "walk",
+      "expression": "worried"
+    },
+    {
+      "id": "C19",
+      "x": 350.4,
+      "y": 700,
+      "scale": 0.92,
+      "direction": 1,
+      "speed": 28,
+      "phase": 0.010332234071956048,
+      "action": "walk",
+      "expression": "happy"
+    },
+    {
+      "id": "C50",
+      "x": 424.0,
+      "y": 620,
+      "scale": 0.6,
+      "direction": 1,
+      "speed": 28,
+      "phase": 0.8299033831033421,
+      "action": "walk",
+      "expression": "neutral"
+    },
+    {
+      "id": "C37",
+      "x": 612.4,
+      "y": 655,
+      "scale": 0.74,
+      "direction": -1,
+      "speed": 31,
+      "phase": 0.9969075208484406,
+      "action": "walk",
+      "expression": "worried"
+    },
+    {
+      "id": "C62",
+      "x": 500.8,
+      "y": 700,
+      "scale": 0.92,
+      "direction": 1,
+      "speed": 28,
+      "phase": 0.6439803603916461,
+      "action": "walk",
+      "expression": "worried"
+    }
+  ]
+}

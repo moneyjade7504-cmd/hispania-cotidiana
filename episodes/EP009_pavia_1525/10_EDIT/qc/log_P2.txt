@@ -1,0 +1,17 @@
+still S028 c2 139.7 2.79
+still S029 pavia_ciudad 142.5 2.96
+still S030 pavia_mapa 145.5 2.58
+still S031 guarnicion 148.0 5.92
+still S032 leyva 154.0 4.67
+still S033 dinero 158.6 3.29
+still S034 mercenarios 161.9 6.83
+still S035 fundir 168.8 7.08
+still S036 gota 175.8 4.79
+still S037 bombardeo 180.6 5.71
+still S038 asaltos 186.3 1.21
+still S039 desviar_rio 187.5 4.71
+still S040 aguanta 192.2 5.25
+still S041 hambre 197.5 4.33
+still S042 alrededor 201.8 5.17
+still S043 mirabello 207.0 6.92
+still S044 seguro 213.9 4.67

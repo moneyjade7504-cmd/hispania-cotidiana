@@ -1,0 +1,1 @@
+{"bbox": [1.2, 44.4, 6.4, 48.0], "relief": 0.9, "rivers": ["Loire", "Allier", "Saône", "Rhône"], "labels": [{"text": "ARVERNOS", "lon": 2.9, "lat": 45.15, "size": 30, "style": "region", "spacing": 2}, {"text": "EDUOS", "lon": 4.5, "lat": 47.15, "size": 34, "style": "region", "spacing": 3}], "places": [], "title": ["La Galia central", "52 a. C."], "compass": true}

@@ -1,0 +1,1166 @@
+{
+ "total": 704.38,
+ "lines": [
+  {
+   "line": 1,
+   "text": "Es diciembre de 1955, en un barrio de la Ciudad de México.",
+   "voStart": 0.06,
+   "voEnd": 4.52,
+   "expected": 5.16,
+   "start": 0.0,
+   "end": 4.95
+  },
+  {
+   "line": 2,
+   "text": "Hace frío, y en el patio de la vecindad huele a ponche caliente, a canela y a guayaba.",
+   "voStart": 5.07,
+   "voEnd": 10.71,
+   "expected": 5.22,
+   "start": 4.95,
+   "end": 11.21
+  },
+  {
+   "line": 3,
+   "text": "Los niños corren entre los lavaderos, y un grupo de vecinos canta con velitas en la mano: «En el nombre del cielo, os pido posada…».",
+   "voStart": 11.33,
+   "voEnd": 19.26,
+   "expected": 8.08,
+   "start": 11.21,
+   "end": 20.01
+  },
+  {
+   "line": 4,
+   "text": "No había centros comerciales ni regalos caros.",
+   "voStart": 20.13,
+   "voEnd": 22.87,
+   "expected": 2.98,
+   "start": 20.01,
+   "end": 23.08
+  },
+  {
+   "line": 5,
+   "text": "Y aun así, para muchos de nuestros padres y abuelos, esas fueron las Navidades más felices de su vida.",
+   "voStart": 23.2,
+   "voEnd": 29.31,
+   "expected": 6.08,
+   "start": 23.08,
+   "end": 29.88
+  },
+  {
+   "line": 6,
+   "text": "Hoy vamos a volver a esa Navidad.",
+   "voStart": 30.0,
+   "voEnd": 31.87,
+   "expected": 2.24,
+   "start": 29.88,
+   "end": 32.23
+  },
+  {
+   "line": 7,
+   "text": "Pero antes: si tú también creciste con posadas, piñatas y ponche, o si tus papás te contaban estas historias, suscríbete a España de Antaño y activa la campanita.",
+   "voStart": 32.35,
+   "voEnd": 42.41,
+   "expected": 9.57,
+   "start": 32.23,
+   "end": 42.82
+  },
+  {
+   "line": 8,
+   "text": "Aquí rescatamos cómo vivían nuestras familias, para que esos recuerdos no se pierdan.",
+   "voStart": 42.94,
+   "voEnd": 47.72,
+   "expected": 5.16,
+   "start": 42.82,
+   "end": 48.11
+  },
+  {
+   "line": 9,
+   "text": "Ahora sí, vámonos a 1955.",
+   "voStart": 48.23,
+   "voEnd": 51.33,
+   "expected": 3.67,
+   "start": 48.11,
+   "end": 51.79
+  },
+  {
+   "line": 10,
+   "text": "En aquellos años, muchas familias de la ciudad vivían en vecindades: un patio largo, con cuartos a los dos lados, y un lavadero que compartían todos.",
+   "voStart": 51.91,
+   "voEnd": 60.94,
+   "expected": 8.94,
+   "start": 51.79,
+   "end": 61.24
+  },
+  {
+   "line": 11,
+   "text": "Ahí se lavaba la ropa, se platicaba, se peleaba y se hacían las paces.",
+   "voStart": 61.36,
+   "voEnd": 66.49,
+   "expected": 4.53,
+   "start": 61.24,
+   "end": 66.81
+  },
+  {
+   "line": 12,
+   "text": "Todos sabían la vida de todos.",
+   "voStart": 66.93,
+   "voEnd": 68.87,
+   "expected": 2.12,
+   "start": 66.81,
+   "end": 69.15
+  },
+  {
+   "line": 13,
+   "text": "Y cuando llegaba diciembre, la vecindad entera cambiaba de cara.",
+   "voStart": 69.27,
+   "voEnd": 73.04,
+   "expected": 4.13,
+   "start": 69.15,
+   "end": 73.4
+  },
+  {
+   "line": 14,
+   "text": "Las señoras se organizaban desde finales de noviembre.",
+   "voStart": 73.52,
+   "voEnd": 76.2,
+   "expected": 3.38,
+   "start": 73.4,
+   "end": 76.49
+  },
+  {
+   "line": 15,
+   "text": "Había que decidir quién iba a dar cada posada, quién ponía la piñata, quién preparaba el ponche y quién se encargaba de los dulces para los niños.",
+   "voStart": 76.61,
+   "voEnd": 84.97,
+   "expected": 8.14,
+   "start": 76.49,
+   "end": 85.22
+  },
+  {
+   "line": 16,
+   "text": "Nadie tenía mucho dinero, pero entre todos se juntaba lo necesario.",
+   "voStart": 85.34,
+   "voEnd": 89.21,
+   "expected": 4.24,
+   "start": 85.22,
+   "end": 89.62
+  },
+  {
+   "line": 17,
+   "text": "Los niños contaban los días.",
+   "voStart": 89.74,
+   "voEnd": 91.67,
+   "expected": 2.06,
+   "start": 89.62,
+   "end": 91.93
+  },
+  {
+   "line": 18,
+   "text": "Para ellos, diciembre no era solo una fiesta: era el único mes del año en que podían quedarse despiertos hasta tarde, comer dulces sin que nadie los regañara y jugar en el patio de noche.",
+   "voStart": 92.05,
+   "voEnd": 102.98,
+   "expected": 10.32,
+   "start": 91.93,
+   "end": 103.45
+  },
+  {
+   "line": 19,
+   "text": "Las mañanas de diciembre eran frías.",
+   "voStart": 103.57,
+   "voEnd": 105.82,
+   "expected": 2.46,
+   "start": 103.45,
+   "end": 106.05
+  },
+  {
+   "line": 20,
+   "text": "En muchos cuartos no había calentador, así que las mamás prendían el anafre con carbón para calentar el agua y hacer el café de olla.",
+   "voStart": 106.17,
+   "voEnd": 113.31,
+   "expected": 7.22,
+   "start": 106.05,
+   "end": 113.61
+  },
+  {
+   "line": 21,
+   "text": "Los niños se iban a la escuela con suéter, bufanda y las orejas rojas de frío.",
+   "voStart": 113.73,
+   "voEnd": 118.42,
+   "expected": 4.59,
+   "start": 113.61,
+   "end": 118.83
+  },
+  {
+   "line": 22,
+   "text": "Por las calles pasaban los vendedores gritando lo que traían: tamales, atole, camotes, elotes.",
+   "voStart": 118.95,
+   "voEnd": 125.96,
+   "expected": 6.48,
+   "start": 118.83,
+   "end": 126.26
+  },
+  {
+   "line": 23,
+   "text": "Y en las ventanas empezaban a aparecer los primeros adornos: tiras de papel picado, faroles de papel y alguna estrella hecha en casa.",
+   "voStart": 126.38,
+   "voEnd": 134.48,
+   "expected": 7.62,
+   "start": 126.26,
+   "end": 134.92
+  },
+  {
+   "line": 24,
+   "text": "En muchas familias faltaba alguien en la mesa.",
+   "voStart": 135.04,
+   "voEnd": 137.5,
+   "expected": 2.92,
+   "start": 134.92,
+   "end": 137.86
+  },
+  {
+   "line": 25,
+   "text": "El papá, un hermano o un tío trabajaba lejos, a veces del otro lado de la frontera, en los campos de Estados Unidos.",
+   "voStart": 137.98,
+   "voEnd": 145.64,
+   "expected": 6.94,
+   "start": 137.86,
+   "end": 145.95
+  },
+  {
+   "line": 26,
+   "text": "Por eso, en diciembre, todos esperaban una carta, un giro de dinero o, con suerte, que esa persona regresara a casa para las fiestas.",
+   "voStart": 146.07,
+   "voEnd": 154.92,
+   "expected": 8.43,
+   "start": 145.95,
+   "end": 155.21
+  },
+  {
+   "line": 27,
+   "text": "Y muchos de los que hoy viven en Los Ángeles, en Chicago, en Houston o en San Antonio, crecieron exactamente así, antes de cruzar al norte.",
+   "voStart": 155.33,
+   "voEnd": 163.96,
+   "expected": 8.37,
+   "start": 155.21,
+   "end": 164.44
+  },
+  {
+   "line": 28,
+   "text": "A mediados de diciembre, los mercados se llenaban de puestos que solo aparecían en esa temporada.",
+   "voStart": 164.56,
+   "voEnd": 169.9,
+   "expected": 5.67,
+   "start": 164.44,
+   "end": 170.2
+  },
+  {
+   "line": 29,
+   "text": "Había montañas de heno, ese musgo gris que colgaba de los árboles, y de musgo verde, fresco, que se vendía por manojos.",
+   "voStart": 170.32,
+   "voEnd": 178.19,
+   "expected": 7.45,
+   "start": 170.2,
+   "end": 178.42
+  },
+  {
+   "line": 30,
+   "text": "Con eso se armaba el nacimiento.",
+   "voStart": 178.54,
+   "voEnd": 180.45,
+   "expected": 2.24,
+   "start": 178.42,
+   "end": 180.9
+  },
+  {
+   "line": 31,
+   "text": "Junto a ellos, cientos de figuritas de barro: la Virgen, San José, los pastores, las ovejas, el burro, el buey… y, por supuesto, el Niño Dios, que no se ponía en el pesebre hasta la noche del 24.",
+   "voStart": 181.02,
+   "voEnd": 195.43,
+   "expected": 13.76,
+   "start": 180.9,
+   "end": 196.27
+  },
+  {
+   "line": 32,
+   "text": "Más adelante estaban los puestos de piñatas.",
+   "voStart": 196.39,
+   "voEnd": 198.93,
+   "expected": 2.87,
+   "start": 196.27,
+   "end": 199.2
+  },
+  {
+   "line": 33,
+   "text": "Las de entonces se hacían con una olla de barro, forrada con papel periódico y adornada con papel de china de colores.",
+   "voStart": 199.32,
+   "voEnd": 205.98,
+   "expected": 6.53,
+   "start": 199.2,
+   "end": 206.29
+  },
+  {
+   "line": 34,
+   "text": "La más tradicional era la estrella de siete picos.",
+   "voStart": 206.41,
+   "voEnd": 209.36,
+   "expected": 3.1,
+   "start": 206.29,
+   "end": 209.63
+  },
+  {
+   "line": 35,
+   "text": "Y no podían faltar las frutas de temporada: tejocotes, cañas, guayabas, mandarinas, cacahuates y jícamas.",
+   "voStart": 209.75,
+   "voEnd": 217.36,
+   "expected": 7.34,
+   "start": 209.63,
+   "end": 217.64
+  },
+  {
+   "line": 36,
+   "text": "Todo eso iba dentro de la piñata y también en el ponche.",
+   "voStart": 217.76,
+   "voEnd": 220.96,
+   "expected": 3.27,
+   "start": 217.64,
+   "end": 221.39
+  },
+  {
+   "line": 37,
+   "text": "Las mamás regresaban a casa con las bolsas llenas y los brazos cansados.",
+   "voStart": 221.51,
+   "voEnd": 225.78,
+   "expected": 4.13,
+   "start": 221.39,
+   "end": 225.99
+  },
+  {
+   "line": 38,
+   "text": "Pero el olor de la fruta y del heno ya anunciaba que la Navidad estaba cerca.",
+   "voStart": 226.11,
+   "voEnd": 230.38,
+   "expected": 4.24,
+   "start": 225.99,
+   "end": 230.99
+  },
+  {
+   "line": 39,
+   "text": "En casa, lo más importante no era el árbol, era el nacimiento.",
+   "voStart": 231.11,
+   "voEnd": 235.23,
+   "expected": 4.18,
+   "start": 230.99,
+   "end": 235.56
+  },
+  {
+   "line": 40,
+   "text": "En muchas familias se armaba sobre una mesa o en una esquina del cuarto.",
+   "voStart": 235.68,
+   "voEnd": 239.4,
+   "expected": 4.07,
+   "start": 235.56,
+   "end": 239.66
+  },
+  {
+   "line": 41,
+   "text": "Con papel de estraza pintado se hacían las montañas.",
+   "voStart": 239.78,
+   "voEnd": 242.79,
+   "expected": 3.21,
+   "start": 239.66,
+   "end": 243.06
+  },
+  {
+   "line": 42,
+   "text": "El musgo era el pasto.",
+   "voStart": 243.18,
+   "voEnd": 244.73,
+   "expected": 1.72,
+   "start": 243.06,
+   "end": 245.19
+  },
+  {
+   "line": 43,
+   "text": "Un pedacito de espejo se convertía en un lago, y con papel aluminio se hacía un río.",
+   "voStart": 245.31,
+   "voEnd": 250.56,
+   "expected": 4.87,
+   "start": 245.19,
+   "end": 250.96
+  },
+  {
+   "line": 44,
+   "text": "Cada figura tenía su historia.",
+   "voStart": 251.08,
+   "voEnd": 252.86,
+   "expected": 2.18,
+   "start": 250.96,
+   "end": 253.18
+  },
+  {
+   "line": 45,
+   "text": "Algunas se habían comprado ese mismo año; otras habían pasado de la abuela a la mamá, y de la mamá a los hijos.",
+   "voStart": 253.3,
+   "voEnd": 260.2,
+   "expected": 6.36,
+   "start": 253.18,
+   "end": 260.43
+  },
+  {
+   "line": 46,
+   "text": "Si una oveja tenía la pata rota, no importaba: se pegaba con cuidado y volvía a su lugar.",
+   "voStart": 260.55,
+   "voEnd": 266.13,
+   "expected": 5.39,
+   "start": 260.43,
+   "end": 266.46
+  },
+  {
+   "line": 47,
+   "text": "Los niños competían por poner las figuras.",
+   "voStart": 266.58,
+   "voEnd": 269.12,
+   "expected": 2.75,
+   "start": 266.46,
+   "end": 269.31
+  },
+  {
+   "line": 48,
+   "text": "Siempre había uno que quería colocar a los Reyes Magos desde el primer día, aunque la tradición decía que tenían que ir avanzando poco a poco, hasta llegar al pesebre el 6 de enero.",
+   "voStart": 269.43,
+   "voEnd": 279.38,
+   "expected": 10.09,
+   "start": 269.31,
+   "end": 279.75
+  },
+  {
+   "line": 49,
+   "text": "El árbol de Navidad ya se veía en algunas casas, sobre todo en las de clase media, con foquitos de colores y esferas.",
+   "voStart": 279.87,
+   "voEnd": 286.68,
+   "expected": 6.71,
+   "start": 279.75,
+   "end": 286.87
+  },
+  {
+   "line": 50,
+   "text": "Pero para la mayoría de las familias trabajadoras, el corazón de la Navidad seguía siendo el nacimiento.",
+   "voStart": 286.99,
+   "voEnd": 292.65,
+   "expected": 6.02,
+   "start": 286.87,
+   "end": 293.01
+  },
+  {
+   "line": 51,
+   "text": "Del 16 al 24 de diciembre, cada noche había posada.",
+   "voStart": 293.13,
+   "voEnd": 297.22,
+   "expected": 4.76,
+   "start": 293.01,
+   "end": 297.51
+  },
+  {
+   "line": 52,
+   "text": "Al oscurecer, los vecinos se juntaban en el patio.",
+   "voStart": 297.63,
+   "voEnd": 300.47,
+   "expected": 3.38,
+   "start": 297.51,
+   "end": 300.83
+  },
+  {
+   "line": 53,
+   "text": "Se repartían velitas, y a veces luces de bengala, que los niños agitaban como si fueran estrellas.",
+   "voStart": 300.95,
+   "voEnd": 307.32,
+   "expected": 5.96,
+   "start": 300.83,
+   "end": 307.64
+  },
+  {
+   "line": 54,
+   "text": "Dos de ellos cargaban las figuras de María y José, los peregrinos.",
+   "voStart": 307.76,
+   "voEnd": 311.94,
+   "expected": 4.13,
+   "start": 307.64,
+   "end": 312.27
+  },
+  {
+   "line": 55,
+   "text": "Primero se rezaba la letanía.",
+   "voStart": 312.39,
+   "voEnd": 314.06,
+   "expected": 2.12,
+   "start": 312.27,
+   "end": 314.39
+  },
+  {
+   "line": 56,
+   "text": "Después, la procesión se dividía en dos: unos se quedaban afuera, haciendo de peregrinos, y otros adentro, haciendo de posaderos.",
+   "voStart": 314.51,
+   "voEnd": 323.2,
+   "expected": 8.43,
+   "start": 314.39,
+   "end": 323.46
+  },
+  {
+   "line": 57,
+   "text": "Y comenzaba el canto para pedir posada.",
+   "voStart": 323.58,
+   "voEnd": 325.78,
+   "expected": 2.58,
+   "start": 323.46,
+   "end": 326.12
+  },
+  {
+   "line": 58,
+   "text": "Los de afuera pedían un lugar para pasar la noche.",
+   "voStart": 326.24,
+   "voEnd": 328.75,
+   "expected": 3.04,
+   "start": 326.12,
+   "end": 329.08
+  },
+  {
+   "line": 59,
+   "text": "Los de adentro respondían que no, que siguieran su camino.",
+   "voStart": 329.2,
+   "voEnd": 332.45,
+   "expected": 3.78,
+   "start": 329.08,
+   "end": 332.72
+  },
+  {
+   "line": 60,
+   "text": "Ida y vuelta, verso tras verso, hasta que por fin los posaderos reconocían a María y José… y abrían la puerta.",
+   "voStart": 332.84,
+   "voEnd": 339.02,
+   "expected": 6.88,
+   "start": 332.72,
+   "end": 339.38
+  },
+  {
+   "line": 61,
+   "text": "«Entren, santos peregrinos…», cantaban todos, y la gente entraba entre risas.",
+   "voStart": 339.5,
+   "voEnd": 346.1,
+   "expected": 5.73,
+   "start": 339.38,
+   "end": 346.32
+  },
+  {
+   "line": 62,
+   "text": "Entonces empezaba la fiesta.",
+   "voStart": 346.44,
+   "voEnd": 348.54,
+   "expected": 2.12,
+   "start": 346.32,
+   "end": 348.83
+  },
+  {
+   "line": 63,
+   "text": "La piñata se colgaba de un mecate, de un lado al otro del patio.",
+   "voStart": 348.95,
+   "voEnd": 352.62,
+   "expected": 3.9,
+   "start": 348.83,
+   "end": 352.89
+  },
+  {
+   "line": 64,
+   "text": "Un señor la subía y la bajaba para que nadie le pegara fácil.",
+   "voStart": 353.01,
+   "voEnd": 356.46,
+   "expected": 3.5,
+   "start": 352.89,
+   "end": 356.71
+  },
+  {
+   "line": 65,
+   "text": "Al niño que le tocaba turno le vendaban los ojos, le daban un palo y le daban vueltas.",
+   "voStart": 356.83,
+   "voEnd": 361.74,
+   "expected": 4.93,
+   "start": 356.71,
+   "end": 362.08
+  },
+  {
+   "line": 66,
+   "text": "Todos le gritaban: «¡Más arriba! ¡Más abajo! ¡A la derecha!».",
+   "voStart": 362.2,
+   "voEnd": 366.32,
+   "expected": 5.04,
+   "start": 362.08,
+   "end": 366.76
+  },
+  {
+   "line": 67,
+   "text": "Cuando la olla por fin se rompía, caían tejocotes, cañas, cacahuates y dulces, y todos los niños se lanzaban al suelo al mismo tiempo.",
+   "voStart": 366.88,
+   "voEnd": 375.96,
+   "expected": 8.2,
+   "start": 366.76,
+   "end": 376.26
+  },
+  {
+   "line": 68,
+   "text": "Más de uno salió con un chichón, porque la olla era de barro de verdad.",
+   "voStart": 376.38,
+   "voEnd": 380.06,
+   "expected": 4.24,
+   "start": 376.26,
+   "end": 380.49
+  },
+  {
+   "line": 69,
+   "text": "Al final se repartía el aguinaldo: una bolsita con colación, galletas, cacahuates y alguna fruta.",
+   "voStart": 380.61,
+   "voEnd": 386.94,
+   "expected": 6.31,
+   "start": 380.49,
+   "end": 387.27
+  },
+  {
+   "line": 70,
+   "text": "Y para los adultos, un jarrito de ponche caliente, con tejocote, guayaba, caña, piloncillo y canela.",
+   "voStart": 387.39,
+   "voEnd": 394.19,
+   "expected": 6.99,
+   "start": 387.27,
+   "end": 394.49
+  },
+  {
+   "line": 71,
+   "text": "Algunos señores, eso sí, le ponían un «piquete» para el frío.",
+   "voStart": 394.61,
+   "voEnd": 398.4,
+   "expected": 4.07,
+   "start": 394.49,
+   "end": 398.86
+  },
+  {
+   "line": 72,
+   "text": "Nueve noches seguidas.",
+   "voStart": 398.98,
+   "voEnd": 400.68,
+   "expected": 1.83,
+   "start": 398.86,
+   "end": 400.89
+  },
+  {
+   "line": 73,
+   "text": "Nueve fiestas.",
+   "voStart": 401.01,
+   "voEnd": 402.18,
+   "expected": 1.43,
+   "start": 400.89,
+   "end": 402.354
+  },
+  {
+   "line": 74,
+   "text": "Y siempre en una casa distinta.",
+   "voStart": 402.47,
+   "voEnd": 404.37,
+   "expected": 2.18,
+   "start": 402.354,
+   "end": 404.93
+  },
+  {
+   "line": 75,
+   "text": "Y tú, ¿qué recuerdas de las posadas de tu barrio?",
+   "voStart": 405.05,
+   "voEnd": 407.53,
+   "expected": 3.21,
+   "start": 404.93,
+   "end": 407.92
+  },
+  {
+   "line": 76,
+   "text": "Cuéntanos en los comentarios: nos encanta leer sus historias.",
+   "voStart": 408.04,
+   "voEnd": 411.49,
+   "expected": 4.01,
+   "start": 407.92,
+   "end": 411.89
+  },
+  {
+   "line": 77,
+   "text": "En las parroquias y en algunas escuelas también se presentaban pastorelas: pequeñas obras de teatro donde los pastores van camino a Belén y el diablo intenta detenerlos.",
+   "voStart": 412.01,
+   "voEnd": 421.59,
+   "expected": 9.17,
+   "start": 411.89,
+   "end": 421.93
+  },
+  {
+   "line": 78,
+   "text": "Los disfraces se hacían en casa: una cobija como capa, un sombrero viejo, un bastón de madera.",
+   "voStart": 422.05,
+   "voEnd": 428.51,
+   "expected": 6.02,
+   "start": 421.93,
+   "end": 428.93
+  },
+  {
+   "line": 79,
+   "text": "Al diablo siempre le tocaba al niño más travieso, y era el que más aplausos se llevaba.",
+   "voStart": 429.05,
+   "voEnd": 434.37,
+   "expected": 5.04,
+   "start": 428.93,
+   "end": 434.78
+  },
+  {
+   "line": 80,
+   "text": "Había pastores flojos que solo pensaban en comer, pastoras que se perdían en el camino, y un ermitaño viejo que daba consejos.",
+   "voStart": 434.9,
+   "voEnd": 442.89,
+   "expected": 7.28,
+   "start": 434.78,
+   "end": 443.2
+  },
+  {
+   "line": 81,
+   "text": "Los diálogos se aprendían de memoria, pero casi siempre alguien se equivocaba, y eso era lo que más risa daba.",
+   "voStart": 443.32,
+   "voEnd": 449.98,
+   "expected": 6.48,
+   "start": 443.2,
+   "end": 450.32
+  },
+  {
+   "line": 82,
+   "text": "Al final, el arcángel San Miguel vencía al diablo, y todos llegaban juntos a adorar al Niño.",
+   "voStart": 450.44,
+   "voEnd": 456.27,
+   "expected": 5.62,
+   "start": 450.32,
+   "end": 456.91
+  },
+  {
+   "line": 83,
+   "text": "La noche del 24 era la más esperada.",
+   "voStart": 457.03,
+   "voEnd": 459.67,
+   "expected": 3.04,
+   "start": 456.91,
+   "end": 460.06
+  },
+  {
+   "line": 84,
+   "text": "Desde temprano, las cocinas no paraban.",
+   "voStart": 460.18,
+   "voEnd": 462.6,
+   "expected": 2.92,
+   "start": 460.06,
+   "end": 462.84
+  },
+  {
+   "line": 85,
+   "text": "En cada casa se preparaba lo que se podía.",
+   "voStart": 462.96,
+   "voEnd": 465.25,
+   "expected": 2.64,
+   "start": 462.84,
+   "end": 465.56
+  },
+  {
+   "line": 86,
+   "text": "En muchas no faltaban los tamales, que se hacían entre varias mujeres de la familia, platicando durante horas.",
+   "voStart": 465.68,
+   "voEnd": 471.85,
+   "expected": 6.59,
+   "start": 465.56,
+   "end": 472.16
+  },
+  {
+   "line": 87,
+   "text": "Hacer tamales era todo un ritual.",
+   "voStart": 472.28,
+   "voEnd": 474.33,
+   "expected": 2.29,
+   "start": 472.16,
+   "end": 474.67
+  },
+  {
+   "line": 88,
+   "text": "Un día antes se ponía el maíz a cocer con cal, y en la mañana alguien llevaba el nixtamal al molino de la esquina, donde ya había fila.",
+   "voStart": 474.79,
+   "voEnd": 482.38,
+   "expected": 7.45,
+   "start": 474.67,
+   "end": 482.75
+  },
+  {
+   "line": 89,
+   "text": "Luego se batía la masa con manteca hasta que estuviera esponjosa.",
+   "voStart": 482.87,
+   "voEnd": 486.56,
+   "expected": 3.84,
+   "start": 482.75,
+   "end": 486.88
+  },
+  {
+   "line": 90,
+   "text": "Las abuelas decían que, si una bolita de masa flotaba en un vaso de agua, ya estaba lista.",
+   "voStart": 487.0,
+   "voEnd": 492.39,
+   "expected": 5.45,
+   "start": 486.88,
+   "end": 492.77
+  },
+  {
+   "line": 91,
+   "text": "Después venían las hojas, el relleno, y la olla tamalera, que tardaba horas en el fuego.",
+   "voStart": 492.89,
+   "voEnd": 498.57,
+   "expected": 5.73,
+   "start": 492.77,
+   "end": 498.87
+  },
+  {
+   "line": 92,
+   "text": "En otras casas se preparaba bacalao a la vizcaína, o romeritos en mole con tortitas de camarón.",
+   "voStart": 498.99,
+   "voEnd": 504.45,
+   "expected": 5.5,
+   "start": 498.87,
+   "end": 504.7
+  },
+  {
+   "line": 93,
+   "text": "Las familias con un poco más de dinero servían pavo relleno.",
+   "voStart": 504.82,
+   "voEnd": 508.09,
+   "expected": 3.55,
+   "start": 504.7,
+   "end": 508.41
+  },
+  {
+   "line": 94,
+   "text": "También había ensalada de Nochebuena, con betabel, jícama, naranja y cacahuate.",
+   "voStart": 508.53,
+   "voEnd": 513.77,
+   "expected": 5.5,
+   "start": 508.41,
+   "end": 514.04
+  },
+  {
+   "line": 95,
+   "text": "Y de postre, buñuelos con miel de piloncillo, crujientes y calientitos.",
+   "voStart": 514.16,
+   "voEnd": 518.85,
+   "expected": 4.76,
+   "start": 514.04,
+   "end": 519.2
+  },
+  {
+   "line": 96,
+   "text": "Mientras se cocinaba, el radio estaba encendido, con música y programas especiales de Navidad.",
+   "voStart": 519.32,
+   "voEnd": 524.58,
+   "expected": 5.9,
+   "start": 519.2,
+   "end": 524.88
+  },
+  {
+   "line": 97,
+   "text": "La televisión apenas empezaba en México, y muy pocas familias tenían una.",
+   "voStart": 525.0,
+   "voEnd": 529.22,
+   "expected": 4.53,
+   "start": 524.88,
+   "end": 529.56
+  },
+  {
+   "line": 98,
+   "text": "Cerca de la medianoche, muchos iban a la Misa de Gallo.",
+   "voStart": 529.68,
+   "voEnd": 532.67,
+   "expected": 3.55,
+   "start": 529.56,
+   "end": 532.89
+  },
+  {
+   "line": 99,
+   "text": "Las iglesias se llenaban de velas y de gente con su mejor ropa.",
+   "voStart": 533.01,
+   "voEnd": 536.59,
+   "expected": 3.61,
+   "start": 532.89,
+   "end": 536.95
+  },
+  {
+   "line": 100,
+   "text": "Y a las doce en punto llegaba el momento más tierno de la noche: se arrullaba al Niño Dios.",
+   "voStart": 537.07,
+   "voEnd": 543.04,
+   "expected": 5.16,
+   "start": 536.95,
+   "end": 543.33
+  },
+  {
+   "line": 101,
+   "text": "Los padrinos lo cargaban, se le cantaba para dormirlo y, por fin, se colocaba en el pesebre del nacimiento.",
+   "voStart": 543.45,
+   "voEnd": 550.31,
+   "expected": 6.65,
+   "start": 543.33,
+   "end": 550.6
+  },
+  {
+   "line": 102,
+   "text": "Después venían los abrazos.",
+   "voStart": 550.72,
+   "voEnd": 552.57,
+   "expected": 2.06,
+   "start": 550.6,
+   "end": 552.87
+  },
+  {
+   "line": 103,
+   "text": "Abrazos largos, de esos que solo se dan una vez al año.",
+   "voStart": 552.99,
+   "voEnd": 556.79,
+   "expected": 3.5,
+   "start": 552.87,
+   "end": 557.09
+  },
+  {
+   "line": 104,
+   "text": "Y luego, a cenar, aunque fuera la una de la mañana.",
+   "voStart": 557.21,
+   "voEnd": 560.23,
+   "expected": 3.61,
+   "start": 557.09,
+   "end": 560.68
+  },
+  {
+   "line": 105,
+   "text": "Al día siguiente, el 25, la casa amanecía en silencio.",
+   "voStart": 560.8,
+   "voEnd": 564.82,
+   "expected": 4.53,
+   "start": 560.68,
+   "end": 565.2
+  },
+  {
+   "line": 106,
+   "text": "Los adultos dormían hasta tarde, y los niños salían al patio a comparar lo que habían comido y hasta qué hora se habían quedado despiertos.",
+   "voStart": 565.32,
+   "voEnd": 572.85,
+   "expected": 7.57,
+   "start": 565.2,
+   "end": 573.16
+  },
+  {
+   "line": 107,
+   "text": "A mediodía llegaba otra tradición muy querida: el recalentado.",
+   "voStart": 573.28,
+   "voEnd": 577.39,
+   "expected": 4.07,
+   "start": 573.16,
+   "end": 577.73
+  },
+  {
+   "line": 108,
+   "text": "Lo que había sobrado de la cena se volvía a calentar, y para muchos sabía todavía mejor que la noche anterior.",
+   "voStart": 577.85,
+   "voEnd": 584.03,
+   "expected": 6.13,
+   "start": 577.73,
+   "end": 584.36
+  },
+  {
+   "line": 109,
+   "text": "Y pocos días después, el 28 de diciembre, llegaba el Día de los Santos Inocentes.",
+   "voStart": 584.48,
+   "voEnd": 589.79,
+   "expected": 5.79,
+   "start": 584.36,
+   "end": 590.15
+  },
+  {
+   "line": 110,
+   "text": "Ese día había que tener cuidado: si alguien te pedía algo prestado y se lo dabas, te gritaban «¡Inocente palomita, que te dejaste engañar!», y ya no te lo devolvían.",
+   "voStart": 590.27,
+   "voEnd": 600.52,
+   "expected": 9.92,
+   "start": 590.15,
+   "end": 600.89
+  },
+  {
+   "line": 111,
+   "text": "Los niños de la vecindad se pasaban la mañana inventando bromas.",
+   "voStart": 601.01,
+   "voEnd": 604.46,
+   "expected": 3.78,
+   "start": 600.89,
+   "end": 605.02
+  },
+  {
+   "line": 112,
+   "text": "¿Y los regalos?",
+   "voStart": 605.14,
+   "voEnd": 606.22,
+   "expected": 1.38,
+   "start": 605.02,
+   "end": 606.63
+  },
+  {
+   "line": 113,
+   "text": "Para la mayoría de los niños mexicanos de los años cincuenta, los juguetes no llegaban en Navidad, sino el 6 de enero, con los Reyes Magos.",
+   "voStart": 606.75,
+   "voEnd": 614.93,
+   "expected": 8.43,
+   "start": 606.63,
+   "end": 615.21
+  },
+  {
+   "line": 114,
+   "text": "La noche anterior dejaban su zapato junto a la ventana, con una cartita escrita con mucho cuidado.",
+   "voStart": 615.33,
+   "voEnd": 620.87,
+   "expected": 5.67,
+   "start": 615.21,
+   "end": 621.3
+  },
+  {
+   "line": 115,
+   "text": "Los juguetes eran sencillos: un trompo, un balero, un yoyó, un carrito de lata, una muñeca de cartón.",
+   "voStart": 621.42,
+   "voEnd": 628.58,
+   "expected": 6.94,
+   "start": 621.3,
+   "end": 628.85
+  },
+  {
+   "line": 116,
+   "text": "Muchos los hacían artesanos mexicanos, y los niños los cuidaban durante años.",
+   "voStart": 628.97,
+   "voEnd": 633.75,
+   "expected": 4.76,
+   "start": 628.85,
+   "end": 634.03
+  },
+  {
+   "line": 117,
+   "text": "Santa Claus empezaba a aparecer en los anuncios y en las tiendas grandes de la ciudad, pero en la mayoría de los hogares todavía era un extraño.",
+   "voStart": 634.15,
+   "voEnd": 641.98,
+   "expected": 7.74,
+   "start": 634.03,
+   "end": 642.26
+  },
+  {
+   "line": 118,
+   "text": "La ilusión de verdad eran los Reyes.",
+   "voStart": 642.38,
+   "voEnd": 644.76,
+   "expected": 2.41,
+   "start": 642.26,
+   "end": 645.04
+  },
+  {
+   "line": 119,
+   "text": "Pero esa… es otra historia que te contaremos muy pronto.",
+   "voStart": 645.16,
+   "voEnd": 648.77,
+   "expected": 3.84,
+   "start": 645.04,
+   "end": 649.17
+  },
+  {
+   "line": 120,
+   "text": "Hoy muchas cosas han cambiado.",
+   "voStart": 649.29,
+   "voEnd": 651.23,
+   "expected": 2.18,
+   "start": 649.17,
+   "end": 651.65
+  },
+  {
+   "line": 121,
+   "text": "Las vecindades se fueron vaciando, las ollas de barro se cambiaron por piñatas de cartón, y los regalos ahora se compran con un clic.",
+   "voStart": 651.77,
+   "voEnd": 659.69,
+   "expected": 7.57,
+   "start": 651.65,
+   "end": 660.08
+  },
+  {
+   "line": 122,
+   "text": "Pero cada diciembre, en patios de Los Ángeles, de Texas, de Chicago y de tantos lugares de Estados Unidos, todavía hay familias que piden posada, que rompen una piñata y que esperan la medianoche para arrullar al Niño Dios.",
+   "voStart": 660.2,
+   "voEnd": 674.36,
+   "expected": 12.72,
+   "start": 660.08,
+   "end": 674.7
+  },
+  {
+   "line": 123,
+   "text": "Esa Navidad de los años cincuenta no desapareció.",
+   "voStart": 674.82,
+   "voEnd": 677.74,
+   "expected": 3.1,
+   "start": 674.7,
+   "end": 678.05
+  },
+  {
+   "line": 124,
+   "text": "Viajó con nuestros padres y abuelos, y sigue viva en cada familia que la recuerda.",
+   "voStart": 678.17,
+   "voEnd": 682.85,
+   "expected": 4.87,
+   "start": 678.05,
+   "end": 683.31
+  },
+  {
+   "line": 125,
+   "text": "Ahora queremos escucharte a ti: ¿de qué pueblo o ciudad es tu familia, y cómo eran las Navidades en tu casa?",
+   "voStart": 683.43,
+   "voEnd": 689.44,
+   "expected": 6.25,
+   "start": 683.31,
+   "end": 689.68
+  },
+  {
+   "line": 126,
+   "text": "Escríbelo en los comentarios.",
+   "voStart": 689.8,
+   "voEnd": 691.19,
+   "expected": 2.18,
+   "start": 689.68,
+   "end": 691.46
+  },
+  {
+   "line": 127,
+   "text": "Si este viaje te trajo buenos recuerdos, compártelo con tu familia y suscríbete a España de Antaño.",
+   "voStart": 691.58,
+   "voEnd": 697.2,
+   "expected": 5.73,
+   "start": 691.46,
+   "end": 697.43
+  },
+  {
+   "line": 128,
+   "text": "En el próximo video vamos a recorrer los mercados de México en los años sesenta.",
+   "voStart": 697.55,
+   "voEnd": 701.82,
+   "expected": 4.47,
+   "start": 697.43,
+   "end": 702.07
+  },
+  {
+   "line": 129,
+   "text": "Hasta la próxima… y feliz Navidad.",
+   "voStart": 702.19,
+   "voEnd": 704.1,
+   "expected": 2.81,
+   "start": 702.07,
+   "end": 704.38
+  }
+ ]
+}

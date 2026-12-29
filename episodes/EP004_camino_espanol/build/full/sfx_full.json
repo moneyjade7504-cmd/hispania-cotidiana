@@ -1,0 +1,287 @@
+[
+ {
+  "t": 5.93,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/pop.wav",
+  "db": -9
+ },
+ {
+  "t": 37.22,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/tick.wav",
+  "db": -14
+ },
+ {
+  "t": 46.47,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/pop.wav",
+  "db": -9
+ },
+ {
+  "t": 61.38,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/whoosh.wav",
+  "db": -10
+ },
+ {
+  "t": 86.01,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/pop.wav",
+  "db": -9
+ },
+ {
+  "t": 114.53,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/pop.wav",
+  "db": -9
+ },
+ {
+  "t": 118.22,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/whoosh.wav",
+  "db": -10
+ },
+ {
+  "t": 137.78,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/pop.wav",
+  "db": -9
+ },
+ {
+  "t": 183.5,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/pop.wav",
+  "db": -9
+ },
+ {
+  "t": 204.79,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/tick.wav",
+  "db": -14
+ },
+ {
+  "t": 217.3,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/whoosh.wav",
+  "db": -10
+ },
+ {
+  "t": 231.64,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/tick.wav",
+  "db": -14
+ },
+ {
+  "t": 249.38,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/tick.wav",
+  "db": -14
+ },
+ {
+  "t": 257.04,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/tick.wav",
+  "db": -14
+ },
+ {
+  "t": 271.66,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/tick.wav",
+  "db": -14
+ },
+ {
+  "t": 278.25,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/whoosh.wav",
+  "db": -10
+ },
+ {
+  "t": 287.7,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/tick.wav",
+  "db": -14
+ },
+ {
+  "t": 290.7,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/tick.wav",
+  "db": -14
+ },
+ {
+  "t": 355.1,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/tick.wav",
+  "db": -14
+ },
+ {
+  "t": 356.9,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/tick.wav",
+  "db": -14
+ },
+ {
+  "t": 361.44,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/tick.wav",
+  "db": -14
+ },
+ {
+  "t": 367.82,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/tick.wav",
+  "db": -14
+ },
+ {
+  "t": 377.22,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/pop.wav",
+  "db": -9
+ },
+ {
+  "t": 378.61,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/whoosh.wav",
+  "db": -10
+ },
+ {
+  "t": 419.49,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/pop.wav",
+  "db": -9
+ },
+ {
+  "t": 450.82,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/pop.wav",
+  "db": -9
+ },
+ {
+  "t": 453.74,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/whoosh.wav",
+  "db": -10
+ },
+ {
+  "t": 454.04,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/tick.wav",
+  "db": -14
+ },
+ {
+  "t": 478.22,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/tick.wav",
+  "db": -14
+ },
+ {
+  "t": 521.88,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/pop.wav",
+  "db": -9
+ },
+ {
+  "t": 521.88,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/pop.wav",
+  "db": -9
+ },
+ {
+  "t": 521.88,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/whoosh.wav",
+  "db": -10
+ },
+ {
+  "t": 527.23,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/pop.wav",
+  "db": -9
+ },
+ {
+  "t": 567.54,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/pop.wav",
+  "db": -9
+ },
+ {
+  "t": 579.51,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/tick.wav",
+  "db": -14
+ },
+ {
+  "t": 595.95,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/pop.wav",
+  "db": -9
+ },
+ {
+  "t": 636.6,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/pop.wav",
+  "db": -9
+ },
+ {
+  "t": 636.6,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/whoosh.wav",
+  "db": -10
+ },
+ {
+  "t": 656.1,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/pop.wav",
+  "db": -9
+ },
+ {
+  "t": 660.21,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/tick.wav",
+  "db": -14
+ },
+ {
+  "t": 668.69,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/tick.wav",
+  "db": -14
+ },
+ {
+  "t": 672.66,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/pop.wav",
+  "db": -9
+ },
+ {
+  "t": 679.76,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/pop.wav",
+  "db": -9
+ },
+ {
+  "t": 693.73,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/pop.wav",
+  "db": -9
+ },
+ {
+  "t": 712.68,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/pop.wav",
+  "db": -9
+ },
+ {
+  "t": 737.07,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/whoosh.wav",
+  "db": -10
+ },
+ {
+  "t": 747.54,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/pop.wav",
+  "db": -9
+ },
+ {
+  "t": 756.62,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/tick.wav",
+  "db": -14
+ },
+ {
+  "t": 799.19,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/pop.wav",
+  "db": -9
+ },
+ {
+  "t": 813.84,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/pop.wav",
+  "db": -9
+ },
+ {
+  "t": 818.5,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/pop.wav",
+  "db": -9
+ },
+ {
+  "t": 819.5,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/pop.wav",
+  "db": -9
+ },
+ {
+  "t": 839.52,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/pop.wav",
+  "db": -9
+ },
+ {
+  "t": 858.27,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/whoosh.wav",
+  "db": -10
+ },
+ {
+  "t": 863.27,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/pop.wav",
+  "db": -9
+ },
+ {
+  "t": 917.99,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/pop.wav",
+  "db": -9
+ },
+ {
+  "t": 928.52,
+  "file": "../../../EP001_pilot_constantinopla_1min/audio/sfx/pop.wav",
+  "db": -9
+ }
+]

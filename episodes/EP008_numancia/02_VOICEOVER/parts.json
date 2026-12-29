@@ -1,0 +1,101 @@
+[
+ {
+  "id": "P0",
+  "title": "Gancho: Roma vence a Cartago pero no a Numancia",
+  "lines": [
+   1,
+   7
+  ],
+  "start": 0.0,
+  "end": 42.32,
+  "dur": 42.32
+ },
+ {
+  "id": "P1",
+  "title": "Contexto: siglo II a. C., celtíberos, cerro de la Muela, tratados de Graco (179) y la cláusula de las murallas + suscripción",
+  "lines": [
+   8,
+   24
+  ],
+  "start": 42.32,
+  "end": 128.95,
+  "dur": 86.63
+ },
+ {
+  "id": "P2",
+  "title": "Los numantinos: arévacos, ciudad, hierro, consejo, hospitalidad, cerámica, el frío",
+  "lines": [
+   25,
+   40
+  ],
+  "start": 128.95,
+  "end": 223.89,
+  "dur": 94.94
+ },
+ {
+  "id": "P3",
+  "title": "Segeda (154), el 1 de enero (153), Nobilior y los elefantes",
+  "lines": [
+   41,
+   56
+  ],
+  "start": 223.89,
+  "end": 303.33,
+  "dur": 79.44
+ },
+ {
+  "id": "P4",
+  "title": "Veinte años de guerra: Marcelo, Pompeyo y el río, Viriato, mala fama, Mancino (137)",
+  "lines": [
+   57,
+   81
+  ],
+  "start": 303.33,
+  "end": 440.97,
+  "dur": 137.64
+ },
+ {
+  "id": "P5",
+  "title": "Escipión Emiliano (134): Polibio, Mario, Yugurta, disciplina, decisión de cercar",
+  "lines": [
+   82,
+   92
+  ],
+  "start": 440.97,
+  "end": 517.56,
+  "dur": 76.59
+ },
+ {
+  "id": "P6",
+  "title": "El cerco: 60.000 hombres, 9 km de muro, 7 campamentos, el Duero cerrado, señales, invierno, Retógenes",
+  "lines": [
+   93,
+   113
+  ],
+  "start": 517.56,
+  "end": 625.8,
+  "dur": 108.24
+ },
+ {
+  "id": "P7",
+  "title": "El final (133): incendio, 50 supervivientes, esclavitud, fuentes romanas, el Numantino",
+  "lines": [
+   114,
+   126
+  ],
+  "start": 625.8,
+  "end": 691.98,
+  "dur": 66.18
+ },
+ {
+  "id": "P8",
+  "title": "Legado: yacimiento, Schulten, Cervantes, resistencia numantina, despedida",
+  "lines": [
+   127,
+   142
+  ],
+  "start": 691.98,
+  "end": 786.8,
+  "dur": 94.82
+ }
+]

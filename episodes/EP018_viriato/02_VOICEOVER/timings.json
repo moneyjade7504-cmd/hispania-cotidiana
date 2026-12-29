@@ -1,0 +1,1985 @@
+{
+ "total": 1029.66,
+ "lines": [
+  {
+   "line": 1,
+   "text": "Año 150 antes de Cristo.",
+   "voStart": 0.04,
+   "voEnd": 2.03,
+   "expected": 2.77,
+   "start": 0.0,
+   "end": 2.42
+  },
+  {
+   "line": 2,
+   "text": "Oeste de la península ibérica.",
+   "voStart": 2.54,
+   "voEnd": 4.09,
+   "expected": 2.11,
+   "start": 2.42,
+   "end": 4.68
+  },
+  {
+   "line": 3,
+   "text": "Miles de lusitanos se reúnen en una llanura.",
+   "voStart": 4.8,
+   "voEnd": 7.07,
+   "expected": 2.72,
+   "start": 4.68,
+   "end": 7.6
+  },
+  {
+   "line": 4,
+   "text": "Han venido en paz.",
+   "voStart": 7.72,
+   "voEnd": 8.6,
+   "expected": 1.5,
+   "start": 7.6,
+   "end": 9.05
+  },
+  {
+   "line": 5,
+   "text": "Un gobernador romano, Servio Sulpicio Galba, les ha prometido tierras para vivir si dejan de luchar.",
+   "voStart": 9.17,
+   "voEnd": 14.77,
+   "expected": 5.93,
+   "start": 9.05,
+   "end": 15.34
+  },
+  {
+   "line": 6,
+   "text": "Galba los divide en tres grupos.",
+   "voStart": 15.46,
+   "voEnd": 17.14,
+   "expected": 2.16,
+   "start": 15.34,
+   "end": 17.57
+  },
+  {
+   "line": 7,
+   "text": "Al primero le pide, como amigo, que entregue las armas.",
+   "voStart": 17.69,
+   "voEnd": 20.72,
+   "expected": 3.77,
+   "start": 17.57,
+   "end": 21.13
+  },
+  {
+   "line": 8,
+   "text": "Cuando lo hacen, los rodea con un foso y manda entrar a sus soldados con las espadas desenvainadas.",
+   "voStart": 21.25,
+   "voEnd": 26.45,
+   "expected": 5.49,
+   "start": 21.13,
+   "end": 26.88
+  },
+  {
+   "line": 9,
+   "text": "Los matan a todos.",
+   "voStart": 27.0,
+   "voEnd": 28.1,
+   "expected": 1.5,
+   "start": 26.88,
+   "end": 28.67
+  },
+  {
+   "line": 10,
+   "text": "Después hace lo mismo con el segundo grupo, y con el tercero, antes de que se enteren de lo que ha pasado.",
+   "voStart": 28.79,
+   "voEnd": 34.07,
+   "expected": 5.93,
+   "start": 28.67,
+   "end": 34.66
+  },
+  {
+   "line": 11,
+   "text": "Miles de personas mueren.",
+   "voStart": 34.78,
+   "voEnd": 36.14,
+   "expected": 1.88,
+   "start": 34.66,
+   "end": 36.54
+  },
+  {
+   "line": 12,
+   "text": "Miles más acaban vendidas como esclavas.",
+   "voStart": 36.66,
+   "voEnd": 38.91,
+   "expected": 2.6,
+   "start": 36.54,
+   "end": 39.35
+  },
+  {
+   "line": 13,
+   "text": "Solo unos pocos consiguen escapar.",
+   "voStart": 39.47,
+   "voEnd": 41.34,
+   "expected": 2.33,
+   "start": 39.35,
+   "end": 41.89
+  },
+  {
+   "line": 14,
+   "text": "Entre ellos hay un joven lusitano.",
+   "voStart": 42.01,
+   "voEnd": 43.79,
+   "expected": 2.27,
+   "start": 41.89,
+   "end": 44.14
+  },
+  {
+   "line": 15,
+   "text": "Un pastor.",
+   "voStart": 44.26,
+   "voEnd": 44.81,
+   "expected": 1.16,
+   "start": 44.14,
+   "end": 45.25
+  },
+  {
+   "line": 16,
+   "text": "Nadie en Roma conoce todavía su nombre.",
+   "voStart": 45.37,
+   "voEnd": 47.46,
+   "expected": 2.49,
+   "start": 45.25,
+   "end": 47.83
+  },
+  {
+   "line": 17,
+   "text": "Pero durante los ocho años siguientes, ese nombre va a aparecer una y otra vez en los informes que llegan al Senado.",
+   "voStart": 47.95,
+   "voEnd": 54.17,
+   "expected": 6.21,
+   "start": 47.83,
+   "end": 54.48
+  },
+  {
+   "line": 18,
+   "text": "Siempre acompañado de malas noticias.",
+   "voStart": 54.6,
+   "voEnd": 56.88,
+   "expected": 2.49,
+   "start": 54.48,
+   "end": 57.3
+  },
+  {
+   "line": 19,
+   "text": "Se llamaba Viriato.",
+   "voStart": 57.42,
+   "voEnd": 58.86,
+   "expected": 1.61,
+   "start": 57.3,
+   "end": 59.29
+  },
+  {
+   "line": 20,
+   "text": "En este vídeo vamos a contar su historia con lo que dicen las fuentes antiguas: quién era, cómo un pastor sin ejército derrotó a un general romano tras otro, por qué Roma acabó firmando la paz con él, y cómo la rompió.",
+   "voStart": 59.41,
+   "voEnd": 71.84,
+   "expected": 11.58,
+   "start": 59.29,
+   "end": 72.22
+  },
+  {
+   "line": 21,
+   "text": "Y al final veremos por qué hoy, más de dos mil años después, dos países distintos lo consideran su héroe.",
+   "voStart": 72.34,
+   "voEnd": 78.47,
+   "expected": 5.99,
+   "start": 72.22,
+   "end": 79.51
+  },
+  {
+   "line": 22,
+   "text": "Para entender a Viriato hay que situarse primero en el mapa.",
+   "voStart": 79.63,
+   "voEnd": 82.43,
+   "expected": 3.44,
+   "start": 79.51,
+   "end": 82.9
+  },
+  {
+   "line": 23,
+   "text": "Los lusitanos vivían en el oeste de la península: buena parte del actual Portugal y zonas de lo que hoy es Extremadura.",
+   "voStart": 83.02,
+   "voEnd": 89.34,
+   "expected": 6.37,
+   "start": 82.9,
+   "end": 89.85
+  },
+  {
+   "line": 24,
+   "text": "Era una tierra de montañas, ríos y bosques, muy distinta de la costa mediterránea que Roma ya controlaba desde la guerra contra Aníbal.",
+   "voStart": 89.97,
+   "voEnd": 97.3,
+   "expected": 7.48,
+   "start": 89.85,
+   "end": 98.14
+  },
+  {
+   "line": 25,
+   "text": "Sobre el propio Viriato sabemos muy poco con seguridad.",
+   "voStart": 98.26,
+   "voEnd": 101.11,
+   "expected": 3.27,
+   "start": 98.14,
+   "end": 101.61
+  },
+  {
+   "line": 26,
+   "text": "El historiador griego Diodoro de Sicilia dice que pertenecía a los lusitanos que vivían junto al océano.",
+   "voStart": 101.73,
+   "voEnd": 107.05,
+   "expected": 5.54,
+   "start": 101.61,
+   "end": 107.46
+  },
+  {
+   "line": 27,
+   "text": "El romano Tito Livio cuenta que primero fue pastor, después cazador y finalmente soldado.",
+   "voStart": 107.58,
+   "voEnd": 112.95,
+   "expected": 5.15,
+   "start": 107.46,
+   "end": 113.26
+  },
+  {
+   "line": 28,
+   "text": "Otros autores antiguos lo llaman incluso bandido.",
+   "voStart": 113.38,
+   "voEnd": 116.55,
+   "expected": 3.05,
+   "start": 113.26,
+   "end": 116.92
+  },
+  {
+   "line": 29,
+   "text": "Dónde nació exactamente, nadie lo sabe.",
+   "voStart": 117.04,
+   "voEnd": 119.55,
+   "expected": 2.83,
+   "start": 116.92,
+   "end": 119.87
+  },
+  {
+   "line": 30,
+   "text": "Se ha propuesto la Sierra de la Estrella, en el centro de Portugal, pero también otras zonas.",
+   "voStart": 119.99,
+   "voEnd": 124.74,
+   "expected": 5.49,
+   "start": 119.87,
+   "end": 125.17
+  },
+  {
+   "line": 31,
+   "text": "Y es mejor reconocerlo así: no tenemos ni una fecha ni un lugar de nacimiento fiables.",
+   "voStart": 125.29,
+   "voEnd": 130.5,
+   "expected": 4.88,
+   "start": 125.17,
+   "end": 130.89
+  },
+  {
+   "line": 32,
+   "text": "Lo que sí sabemos es el contexto.",
+   "voStart": 131.01,
+   "voEnd": 133.04,
+   "expected": 2.16,
+   "start": 130.89,
+   "end": 133.54
+  },
+  {
+   "line": 33,
+   "text": "Desde el año 155 antes de Cristo, Roma estaba en guerra con los lusitanos.",
+   "voStart": 133.66,
+   "voEnd": 139.11,
+   "expected": 5.32,
+   "start": 133.54,
+   "end": 139.51
+  },
+  {
+   "line": 34,
+   "text": "Un caudillo llamado Púnico había derrotado a dos pretores romanos y matado a seis mil soldados, según cuenta Apiano, nuestro principal narrador de esta historia.",
+   "voStart": 139.63,
+   "voEnd": 148.77,
+   "expected": 8.81,
+   "start": 139.51,
+   "end": 149.21
+  },
+  {
+   "line": 35,
+   "text": "La guerra iba y venía, con treguas que nadie respetaba demasiado.",
+   "voStart": 149.33,
+   "voEnd": 153.56,
+   "expected": 3.99,
+   "start": 149.21,
+   "end": 153.97
+  },
+  {
+   "line": 36,
+   "text": "Para los romanos, aquella era una guerra lejana y desagradable.",
+   "voStart": 154.09,
+   "voEnd": 157.61,
+   "expected": 3.93,
+   "start": 153.97,
+   "end": 157.95
+  },
+  {
+   "line": 37,
+   "text": "Una guerra sin grandes ciudades que conquistar ni grandes batallas que celebrar en Roma.",
+   "voStart": 158.07,
+   "voEnd": 162.53,
+   "expected": 4.82,
+   "start": 157.95,
+   "end": 162.89
+  },
+  {
+   "line": 38,
+   "text": "Solo montañas, emboscadas y pueblos que firmaban la paz un año y volvían a levantarse al siguiente.",
+   "voStart": 163.01,
+   "voEnd": 169.16,
+   "expected": 5.54,
+   "start": 162.89,
+   "end": 169.53
+  },
+  {
+   "line": 39,
+   "text": "Para los lusitanos, en cambio, era una guerra por su tierra, por sus rebaños y por su propia supervivencia.",
+   "voStart": 169.65,
+   "voEnd": 175.81,
+   "expected": 6.43,
+   "start": 169.53,
+   "end": 176.3
+  },
+  {
+   "line": 40,
+   "text": "Y en ese ambiente de desconfianza mutua llegó Galba.",
+   "voStart": 176.42,
+   "voEnd": 179.33,
+   "expected": 3.1,
+   "start": 176.3,
+   "end": 180.17
+  },
+  {
+   "line": 41,
+   "text": "Lo que acabas de ver al principio del vídeo lo cuenta Apiano, un historiador griego que escribió en el siglo segundo después de Cristo, a partir de fuentes más antiguas.",
+   "voStart": 180.29,
+   "voEnd": 188.91,
+   "expected": 8.98,
+   "start": 180.17,
+   "end": 189.62
+  },
+  {
+   "line": 42,
+   "text": "Según algunos cálculos modernos, unos treinta mil lusitanos acudieron a la llamada de Galba.",
+   "voStart": 189.74,
+   "voEnd": 194.72,
+   "expected": 5.32,
+   "start": 189.62,
+   "end": 195.2
+  },
+  {
+   "line": 43,
+   "text": "Entre ocho y nueve mil fueron asesinados y unos veinte mil vendidos como esclavos en la Galia.",
+   "voStart": 195.32,
+   "voEnd": 200.53,
+   "expected": 4.99,
+   "start": 195.2,
+   "end": 201.03
+  },
+  {
+   "line": 44,
+   "text": "Las cifras exactas son discutidas, pero el hecho no lo es.",
+   "voStart": 201.15,
+   "voEnd": 204.6,
+   "expected": 3.6,
+   "start": 201.03,
+   "end": 205.4
+  },
+  {
+   "line": 45,
+   "text": "Lo más interesante es el juicio del propio Apiano.",
+   "voStart": 205.52,
+   "voEnd": 208.19,
+   "expected": 2.99,
+   "start": 205.4,
+   "end": 208.6
+  },
+  {
+   "line": 46,
+   "text": "Él no era precisamente un enemigo de Roma.",
+   "voStart": 208.72,
+   "voEnd": 211.04,
+   "expected": 2.6,
+   "start": 208.6,
+   "end": 211.172
+  },
+  {
+   "line": 47,
+   "text": "Y aun así escribe que Galba vengó una traición con otra traición, de una forma indigna de un romano, imitando a los bárbaros.",
+   "voStart": 211.26,
+   "voEnd": 219.95,
+   "expected": 6.93,
+   "start": 211.172,
+   "end": 220.53
+  },
+  {
+   "line": 48,
+   "text": "Y Galba no fue el único.",
+   "voStart": 220.65,
+   "voEnd": 222.25,
+   "expected": 1.72,
+   "start": 220.53,
+   "end": 222.61
+  },
+  {
+   "line": 49,
+   "text": "Cuando Apiano habla de los supervivientes que se reagruparon después, menciona en la misma frase la perfidia de otro general romano de aquellos años, Lúculo.",
+   "voStart": 222.73,
+   "voEnd": 231.6,
+   "expected": 8.59,
+   "start": 222.61,
+   "end": 232.12
+  },
+  {
+   "line": 50,
+   "text": "Para muchos pueblos de Hispania, la palabra de Roma había dejado de valer.",
+   "voStart": 232.24,
+   "voEnd": 236.25,
+   "expected": 4.38,
+   "start": 232.12,
+   "end": 236.77
+  },
+  {
+   "line": 51,
+   "text": "Entre los pocos que escaparon, insiste Apiano, estaba Viriato.",
+   "voStart": 236.89,
+   "voEnd": 240.76,
+   "expected": 4.21,
+   "start": 236.77,
+   "end": 241.13
+  },
+  {
+   "line": 52,
+   "text": "Y añade que poco después se convirtió en el jefe de los lusitanos, mató a muchos romanos y realizó las mayores hazañas.",
+   "voStart": 241.25,
+   "voEnd": 248.55,
+   "expected": 6.37,
+   "start": 241.13,
+   "end": 249.34
+  },
+  {
+   "line": 53,
+   "text": "Imagina lo que significa eso.",
+   "voStart": 249.46,
+   "voEnd": 250.96,
+   "expected": 2.05,
+   "start": 249.34,
+   "end": 251.39
+  },
+  {
+   "line": 54,
+   "text": "El hombre que iba a poner en jaque a Roma durante ocho años había visto con sus propios ojos cómo los romanos rompían su palabra.",
+   "voStart": 251.51,
+   "voEnd": 258.93,
+   "expected": 6.48,
+   "start": 251.39,
+   "end": 259.34
+  },
+  {
+   "line": 55,
+   "text": "Nunca lo olvidaría.",
+   "voStart": 259.46,
+   "voEnd": 260.51,
+   "expected": 1.61,
+   "start": 259.34,
+   "end": 261.05
+  },
+  {
+   "line": 56,
+   "text": "Y, como veremos, sus compañeros tampoco.",
+   "voStart": 261.17,
+   "voEnd": 263.67,
+   "expected": 3.16,
+   "start": 261.05,
+   "end": 264.71
+  },
+  {
+   "line": 57,
+   "text": "Pasaron un par de años.",
+   "voStart": 264.83,
+   "voEnd": 265.97,
+   "expected": 1.72,
+   "start": 264.71,
+   "end": 266.32
+  },
+  {
+   "line": 58,
+   "text": "Los supervivientes de las matanzas se reagruparon y, según Apiano, llegaron a reunir unos diez mil hombres, que empezaron a saquear la Turdetania, en el sur.",
+   "voStart": 266.44,
+   "voEnd": 275.07,
+   "expected": 9.09,
+   "start": 266.32,
+   "end": 275.69
+  },
+  {
+   "line": 59,
+   "text": "Roma envió contra ellos al pretor Cayo Vetilio, con otros diez mil soldados.",
+   "voStart": 275.81,
+   "voEnd": 280.23,
+   "expected": 4.49,
+   "start": 275.69,
+   "end": 280.66
+  },
+  {
+   "line": 60,
+   "text": "Vetilio era hábil.",
+   "voStart": 280.78,
+   "voEnd": 282.03,
+   "expected": 1.55,
+   "start": 280.66,
+   "end": 282.36
+  },
+  {
+   "line": 61,
+   "text": "Atacó a los que buscaban comida, mató a muchos y acorraló a los demás en un lugar sin salida.",
+   "voStart": 282.48,
+   "voEnd": 287.63,
+   "expected": 5.1,
+   "start": 282.36,
+   "end": 288.13
+  },
+  {
+   "line": 62,
+   "text": "Si se quedaban allí, morirían de hambre.",
+   "voStart": 288.25,
+   "voEnd": 290.36,
+   "expected": 2.83,
+   "start": 288.13,
+   "end": 290.79
+  },
+  {
+   "line": 63,
+   "text": "Si salían, caerían en manos romanas.",
+   "voStart": 290.91,
+   "voEnd": 293.3,
+   "expected": 2.66,
+   "start": 290.79,
+   "end": 293.96
+  },
+  {
+   "line": 64,
+   "text": "Los lusitanos, desesperados, enviaron mensajeros con ramas de olivo.",
+   "voStart": 294.08,
+   "voEnd": 297.97,
+   "expected": 4.54,
+   "start": 293.96,
+   "end": 298.42
+  },
+  {
+   "line": 65,
+   "text": "Pedían tierras para vivir, igual que habían hecho con Galba.",
+   "voStart": 298.54,
+   "voEnd": 301.55,
+   "expected": 3.77,
+   "start": 298.42,
+   "end": 302.05
+  },
+  {
+   "line": 66,
+   "text": "Y Vetilio aceptó.",
+   "voStart": 302.17,
+   "voEnd": 303.43,
+   "expected": 1.5,
+   "start": 302.05,
+   "end": 304.08
+  },
+  {
+   "line": 67,
+   "text": "El acuerdo estaba casi cerrado.",
+   "voStart": 304.2,
+   "voEnd": 305.94,
+   "expected": 2.16,
+   "start": 304.08,
+   "end": 306.77
+  },
+  {
+   "line": 68,
+   "text": "Entonces habló Viriato.",
+   "voStart": 306.89,
+   "voEnd": 308.29,
+   "expected": 1.83,
+   "start": 306.77,
+   "end": 308.76
+  },
+  {
+   "line": 69,
+   "text": "Recordó a sus compañeros la mala fe de los romanos.",
+   "voStart": 308.88,
+   "voEnd": 311.54,
+   "expected": 2.99,
+   "start": 308.76,
+   "end": 311.92
+  },
+  {
+   "line": 70,
+   "text": "Les recordó lo que había pasado la última vez que habían confiado en un general romano.",
+   "voStart": 312.04,
+   "voEnd": 315.97,
+   "expected": 4.66,
+   "start": 311.92,
+   "end": 316.47
+  },
+  {
+   "line": 71,
+   "text": "Y les prometió que, si le obedecían, los sacaría de allí con vida.",
+   "voStart": 316.59,
+   "voEnd": 320.58,
+   "expected": 4.21,
+   "start": 316.47,
+   "end": 321.51
+  },
+  {
+   "line": 72,
+   "text": "Y aquí empieza la leyenda de Viriato como estratega.",
+   "voStart": 321.63,
+   "voEnd": 324.59,
+   "expected": 3.1,
+   "start": 321.51,
+   "end": 325.39
+  },
+  {
+   "line": 73,
+   "text": "Formó a todos los hombres en orden de batalla, como si fuera a combatir.",
+   "voStart": 325.51,
+   "voEnd": 329.01,
+   "expected": 4.21,
+   "start": 325.39,
+   "end": 329.53
+  },
+  {
+   "line": 74,
+   "text": "Pero les dio una orden secreta: en cuanto él montara en su caballo, todos debían dispersarse en todas direcciones, por caminos distintos, y reunirse más tarde en una ciudad llamada Tribola.",
+   "voStart": 329.65,
+   "voEnd": 341.1,
+   "expected": 10.58,
+   "start": 329.53,
+   "end": 341.44
+  },
+  {
+   "line": 75,
+   "text": "Él se quedó con solo mil hombres.",
+   "voStart": 341.56,
+   "voEnd": 343.63,
+   "expected": 2.16,
+   "start": 341.44,
+   "end": 343.97
+  },
+  {
+   "line": 76,
+   "text": "Y cuando los demás se dispersaron, se dedicó a hostigar a los romanos con sus caballos rápidos durante un día y una noche, atacando y retirándose sin parar, para que no pudieran perseguir a nadie.",
+   "voStart": 344.09,
+   "voEnd": 355.1,
+   "expected": 10.47,
+   "start": 343.97,
+   "end": 355.83
+  },
+  {
+   "line": 77,
+   "text": "Cuando calculó que todos estaban a salvo, desapareció en la oscuridad por caminos que solo él conocía.",
+   "voStart": 355.95,
+   "voEnd": 361.66,
+   "expected": 5.71,
+   "start": 355.83,
+   "end": 362.2
+  },
+  {
+   "line": 78,
+   "text": "Los romanos, con su equipo pesado, no pudieron seguirle.",
+   "voStart": 362.32,
+   "voEnd": 365.54,
+   "expected": 3.88,
+   "start": 362.2,
+   "end": 366.16
+  },
+  {
+   "line": 79,
+   "text": "Pero Viriato no se limitó a escapar.",
+   "voStart": 366.28,
+   "voEnd": 368.1,
+   "expected": 2.33,
+   "start": 366.16,
+   "end": 368.5
+  },
+  {
+   "line": 80,
+   "text": "Vetilio lo persiguió hasta Tribola.",
+   "voStart": 368.62,
+   "voEnd": 370.63,
+   "expected": 2.38,
+   "start": 368.5,
+   "end": 370.97
+  },
+  {
+   "line": 81,
+   "text": "Y allí, en un bosque espeso, le esperaba una emboscada.",
+   "voStart": 371.09,
+   "voEnd": 374.54,
+   "expected": 3.77,
+   "start": 370.97,
+   "end": 375.17
+  },
+  {
+   "line": 82,
+   "text": "Los romanos fueron masacrados.",
+   "voStart": 375.29,
+   "voEnd": 377.47,
+   "expected": 2.16,
+   "start": 375.17,
+   "end": 377.94
+  },
+  {
+   "line": 83,
+   "text": "Vetilio cayó prisionero.",
+   "voStart": 378.06,
+   "voEnd": 379.4,
+   "expected": 1.88,
+   "start": 377.94,
+   "end": 379.9
+  },
+  {
+   "line": 84,
+   "text": "Y el hombre que lo capturó no tenía ni idea de quién era.",
+   "voStart": 380.02,
+   "voEnd": 383.03,
+   "expected": 3.16,
+   "start": 379.9,
+   "end": 383.64
+  },
+  {
+   "line": 85,
+   "text": "Según Apiano, al ver a un hombre viejo y gordo, pensó que no valía nada y lo mató allí mismo.",
+   "voStart": 383.76,
+   "voEnd": 389.22,
+   "expected": 5.32,
+   "start": 383.64,
+   "end": 390.04
+  },
+  {
+   "line": 86,
+   "text": "De los diez mil romanos, solo seis mil lograron llegar a duras penas a una ciudad de la costa.",
+   "voStart": 390.16,
+   "voEnd": 395.86,
+   "expected": 5.15,
+   "start": 390.04,
+   "end": 396.47
+  },
+  {
+   "line": 87,
+   "text": "Un cuestor reclutó cinco mil aliados de los pueblos de la zona y los envió contra Viriato.",
+   "voStart": 396.59,
+   "voEnd": 401.61,
+   "expected": 4.77,
+   "start": 396.47,
+   "end": 402.01
+  },
+  {
+   "line": 88,
+   "text": "No quedó ni uno para contarlo.",
+   "voStart": 402.13,
+   "voEnd": 404.08,
+   "expected": 2.05,
+   "start": 402.01,
+   "end": 404.58
+  },
+  {
+   "line": 89,
+   "text": "Apiano dice que esta hazaña dio a Viriato fama en todas las tribus de la región, le trajo refuerzos de muchos lugares y le permitió hacer la guerra a Roma durante ocho años.",
+   "voStart": 404.7,
+   "voEnd": 415.09,
+   "expected": 8.76,
+   "start": 404.58,
+   "end": 415.91
+  },
+  {
+   "line": 90,
+   "text": "Antes de seguir con esos ocho años de guerra, una cosa rápida.",
+   "voStart": 416.03,
+   "voEnd": 419.44,
+   "expected": 3.77,
+   "start": 415.91,
+   "end": 419.75
+  },
+  {
+   "line": 91,
+   "text": "Bienvenido a Hispania Cotidiana.",
+   "voStart": 419.87,
+   "voEnd": 421.66,
+   "expected": 2.27,
+   "start": 419.75,
+   "end": 421.88
+  },
+  {
+   "line": 92,
+   "text": "Aquí contamos la historia de España con fuentes, con mapas y sin prisas.",
+   "voStart": 422.0,
+   "voEnd": 426.0,
+   "expected": 4.27,
+   "start": 421.88,
+   "end": 426.26
+  },
+  {
+   "line": 93,
+   "text": "Si te está gustando la historia de Viriato, suscríbete y activa la campanita, porque subimos vídeos nuevos cada semana, y es la mejor manera de ayudar a que el canal siga creciendo.",
+   "voStart": 426.38,
+   "voEnd": 435.24,
+   "expected": 9.81,
+   "start": 426.26,
+   "end": 435.66
+  },
+  {
+   "line": 94,
+   "text": "Y ahora sí, volvamos a las montañas de Lusitania.",
+   "voStart": 435.78,
+   "voEnd": 438.3,
+   "expected": 3.21,
+   "start": 435.66,
+   "end": 439.23
+  },
+  {
+   "line": 95,
+   "text": "Lo que Viriato hizo en Tribola no fue un golpe de suerte.",
+   "voStart": 439.35,
+   "voEnd": 442.32,
+   "expected": 3.21,
+   "start": 439.23,
+   "end": 442.67
+  },
+  {
+   "line": 96,
+   "text": "Se convirtió en su forma de hacer la guerra.",
+   "voStart": 442.79,
+   "voEnd": 445.11,
+   "expected": 2.66,
+   "start": 442.67,
+   "end": 445.59
+  },
+  {
+   "line": 97,
+   "text": "Nunca buscaba una gran batalla en campo abierto contra las legiones, donde Roma era casi invencible.",
+   "voStart": 445.71,
+   "voEnd": 451.16,
+   "expected": 5.65,
+   "start": 445.59,
+   "end": 451.58
+  },
+  {
+   "line": 98,
+   "text": "Prefería las huidas fingidas, las emboscadas en terreno abrupto, las marchas nocturnas y el movimiento constante.",
+   "voStart": 451.7,
+   "voEnd": 458.04,
+   "expected": 6.65,
+   "start": 451.58,
+   "end": 458.47
+  },
+  {
+   "line": 99,
+   "text": "Sus hombres atacaban, desaparecían y volvían a aparecer donde nadie los esperaba.",
+   "voStart": 458.59,
+   "voEnd": 463.23,
+   "expected": 4.82,
+   "start": 458.47,
+   "end": 463.72
+  },
+  {
+   "line": 100,
+   "text": "Hoy llamaríamos a eso una guerra de guerrillas.",
+   "voStart": 463.84,
+   "voEnd": 466.36,
+   "expected": 2.88,
+   "start": 463.72,
+   "end": 467.22
+  },
+  {
+   "line": 101,
+   "text": "El siguiente en comprobarlo fue Cayo Plaucio, que llegó desde Roma con diez mil infantes y mil trescientos jinetes.",
+   "voStart": 467.34,
+   "voEnd": 473.46,
+   "expected": 6.32,
+   "start": 467.22,
+   "end": 473.87
+  },
+  {
+   "line": 102,
+   "text": "Viriato volvió a fingir que huía.",
+   "voStart": 473.99,
+   "voEnd": 475.66,
+   "expected": 2.22,
+   "start": 473.87,
+   "end": 476.14
+  },
+  {
+   "line": 103,
+   "text": "Plaucio envió a cuatro mil hombres tras él.",
+   "voStart": 476.26,
+   "voEnd": 478.5,
+   "expected": 2.66,
+   "start": 476.14,
+   "end": 478.98
+  },
+  {
+   "line": 104,
+   "text": "Y Viriato se dio la vuelta y los mató a casi todos.",
+   "voStart": 479.1,
+   "voEnd": 482.43,
+   "expected": 2.88,
+   "start": 478.98,
+   "end": 482.98
+  },
+  {
+   "line": 105,
+   "text": "Después cayeron otros.",
+   "voStart": 483.1,
+   "voEnd": 484.24,
+   "expected": 1.77,
+   "start": 482.98,
+   "end": 484.55
+  },
+  {
+   "line": 106,
+   "text": "Claudio Unimano.",
+   "voStart": 484.67,
+   "voEnd": 485.63,
+   "expected": 1.5,
+   "start": 484.55,
+   "end": 485.792
+  },
+  {
+   "line": 107,
+   "text": "Cayo Nigidio.",
+   "voStart": 485.9,
+   "voEnd": 486.74,
+   "expected": 1.33,
+   "start": 485.792,
+   "end": 487.06
+  },
+  {
+   "line": 108,
+   "text": "Un general llamado Quincio cayó en una emboscada en un lugar que las fuentes llaman el monte de Venus.",
+   "voStart": 487.18,
+   "voEnd": 492.21,
+   "expected": 5.32,
+   "start": 487.06,
+   "end": 492.83
+  },
+  {
+   "line": 109,
+   "text": "Uno tras otro, los gobernadores que Roma enviaba a Hispania volvían derrotados, o no volvían.",
+   "voStart": 492.95,
+   "voEnd": 498.53,
+   "expected": 5.6,
+   "start": 492.83,
+   "end": 499.48
+  },
+  {
+   "line": 110,
+   "text": "Pensemos en lo frustrante que debía de ser para un general romano.",
+   "voStart": 499.6,
+   "voEnd": 502.54,
+   "expected": 3.71,
+   "start": 499.48,
+   "end": 502.9
+  },
+  {
+   "line": 111,
+   "text": "Llegaba con un ejército disciplinado, preparado para una batalla campal.",
+   "voStart": 503.02,
+   "voEnd": 506.62,
+   "expected": 4.43,
+   "start": 502.9,
+   "end": 506.97
+  },
+  {
+   "line": 112,
+   "text": "Y se encontraba con un enemigo que no aceptaba la batalla, que conocía cada sendero y cada río, y que podía estar hoy aquí y mañana a cincuenta kilómetros.",
+   "voStart": 507.09,
+   "voEnd": 516.51,
+   "expected": 8.26,
+   "start": 506.97,
+   "end": 517.04
+  },
+  {
+   "line": 113,
+   "text": "Cada vez que creía tenerlo acorralado, el enemigo se disolvía en las montañas.",
+   "voStart": 517.16,
+   "voEnd": 521.45,
+   "expected": 4.6,
+   "start": 517.04,
+   "end": 522.31
+  },
+  {
+   "line": 114,
+   "text": "En Roma empezaron a tomarse el asunto en serio.",
+   "voStart": 522.43,
+   "voEnd": 524.8,
+   "expected": 2.83,
+   "start": 522.31,
+   "end": 525.23
+  },
+  {
+   "line": 115,
+   "text": "En el año 145 antes de Cristo enviaron a un general de prestigio: Quinto Fabio Máximo Emiliano, hijo del hombre que había conquistado Macedonia.",
+   "voStart": 525.35,
+   "voEnd": 534.48,
+   "expected": 8.92,
+   "start": 525.23,
+   "end": 535.18
+  },
+  {
+   "line": 116,
+   "text": "Roma acababa de destruir Cartago y de someter Grecia, y aun así tuvo que mandar a uno de sus mejores generales a perseguir a un pastor lusitano.",
+   "voStart": 535.3,
+   "voEnd": 543.69,
+   "expected": 7.48,
+   "start": 535.18,
+   "end": 544.39
+  },
+  {
+   "line": 117,
+   "text": "Llegó con quince mil infantes y dos mil jinetes, y dedicó un invierno entero a entrenar a sus tropas antes de combatir.",
+   "voStart": 544.51,
+   "voEnd": 551.17,
+   "expected": 6.37,
+   "start": 544.39,
+   "end": 551.79
+  },
+  {
+   "line": 118,
+   "text": "Y funcionó, al menos en parte.",
+   "voStart": 551.91,
+   "voEnd": 553.62,
+   "expected": 2.33,
+   "start": 551.79,
+   "end": 554.13
+  },
+  {
+   "line": 119,
+   "text": "Fabio fue el segundo general romano que logró hacer huir a Viriato, y le tomó dos ciudades.",
+   "voStart": 554.25,
+   "voEnd": 559.35,
+   "expected": 5.1,
+   "start": 554.13,
+   "end": 559.83
+  },
+  {
+   "line": 120,
+   "text": "Pero no consiguió acabar con él.",
+   "voStart": 559.95,
+   "voEnd": 561.26,
+   "expected": 2.16,
+   "start": 559.83,
+   "end": 561.81
+  },
+  {
+   "line": 121,
+   "text": "Viriato se retiró, se reorganizó y siguió luchando.",
+   "voStart": 561.93,
+   "voEnd": 565.25,
+   "expected": 3.38,
+   "start": 561.81,
+   "end": 565.64
+  },
+  {
+   "line": 122,
+   "text": "Incluso llegó a tomar la ciudad de Tucci, en el sur.",
+   "voStart": 565.76,
+   "voEnd": 568.6,
+   "expected": 3.27,
+   "start": 565.64,
+   "end": 568.96
+  },
+  {
+   "line": 123,
+   "text": "Ese era el gran problema para Roma: podía ganar una batalla contra Viriato, pero no podía ganarle la guerra.",
+   "voStart": 569.08,
+   "voEnd": 575.51,
+   "expected": 6.21,
+   "start": 568.96,
+   "end": 576.31
+  },
+  {
+   "line": 124,
+   "text": "En el año 140 antes de Cristo llegó el momento más alto de la carrera de Viriato.",
+   "voStart": 576.43,
+   "voEnd": 581.31,
+   "expected": 5.26,
+   "start": 576.31,
+   "end": 581.77
+  },
+  {
+   "line": 125,
+   "text": "Un nuevo general, Quinto Fabio Máximo Serviliano, estaba asediando una ciudad llamada Erisana.",
+   "voStart": 581.89,
+   "voEnd": 587.66,
+   "expected": 5.76,
+   "start": 581.77,
+   "end": 588.07
+  },
+  {
+   "line": 126,
+   "text": "Viriato lo atacó por sorpresa durante la noche y empujó a los romanos hacia unos acantilados de los que, según Apiano, no había forma de escapar.",
+   "voStart": 588.19,
+   "voEnd": 596.29,
+   "expected": 7.87,
+   "start": 588.07,
+   "end": 596.72
+  },
+  {
+   "line": 127,
+   "text": "Tenía a todo un ejército romano en sus manos.",
+   "voStart": 596.84,
+   "voEnd": 599.51,
+   "expected": 2.72,
+   "start": 596.72,
+   "end": 599.84
+  },
+  {
+   "line": 128,
+   "text": "Podía haberlo aniquilado.",
+   "voStart": 599.96,
+   "voEnd": 601.27,
+   "expected": 1.94,
+   "start": 599.84,
+   "end": 601.84
+  },
+  {
+   "line": 129,
+   "text": "Y no lo hizo.",
+   "voStart": 601.96,
+   "voEnd": 602.63,
+   "expected": 1.22,
+   "start": 601.84,
+   "end": 603.05
+  },
+  {
+   "line": 130,
+   "text": "En lugar de eso, ofreció la paz.",
+   "voStart": 603.17,
+   "voEnd": 605.18,
+   "expected": 2.38,
+   "start": 603.05,
+   "end": 605.62
+  },
+  {
+   "line": 131,
+   "text": "Las condiciones eran claras.",
+   "voStart": 605.74,
+   "voEnd": 607.1,
+   "expected": 2.05,
+   "start": 605.62,
+   "end": 607.44
+  },
+  {
+   "line": 132,
+   "text": "Viriato sería reconocido como amigo del pueblo romano, un título oficial que Roma concedía a reyes y aliados.",
+   "voStart": 607.56,
+   "voEnd": 614.02,
+   "expected": 6.04,
+   "start": 607.44,
+   "end": 614.42
+  },
+  {
+   "line": 133,
+   "text": "Y sus hombres podrían quedarse con las tierras que ocupaban.",
+   "voStart": 614.54,
+   "voEnd": 617.11,
+   "expected": 3.49,
+   "start": 614.42,
+   "end": 617.52
+  },
+  {
+   "line": 134,
+   "text": "El acuerdo fue ratificado en Roma.",
+   "voStart": 617.64,
+   "voEnd": 619.42,
+   "expected": 2.27,
+   "start": 617.52,
+   "end": 619.74
+  },
+  {
+   "line": 135,
+   "text": "Era la misma Roma que, diez años antes, había dejado que Galba asesinara a miles de lusitanos que habían venido en paz.",
+   "voStart": 619.86,
+   "voEnd": 627.0,
+   "expected": 6.65,
+   "start": 619.74,
+   "end": 627.65
+  },
+  {
+   "line": 136,
+   "text": "Ahora tenía que reconocer como aliado a uno de los supervivientes de aquella matanza.",
+   "voStart": 627.77,
+   "voEnd": 632.34,
+   "expected": 4.66,
+   "start": 627.65,
+   "end": 632.98
+  },
+  {
+   "line": 137,
+   "text": "Pensemos un momento en lo que significaba.",
+   "voStart": 633.1,
+   "voEnd": 634.94,
+   "expected": 2.66,
+   "start": 632.98,
+   "end": 635.48
+  },
+  {
+   "line": 138,
+   "text": "Un pastor lusitano había obligado a la mayor potencia del Mediterráneo a reconocerle como igual.",
+   "voStart": 635.6,
+   "voEnd": 641.23,
+   "expected": 5.21,
+   "start": 635.48,
+   "end": 642.14
+  },
+  {
+   "line": 139,
+   "text": "¿Por qué eligió la paz en lugar de la venganza?",
+   "voStart": 642.26,
+   "voEnd": 644.54,
+   "expected": 2.72,
+   "start": 642.14,
+   "end": 645.15
+  },
+  {
+   "line": 140,
+   "text": "Las fuentes no lo explican.",
+   "voStart": 645.27,
+   "voEnd": 646.61,
+   "expected": 1.94,
+   "start": 645.15,
+   "end": 647.14
+  },
+  {
+   "line": 141,
+   "text": "Quizá estaba cansado tras años de guerra.",
+   "voStart": 647.26,
+   "voEnd": 649.34,
+   "expected": 2.6,
+   "start": 647.14,
+   "end": 649.7
+  },
+  {
+   "line": 142,
+   "text": "Quizá sabía que matar a un ejército entero solo traería otro más grande.",
+   "voStart": 649.82,
+   "voEnd": 653.6,
+   "expected": 3.99,
+   "start": 649.7,
+   "end": 654.17
+  },
+  {
+   "line": 143,
+   "text": "Sea como sea, fue una decisión de estadista, no de bandido.",
+   "voStart": 654.29,
+   "voEnd": 657.88,
+   "expected": 3.93,
+   "start": 654.17,
+   "end": 658.77
+  },
+  {
+   "line": 144,
+   "text": "Pero la paz duró poco.",
+   "voStart": 658.89,
+   "voEnd": 660.41,
+   "expected": 1.66,
+   "start": 658.77,
+   "end": 661.0
+  },
+  {
+   "line": 145,
+   "text": "El general que sustituyó a Serviliano era su propio hermano, Quinto Servilio Cepión.",
+   "voStart": 661.12,
+   "voEnd": 665.87,
+   "expected": 4.93,
+   "start": 661.0,
+   "end": 666.34
+  },
+  {
+   "line": 146,
+   "text": "Y a Cepión el tratado le parecía una vergüenza.",
+   "voStart": 666.46,
+   "voEnd": 669.13,
+   "expected": 2.83,
+   "start": 666.34,
+   "end": 669.71
+  },
+  {
+   "line": 147,
+   "text": "Según Apiano, se quejó al Senado de que aquella paz era indigna de Roma.",
+   "voStart": 669.83,
+   "voEnd": 673.84,
+   "expected": 4.21,
+   "start": 669.71,
+   "end": 674.26
+  },
+  {
+   "line": 148,
+   "text": "Al principio, el Senado le permitió molestar a Viriato como mejor le pareciera, siempre que lo hiciera en secreto.",
+   "voStart": 674.38,
+   "voEnd": 680.42,
+   "expected": 6.54,
+   "start": 674.26,
+   "end": 680.87
+  },
+  {
+   "line": 149,
+   "text": "Pero Cepión siguió insistiendo con cartas hasta que consiguió que se rompiera el tratado.",
+   "voStart": 680.99,
+   "voEnd": 685.45,
+   "expected": 4.88,
+   "start": 680.87,
+   "end": 685.83
+  },
+  {
+   "line": 150,
+   "text": "Entonces se declaró la guerra abiertamente.",
+   "voStart": 685.95,
+   "voEnd": 688.73,
+   "expected": 2.77,
+   "start": 685.83,
+   "end": 689.28
+  },
+  {
+   "line": 151,
+   "text": "Cepión tomó una ciudad llamada Arsa y persiguió a Viriato hasta la Carpetania, en el centro de la península.",
+   "voStart": 689.4,
+   "voEnd": 695.53,
+   "expected": 5.93,
+   "start": 689.28,
+   "end": 696.12
+  },
+  {
+   "line": 152,
+   "text": "Viriato, acosado otra vez, intentó negociar.",
+   "voStart": 696.24,
+   "voEnd": 699.42,
+   "expected": 3.38,
+   "start": 696.12,
+   "end": 699.83
+  },
+  {
+   "line": 153,
+   "text": "Envió a tres de sus amigos más cercanos a hablar con Cepión.",
+   "voStart": 699.95,
+   "voEnd": 703.01,
+   "expected": 3.38,
+   "start": 699.83,
+   "end": 703.4
+  },
+  {
+   "line": 154,
+   "text": "Se llamaban Audax, Ditalcón y Minuro.",
+   "voStart": 703.52,
+   "voEnd": 706.54,
+   "expected": 2.72,
+   "start": 703.4,
+   "end": 707.13
+  },
+  {
+   "line": 155,
+   "text": "Cepión no negoció con ellos.",
+   "voStart": 707.25,
+   "voEnd": 709.05,
+   "expected": 2.0,
+   "start": 707.13,
+   "end": 709.4
+  },
+  {
+   "line": 156,
+   "text": "Los compró.",
+   "voStart": 709.52,
+   "voEnd": 710.22,
+   "expected": 1.22,
+   "start": 709.4,
+   "end": 710.61
+  },
+  {
+   "line": 157,
+   "text": "Les prometió grandes recompensas si mataban a su jefe.",
+   "voStart": 710.73,
+   "voEnd": 713.49,
+   "expected": 3.21,
+   "start": 710.61,
+   "end": 714.1
+  },
+  {
+   "line": 158,
+   "text": "Volvieron al campamento.",
+   "voStart": 714.22,
+   "voEnd": 715.36,
+   "expected": 1.88,
+   "start": 714.1,
+   "end": 715.87
+  },
+  {
+   "line": 159,
+   "text": "Viriato, cuenta Apiano, dormía muy poco, y descansaba con la armadura puesta para estar listo en cualquier momento.",
+   "voStart": 715.99,
+   "voEnd": 722.67,
+   "expected": 6.93,
+   "start": 715.87,
+   "end": 723.29
+  },
+  {
+   "line": 160,
+   "text": "Pero aquella noche, mientras dormía, los tres hombres entraron en su tienda y le clavaron un puñal en el cuello, justo donde la armadura no lo protegía.",
+   "voStart": 723.41,
+   "voEnd": 732.22,
+   "expected": 8.48,
+   "start": 723.29,
+   "end": 732.79
+  },
+  {
+   "line": 161,
+   "text": "Murió sin despertar.",
+   "voStart": 732.91,
+   "voEnd": 734.0,
+   "expected": 1.66,
+   "start": 732.79,
+   "end": 734.35
+  },
+  {
+   "line": 162,
+   "text": "Los asesinos huyeron al campamento romano y pidieron el resto de su pago.",
+   "voStart": 734.47,
+   "voEnd": 738.48,
+   "expected": 4.05,
+   "start": 734.35,
+   "end": 738.97
+  },
+  {
+   "line": 163,
+   "text": "Cepión les dejó quedarse con lo que ya habían recibido.",
+   "voStart": 739.09,
+   "voEnd": 741.62,
+   "expected": 3.21,
+   "start": 738.97,
+   "end": 742.1
+  },
+  {
+   "line": 164,
+   "text": "Y para lo demás, los mandó a Roma.",
+   "voStart": 742.22,
+   "voEnd": 744.09,
+   "expected": 2.44,
+   "start": 742.1,
+   "end": 744.77
+  },
+  {
+   "line": 165,
+   "text": "De ahí nace una de las frases más famosas de la historia de España y Portugal: Roma no paga a traidores.",
+   "voStart": 744.89,
+   "voEnd": 751.68,
+   "expected": 5.6,
+   "start": 744.77,
+   "end": 752.2
+  },
+  {
+   "line": 166,
+   "text": "Pero cuidado: esa frase no aparece en Apiano.",
+   "voStart": 752.32,
+   "voEnd": 755.11,
+   "expected": 3.05,
+   "start": 752.2,
+   "end": 755.44
+  },
+  {
+   "line": 167,
+   "text": "Es una versión muy posterior, que se ha repetido tanto que hoy muchos la creen antigua.",
+   "voStart": 755.56,
+   "voEnd": 760.58,
+   "expected": 4.93,
+   "start": 755.44,
+   "end": 761.24
+  },
+  {
+   "line": 168,
+   "text": "Lo que sí cuentan las fuentes es que el episodio no gustó en Roma.",
+   "voStart": 761.36,
+   "voEnd": 765.12,
+   "expected": 3.6,
+   "start": 761.24,
+   "end": 765.63
+  },
+  {
+   "line": 169,
+   "text": "El historiador Eutropio, por ejemplo, señala que a los romanos les desagradó que un general fuera asesinado por sus propios hombres.",
+   "voStart": 765.75,
+   "voEnd": 772.69,
+   "expected": 7.43,
+   "start": 765.63,
+   "end": 773.14
+  },
+  {
+   "line": 170,
+   "text": "Y el Senado le negó a Cepión el triunfo.",
+   "voStart": 773.26,
+   "voEnd": 775.51,
+   "expected": 2.44,
+   "start": 773.14,
+   "end": 776.3
+  },
+  {
+   "line": 171,
+   "text": "La muerte de Viriato dejó a su ejército desolado.",
+   "voStart": 776.42,
+   "voEnd": 779.14,
+   "expected": 2.94,
+   "start": 776.3,
+   "end": 779.62
+  },
+  {
+   "line": 172,
+   "text": "Y su funeral, tal como lo describe Apiano, fue el de un rey.",
+   "voStart": 779.74,
+   "voEnd": 783.17,
+   "expected": 3.88,
+   "start": 779.62,
+   "end": 783.73
+  },
+  {
+   "line": 173,
+   "text": "Su cuerpo fue colocado sobre una gran pira y quemado.",
+   "voStart": 783.85,
+   "voEnd": 786.94,
+   "expected": 3.1,
+   "start": 783.73,
+   "end": 787.49
+  },
+  {
+   "line": 174,
+   "text": "Se hicieron muchos sacrificios.",
+   "voStart": 787.61,
+   "voEnd": 789.32,
+   "expected": 2.22,
+   "start": 787.49,
+   "end": 789.64
+  },
+  {
+   "line": 175,
+   "text": "La infantería y la caballería desfilaron alrededor del fuego con sus armas, cantando sus alabanzas al estilo bárbaro.",
+   "voStart": 789.76,
+   "voEnd": 796.21,
+   "expected": 6.48,
+   "start": 789.64,
+   "end": 796.66
+  },
+  {
+   "line": 176,
+   "text": "Y junto a su tumba se celebraron combates entre guerreros.",
+   "voStart": 796.78,
+   "voEnd": 799.83,
+   "expected": 3.38,
+   "start": 796.66,
+   "end": 800.24
+  },
+  {
+   "line": 177,
+   "text": "Algunas versiones hablan de más de doscientos.",
+   "voStart": 800.36,
+   "voEnd": 802.94,
+   "expected": 2.88,
+   "start": 800.24,
+   "end": 803.84
+  },
+  {
+   "line": 178,
+   "text": "Apiano, que no tenía ninguna razón para idealizar a un enemigo de Roma, hace un retrato sorprendentemente elogioso.",
+   "voStart": 803.96,
+   "voEnd": 810.58,
+   "expected": 6.65,
+   "start": 803.84,
+   "end": 811.21
+  },
+  {
+   "line": 179,
+   "text": "Dice que en los ocho años de guerra, en un ejército formado por tribus muy distintas, nunca hubo una sola rebelión contra él.",
+   "voStart": 811.33,
+   "voEnd": 818.94,
+   "expected": 6.93,
+   "start": 811.21,
+   "end": 819.54
+  },
+  {
+   "line": 180,
+   "text": "Que nunca aceptó quedarse con la mejor parte del botín, ni siquiera cuando sus amigos se lo pedían.",
+   "voStart": 819.66,
+   "voEnd": 824.44,
+   "expected": 5.49,
+   "start": 819.54,
+   "end": 824.88
+  },
+  {
+   "line": 181,
+   "text": "Y que lo que recibía lo repartía entre los soldados más valientes.",
+   "voStart": 825.0,
+   "voEnd": 828.55,
+   "expected": 3.71,
+   "start": 824.88,
+   "end": 829.44
+  },
+  {
+   "line": 182,
+   "text": "Diodoro de Sicilia cuenta una anécdota todavía más llamativa sobre su boda con la hija de un hombre rico llamado Astolpas.",
+   "voStart": 829.56,
+   "voEnd": 836.41,
+   "expected": 6.32,
+   "start": 829.44,
+   "end": 836.88
+  },
+  {
+   "line": 183,
+   "text": "En el banquete había vajilla de oro y plata.",
+   "voStart": 837.0,
+   "voEnd": 839.52,
+   "expected": 2.66,
+   "start": 836.88,
+   "end": 839.92
+  },
+  {
+   "line": 184,
+   "text": "Viriato la miró con desprecio, apenas comió, repartió la comida entre sus hombres y se marchó a las montañas con su esposa.",
+   "voStart": 840.04,
+   "voEnd": 846.82,
+   "expected": 6.87,
+   "start": 839.92,
+   "end": 847.59
+  },
+  {
+   "line": 185,
+   "text": "Es probable que Diodoro idealice la escena, pero dice mucho de la imagen que dejó: un hombre sencillo, al que no le interesaban las riquezas.",
+   "voStart": 847.71,
+   "voEnd": 855.96,
+   "expected": 7.98,
+   "start": 847.59,
+   "end": 856.54
+  },
+  {
+   "line": 186,
+   "text": "Incluso Tito Livio, el gran historiador romano, lo llamó un gran hombre y un gran jefe.",
+   "voStart": 856.66,
+   "voEnd": 862.05,
+   "expected": 5.21,
+   "start": 856.54,
+   "end": 862.99
+  },
+  {
+   "line": 187,
+   "text": "Tras su muerte, su sucesor, un hombre llamado Tántalo, no pudo mantener la resistencia.",
+   "voStart": 863.11,
+   "voEnd": 868.24,
+   "expected": 5.6,
+   "start": 862.99,
+   "end": 868.58
+  },
+  {
+   "line": 188,
+   "text": "Acabó rindiéndose a Cepión, que desarmó a sus hombres y les dio tierras para vivir.",
+   "voStart": 868.7,
+   "voEnd": 873.07,
+   "expected": 4.77,
+   "start": 868.58,
+   "end": 873.46
+  },
+  {
+   "line": 189,
+   "text": "Exactamente lo que los lusitanos habían pedido desde el principio.",
+   "voStart": 873.58,
+   "voEnd": 876.9,
+   "expected": 3.82,
+   "start": 873.46,
+   "end": 877.81
+  },
+  {
+   "line": 190,
+   "text": "La historia de Viriato no terminó con su muerte.",
+   "voStart": 877.93,
+   "voEnd": 880.05,
+   "expected": 2.88,
+   "start": 877.81,
+   "end": 880.6
+  },
+  {
+   "line": 191,
+   "text": "En cierto modo, acababa de empezar.",
+   "voStart": 880.72,
+   "voEnd": 882.74,
+   "expected": 2.6,
+   "start": 880.6,
+   "end": 883.46
+  },
+  {
+   "line": 192,
+   "text": "En Portugal se convirtió en un héroe nacional.",
+   "voStart": 883.58,
+   "voEnd": 885.7,
+   "expected": 2.83,
+   "start": 883.46,
+   "end": 886.11
+  },
+  {
+   "line": 193,
+   "text": "El gran poeta Luís de Camões lo celebró en Os Lusíadas.",
+   "voStart": 886.23,
+   "voEnd": 889.8,
+   "expected": 3.16,
+   "start": 886.11,
+   "end": 890.13
+  },
+  {
+   "line": 194,
+   "text": "Fernando Pessoa lo incluyó en su obra Mensagem.",
+   "voStart": 890.25,
+   "voEnd": 892.9,
+   "expected": 2.88,
+   "start": 890.13,
+   "end": 893.26
+  },
+  {
+   "line": 195,
+   "text": "Y en el siglo veinte, la dictadura de Salazar lo usó como símbolo patriótico.",
+   "voStart": 893.38,
+   "voEnd": 897.36,
+   "expected": 4.49,
+   "start": 893.26,
+   "end": 897.69
+  },
+  {
+   "line": 196,
+   "text": "Su nombre llegó a usarse para una operación militar portuguesa en Angola en 1961, y los voluntarios portugueses que combatieron junto a Franco en la guerra civil española fueron conocidos como los viriatos.",
+   "voStart": 897.81,
+   "voEnd": 910.48,
+   "expected": 12.03,
+   "start": 897.69,
+   "end": 910.91
+  },
+  {
+   "line": 197,
+   "text": "En España también.",
+   "voStart": 911.03,
+   "voEnd": 912.02,
+   "expected": 1.55,
+   "start": 910.91,
+   "end": 912.53
+  },
+  {
+   "line": 198,
+   "text": "Durante la dictadura de Franco se presentó como un héroe de la resistencia hispana contra el invasor extranjero.",
+   "voStart": 912.65,
+   "voEnd": 918.17,
+   "expected": 5.93,
+   "start": 912.53,
+   "end": 918.76
+  },
+  {
+   "line": 199,
+   "text": "En Zamora hay una estatua suya, y la bandera de la ciudad, la seña bermeja, tiene ocho tiras rojas que la tradición asocia a sus ocho victorias, aunque ese origen está discutido.",
+   "voStart": 918.88,
+   "voEnd": 929.61,
+   "expected": 9.92,
+   "start": 918.76,
+   "end": 930.43
+  },
+  {
+   "line": 200,
+   "text": "En Viseu, en Portugal, hay otra estatua, obra del escultor español Mariano Benlliure.",
+   "voStart": 930.55,
+   "voEnd": 935.71,
+   "expected": 5.54,
+   "start": 930.43,
+   "end": 936.44
+  },
+  {
+   "line": 201,
+   "text": "La televisión también lo ha recuperado: la serie española Hispania, la leyenda convirtió su historia en un drama televisivo.",
+   "voStart": 936.56,
+   "voEnd": 943.56,
+   "expected": 7.09,
+   "start": 936.44,
+   "end": 944.33
+  },
+  {
+   "line": 202,
+   "text": "Y su nombre ha llegado incluso al espacio: en 2019, un planeta fuera de nuestro sistema solar recibió oficialmente el nombre de Viriato.",
+   "voStart": 944.45,
+   "voEnd": 953.14,
+   "expected": 8.98,
+   "start": 944.33,
+   "end": 953.93
+  },
+  {
+   "line": 203,
+   "text": "Pero hay que decir algo con honestidad.",
+   "voStart": 954.05,
+   "voEnd": 956.19,
+   "expected": 2.49,
+   "start": 953.93,
+   "end": 956.58
+  },
+  {
+   "line": 204,
+   "text": "Viriato no era ni español ni portugués.",
+   "voStart": 956.7,
+   "voEnd": 959.13,
+   "expected": 2.49,
+   "start": 956.58,
+   "end": 959.43
+  },
+  {
+   "line": 205,
+   "text": "Ninguno de los dos países existía.",
+   "voStart": 959.55,
+   "voEnd": 961.4,
+   "expected": 2.27,
+   "start": 959.43,
+   "end": 961.86
+  },
+  {
+   "line": 206,
+   "text": "Era un lusitano que luchó por su gente y por su tierra contra un imperio que había roto su palabra.",
+   "voStart": 961.98,
+   "voEnd": 967.26,
+   "expected": 5.1,
+   "start": 961.86,
+   "end": 967.8
+  },
+  {
+   "line": 207,
+   "text": "Que hoy dos naciones se lo disputen dice mucho más de nosotros que de él.",
+   "voStart": 967.92,
+   "voEnd": 971.67,
+   "expected": 3.93,
+   "start": 967.8,
+   "end": 972.32
+  },
+  {
+   "line": 208,
+   "text": "Un pastor que sobrevivió a una matanza.",
+   "voStart": 972.44,
+   "voEnd": 974.47,
+   "expected": 2.49,
+   "start": 972.32,
+   "end": 974.77
+  },
+  {
+   "line": 209,
+   "text": "Una trampa que salvó a miles.",
+   "voStart": 974.89,
+   "voEnd": 976.55,
+   "expected": 2.0,
+   "start": 974.77,
+   "end": 976.98
+  },
+  {
+   "line": 210,
+   "text": "Ocho años de guerra en los que Roma no consiguió acabar con él en el campo de batalla.",
+   "voStart": 977.1,
+   "voEnd": 981.39,
+   "expected": 4.49,
+   "start": 976.98,
+   "end": 981.9
+  },
+  {
+   "line": 211,
+   "text": "Una paz que Roma firmó y luego rompió.",
+   "voStart": 982.02,
+   "voEnd": 984.38,
+   "expected": 2.38,
+   "start": 981.9,
+   "end": 984.89
+  },
+  {
+   "line": 212,
+   "text": "Y tres amigos comprados que lograron lo que ningún general romano había podido.",
+   "voStart": 985.01,
+   "voEnd": 989.22,
+   "expected": 4.38,
+   "start": 984.89,
+   "end": 990.06
+  },
+  {
+   "line": 213,
+   "text": "Durante esos ocho años, Viriato demostró algo que Roma tardaría mucho en aprender en Hispania: que un imperio puede ganar batallas, pero no siempre puede ganar la confianza de un pueblo al que ha engañado.",
+   "voStart": 990.18,
+   "voEnd": 1001.38,
+   "expected": 10.97,
+   "start": 990.06,
+   "end": 1002.13
+  },
+  {
+   "line": 214,
+   "text": "Viriato no aterrorizó a Roma por tener el ejército más grande.",
+   "voStart": 1002.25,
+   "voEnd": 1005.46,
+   "expected": 3.55,
+   "start": 1002.13,
+   "end": 1005.87
+  },
+  {
+   "line": 215,
+   "text": "La aterrorizó porque nunca estaba donde Roma lo esperaba.",
+   "voStart": 1005.99,
+   "voEnd": 1009.24,
+   "expected": 3.38,
+   "start": 1005.87,
+   "end": 1009.57
+  },
+  {
+   "line": 216,
+   "text": "Ahora te pregunto a ti: ¿qué crees que habría pasado si Viriato no hubiera sido traicionado?",
+   "voStart": 1009.69,
+   "voEnd": 1014.87,
+   "expected": 5.15,
+   "start": 1009.57,
+   "end": 1015.3
+  },
+  {
+   "line": 217,
+   "text": "Déjamelo en los comentarios.",
+   "voStart": 1015.42,
+   "voEnd": 1016.56,
+   "expected": 2.05,
+   "start": 1015.3,
+   "end": 1016.9
+  },
+  {
+   "line": 218,
+   "text": "Y si te ha gustado este vídeo, aquí tienes otro sobre por qué Roma tardó doscientos años en conquistar Hispania, donde Viriato también tiene su papel.",
+   "voStart": 1017.02,
+   "voEnd": 1025.21,
+   "expected": 8.15,
+   "start": 1016.9,
+   "end": 1025.67
+  },
+  {
+   "line": 219,
+   "text": "Suscríbete a Hispania Cotidiana, y nos vemos en el próximo.",
+   "voStart": 1025.79,
+   "voEnd": 1028.58,
+   "expected": 3.71,
+   "start": 1025.67,
+   "end": 1028.82
+  },
+  {
+   "line": 220,
+   "text": "Hasta pronto.",
+   "voStart": 1028.94,
+   "voEnd": 1029.48,
+   "expected": 1.33,
+   "start": 1028.82,
+   "end": 1029.66
+  }
+ ]
+}

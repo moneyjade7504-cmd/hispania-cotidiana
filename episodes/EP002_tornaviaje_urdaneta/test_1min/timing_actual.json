@@ -1,0 +1,86 @@
+[
+ {
+  "id": "S001",
+  "start": 0.0,
+  "D": 3.5416666666666665,
+  "text": "Cebú, 1 de junio de 1565."
+ },
+ {
+  "id": "S002",
+  "start": 3.5416666666666665,
+  "D": 3.2083333333333335,
+  "text": "Un barco español zarpa rumbo a América."
+ },
+ {
+  "id": "S003",
+  "start": 6.75,
+  "D": 2.75,
+  "text": "Nadie había conseguido hacer ese viaje."
+ },
+ {
+  "id": "S004",
+  "start": 9.5,
+  "D": 2.75,
+  "text": "¿Por qué era tan difícil volver?"
+ },
+ {
+  "id": "S005",
+  "start": 12.25,
+  "D": 3.4583333333333335,
+  "text": "Esta es la historia del tornaviaje."
+ },
+ {
+  "id": "S006",
+  "start": 15.708333333333334,
+  "D": 5.916666666666667,
+  "text": "Imagina el Pacífico en el siglo XVI: el océano más grande del planeta."
+ },
+ {
+  "id": "S007",
+  "start": 21.625,
+  "D": 5.625,
+  "text": "Cerca del ecuador, los vientos alisios soplan casi siempre de este a oeste."
+ },
+ {
+  "id": "S008",
+  "start": 27.25,
+  "D": 4.25,
+  "text": "Ir de América a Asia era como bajar una cuesta."
+ },
+ {
+  "id": "S009",
+  "start": 31.5,
+  "D": 4.958333333333333,
+  "text": "Volver era como subirla… con el viento en contra."
+ },
+ {
+  "id": "S010",
+  "start": 36.458333333333336,
+  "D": 6.541666666666667,
+  "text": "En 1522, la nave Trinidad, superviviente de la expedición de Magallanes, lo intentó."
+ },
+ {
+  "id": "S011",
+  "start": 43.0,
+  "D": 4.75,
+  "text": "Tormentas, hambre y escorbuto la obligaron a dar la vuelta."
+ },
+ {
+  "id": "S012",
+  "start": 47.75,
+  "D": 11.541666666666666,
+  "text": "Siguieron más intentos: en 1528, en 1529, en 1543 y en 1545. Ninguno lo consiguió."
+ },
+ {
+  "id": "S013",
+  "start": 59.291666666666664,
+  "D": 4.791666666666667,
+  "text": "España podía llegar a Asia… pero no sabía cómo volver."
+ },
+ {
+  "id": "S014",
+  "start": 64.08333333333333,
+  "D": 5.958333333333333,
+  "text": "Y sin ruta de regreso no había comercio, ni refuerzos, ni noticias."
+ }
+]

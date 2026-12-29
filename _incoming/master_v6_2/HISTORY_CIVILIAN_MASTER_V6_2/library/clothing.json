@@ -1,0 +1,58 @@
+[
+  {
+    "id": "plain",
+    "status": "PROCEDURAL"
+  },
+  {
+    "id": "trim",
+    "status": "PROCEDURAL"
+  },
+  {
+    "id": "patched",
+    "status": "PROCEDURAL"
+  },
+  {
+    "id": "wrap",
+    "status": "PROCEDURAL"
+  },
+  {
+    "id": "vest",
+    "status": "PROCEDURAL"
+  },
+  {
+    "id": "striped",
+    "status": "PROCEDURAL"
+  },
+  {
+    "id": "cloak",
+    "status": "PROCEDURAL"
+  },
+  {
+    "id": "shawl",
+    "status": "PROCEDURAL"
+  },
+  {
+    "id": "apron",
+    "status": "PROCEDURAL"
+  },
+  {
+    "id": "sash",
+    "status": "PROCEDURAL"
+  },
+  {
+    "id": "doubletrim",
+    "status": "PROCEDURAL"
+  },
+  {
+    "id": "woven",
+    "status": "PROCEDURAL"
+  },
+  {
+    "id": "shoulderwrap",
+    "status": "PROCEDURAL"
+  },
+  {
+    "id": "contrast",
+    "status": "PROCEDURAL"
+  }
+]

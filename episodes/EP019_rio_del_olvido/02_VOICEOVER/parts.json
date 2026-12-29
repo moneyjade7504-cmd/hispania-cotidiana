@@ -1,0 +1,102 @@
+[
+ {
+  "id": "P0",
+  "title": "El ejército que no quiso cruzar",
+  "lines": [
+   1,
+   17
+  ],
+  "start": 0.0,
+  "end": 56.73
+ },
+ {
+  "id": "P1",
+  "title": "Un cónsul en la cárcel",
+  "lines": [
+   18,
+   40
+  ],
+  "start": 56.73,
+  "end": 132.37
+ },
+ {
+  "id": "P2",
+  "title": "Una guerra sin frente",
+  "lines": [
+   41,
+   74
+  ],
+  "start": 132.37,
+  "end": 253.07
+ },
+ {
+  "id": "P3",
+  "title": "Hacia el borde del mundo",
+  "lines": [
+   75,
+   107
+  ],
+  "start": 253.07,
+  "end": 380.44
+ },
+ {
+  "id": "P4",
+  "title": "¿Por qué «Olvido»?",
+  "lines": [
+   108,
+   163
+  ],
+  "start": 380.44,
+  "end": 588.41
+ },
+ {
+  "id": "P5",
+  "title": "El estandarte",
+  "lines": [
+   164,
+   192
+  ],
+  "start": 588.41,
+  "end": 677.16
+ },
+ {
+  "id": "P6",
+  "title": "La leyenda",
+  "lines": [
+   193,
+   220
+  ],
+  "start": 677.16,
+  "end": 780.85
+ },
+ {
+  "id": "P7",
+  "title": "Al otro lado",
+  "lines": [
+   221,
+   254
+  ],
+  "start": 780.85,
+  "end": 910.75
+ },
+ {
+  "id": "P8",
+  "title": "Galaico",
+  "lines": [
+   255,
+   268
+  ],
+  "start": 910.75,
+  "end": 958.33
+ },
+ {
+  "id": "P9",
+  "title": "La Fiesta del Olvido",
+  "lines": [
+   269,
+   281
+  ],
+  "start": 958.33,
+  "end": 1002.4
+ }
+]

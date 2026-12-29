@@ -1,0 +1,14 @@
+{
+ "width": 1920, "height": 1080, "fps": 25, "language": "es",
+ "audio": "test_s014.wav", "lip_audio": "test_s014_vo.wav", "lip": "rms",
+ "scenes": [
+  {"id": "TEST", "start": 0, "end": 5.0, "background": "../batch_01/008.jpg", "zoom": 1.03,
+   "fx": [{"type": "water", "box": [0, 0.27, 0.86, 0.62], "mask": "blue", "amp": 0.002, "wavelength": 0.015, "speed": 1.6},
+          {"type": "birds", "count": 3, "y": [0.05, 0.2], "speed": 0.05, "size": 0.011, "color": "#2e2a28", "seed": 2}],
+   "layers": [
+    {"puppet": {"vector": "defender", "anim": {"type": "walk", "steps": 1.8, "hip": 24, "knee": 38, "arm": 26, "arm_f": 0.3, "bob": 0.012}},
+     "height": 0.50, "path": [[0.18, 0.90], [0.93, 0.90]], "move_ease": "linear"},
+    {"puppet": "rigs/defender_ai_side.json", "height": 0.56, "path": [[-0.12, 0.98], [0.63, 0.98]], "move_ease": "linear"}
+   ]}
+ ]
+}

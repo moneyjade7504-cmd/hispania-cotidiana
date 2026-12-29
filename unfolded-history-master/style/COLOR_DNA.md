@@ -1,0 +1,2 @@
+# Color DNA — proposed palette
+Paper #F1E5CE; earth #C7B18A; forest #39483D; sea #41647C; conflict #A23D35; charcoal #292827. Accent gold #D8AC53, sky #9BB7C5. Neutral sand/earth for historical backgrounds; brighter character accent colors. Calm scenes warm/light; tension higher contrast; solemn scenes restrained, not uniformly dark. Faction colors stay consistent with legend and use patterns/labels for color-vision accessibility. Never infer historical uniform color from palette alone.

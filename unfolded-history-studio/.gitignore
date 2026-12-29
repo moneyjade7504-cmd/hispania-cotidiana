@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+# renders, audio and generated images (kept locally, not in git)
+outputs/
+*.mp4
+*.mov
+*.wav
+*.mp3
+*.painted.png
+.cues_*.json
+*.mouth.json
+*_qc/
+qc_*/
+# external binaries: download Rhubarb Lip Sync separately (see README)
+tools/rhubarb/
+# AI-generated episode media (licence terms of the generator apply; keep local)
+episodes/*/batch_*/
+episodes/*/cutout_*/
+episodes/*/render/maps/
+episodes/*/render/clips*/
+
+# demo voice is tiny and needed by the demo
+!examples/voice.wav

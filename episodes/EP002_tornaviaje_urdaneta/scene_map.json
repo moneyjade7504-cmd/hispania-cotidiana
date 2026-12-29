@@ -1,0 +1,3323 @@
+{
+  "schema_version": "1.0",
+  "project": "ep002_tornaviaje_urdaneta_pilot",
+  "title_es": "El tornaviaje: el fraile que encontró el camino de vuelta",
+  "resolution": [
+    1920,
+    1080
+  ],
+  "fps": 24,
+  "audio_hz": 48000,
+  "timing_status": "ESTIMATED",
+  "total_duration": 125.25,
+  "scenes": [
+    {
+      "scene_id": "S001",
+      "start": 0.0,
+      "end": 2.5,
+      "timing_status": "ESTIMATED",
+      "narration_es": "Cebú, 1 de junio de 1565.",
+      "scene_type": "HOOK",
+      "mood": "INTRIGUE",
+      "period": "1565-06-01",
+      "location": "Cebú, Filipinas — cubierta de la nao San Pedro",
+      "source_ids": [
+        "SRC03",
+        "SRC05"
+      ],
+      "claim_status": "CONFIRMED_MAJORITY (F01)",
+      "layers": [
+        {
+          "id": "bg",
+          "asset_id": "ship_deck_nao_01",
+          "z": 0,
+          "position": [
+            0.5,
+            0.5
+          ],
+          "scale": 1.0,
+          "parallax": 0.3
+        },
+        {
+          "id": "glass",
+          "asset_id": "hourglass_ampolleta_01",
+          "z": 60,
+          "position": [
+            0.42,
+            0.55
+          ],
+          "scale": 1.6
+        },
+        {
+          "id": "hand",
+          "asset_id": "urdaneta_01_hand_pack",
+          "z": 62,
+          "position": [
+            0.42,
+            0.36
+          ],
+          "scale": 1.0,
+          "pose": "grip"
+        },
+        {
+          "id": "book",
+          "asset_id": "logbook_urdaneta_01",
+          "z": 55,
+          "position": [
+            0.66,
+            0.68
+          ],
+          "scale": 1.0,
+          "pose": "open"
+        },
+        {
+          "id": "date",
+          "asset_id": null,
+          "kind": "text",
+          "text_es": "CEBÚ · 1 DE JUNIO DE 1565",
+          "style": "date_stamp",
+          "z": 90,
+          "position": [
+            0.72,
+            0.18
+          ]
+        }
+      ],
+      "beats": [
+        {
+          "beat_id": "B01",
+          "at": 0.0,
+          "visual": "sand glass already in hand, still"
+        },
+        {
+          "beat_id": "B02",
+          "at": 0.4,
+          "visual": "hand flips glass 180°"
+        },
+        {
+          "beat_id": "B03",
+          "at": 1.4,
+          "visual": "date stamp slams"
+        },
+        {
+          "beat_id": "B04",
+          "at": 1.9,
+          "visual": "log book closes"
+        }
+      ],
+      "primary_action": "Close-up: a weathered hand turns the ship's sand glass; first sand grain falls; the log book snaps shut.",
+      "on_screen_text_es": [
+        "CEBÚ · 1 DE JUNIO DE 1565"
+      ],
+      "camera": {
+        "preset": "push_in",
+        "zoom_start": 1.0,
+        "zoom_end": 1.06
+      },
+      "transition_out": "hard_cut",
+      "qc_flags": [
+        "hand anatomy: 5 fingers, grip contact on glass frame",
+        "date stamp text in comp only"
+      ]
+    },
+    {
+      "scene_id": "S002",
+      "start": 2.5,
+      "end": 5.25,
+      "timing_status": "ESTIMATED",
+      "narration_es": "Un barco español zarpa rumbo a América.",
+      "scene_type": "HOOK",
+      "mood": "DAILY_LIFE",
+      "period": "1565-06",
+      "location": "Costa de Cebú",
+      "source_ids": [
+        "SRC03"
+      ],
+      "claim_status": "CONFIRMED",
+      "layers": [
+        {
+          "id": "sky",
+          "asset_id": "cebu_shore_1565_bg_01",
+          "z": 0,
+          "position": [
+            0.5,
+            0.5
+          ],
+          "scale": 1.0,
+          "parallax": 0.2
+        },
+        {
+          "id": "shore",
+          "asset_id": "cebu_shore_1565_mid_01",
+          "z": 20,
+          "position": [
+            0.5,
+            0.55
+          ],
+          "scale": 1.0,
+          "parallax": 0.5
+        },
+        {
+          "id": "ship",
+          "asset_id": "ship_nao_side_01",
+          "z": 40,
+          "position": [
+            0.55,
+            0.52
+          ],
+          "scale": 0.9
+        },
+        {
+          "id": "s_a",
+          "asset_id": "sailor_a_01_three_quarter_right",
+          "z": 50,
+          "position": [
+            0.2,
+            0.86
+          ],
+          "scale": 1.0,
+          "pose": "wave"
+        },
+        {
+          "id": "s_b",
+          "asset_id": "sailor_b_01_three_quarter_right",
+          "z": 51,
+          "position": [
+            0.3,
+            0.88
+          ],
+          "scale": 1.0,
+          "pose": "wave"
+        },
+        {
+          "id": "fg",
+          "asset_id": "cebu_shore_1565_fg_01",
+          "z": 70,
+          "position": [
+            0.5,
+            0.5
+          ],
+          "scale": 1.0,
+          "parallax": 1.2
+        }
+      ],
+      "beats": [
+        {
+          "beat_id": "B01",
+          "at": 0.0,
+          "visual": "wide still, sails furled"
+        },
+        {
+          "beat_id": "B02",
+          "at": 0.3,
+          "visual": "sails drop open"
+        },
+        {
+          "beat_id": "B03",
+          "at": 0.8,
+          "visual": "ship starts moving right"
+        },
+        {
+          "beat_id": "B04",
+          "at": 1.7,
+          "visual": "cap flies off Sailor B"
+        }
+      ],
+      "primary_action": "Wide: the nao unfurls its sails and glides right; two men on the beach wave; Sailor B waves so hard his cap flies off.",
+      "on_screen_text_es": null,
+      "camera": {
+        "preset": "pan",
+        "direction": "right",
+        "amount": 0.05
+      },
+      "transition_out": "hard_cut",
+      "qc_flags": [
+        "no flag text or anachronistic flags on ship",
+        "palisade = wooden, not stone fort (stone fort is later)"
+      ]
+    },
+    {
+      "scene_id": "S003",
+      "start": 5.25,
+      "end": 7.75,
+      "timing_status": "ESTIMATED",
+      "narration_es": "Nadie había conseguido hacer ese viaje.",
+      "scene_type": "HOOK",
+      "mood": "MAP",
+      "period": "1522–1565",
+      "location": "Mapa del Pacífico",
+      "source_ids": [
+        "SRC01"
+      ],
+      "claim_status": "CONFIRMED (F04) — true at departure date",
+      "layers": [
+        {
+          "id": "map",
+          "asset_id": "pacific_map_base_01",
+          "z": 0,
+          "position": [
+            0.5,
+            0.5
+          ],
+          "scale": 1.0
+        },
+        {
+          "id": "r1",
+          "asset_id": "route_line_brush_01",
+          "z": 30,
+          "position": [
+            0.35,
+            0.4
+          ],
+          "scale": 1.0
+        },
+        {
+          "id": "r2",
+          "asset_id": "route_line_brush_01",
+          "z": 31,
+          "position": [
+            0.42,
+            0.33
+          ],
+          "scale": 1.0
+        },
+        {
+          "id": "r3",
+          "asset_id": "route_line_brush_01",
+          "z": 32,
+          "position": [
+            0.38,
+            0.55
+          ],
+          "scale": 1.0
+        },
+        {
+          "id": "x1",
+          "asset_id": "ink_cross_01",
+          "z": 80,
+          "position": [
+            0.47,
+            0.37
+          ],
+          "scale": 1.0
+        },
+        {
+          "id": "x2",
+          "asset_id": "ink_cross_01",
+          "z": 81,
+          "position": [
+            0.55,
+            0.3
+          ],
+          "scale": 1.0
+        },
+        {
+          "id": "x3",
+          "asset_id": "ink_cross_01",
+          "z": 82,
+          "position": [
+            0.5,
+            0.55
+          ],
+          "scale": 1.0
+        }
+      ],
+      "beats": [
+        {
+          "beat_id": "B01",
+          "at": 0.0,
+          "visual": "routes draw"
+        },
+        {
+          "beat_id": "B02",
+          "at": 0.9,
+          "visual": "cross 1"
+        },
+        {
+          "beat_id": "B03",
+          "at": 1.25,
+          "visual": "cross 2"
+        },
+        {
+          "beat_id": "B04",
+          "at": 1.6,
+          "visual": "cross 3"
+        }
+      ],
+      "primary_action": "Three dashed eastward routes start from Asia and each curls back; a red ink cross slams on each failure.",
+      "on_screen_text_es": null,
+      "camera": {
+        "preset": "static"
+      },
+      "transition_out": "hard_cut",
+      "qc_flags": [
+        "routes are ILLUSTRATIVE, labelled as such in metadata",
+        "no modern borders"
+      ]
+    },
+    {
+      "scene_id": "S004",
+      "start": 7.75,
+      "end": 10.25,
+      "timing_status": "ESTIMATED",
+      "narration_es": "¿Por qué era tan difícil volver?",
+      "scene_type": "HOOK",
+      "mood": "COMEDY",
+      "period": "presenter",
+      "location": "parchment stage",
+      "source_ids": [],
+      "claim_status": "rhetorical question",
+      "layers": [
+        {
+          "id": "bg",
+          "asset_id": "paper_01",
+          "z": 0,
+          "position": [
+            0.5,
+            0.5
+          ],
+          "scale": 1.0
+        },
+        {
+          "id": "host",
+          "asset_id": "narrator_01_three_quarter_right",
+          "z": 50,
+          "position": [
+            0.32,
+            0.68
+          ],
+          "scale": 1.0,
+          "pose": "stand"
+        },
+        {
+          "id": "q",
+          "asset_id": "question_mark_01",
+          "z": 80,
+          "position": [
+            0.68,
+            0.36
+          ],
+          "scale": 1.3
+        },
+        {
+          "id": "ship_i",
+          "asset_id": "ship_icon_map_01",
+          "z": 60,
+          "position": [
+            0.68,
+            0.58
+          ],
+          "scale": 0.8
+        }
+      ],
+      "beats": [
+        {
+          "beat_id": "B01",
+          "at": 0.0,
+          "visual": "narrator leans"
+        },
+        {
+          "beat_id": "B02",
+          "at": 0.6,
+          "visual": "tiny ship bumps right, bounces back"
+        },
+        {
+          "beat_id": "B03",
+          "at": 1.5,
+          "visual": "question mark pops"
+        }
+      ],
+      "primary_action": "Narrator leans in skeptically toward a tiny toy-like ship that tries to sail right and bounces back; a question mark pops.",
+      "on_screen_text_es": null,
+      "camera": {
+        "preset": "push_in",
+        "zoom_start": 1.0,
+        "zoom_end": 1.05
+      },
+      "transition_out": "paper_wipe",
+      "qc_flags": [
+        "narrator mouth only on speech"
+      ]
+    },
+    {
+      "scene_id": "S005",
+      "start": 10.25,
+      "end": 13.75,
+      "timing_status": "ESTIMATED",
+      "narration_es": "Esta es la historia del tornaviaje.",
+      "scene_type": "EXPLAINER",
+      "mood": "EXPOSITION",
+      "period": "title",
+      "location": "parchment stage",
+      "source_ids": [],
+      "claim_status": "framing",
+      "layers": [
+        {
+          "id": "bg",
+          "asset_id": "paper_01",
+          "z": 0,
+          "position": [
+            0.5,
+            0.5
+          ],
+          "scale": 1.0
+        },
+        {
+          "id": "rose",
+          "asset_id": "compass_rose_01",
+          "z": 20,
+          "position": [
+            0.5,
+            0.5
+          ],
+          "scale": 2.2
+        },
+        {
+          "id": "scroll",
+          "asset_id": "title_scroll_01",
+          "z": 80,
+          "position": [
+            0.5,
+            0.5
+          ],
+          "scale": 1.3
+        },
+        {
+          "id": "title",
+          "asset_id": null,
+          "kind": "text",
+          "text_es": "EL TORNAVIAJE",
+          "style": "chapter_heading",
+          "z": 90,
+          "position": [
+            0.5,
+            0.48
+          ]
+        },
+        {
+          "id": "sub",
+          "asset_id": null,
+          "kind": "text",
+          "text_es": "1565",
+          "style": "date_stamp",
+          "z": 90,
+          "position": [
+            0.5,
+            0.6
+          ]
+        }
+      ],
+      "beats": [
+        {
+          "beat_id": "B01",
+          "at": 0.0,
+          "visual": "paper wipe lands"
+        },
+        {
+          "beat_id": "B02",
+          "at": 0.3,
+          "visual": "scroll unfurls"
+        },
+        {
+          "beat_id": "B03",
+          "at": 1.05,
+          "visual": "title fades in"
+        },
+        {
+          "beat_id": "B04",
+          "at": 1.6,
+          "visual": "1565 stamp"
+        }
+      ],
+      "primary_action": "Compass rose spins slowly behind; the title ribbon unfurls; '1565' stamps underneath.",
+      "on_screen_text_es": [
+        "EL TORNAVIAJE",
+        "1565"
+      ],
+      "camera": {
+        "preset": "push_in",
+        "zoom_start": 1.0,
+        "zoom_end": 1.04
+      },
+      "transition_out": "hard_cut",
+      "qc_flags": [
+        "title text in Cinzel/IM Fell, Spanish accent check"
+      ]
+    },
+    {
+      "scene_id": "S006",
+      "start": 13.75,
+      "end": 18.75,
+      "timing_status": "ESTIMATED",
+      "narration_es": "Imagina el Pacífico en el siglo XVI: el océano más grande del planeta.",
+      "scene_type": "MAP",
+      "mood": "MAP",
+      "period": "s. XVI",
+      "location": "Mapa del Pacífico",
+      "source_ids": [],
+      "claim_status": "general geography",
+      "layers": [
+        {
+          "id": "map",
+          "asset_id": "pacific_map_base_01",
+          "z": 0,
+          "position": [
+            0.5,
+            0.5
+          ],
+          "scale": 1.0
+        },
+        {
+          "id": "host",
+          "asset_id": "narrator_01_front",
+          "z": 60,
+          "position": [
+            0.12,
+            0.82
+          ],
+          "scale": 0.55,
+          "pose": "stand"
+        },
+        {
+          "id": "pin_asia",
+          "asset_id": "map_pin_01",
+          "z": 70,
+          "position": [
+            0.16,
+            0.48
+          ],
+          "scale": 1.0
+        },
+        {
+          "id": "pin_am",
+          "asset_id": "map_pin_01",
+          "z": 71,
+          "position": [
+            0.88,
+            0.4
+          ],
+          "scale": 1.0
+        },
+        {
+          "id": "lbl_asia",
+          "asset_id": null,
+          "kind": "text",
+          "text_es": "ASIA",
+          "style": "map_label",
+          "z": 90,
+          "position": [
+            0.13,
+            0.4
+          ]
+        },
+        {
+          "id": "lbl_am",
+          "asset_id": null,
+          "kind": "text",
+          "text_es": "NUEVA ESPAÑA",
+          "style": "map_label",
+          "z": 90,
+          "position": [
+            0.86,
+            0.32
+          ]
+        },
+        {
+          "id": "lbl_pac",
+          "asset_id": null,
+          "kind": "text",
+          "text_es": "OCÉANO PACÍFICO",
+          "style": "map_label_large",
+          "z": 90,
+          "position": [
+            0.52,
+            0.52
+          ]
+        }
+      ],
+      "beats": [
+        {
+          "beat_id": "B01",
+          "at": 0.0,
+          "visual": "map base fades"
+        },
+        {
+          "beat_id": "B02",
+          "at": 0.6,
+          "visual": "pins Asia + New Spain"
+        },
+        {
+          "beat_id": "B03",
+          "at": 1.6,
+          "visual": "ocean label"
+        },
+        {
+          "beat_id": "B04",
+          "at": 2.6,
+          "visual": "narrator stretches arms, strains, gives up"
+        }
+      ],
+      "primary_action": "Map fades up; a tiny narrator stands in the corner and stretches his arms as wide as possible between the two pins — still not enough.",
+      "on_screen_text_es": [
+        "ASIA",
+        "NUEVA ESPAÑA",
+        "OCÉANO PACÍFICO"
+      ],
+      "camera": {
+        "preset": "pull_out",
+        "zoom_start": 1.08,
+        "zoom_end": 1.0
+      },
+      "transition_out": "hard_cut",
+      "qc_flags": [
+        "labels: ASIA (continent) and NUEVA ESPAÑA (period name) — no modern country borders",
+        "narrator not inside reenactment (presenter layer on map)"
+      ]
+    },
+    {
+      "scene_id": "S007",
+      "start": 18.75,
+      "end": 24.25,
+      "timing_status": "ESTIMATED",
+      "narration_es": "Cerca del ecuador, los vientos alisios soplan casi siempre de este a oeste.",
+      "scene_type": "MAP",
+      "mood": "MAP",
+      "period": "general",
+      "location": "Mapa del Pacífico",
+      "source_ids": [
+        "SRC01"
+      ],
+      "claim_status": "physical geography (trade winds)",
+      "layers": [
+        {
+          "id": "map",
+          "asset_id": "pacific_map_base_01",
+          "z": 0,
+          "position": [
+            0.5,
+            0.5
+          ],
+          "scale": 1.0
+        },
+        {
+          "id": "eq",
+          "asset_id": "route_line_brush_01",
+          "z": 20,
+          "position": [
+            0.5,
+            0.58
+          ],
+          "scale": 1.0
+        },
+        {
+          "id": "w1",
+          "asset_id": "wind_arrow_01",
+          "z": 40,
+          "position": [
+            0.7,
+            0.52
+          ],
+          "scale": 1.0
+        },
+        {
+          "id": "w2",
+          "asset_id": "wind_arrow_01",
+          "z": 41,
+          "position": [
+            0.55,
+            0.6
+          ],
+          "scale": 1.0
+        },
+        {
+          "id": "w3",
+          "asset_id": "wind_arrow_01",
+          "z": 42,
+          "position": [
+            0.4,
+            0.55
+          ],
+          "scale": 1.0
+        },
+        {
+          "id": "puff",
+          "asset_id": "wind_puff_face_01",
+          "z": 45,
+          "position": [
+            0.86,
+            0.56
+          ],
+          "scale": 0.7
+        },
+        {
+          "id": "lbl_eq",
+          "asset_id": null,
+          "kind": "text",
+          "text_es": "ECUADOR",
+          "style": "map_label",
+          "z": 90,
+          "position": [
+            0.92,
+            0.62
+          ]
+        },
+        {
+          "id": "lbl_w",
+          "asset_id": null,
+          "kind": "text",
+          "text_es": "← ALISIOS",
+          "style": "map_label",
+          "z": 90,
+          "position": [
+            0.55,
+            0.47
+          ]
+        }
+      ],
+      "beats": [
+        {
+          "beat_id": "B01",
+          "at": 0.0,
+          "visual": "equator dashed line"
+        },
+        {
+          "beat_id": "B02",
+          "at": 1.2,
+          "visual": "wind face inhales"
+        },
+        {
+          "beat_id": "B03",
+          "at": 1.8,
+          "visual": "arrows stream west"
+        },
+        {
+          "beat_id": "B04",
+          "at": 3.6,
+          "visual": "label holds"
+        }
+      ],
+      "primary_action": "Equator line draws; a stylized wind face on the right puffs its cheeks and three wind arrows flow westward in a staggered stream.",
+      "on_screen_text_es": [
+        "ECUADOR",
+        "← ALISIOS"
+      ],
+      "camera": {
+        "preset": "static"
+      },
+      "transition_out": "hard_cut",
+      "qc_flags": [
+        "label arrow points WEST (←) ✓",
+        "wind face is a classic cartographic motif, keep tasteful"
+      ]
+    },
+    {
+      "scene_id": "S008",
+      "start": 24.25,
+      "end": 27.75,
+      "timing_status": "ESTIMATED",
+      "narration_es": "Ir de América a Asia era como bajar una cuesta.",
+      "scene_type": "COMEDY",
+      "mood": "COMEDY",
+      "period": "gag",
+      "location": "parchment stage",
+      "source_ids": [],
+      "claim_status": "metaphor",
+      "layers": [
+        {
+          "id": "bg",
+          "asset_id": "paper_01",
+          "z": 0,
+          "position": [
+            0.5,
+            0.5
+          ],
+          "scale": 1.0
+        },
+        {
+          "id": "ramp",
+          "asset_id": "slope_ramp_01",
+          "z": 20,
+          "position": [
+            0.5,
+            0.62
+          ],
+          "scale": 1.0,
+          "pose": "downhill_to_left"
+        },
+        {
+          "id": "ship",
+          "asset_id": "ship_icon_map_01",
+          "z": 50,
+          "position": [
+            0.82,
+            0.38
+          ],
+          "scale": 1.4
+        },
+        {
+          "id": "s_a",
+          "asset_id": "sailor_a_01_three_quarter_left",
+          "z": 52,
+          "position": [
+            0.82,
+            0.32
+          ],
+          "scale": 0.35,
+          "pose": "arms_up"
+        },
+        {
+          "id": "lines",
+          "asset_id": "motion_lines_01",
+          "z": 55,
+          "position": [
+            0.6,
+            0.45
+          ],
+          "scale": 1.0
+        }
+      ],
+      "beats": [
+        {
+          "beat_id": "B01",
+          "at": 0.0,
+          "visual": "ship at top, still (setup)"
+        },
+        {
+          "beat_id": "B02",
+          "at": 0.9,
+          "visual": "slides down"
+        },
+        {
+          "beat_id": "B03",
+          "at": 2.2,
+          "visual": "lands, small bounce"
+        },
+        {
+          "beat_id": "B04",
+          "at": 2.6,
+          "visual": "sailor cheers"
+        }
+      ],
+      "primary_action": "The ship sits at the top of a hill drawn on the parchment, then slides down leftwards like a sled; tiny sailor raises both arms in joy.",
+      "on_screen_text_es": null,
+      "camera": {
+        "preset": "static"
+      },
+      "transition_out": "hard_cut",
+      "qc_flags": [
+        "direction: America (right) → Asia (left) consistent with map"
+      ]
+    },
+    {
+      "scene_id": "S009",
+      "start": 27.75,
+      "end": 31.75,
+      "timing_status": "ESTIMATED",
+      "narration_es": "Volver era como subirla… con el viento en contra.",
+      "scene_type": "COMEDY",
+      "mood": "COMEDY",
+      "period": "gag",
+      "location": "parchment stage",
+      "source_ids": [],
+      "claim_status": "metaphor",
+      "layers": [
+        {
+          "id": "bg",
+          "asset_id": "paper_01",
+          "z": 0,
+          "position": [
+            0.5,
+            0.5
+          ],
+          "scale": 1.0
+        },
+        {
+          "id": "ramp",
+          "asset_id": "slope_ramp_01",
+          "z": 20,
+          "position": [
+            0.5,
+            0.62
+          ],
+          "scale": 1.0,
+          "pose": "downhill_to_left"
+        },
+        {
+          "id": "ship",
+          "asset_id": "ship_icon_map_01",
+          "z": 50,
+          "position": [
+            0.22,
+            0.66
+          ],
+          "scale": 1.4,
+          "flip_x": true
+        },
+        {
+          "id": "s_b",
+          "asset_id": "sailor_b_01_three_quarter_right",
+          "z": 52,
+          "position": [
+            0.16,
+            0.64
+          ],
+          "scale": 1.0,
+          "pose": "push"
+        },
+        {
+          "id": "puff",
+          "asset_id": "wind_puff_face_01",
+          "z": 45,
+          "position": [
+            0.86,
+            0.3
+          ],
+          "scale": 0.8
+        },
+        {
+          "id": "w1",
+          "asset_id": "wind_arrow_01",
+          "z": 46,
+          "position": [
+            0.6,
+            0.4
+          ],
+          "scale": 1.0
+        },
+        {
+          "id": "sweat",
+          "asset_id": "sweat_drop_01",
+          "z": 60,
+          "position": [
+            0.2,
+            0.55
+          ],
+          "scale": 1.0
+        }
+      ],
+      "beats": [
+        {
+          "beat_id": "B01",
+          "at": 0.0,
+          "visual": "push effort"
+        },
+        {
+          "beat_id": "B02",
+          "at": 1.3,
+          "visual": "small gain"
+        },
+        {
+          "beat_id": "B03",
+          "at": 1.9,
+          "visual": "wind blast"
+        },
+        {
+          "beat_id": "B04",
+          "at": 2.4,
+          "visual": "slide back"
+        },
+        {
+          "beat_id": "B05",
+          "at": 3.2,
+          "visual": "exhausted slump"
+        }
+      ],
+      "primary_action": "Sailor B pushes the ship uphill, gains a little, then the wind face blows hard and they slide back to the start. Sweat drop.",
+      "on_screen_text_es": null,
+      "camera": {
+        "preset": "static"
+      },
+      "transition_out": "hard_cut",
+      "qc_flags": [
+        "one SFX per gag beat — not every motion"
+      ]
+    },
+    {
+      "scene_id": "S010",
+      "start": 31.75,
+      "end": 37.25,
+      "timing_status": "ESTIMATED",
+      "narration_es": "En 1522, la nave Trinidad, superviviente de la expedición de Magallanes, lo intentó.",
+      "scene_type": "EXPLAINER",
+      "mood": "MAP",
+      "period": "1522",
+      "location": "Mapa del Pacífico + barco",
+      "source_ids": [
+        "SRC01"
+      ],
+      "claim_status": "CONFIRMED (F04)",
+      "layers": [
+        {
+          "id": "map",
+          "asset_id": "pacific_map_base_01",
+          "z": 0,
+          "position": [
+            0.5,
+            0.5
+          ],
+          "scale": 1.0
+        },
+        {
+          "id": "tl",
+          "asset_id": "timeline_bar_01",
+          "z": 75,
+          "position": [
+            0.5,
+            0.88
+          ],
+          "scale": 1.0
+        },
+        {
+          "id": "y1522",
+          "asset_id": null,
+          "kind": "text",
+          "text_es": "1522",
+          "style": "timeline_tick",
+          "z": 90,
+          "position": [
+            0.2,
+            0.88
+          ]
+        },
+        {
+          "id": "ship",
+          "asset_id": "ship_trinidad_side_01",
+          "z": 50,
+          "position": [
+            0.2,
+            0.55
+          ],
+          "scale": 0.5
+        },
+        {
+          "id": "route",
+          "asset_id": "route_line_brush_01",
+          "z": 30,
+          "position": [
+            0.4,
+            0.4
+          ],
+          "scale": 1.0
+        },
+        {
+          "id": "name",
+          "asset_id": null,
+          "kind": "text",
+          "text_es": "NAVE TRINIDAD",
+          "style": "map_label",
+          "z": 90,
+          "position": [
+            0.24,
+            0.68
+          ]
+        }
+      ],
+      "beats": [
+        {
+          "beat_id": "B01",
+          "at": 0.0,
+          "visual": "timeline draws"
+        },
+        {
+          "beat_id": "B02",
+          "at": 0.6,
+          "visual": "1522 tick"
+        },
+        {
+          "beat_id": "B03",
+          "at": 1.4,
+          "visual": "ship + nameplate"
+        },
+        {
+          "beat_id": "B04",
+          "at": 2.4,
+          "visual": "route arcs NE"
+        }
+      ],
+      "primary_action": "Timeline baseline draws at bottom; 1522 milestone lights; the Trinidad leaves the Moluccas and its route arcs north-east (dashed, illustrative).",
+      "on_screen_text_es": [
+        "1522",
+        "NAVE TRINIDAD"
+      ],
+      "camera": {
+        "preset": "push_in",
+        "zoom_start": 1.0,
+        "zoom_end": 1.05
+      },
+      "transition_out": "hard_cut",
+      "qc_flags": [
+        "route marked ILLUSTRATIVE (exact track uncertain)"
+      ]
+    },
+    {
+      "scene_id": "S011",
+      "start": 37.25,
+      "end": 41.75,
+      "timing_status": "ESTIMATED",
+      "narration_es": "Tormentas, hambre y escorbuto la obligaron a dar la vuelta.",
+      "scene_type": "REENACTMENT",
+      "mood": "CONFLICT",
+      "period": "1522",
+      "location": "Pacífico Norte — cubierta",
+      "source_ids": [
+        "SRC01"
+      ],
+      "claim_status": "CONFIRMED (F04)",
+      "layers": [
+        {
+          "id": "bg",
+          "asset_id": "storm_sea_bg_01",
+          "z": 0,
+          "position": [
+            0.5,
+            0.5
+          ],
+          "scale": 1.0,
+          "parallax": 0.25
+        },
+        {
+          "id": "deck",
+          "asset_id": "ship_deck_nao_01",
+          "z": 20,
+          "position": [
+            0.5,
+            0.6
+          ],
+          "scale": 1.0,
+          "parallax": 0.8
+        },
+        {
+          "id": "s_a",
+          "asset_id": "sailor_a_01_front",
+          "z": 50,
+          "position": [
+            0.38,
+            0.74
+          ],
+          "scale": 1.0,
+          "pose": "cling_rope"
+        },
+        {
+          "id": "s_b",
+          "asset_id": "sailor_b_01_three_quarter_left",
+          "z": 51,
+          "position": [
+            0.62,
+            0.76
+          ],
+          "scale": 1.0,
+          "pose": "sit_exhausted"
+        },
+        {
+          "id": "barrel",
+          "asset_id": "water_barrel_01",
+          "z": 55,
+          "position": [
+            0.72,
+            0.8
+          ],
+          "scale": 1.0
+        },
+        {
+          "id": "arrow",
+          "asset_id": "route_line_brush_01",
+          "z": 80,
+          "position": [
+            0.5,
+            0.25
+          ],
+          "scale": 1.0,
+          "pose": "u_turn_arrow"
+        }
+      ],
+      "beats": [
+        {
+          "beat_id": "B01",
+          "at": 0.0,
+          "visual": "deck tilt + rain lines"
+        },
+        {
+          "beat_id": "B02",
+          "at": 1.3,
+          "visual": "B tips empty barrel, single drop"
+        },
+        {
+          "beat_id": "B03",
+          "at": 2.4,
+          "visual": "A's knees buckle (exhausted)"
+        },
+        {
+          "beat_id": "B04",
+          "at": 3.2,
+          "visual": "U-turn arrow draws"
+        }
+      ],
+      "primary_action": "Storm: deck tilts; Sailor A clings to a rope; Sailor B sits exhausted and tips an EMPTY water barrel (one drop falls); a big curved U-turn arrow draws over the scene.",
+      "on_screen_text_es": null,
+      "camera": {
+        "preset": "roll_sway",
+        "degrees": 2.5,
+        "period_s": 2.2
+      },
+      "transition_out": "ink_wipe",
+      "qc_flags": [
+        "scurvy shown SYMBOLICALLY (fatigue, pale tint) — no gore",
+        "keep grip contact on rope through roll"
+      ]
+    },
+    {
+      "scene_id": "S012",
+      "start": 41.75,
+      "end": 48.75,
+      "timing_status": "ESTIMATED",
+      "narration_es": "Siguieron más intentos: en 1528, en 1529, en 1543 y en 1545. Ninguno lo consiguió.",
+      "scene_type": "EXPLAINER",
+      "mood": "EXPOSITION",
+      "period": "1528–1545",
+      "location": "parchment stage — timeline",
+      "source_ids": [
+        "SRC01"
+      ],
+      "claim_status": "CONFIRMED (F04)",
+      "layers": [
+        {
+          "id": "bg",
+          "asset_id": "paper_01",
+          "z": 0,
+          "position": [
+            0.5,
+            0.5
+          ],
+          "scale": 1.0
+        },
+        {
+          "id": "tl",
+          "asset_id": "timeline_bar_01",
+          "z": 40,
+          "position": [
+            0.5,
+            0.55
+          ],
+          "scale": 1.4
+        },
+        {
+          "id": "t1",
+          "asset_id": null,
+          "kind": "text",
+          "text_es": "1522",
+          "style": "timeline_tick",
+          "z": 90,
+          "position": [
+            0.14,
+            0.62
+          ]
+        },
+        {
+          "id": "t2",
+          "asset_id": null,
+          "kind": "text",
+          "text_es": "1528",
+          "style": "timeline_tick",
+          "z": 90,
+          "position": [
+            0.32,
+            0.62
+          ]
+        },
+        {
+          "id": "t3",
+          "asset_id": null,
+          "kind": "text",
+          "text_es": "1529",
+          "style": "timeline_tick",
+          "z": 90,
+          "position": [
+            0.44,
+            0.62
+          ]
+        },
+        {
+          "id": "t4",
+          "asset_id": null,
+          "kind": "text",
+          "text_es": "1543",
+          "style": "timeline_tick",
+          "z": 90,
+          "position": [
+            0.64,
+            0.62
+          ]
+        },
+        {
+          "id": "t5",
+          "asset_id": null,
+          "kind": "text",
+          "text_es": "1545",
+          "style": "timeline_tick",
+          "z": 90,
+          "position": [
+            0.8,
+            0.62
+          ]
+        },
+        {
+          "id": "sh2",
+          "asset_id": "ship_icon_map_01",
+          "z": 50,
+          "position": [
+            0.32,
+            0.45
+          ],
+          "scale": 0.6
+        },
+        {
+          "id": "sh3",
+          "asset_id": "ship_icon_map_01",
+          "z": 51,
+          "position": [
+            0.44,
+            0.45
+          ],
+          "scale": 0.6
+        },
+        {
+          "id": "sh4",
+          "asset_id": "ship_icon_map_01",
+          "z": 52,
+          "position": [
+            0.64,
+            0.45
+          ],
+          "scale": 0.6
+        },
+        {
+          "id": "sh5",
+          "asset_id": "ship_icon_map_01",
+          "z": 53,
+          "position": [
+            0.8,
+            0.45
+          ],
+          "scale": 0.6
+        },
+        {
+          "id": "x",
+          "asset_id": "ink_cross_01",
+          "z": 80,
+          "position": [
+            0.48,
+            0.48
+          ],
+          "scale": 2.4
+        },
+        {
+          "id": "nope",
+          "asset_id": null,
+          "kind": "text",
+          "text_es": "0 de 5",
+          "style": "headline",
+          "z": 90,
+          "position": [
+            0.5,
+            0.25
+          ]
+        }
+      ],
+      "beats": [
+        {
+          "beat_id": "B01",
+          "at": 0.0,
+          "visual": "1522 holds"
+        },
+        {
+          "beat_id": "B02",
+          "at": 0.8,
+          "visual": "1528 + ship bounce"
+        },
+        {
+          "beat_id": "B03",
+          "at": 1.8,
+          "visual": "1529"
+        },
+        {
+          "beat_id": "B04",
+          "at": 2.8,
+          "visual": "1543"
+        },
+        {
+          "beat_id": "B05",
+          "at": 3.8,
+          "visual": "1545"
+        },
+        {
+          "beat_id": "B06",
+          "at": 5.0,
+          "visual": "giant ink cross + '0 de 5'"
+        }
+      ],
+      "primary_action": "Timeline continues from 1522; each new year pops a little ship that immediately sinks/bounces back; a giant ink cross strikes the whole line; '0 de 5'.",
+      "on_screen_text_es": [
+        "1522",
+        "1528",
+        "1529",
+        "1543",
+        "1545",
+        "0 de 5"
+      ],
+      "camera": {
+        "preset": "pan",
+        "direction": "right",
+        "amount": 0.04
+      },
+      "transition_out": "hard_cut",
+      "qc_flags": [
+        "'0 de 5' counts 1522+1528+1529+1543+1545 = 5 attempts ✓",
+        "Saavedra 1528/1529 = same ship two attempts — say so in metadata"
+      ]
+    },
+    {
+      "scene_id": "S013",
+      "start": 48.75,
+      "end": 53.75,
+      "timing_status": "ESTIMATED",
+      "narration_es": "España podía llegar a Asia… pero no sabía cómo volver.",
+      "scene_type": "NARRATOR",
+      "mood": "EXPOSITION",
+      "period": "presenter",
+      "location": "parchment stage",
+      "source_ids": [],
+      "claim_status": "synthesis",
+      "layers": [
+        {
+          "id": "bg",
+          "asset_id": "paper_01",
+          "z": 0,
+          "position": [
+            0.5,
+            0.5
+          ],
+          "scale": 1.0
+        },
+        {
+          "id": "host",
+          "asset_id": "narrator_01_three_quarter_left",
+          "z": 50,
+          "position": [
+            0.7,
+            0.68
+          ],
+          "scale": 1.0
+        },
+        {
+          "id": "arrow_go",
+          "asset_id": "route_line_brush_01",
+          "z": 40,
+          "position": [
+            0.3,
+            0.38
+          ],
+          "scale": 1.0
+        },
+        {
+          "id": "ok",
+          "asset_id": "check_mark_01",
+          "z": 60,
+          "position": [
+            0.12,
+            0.38
+          ],
+          "scale": 1.0
+        },
+        {
+          "id": "arrow_back",
+          "asset_id": "route_line_brush_01",
+          "z": 41,
+          "position": [
+            0.3,
+            0.58
+          ],
+          "scale": 1.0
+        },
+        {
+          "id": "q",
+          "asset_id": "question_mark_01",
+          "z": 61,
+          "position": [
+            0.5,
+            0.58
+          ],
+          "scale": 0.8
+        }
+      ],
+      "beats": [
+        {
+          "beat_id": "B01",
+          "at": 0.0,
+          "visual": "narrator points"
+        },
+        {
+          "beat_id": "B02",
+          "at": 0.5,
+          "visual": "'go' arrow + check"
+        },
+        {
+          "beat_id": "B03",
+          "at": 2.3,
+          "visual": "'back' arrow fizzles"
+        },
+        {
+          "beat_id": "B04",
+          "at": 2.9,
+          "visual": "question mark"
+        },
+        {
+          "beat_id": "B05",
+          "at": 3.4,
+          "visual": "shrug"
+        }
+      ],
+      "primary_action": "Narrator on right third draws two arrows in the air: the left-pointing one earns a check; the right-pointing one fizzles into a question mark. Narrator shrugs.",
+      "on_screen_text_es": null,
+      "camera": {
+        "preset": "static"
+      },
+      "transition_out": "hard_cut",
+      "qc_flags": []
+    },
+    {
+      "scene_id": "S014",
+      "start": 53.75,
+      "end": 58.75,
+      "timing_status": "ESTIMATED",
+      "narration_es": "Y sin ruta de regreso no había comercio, ni refuerzos, ni noticias.",
+      "scene_type": "EXPLAINER",
+      "mood": "EXPOSITION",
+      "period": "1520s–1560s",
+      "location": "parchment stage — flowchart",
+      "source_ids": [],
+      "claim_status": "reasoned consequence",
+      "layers": [
+        {
+          "id": "bg",
+          "asset_id": "paper_01",
+          "z": 0,
+          "position": [
+            0.5,
+            0.5
+          ],
+          "scale": 1.0
+        },
+        {
+          "id": "b1",
+          "asset_id": "flowchart_box_01",
+          "z": 40,
+          "position": [
+            0.22,
+            0.5
+          ],
+          "scale": 1.0
+        },
+        {
+          "id": "b2",
+          "asset_id": "flowchart_box_01",
+          "z": 41,
+          "position": [
+            0.5,
+            0.5
+          ],
+          "scale": 1.0
+        },
+        {
+          "id": "b3",
+          "asset_id": "flowchart_box_01",
+          "z": 42,
+          "position": [
+            0.78,
+            0.5
+          ],
+          "scale": 1.0
+        },
+        {
+          "id": "i1",
+          "asset_id": "silk_bolt_01",
+          "z": 50,
+          "position": [
+            0.22,
+            0.46
+          ],
+          "scale": 0.6
+        },
+        {
+          "id": "i2",
+          "asset_id": "ship_icon_map_01",
+          "z": 51,
+          "position": [
+            0.5,
+            0.46
+          ],
+          "scale": 0.6
+        },
+        {
+          "id": "i3",
+          "asset_id": "royal_letter_cedula_01",
+          "z": 52,
+          "position": [
+            0.78,
+            0.46
+          ],
+          "scale": 0.5
+        },
+        {
+          "id": "l1",
+          "asset_id": null,
+          "kind": "text",
+          "text_es": "COMERCIO",
+          "style": "label",
+          "z": 90,
+          "position": [
+            0.22,
+            0.64
+          ]
+        },
+        {
+          "id": "l2",
+          "asset_id": null,
+          "kind": "text",
+          "text_es": "REFUERZOS",
+          "style": "label",
+          "z": 90,
+          "position": [
+            0.5,
+            0.64
+          ]
+        },
+        {
+          "id": "l3",
+          "asset_id": null,
+          "kind": "text",
+          "text_es": "NOTICIAS",
+          "style": "label",
+          "z": 90,
+          "position": [
+            0.78,
+            0.64
+          ]
+        },
+        {
+          "id": "x1",
+          "asset_id": "ink_cross_01",
+          "z": 80,
+          "position": [
+            0.22,
+            0.5
+          ],
+          "scale": 1.0
+        },
+        {
+          "id": "x2",
+          "asset_id": "ink_cross_01",
+          "z": 81,
+          "position": [
+            0.5,
+            0.5
+          ],
+          "scale": 1.0
+        },
+        {
+          "id": "x3",
+          "asset_id": "ink_cross_01",
+          "z": 82,
+          "position": [
+            0.78,
+            0.5
+          ],
+          "scale": 1.0
+        }
+      ],
+      "beats": [
+        {
+          "beat_id": "B01",
+          "at": 1.4,
+          "visual": "COMERCIO card + cross"
+        },
+        {
+          "beat_id": "B02",
+          "at": 2.6,
+          "visual": "REFUERZOS + cross"
+        },
+        {
+          "beat_id": "B03",
+          "at": 3.6,
+          "visual": "NOTICIAS + cross"
+        },
+        {
+          "beat_id": "B04",
+          "at": 4.2,
+          "visual": "hold"
+        }
+      ],
+      "primary_action": "Three cards (goods / ships / letters) appear in sync with the words, each crossed out in rhythm.",
+      "on_screen_text_es": [
+        "COMERCIO",
+        "REFUERZOS",
+        "NOTICIAS"
+      ],
+      "camera": {
+        "preset": "static"
+      },
+      "transition_out": "paper_wipe",
+      "qc_flags": [
+        "text hold ≥2 s for each label? l3 holds 1.3 s → acceptable as triad but verify readability with audio"
+      ]
+    },
+    {
+      "scene_id": "S015",
+      "start": 58.75,
+      "end": 62.25,
+      "timing_status": "ESTIMATED",
+      "narration_es": "Hasta que entra en escena alguien inesperado.",
+      "scene_type": "EXPLAINER",
+      "mood": "EXPOSITION",
+      "period": "chapter",
+      "location": "parchment stage",
+      "source_ids": [],
+      "claim_status": "framing",
+      "layers": [
+        {
+          "id": "bg",
+          "asset_id": "paper_01",
+          "z": 0,
+          "position": [
+            0.5,
+            0.5
+          ],
+          "scale": 1.0
+        },
+        {
+          "id": "scroll",
+          "asset_id": "title_scroll_01",
+          "z": 80,
+          "position": [
+            0.5,
+            0.45
+          ],
+          "scale": 1.0
+        },
+        {
+          "id": "ch",
+          "asset_id": null,
+          "kind": "text",
+          "text_es": "EL FRAILE NAVEGANTE",
+          "style": "chapter_heading",
+          "z": 90,
+          "position": [
+            0.5,
+            0.44
+          ]
+        },
+        {
+          "id": "u_sil",
+          "asset_id": "urdaneta_01_front",
+          "z": 40,
+          "position": [
+            0.5,
+            0.8
+          ],
+          "scale": 0.8,
+          "pose": "silhouette"
+        }
+      ],
+      "beats": [
+        {
+          "beat_id": "B01",
+          "at": 0.0,
+          "visual": "paper wipe in"
+        },
+        {
+          "beat_id": "B02",
+          "at": 0.3,
+          "visual": "ribbon unfurls"
+        },
+        {
+          "beat_id": "B03",
+          "at": 1.8,
+          "visual": "silhouette rises from bottom"
+        }
+      ],
+      "primary_action": "Chapter ribbon; below it a black silhouette (Urdaneta's tall habit + tonsure) steps up — identity still hidden.",
+      "on_screen_text_es": [
+        "EL FRAILE NAVEGANTE"
+      ],
+      "camera": {
+        "preset": "static"
+      },
+      "transition_out": "hard_cut",
+      "qc_flags": []
+    },
+    {
+      "scene_id": "S016",
+      "start": 62.25,
+      "end": 68.25,
+      "timing_status": "ESTIMATED",
+      "narration_es": "Andrés de Urdaneta: marino guipuzcoano, veterano del Pacífico… y fraile agustino.",
+      "scene_type": "REENACTMENT",
+      "mood": "EXPOSITION",
+      "period": "c. 1560",
+      "location": "parchment stage (portrait introduction)",
+      "source_ids": [
+        "SRC05"
+      ],
+      "claim_status": "CONFIRMED_TERTIARY (F09)",
+      "layers": [
+        {
+          "id": "bg",
+          "asset_id": "paper_01",
+          "z": 0,
+          "position": [
+            0.5,
+            0.5
+          ],
+          "scale": 1.0
+        },
+        {
+          "id": "urd",
+          "asset_id": "urdaneta_01_three_quarter_right",
+          "z": 50,
+          "position": [
+            0.38,
+            0.7
+          ],
+          "scale": 1.0
+        },
+        {
+          "id": "astro",
+          "asset_id": "astrolabe_nautical_01",
+          "z": 55,
+          "position": [
+            0.4,
+            0.52
+          ],
+          "scale": 0.35
+        },
+        {
+          "id": "chart",
+          "asset_id": "sea_chart_blank_01",
+          "z": 54,
+          "position": [
+            0.3,
+            0.6
+          ],
+          "scale": 0.4,
+          "pose": "rolled"
+        },
+        {
+          "id": "plate",
+          "asset_id": "nameplate_frame_01",
+          "z": 85,
+          "position": [
+            0.72,
+            0.8
+          ],
+          "scale": 1.0
+        },
+        {
+          "id": "nm",
+          "asset_id": null,
+          "kind": "text",
+          "text_es": "Andrés de Urdaneta",
+          "style": "nameplate_name",
+          "z": 90,
+          "position": [
+            0.72,
+            0.78
+          ]
+        },
+        {
+          "id": "role",
+          "asset_id": null,
+          "kind": "text",
+          "text_es": "c. 1508–1568 · marino y fraile agustino",
+          "style": "nameplate_role",
+          "z": 90,
+          "position": [
+            0.72,
+            0.84
+          ]
+        },
+        {
+          "id": "tag1",
+          "asset_id": null,
+          "kind": "text",
+          "text_es": "Gipuzkoa",
+          "style": "label",
+          "z": 90,
+          "position": [
+            0.7,
+            0.3
+          ]
+        },
+        {
+          "id": "tag2",
+          "asset_id": null,
+          "kind": "text",
+          "text_es": "Pacífico",
+          "style": "label",
+          "z": 90,
+          "position": [
+            0.7,
+            0.4
+          ]
+        },
+        {
+          "id": "tag3",
+          "asset_id": null,
+          "kind": "text",
+          "text_es": "agustino",
+          "style": "label",
+          "z": 90,
+          "position": [
+            0.7,
+            0.5
+          ]
+        }
+      ],
+      "beats": [
+        {
+          "beat_id": "B01",
+          "at": 0.0,
+          "visual": "walk_in"
+        },
+        {
+          "beat_id": "B02",
+          "at": 1.6,
+          "visual": "stops, nameplate"
+        },
+        {
+          "beat_id": "B03",
+          "at": 2.2,
+          "visual": "tag Gipuzkoa"
+        },
+        {
+          "beat_id": "B04",
+          "at": 3.2,
+          "visual": "tag Pacífico + astrolabe glance"
+        },
+        {
+          "beat_id": "B05",
+          "at": 4.6,
+          "visual": "tag agustino + hood up"
+        }
+      ],
+      "primary_action": "Urdaneta walks in from the left and stops; checks his astrolabe; three tags tick in sync with the three descriptors; on 'fraile agustino' he calmly raises the hood — a beat of surprise.",
+      "on_screen_text_es": [
+        "Andrés de Urdaneta",
+        "c. 1508–1568 · marino y fraile agustino",
+        "Gipuzkoa",
+        "Pacífico",
+        "agustino"
+      ],
+      "camera": {
+        "preset": "push_in",
+        "zoom_start": 1.0,
+        "zoom_end": 1.05
+      },
+      "transition_out": "hard_cut",
+      "qc_flags": [
+        "birth year 'c. 1508' — keep 'c.'",
+        "interpretive likeness flagged in metadata"
+      ]
+    },
+    {
+      "scene_id": "S017",
+      "start": 68.25,
+      "end": 73.25,
+      "timing_status": "ESTIMATED",
+      "narration_es": "De joven había pasado casi diez años en las islas de las Especias.",
+      "scene_type": "REENACTMENT",
+      "mood": "DAILY_LIFE",
+      "period": "1526–1535",
+      "location": "Molucas (flashback)",
+      "source_ids": [
+        "SRC06"
+      ],
+      "claim_status": "CONFIRMED_TERTIARY (F09)",
+      "layers": [
+        {
+          "id": "bg",
+          "asset_id": "moluccas_shore_flash_01",
+          "z": 0,
+          "position": [
+            0.5,
+            0.5
+          ],
+          "scale": 1.0,
+          "parallax": 0.3
+        },
+        {
+          "id": "young",
+          "asset_id": "urdaneta_young_01_three_quarter_right",
+          "z": 50,
+          "position": [
+            0.45,
+            0.72
+          ],
+          "scale": 1.0
+        },
+        {
+          "id": "clove",
+          "asset_id": "clove_branch_01",
+          "z": 55,
+          "position": [
+            0.5,
+            0.55
+          ],
+          "scale": 0.5
+        },
+        {
+          "id": "old",
+          "asset_id": "urdaneta_01_three_quarter_right",
+          "z": 60,
+          "position": [
+            0.12,
+            0.8
+          ],
+          "scale": 0.55,
+          "pose": "arms_folded"
+        },
+        {
+          "id": "yrs",
+          "asset_id": null,
+          "kind": "text",
+          "text_es": "≈ 10 AÑOS",
+          "style": "headline",
+          "z": 90,
+          "position": [
+            0.78,
+            0.22
+          ]
+        },
+        {
+          "id": "stamp",
+          "asset_id": "date_stamp_frame_01",
+          "z": 85,
+          "position": [
+            0.78,
+            0.22
+          ],
+          "scale": 1.0
+        }
+      ],
+      "beats": [
+        {
+          "beat_id": "B01",
+          "at": 0.0,
+          "visual": "sepia ripple in"
+        },
+        {
+          "beat_id": "B02",
+          "at": 0.8,
+          "visual": "young sniffs clove"
+        },
+        {
+          "beat_id": "B03",
+          "at": 1.8,
+          "visual": "sneeze"
+        },
+        {
+          "beat_id": "B04",
+          "at": 2.6,
+          "visual": "old Urdaneta smiles/nods"
+        },
+        {
+          "beat_id": "B05",
+          "at": 3.2,
+          "visual": "≈10 años stamp"
+        }
+      ],
+      "primary_action": "Sepia flashback: young Urdaneta sniffs a clove branch and sneezes; old Urdaneta in the corner (presenter-style inset of memory) nods nostalgically. '≈ 10 AÑOS' stamp.",
+      "on_screen_text_es": [
+        "≈ 10 AÑOS"
+      ],
+      "camera": {
+        "preset": "pan",
+        "direction": "left",
+        "amount": 0.03
+      },
+      "transition_out": "ink_wipe",
+      "qc_flags": [
+        "'casi diez años' ≈1526–1535; confirm in secondary source",
+        "old Urdaneta inset = memory device, keep scale small"
+      ]
+    },
+    {
+      "scene_id": "S018",
+      "start": 73.25,
+      "end": 77.25,
+      "timing_status": "ESTIMATED",
+      "narration_es": "Después cambió el mar por un convento en México.",
+      "scene_type": "COMEDY",
+      "mood": "COMEDY",
+      "period": "c. 1553",
+      "location": "Claustro agustino, Ciudad de México",
+      "source_ids": [
+        "SRC05"
+      ],
+      "claim_status": "CONFIRMED_TERTIARY (F09)",
+      "layers": [
+        {
+          "id": "bg",
+          "asset_id": "convent_cloister_mexico_01",
+          "z": 0,
+          "position": [
+            0.5,
+            0.5
+          ],
+          "scale": 1.0
+        },
+        {
+          "id": "urd",
+          "asset_id": "urdaneta_01_front",
+          "z": 50,
+          "position": [
+            0.5,
+            0.72
+          ],
+          "scale": 1.0,
+          "pose": "stand"
+        },
+        {
+          "id": "cap",
+          "asset_id": "sailor_cap_red_01",
+          "z": 60,
+          "position": [
+            0.5,
+            0.34
+          ],
+          "scale": 1.0
+        },
+        {
+          "id": "dust",
+          "asset_id": "dust_puff_01",
+          "z": 65,
+          "position": [
+            0.5,
+            0.32
+          ],
+          "scale": 1.0
+        }
+      ],
+      "beats": [
+        {
+          "beat_id": "B01",
+          "at": 0.0,
+          "visual": "cap on habit — visual contradiction"
+        },
+        {
+          "beat_id": "B02",
+          "at": 0.9,
+          "visual": "removes cap"
+        },
+        {
+          "beat_id": "B03",
+          "at": 1.7,
+          "visual": "looks at it, sigh"
+        },
+        {
+          "beat_id": "B04",
+          "at": 2.8,
+          "visual": "hangs it, hands folded, serene"
+        }
+      ],
+      "primary_action": "Urdaneta (now in habit) still wears the red sailor cap; he takes it off, looks at it, sighs, and hangs it on a peg; cut-out 'pop' and he stands serene, hands folded.",
+      "on_screen_text_es": null,
+      "camera": {
+        "preset": "static"
+      },
+      "transition_out": "hard_cut",
+      "qc_flags": [
+        "year of profession c. 1552–1553 not spoken; fine",
+        "VERIFY early colonial cloister look (no later baroque)"
+      ]
+    },
+    {
+      "scene_id": "S019",
+      "start": 77.25,
+      "end": 82.75,
+      "timing_status": "ESTIMATED",
+      "narration_es": "Pero hacia 1559, Felipe II ordenó una nueva expedición a las islas del poniente…",
+      "scene_type": "ARCHIVAL",
+      "mood": "ARCHIVAL",
+      "period": "c. 1559",
+      "location": "mesa de archivo",
+      "source_ids": [
+        "SRC01",
+        "SRC04"
+      ],
+      "claim_status": "PARTIAL (F05) — year to verify",
+      "layers": [
+        {
+          "id": "bg",
+          "asset_id": "archive_desk_01",
+          "z": 0,
+          "position": [
+            0.5,
+            0.5
+          ],
+          "scale": 1.0
+        },
+        {
+          "id": "letter",
+          "asset_id": "royal_letter_cedula_01",
+          "z": 50,
+          "position": [
+            0.5,
+            0.52
+          ],
+          "scale": 1.6
+        },
+        {
+          "id": "seal",
+          "asset_id": "wax_seal_red_01",
+          "z": 55,
+          "position": [
+            0.5,
+            0.74
+          ],
+          "scale": 1.0
+        },
+        {
+          "id": "ink",
+          "asset_id": "inkpot_01",
+          "z": 30,
+          "position": [
+            0.86,
+            0.3
+          ],
+          "scale": 1.0
+        },
+        {
+          "id": "doc",
+          "asset_id": null,
+          "kind": "text",
+          "text_es": "Real orden de Felipe II (c. 1559)",
+          "style": "source_tag",
+          "z": 90,
+          "position": [
+            0.5,
+            0.12
+          ]
+        },
+        {
+          "id": "hl",
+          "asset_id": null,
+          "kind": "text",
+          "text_es": "«…islas del poniente…»",
+          "style": "document_highlight",
+          "z": 90,
+          "position": [
+            0.5,
+            0.48
+          ]
+        }
+      ],
+      "beats": [
+        {
+          "beat_id": "B01",
+          "at": 0.0,
+          "visual": "letter slides in"
+        },
+        {
+          "beat_id": "B02",
+          "at": 1.0,
+          "visual": "seal cracks"
+        },
+        {
+          "beat_id": "B03",
+          "at": 1.6,
+          "visual": "unfolds"
+        },
+        {
+          "beat_id": "B04",
+          "at": 3.0,
+          "visual": "highlight phrase + source tag"
+        }
+      ],
+      "primary_action": "The folded royal letter slides onto the desk, the seal cracks, the letter unfolds and one phrase is highlighted (paraphrase label, not a quote).",
+      "on_screen_text_es": [
+        "Real orden de Felipe II (c. 1559)",
+        "«…islas del poniente…»"
+      ],
+      "camera": {
+        "preset": "push_in",
+        "zoom_start": 1.0,
+        "zoom_end": 1.08
+      },
+      "transition_out": "hard_cut",
+      "qc_flags": [
+        "'islas del poniente' used as period paraphrase; if not in source document, change hl style to plain label without «» (do NOT fake a quote)",
+        "seal = generic crown, not specific royal arms"
+      ]
+    },
+    {
+      "scene_id": "S020",
+      "start": 82.75,
+      "end": 86.75,
+      "timing_status": "ESTIMATED",
+      "narration_es": "…y quiso que Urdaneta fuera en ella.",
+      "scene_type": "REENACTMENT",
+      "mood": "COMEDY",
+      "period": "c. 1559–1560",
+      "location": "Claustro agustino",
+      "source_ids": [
+        "SRC01"
+      ],
+      "claim_status": "CONFIRMED (F05 core)",
+      "layers": [
+        {
+          "id": "bg",
+          "asset_id": "convent_cloister_mexico_01",
+          "z": 0,
+          "position": [
+            0.5,
+            0.5
+          ],
+          "scale": 1.0
+        },
+        {
+          "id": "urd",
+          "asset_id": "urdaneta_01_front",
+          "z": 50,
+          "position": [
+            0.5,
+            0.72
+          ],
+          "scale": 1.0,
+          "pose": "read_letter"
+        },
+        {
+          "id": "letter",
+          "asset_id": "royal_letter_cedula_01",
+          "z": 55,
+          "position": [
+            0.5,
+            0.52
+          ],
+          "scale": 0.6,
+          "pose": "unfolded"
+        },
+        {
+          "id": "cap",
+          "asset_id": "sailor_cap_red_01",
+          "z": 30,
+          "position": [
+            0.8,
+            0.4
+          ],
+          "scale": 1.0
+        }
+      ],
+      "beats": [
+        {
+          "beat_id": "B01",
+          "at": 0.0,
+          "visual": "reading"
+        },
+        {
+          "beat_id": "B02",
+          "at": 1.3,
+          "visual": "startled"
+        },
+        {
+          "beat_id": "B03",
+          "at": 2.2,
+          "visual": "glance to cap (hold)"
+        },
+        {
+          "beat_id": "B04",
+          "at": 3.3,
+          "visual": "tiny smile"
+        }
+      ],
+      "primary_action": "Urdaneta reads the letter; eyes track down the page; at his own name his eyebrows shoot up; slowly his eyes slide to the red sailor cap still hanging on the peg.",
+      "on_screen_text_es": null,
+      "camera": {
+        "preset": "push_in",
+        "zoom_start": 1.0,
+        "zoom_end": 1.07
+      },
+      "transition_out": "hard_cut",
+      "qc_flags": [
+        "grip contact both hands on letter edges"
+      ]
+    },
+    {
+      "scene_id": "S021",
+      "start": 86.75,
+      "end": 93.25,
+      "timing_status": "ESTIMATED",
+      "narration_es": "Urdaneta aceptó, pero no como jefe. El mando fue para otro guipuzcoano: Miguel López de Legazpi.",
+      "scene_type": "REENACTMENT",
+      "mood": "EXPOSITION",
+      "period": "1564",
+      "location": "parchment stage (introduction)",
+      "source_ids": [
+        "SRC01",
+        "SRC05"
+      ],
+      "claim_status": "CONFIRMED (F06)",
+      "layers": [
+        {
+          "id": "bg",
+          "asset_id": "paper_01",
+          "z": 0,
+          "position": [
+            0.5,
+            0.5
+          ],
+          "scale": 1.0
+        },
+        {
+          "id": "urd",
+          "asset_id": "urdaneta_01_three_quarter_right",
+          "z": 50,
+          "position": [
+            0.3,
+            0.7
+          ],
+          "scale": 1.0
+        },
+        {
+          "id": "leg",
+          "asset_id": "legazpi_01_three_quarter_left",
+          "z": 51,
+          "position": [
+            0.72,
+            0.7
+          ],
+          "scale": 1.0
+        },
+        {
+          "id": "baton",
+          "asset_id": "baston_mando_01",
+          "z": 56,
+          "position": [
+            0.38,
+            0.58
+          ],
+          "scale": 0.6
+        },
+        {
+          "id": "plate",
+          "asset_id": "nameplate_frame_01",
+          "z": 85,
+          "position": [
+            0.72,
+            0.9
+          ],
+          "scale": 1.0
+        },
+        {
+          "id": "nm",
+          "asset_id": null,
+          "kind": "text",
+          "text_es": "Miguel López de Legazpi",
+          "style": "nameplate_name",
+          "z": 90,
+          "position": [
+            0.72,
+            0.88
+          ]
+        },
+        {
+          "id": "role",
+          "asset_id": null,
+          "kind": "text",
+          "text_es": "c. 1502–1572 · general de la expedición",
+          "style": "nameplate_role",
+          "z": 90,
+          "position": [
+            0.72,
+            0.93
+          ]
+        }
+      ],
+      "beats": [
+        {
+          "beat_id": "B01",
+          "at": 0.0,
+          "visual": "Urdaneta nods 'yes'"
+        },
+        {
+          "beat_id": "B02",
+          "at": 1.3,
+          "visual": "head shake 'not chief'"
+        },
+        {
+          "beat_id": "B03",
+          "at": 2.6,
+          "visual": "Legazpi walks in"
+        },
+        {
+          "beat_id": "B04",
+          "at": 3.7,
+          "visual": "handover"
+        },
+        {
+          "beat_id": "B05",
+          "at": 4.6,
+          "visual": "nameplate + bow"
+        }
+      ],
+      "primary_action": "Urdaneta holds the command baton, shakes his head politely, and hands it across to Legazpi who walks in from the right; baton transfers at contact; Legazpi gives a short bow.",
+      "on_screen_text_es": [
+        "Miguel López de Legazpi",
+        "c. 1502–1572 · general de la expedición"
+      ],
+      "camera": {
+        "preset": "static"
+      },
+      "transition_out": "hard_cut",
+      "qc_flags": [
+        "handover: grip anchors coincide at 4.1 s, reparent baton",
+        "Legazpi lifespan 'c.'",
+        "both are guipuzcoanos ✓"
+      ]
+    },
+    {
+      "scene_id": "S022",
+      "start": 93.25,
+      "end": 99.25,
+      "timing_status": "ESTIMATED",
+      "narration_es": "En noviembre de 1564, la flota zarpó del puerto de la Navidad, en la costa del Pacífico de Nueva España.",
+      "scene_type": "MAP",
+      "mood": "MAP",
+      "period": "1564-11",
+      "location": "Mapa del Pacífico",
+      "source_ids": [
+        "SRC02"
+      ],
+      "claim_status": "DISPUTED_DETAIL (F07) — day and ship count avoided",
+      "layers": [
+        {
+          "id": "map",
+          "asset_id": "pacific_map_base_01",
+          "z": 0,
+          "position": [
+            0.5,
+            0.5
+          ],
+          "scale": 1.0
+        },
+        {
+          "id": "pin",
+          "asset_id": "map_pin_01",
+          "z": 70,
+          "position": [
+            0.86,
+            0.42
+          ],
+          "scale": 1.0
+        },
+        {
+          "id": "lbl",
+          "asset_id": null,
+          "kind": "text",
+          "text_es": "Puerto de la Navidad",
+          "style": "map_label",
+          "z": 90,
+          "position": [
+            0.84,
+            0.35
+          ]
+        },
+        {
+          "id": "fleet",
+          "asset_id": "ship_icon_map_01",
+          "z": 60,
+          "position": [
+            0.86,
+            0.46
+          ],
+          "scale": 0.7
+        },
+        {
+          "id": "route",
+          "asset_id": "route_line_brush_01",
+          "z": 40,
+          "position": [
+            0.6,
+            0.55
+          ],
+          "scale": 1.0
+        },
+        {
+          "id": "stamp",
+          "asset_id": "date_stamp_frame_01",
+          "z": 85,
+          "position": [
+            0.2,
+            0.15
+          ],
+          "scale": 1.0
+        },
+        {
+          "id": "date",
+          "asset_id": null,
+          "kind": "text",
+          "text_es": "NOVIEMBRE 1564",
+          "style": "date_stamp",
+          "z": 90,
+          "position": [
+            0.2,
+            0.15
+          ]
+        }
+      ],
+      "beats": [
+        {
+          "beat_id": "B01",
+          "at": 0.0,
+          "visual": "map_zoom to New Spain coast"
+        },
+        {
+          "beat_id": "B02",
+          "at": 1.0,
+          "visual": "pin + label"
+        },
+        {
+          "beat_id": "B03",
+          "at": 2.0,
+          "visual": "date stamp"
+        },
+        {
+          "beat_id": "B04",
+          "at": 2.8,
+          "visual": "fleet departs, route draws"
+        }
+      ],
+      "primary_action": "Map zooms to the Mexican Pacific coast; pin 'Puerto de la Navidad'; the fleet icon sets off west and the camera follows it out to sea.",
+      "on_screen_text_es": [
+        "Puerto de la Navidad",
+        "NOVIEMBRE 1564"
+      ],
+      "camera": {
+        "preset": "map_zoom",
+        "from": [
+          0.5,
+          0.5,
+          1.0
+        ],
+        "to": [
+          0.8,
+          0.45,
+          1.6
+        ],
+        "then_follow": "fleet"
+      },
+      "transition_out": "hard_cut",
+      "qc_flags": [
+        "Navidad = Barra de Navidad, Jalisco — verify coastline position",
+        "route ILLUSTRATIVE"
+      ]
+    },
+    {
+      "scene_id": "S023",
+      "start": 99.25,
+      "end": 104.75,
+      "timing_status": "ESTIMATED",
+      "narration_es": "La ida fue lo fácil: los alisios los llevaron hasta Filipinas en unos tres meses.",
+      "scene_type": "MAP",
+      "mood": "MAP",
+      "period": "1564-11 → 1565-02",
+      "location": "Mapa del Pacífico",
+      "source_ids": [
+        "SRC01"
+      ],
+      "claim_status": "UNVERIFIED (F08) — check before VO",
+      "layers": [
+        {
+          "id": "map",
+          "asset_id": "pacific_map_base_01",
+          "z": 0,
+          "position": [
+            0.5,
+            0.5
+          ],
+          "scale": 1.0
+        },
+        {
+          "id": "route",
+          "asset_id": "route_line_brush_01",
+          "z": 40,
+          "position": [
+            0.5,
+            0.58
+          ],
+          "scale": 1.0
+        },
+        {
+          "id": "fleet",
+          "asset_id": "ship_icon_map_01",
+          "z": 60,
+          "position": [
+            0.7,
+            0.58
+          ],
+          "scale": 0.7
+        },
+        {
+          "id": "w1",
+          "asset_id": "wind_arrow_01",
+          "z": 45,
+          "position": [
+            0.55,
+            0.65
+          ],
+          "scale": 1.0
+        },
+        {
+          "id": "pin",
+          "asset_id": "map_pin_01",
+          "z": 70,
+          "position": [
+            0.16,
+            0.5
+          ],
+          "scale": 1.0
+        },
+        {
+          "id": "lbl",
+          "asset_id": null,
+          "kind": "text",
+          "text_es": "FILIPINAS",
+          "style": "map_label",
+          "z": 90,
+          "position": [
+            0.15,
+            0.43
+          ]
+        },
+        {
+          "id": "days",
+          "asset_id": null,
+          "kind": "text",
+          "text_es": "≈ 3 MESES",
+          "style": "headline",
+          "z": 90,
+          "position": [
+            0.5,
+            0.25
+          ]
+        },
+        {
+          "id": "s_a",
+          "asset_id": "sailor_a_01_three_quarter_left",
+          "z": 62,
+          "position": [
+            0.7,
+            0.53
+          ],
+          "scale": 0.25,
+          "pose": "lounge"
+        }
+      ],
+      "beats": [
+        {
+          "beat_id": "B01",
+          "at": 0.0,
+          "visual": "fleet cruising"
+        },
+        {
+          "beat_id": "B02",
+          "at": 1.2,
+          "visual": "sailor lounges"
+        },
+        {
+          "beat_id": "B03",
+          "at": 3.4,
+          "visual": "pin Filipinas"
+        },
+        {
+          "beat_id": "B04",
+          "at": 3.9,
+          "visual": "≈3 meses"
+        }
+      ],
+      "primary_action": "Wind arrows push the fleet smoothly west; the tiny sailor lounges on deck with hands behind his head; Philippines pin; '≈ 3 MESES'.",
+      "on_screen_text_es": [
+        "FILIPINAS",
+        "≈ 3 MESES"
+      ],
+      "camera": {
+        "preset": "pan",
+        "direction": "left",
+        "amount": 0.06
+      },
+      "transition_out": "hard_cut",
+      "qc_flags": [
+        "F08 unverified — keep 'unos' and '≈'"
+      ]
+    },
+    {
+      "scene_id": "S024",
+      "start": 104.75,
+      "end": 108.25,
+      "timing_status": "ESTIMATED",
+      "narration_es": "Lo difícil era volver.",
+      "scene_type": "NARRATOR",
+      "mood": "INTRIGUE",
+      "period": "presenter",
+      "location": "parchment stage",
+      "source_ids": [],
+      "claim_status": "framing",
+      "layers": [
+        {
+          "id": "bg",
+          "asset_id": "paper_01",
+          "z": 0,
+          "position": [
+            0.5,
+            0.5
+          ],
+          "scale": 1.0
+        },
+        {
+          "id": "host",
+          "asset_id": "narrator_01_front",
+          "z": 50,
+          "position": [
+            0.5,
+            0.7
+          ],
+          "scale": 1.0
+        },
+        {
+          "id": "mask",
+          "asset_id": "focus_mask_proc",
+          "z": 85,
+          "position": [
+            0.5,
+            0.5
+          ],
+          "scale": 1.0
+        }
+      ],
+      "beats": [
+        {
+          "beat_id": "B01",
+          "at": 0.0,
+          "visual": "stillness 0.4 s"
+        },
+        {
+          "beat_id": "B02",
+          "at": 0.4,
+          "visual": "line delivered"
+        },
+        {
+          "beat_id": "B03",
+          "at": 1.6,
+          "visual": "slow push + vignette"
+        }
+      ],
+      "primary_action": "Hard cut to a closer narrator; silence; he says the line flatly, then a slow ominous push-in while the paper edges darken.",
+      "on_screen_text_es": null,
+      "camera": {
+        "preset": "push_in",
+        "zoom_start": 1.0,
+        "zoom_end": 1.09
+      },
+      "transition_out": "ink_wipe",
+      "qc_flags": [
+        "centre composition count: S024 + S015 + S018 — ok (not consecutive)"
+      ]
+    },
+    {
+      "scene_id": "S025",
+      "start": 108.25,
+      "end": 114.75,
+      "timing_status": "ESTIMATED",
+      "narration_es": "Y Urdaneta tenía una idea arriesgada: para ir al este… primero había que subir hacia el norte.",
+      "scene_type": "REENACTMENT",
+      "mood": "INTRIGUE",
+      "period": "1565 (Cebú, antes de zarpar)",
+      "location": "Camarote de popa, de noche",
+      "source_ids": [
+        "SRC03",
+        "SRC05"
+      ],
+      "claim_status": "CONFIRMED (F03)",
+      "layers": [
+        {
+          "id": "bg",
+          "asset_id": "cabin_night_01",
+          "z": 0,
+          "position": [
+            0.5,
+            0.5
+          ],
+          "scale": 1.0
+        },
+        {
+          "id": "chart",
+          "asset_id": "sea_chart_blank_01",
+          "z": 30,
+          "position": [
+            0.5,
+            0.66
+          ],
+          "scale": 1.4,
+          "pose": "flat"
+        },
+        {
+          "id": "candle",
+          "asset_id": "candle_holder_01",
+          "z": 35,
+          "position": [
+            0.82,
+            0.58
+          ],
+          "scale": 1.0
+        },
+        {
+          "id": "flame",
+          "asset_id": "candle_flame_proc",
+          "z": 36,
+          "position": [
+            0.82,
+            0.48
+          ],
+          "scale": 1.0
+        },
+        {
+          "id": "urd",
+          "asset_id": "urdaneta_01_three_quarter_right",
+          "z": 50,
+          "position": [
+            0.28,
+            0.72
+          ],
+          "scale": 1.0,
+          "pose": "lean_table"
+        },
+        {
+          "id": "leg",
+          "asset_id": "legazpi_01_three_quarter_left",
+          "z": 48,
+          "position": [
+            0.7,
+            0.7
+          ],
+          "scale": 1.0
+        },
+        {
+          "id": "s_b",
+          "asset_id": "sailor_b_01_three_quarter_left",
+          "z": 45,
+          "position": [
+            0.88,
+            0.74
+          ],
+          "scale": 0.9
+        },
+        {
+          "id": "route",
+          "asset_id": "route_line_brush_01",
+          "z": 40,
+          "position": [
+            0.5,
+            0.6
+          ],
+          "scale": 1.0,
+          "pose": "hook_north_then_east"
+        },
+        {
+          "id": "rose",
+          "asset_id": "compass_rose_01",
+          "z": 38,
+          "position": [
+            0.15,
+            0.4
+          ],
+          "scale": 0.5
+        }
+      ],
+      "beats": [
+        {
+          "beat_id": "B01",
+          "at": 0.0,
+          "visual": "candle flicker, all look at chart"
+        },
+        {
+          "beat_id": "B02",
+          "at": 1.6,
+          "visual": "finger goes NORTH"
+        },
+        {
+          "beat_id": "B03",
+          "at": 2.6,
+          "visual": "listeners recoil/skeptical"
+        },
+        {
+          "beat_id": "B04",
+          "at": 4.0,
+          "visual": "finger sweeps EAST"
+        },
+        {
+          "beat_id": "B05",
+          "at": 4.8,
+          "visual": "Sailor B confused gag"
+        }
+      ],
+      "primary_action": "Candle-lit cabin: Urdaneta traces a finger on the chart — first straight up (north), the others lean in, confused; then he sweeps east; Legazpi raises an eyebrow; Sailor B looks at his own hand comparing directions and turns his head the wrong way.",
+      "on_screen_text_es": null,
+      "camera": {
+        "preset": "push_in",
+        "zoom_start": 1.0,
+        "zoom_end": 1.06
+      },
+      "transition_out": "hard_cut",
+      "qc_flags": [
+        "Legazpi stayed in Cebú — this is a pre-departure planning scene (interpretive staging), label INTERPRETIVE",
+        "chart: no fake place names"
+      ]
+    },
+    {
+      "scene_id": "S026",
+      "start": 114.75,
+      "end": 120.75,
+      "timing_status": "ESTIMATED",
+      "narration_es": "Esa idea abriría una ruta que uniría Asia y América durante 250 años.",
+      "scene_type": "RESOLUTION",
+      "mood": "MAP",
+      "period": "1565–1815",
+      "location": "Mapa del Pacífico — teaser",
+      "source_ids": [
+        "SRC07"
+      ],
+      "claim_status": "CONFIRMED_TERTIARY (F10)",
+      "layers": [
+        {
+          "id": "map",
+          "asset_id": "pacific_map_base_01",
+          "z": 0,
+          "position": [
+            0.5,
+            0.5
+          ],
+          "scale": 1.0
+        },
+        {
+          "id": "route",
+          "asset_id": "route_line_brush_01",
+          "z": 40,
+          "position": [
+            0.5,
+            0.45
+          ],
+          "scale": 1.0,
+          "pose": "full_galleon_loop"
+        },
+        {
+          "id": "ship",
+          "asset_id": "ship_nao_side_01",
+          "z": 60,
+          "position": [
+            0.3,
+            0.32
+          ],
+          "scale": 0.35
+        },
+        {
+          "id": "coin",
+          "asset_id": "silver_coin_8_reales_01",
+          "z": 70,
+          "position": [
+            0.82,
+            0.62
+          ],
+          "scale": 0.4
+        },
+        {
+          "id": "silk",
+          "asset_id": "silk_bolt_01",
+          "z": 71,
+          "position": [
+            0.16,
+            0.66
+          ],
+          "scale": 0.5
+        },
+        {
+          "id": "jar",
+          "asset_id": "porcelain_jar_ming_01",
+          "z": 72,
+          "position": [
+            0.24,
+            0.7
+          ],
+          "scale": 0.4
+        },
+        {
+          "id": "merch",
+          "asset_id": "merchant_sangley_01_three_quarter_left",
+          "z": 65,
+          "position": [
+            0.1,
+            0.78
+          ],
+          "scale": 0.5
+        },
+        {
+          "id": "yrs",
+          "asset_id": null,
+          "kind": "text",
+          "text_es": "1565 – 1815",
+          "style": "date_stamp",
+          "z": 90,
+          "position": [
+            0.5,
+            0.14
+          ]
+        }
+      ],
+      "beats": [
+        {
+          "beat_id": "B01",
+          "at": 0.0,
+          "visual": "loop route draws"
+        },
+        {
+          "beat_id": "B02",
+          "at": 1.8,
+          "visual": "coins bounce"
+        },
+        {
+          "beat_id": "B03",
+          "at": 2.6,
+          "visual": "silk + porcelain"
+        },
+        {
+          "beat_id": "B04",
+          "at": 3.4,
+          "visual": "merchant smiles"
+        },
+        {
+          "beat_id": "B05",
+          "at": 4.0,
+          "visual": "date range"
+        }
+      ],
+      "primary_action": "The full loop route draws: west along the trade winds, back east along the north. Goods pop along it: silver coins bounce out on the American side, silk and porcelain on the Asian side; a merchant holds silk up proudly. '1565 – 1815'.",
+      "on_screen_text_es": [
+        "1565 – 1815"
+      ],
+      "camera": {
+        "preset": "pull_out",
+        "zoom_start": 1.06,
+        "zoom_end": 1.0
+      },
+      "transition_out": "hard_cut",
+      "qc_flags": [
+        "route = schematic loop, ILLUSTRATIVE",
+        "coin & porcelain designs to be verified for date",
+        "merchant: no caricature, no Qing queue"
+      ]
+    },
+    {
+      "scene_id": "S027",
+      "start": 120.75,
+      "end": 125.25,
+      "timing_status": "ESTIMATED",
+      "narration_es": "Pero antes, tenían que sobrevivir al viaje de vuelta.",
+      "scene_type": "NARRATOR",
+      "mood": "INTRIGUE",
+      "period": "presenter",
+      "location": "parchment stage",
+      "source_ids": [],
+      "claim_status": "cliffhanger",
+      "layers": [
+        {
+          "id": "bg",
+          "asset_id": "paper_01",
+          "z": 0,
+          "position": [
+            0.5,
+            0.5
+          ],
+          "scale": 1.0
+        },
+        {
+          "id": "host",
+          "asset_id": "narrator_01_three_quarter_right",
+          "z": 50,
+          "position": [
+            0.3,
+            0.7
+          ],
+          "scale": 1.0
+        },
+        {
+          "id": "ship",
+          "asset_id": "ship_icon_map_01",
+          "z": 60,
+          "position": [
+            0.72,
+            0.52
+          ],
+          "scale": 1.2
+        },
+        {
+          "id": "barrel",
+          "asset_id": "water_barrel_01",
+          "z": 61,
+          "position": [
+            0.82,
+            0.62
+          ],
+          "scale": 0.5
+        },
+        {
+          "id": "glass",
+          "asset_id": "hourglass_ampolleta_01",
+          "z": 62,
+          "position": [
+            0.62,
+            0.62
+          ],
+          "scale": 0.6
+        }
+      ],
+      "beats": [
+        {
+          "beat_id": "B01",
+          "at": 0.0,
+          "visual": "narrator reaches for hourglass"
+        },
+        {
+          "beat_id": "B02",
+          "at": 0.8,
+          "visual": "flip — callback"
+        },
+        {
+          "beat_id": "B03",
+          "at": 1.8,
+          "visual": "ship sets off, barrel level drops"
+        },
+        {
+          "beat_id": "B04",
+          "at": 3.4,
+          "visual": "eyebrow to camera, hold"
+        }
+      ],
+      "primary_action": "Narrator turns the hourglass (callback to S001); behind it the tiny ship sets off; the water barrel visibly drains; narrator raises an eyebrow to camera. Hold, cut to black.",
+      "on_screen_text_es": null,
+      "camera": {
+        "preset": "static"
+      },
+      "transition_out": "fade_to_black",
+      "qc_flags": [
+        "callback to S001 hourglass ✓"
+      ]
+    }
+  ]
+}

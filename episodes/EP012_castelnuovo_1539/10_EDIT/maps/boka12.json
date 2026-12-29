@@ -1,0 +1,4 @@
+{"bbox": [17.4, 41.85, 19.6, 43.0], "relief": 0.95, "rivers": [],
+ "labels": [{"text": "TERRITORIO OTOMANO", "lon": 18.75, "lat": 42.82, "size": 28, "style": "region"}, {"text": "Mar Adriático", "lon": 17.95, "lat": 42.1, "size": 28, "style": "sea"}],
+ "places": [{"name": "Castelnuovo", "lon": 18.54, "lat": 42.45, "kind": "battle"}, {"name": "Cattaro", "lon": 18.77, "lat": 42.42, "kind": "port"}, {"name": "Ragusa", "lon": 18.11, "lat": 42.64, "kind": "port"}],
+ "title": ["Bocas de Cattaro", "1539"], "compass": false}

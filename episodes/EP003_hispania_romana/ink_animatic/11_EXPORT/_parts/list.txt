@@ -1,0 +1,8 @@
+file 'D:\claude\episodes\EP003_hispania_romana\ink_animatic\11_EXPORT\_parts\p00000.mp4'
+file 'D:\claude\episodes\EP003_hispania_romana\ink_animatic\11_EXPORT\_parts\p00185.mp4'
+file 'D:\claude\episodes\EP003_hispania_romana\ink_animatic\11_EXPORT\_parts\p00370.mp4'
+file 'D:\claude\episodes\EP003_hispania_romana\ink_animatic\11_EXPORT\_parts\p00555.mp4'
+file 'D:\claude\episodes\EP003_hispania_romana\ink_animatic\11_EXPORT\_parts\p00740.mp4'
+file 'D:\claude\episodes\EP003_hispania_romana\ink_animatic\11_EXPORT\_parts\p00925.mp4'
+file 'D:\claude\episodes\EP003_hispania_romana\ink_animatic\11_EXPORT\_parts\p01110.mp4'
+file 'D:\claude\episodes\EP003_hispania_romana\ink_animatic\11_EXPORT\_parts\p01295.mp4'

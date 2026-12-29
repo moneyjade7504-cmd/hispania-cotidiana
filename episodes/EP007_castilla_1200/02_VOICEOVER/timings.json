@@ -1,0 +1,1436 @@
+{
+ "total": 815.22,
+ "lines": [
+  {
+   "line": 1,
+   "text": "Es el año 1200.",
+   "voStart": 0.05,
+   "voEnd": 1.74,
+   "expected": 2.81,
+   "start": 0.0,
+   "end": 2.11
+  },
+  {
+   "line": 2,
+   "text": "Todavía es de noche en un pequeño pueblo de Castilla, y alguien ya está despierto.",
+   "voStart": 2.23,
+   "voEnd": 7.01,
+   "expected": 4.77,
+   "start": 2.11,
+   "end": 7.73
+  },
+  {
+   "line": 3,
+   "text": "No es un rey, ni un caballero, ni un santo.",
+   "voStart": 7.85,
+   "voEnd": 10.69,
+   "expected": 3.14,
+   "start": 7.73,
+   "end": 11.31
+  },
+  {
+   "line": 4,
+   "text": "Es una mujer que sopla las brasas del hogar para que el fuego no se apague.",
+   "voStart": 11.43,
+   "voEnd": 15.49,
+   "expected": 4.04,
+   "start": 11.31,
+   "end": 16.05
+  },
+  {
+   "line": 5,
+   "text": "Porque, si se apaga, habrá que ir a pedírselo a la vecina.",
+   "voStart": 16.17,
+   "voEnd": 19.65,
+   "expected": 3.87,
+   "start": 16.05,
+   "end": 20.67
+  },
+  {
+   "line": 6,
+   "text": "En los libros de historia leemos sobre batallas, reyes y coronas.",
+   "voStart": 20.79,
+   "voEnd": 24.82,
+   "expected": 4.04,
+   "start": 20.67,
+   "end": 25.31
+  },
+  {
+   "line": 7,
+   "text": "Pero ¿qué hacía realmente la gente corriente durante todo el día?",
+   "voStart": 25.43,
+   "voEnd": 29.21,
+   "expected": 3.71,
+   "start": 25.31,
+   "end": 29.77
+  },
+  {
+   "line": 8,
+   "text": "¿A qué hora se levantaba?",
+   "voStart": 29.89,
+   "voEnd": 30.96,
+   "expected": 1.8,
+   "start": 29.77,
+   "end": 31.24
+  },
+  {
+   "line": 9,
+   "text": "¿Qué comía?",
+   "voStart": 31.36,
+   "voEnd": 31.97,
+   "expected": 1.18,
+   "start": 31.24,
+   "end": 32.36
+  },
+  {
+   "line": 10,
+   "text": "¿Qué temía cuando caía la noche?",
+   "voStart": 32.48,
+   "voEnd": 34.27,
+   "expected": 2.13,
+   "start": 32.36,
+   "end": 35.2
+  },
+  {
+   "line": 11,
+   "text": "Hoy vamos a pasar un día entero en un pueblo castellano de hace ochocientos años.",
+   "voStart": 35.32,
+   "voEnd": 40.44,
+   "expected": 4.43,
+   "start": 35.2,
+   "end": 40.93
+  },
+  {
+   "line": 12,
+   "text": "Y quizá descubras que algunas de sus costumbres siguen vivas en tu propio pueblo.",
+   "voStart": 41.05,
+   "voEnd": 45.58,
+   "expected": 4.49,
+   "start": 40.93,
+   "end": 46.49
+  },
+  {
+   "line": 13,
+   "text": "Primero, situémonos.",
+   "voStart": 46.61,
+   "voEnd": 48.01,
+   "expected": 2.02,
+   "start": 46.49,
+   "end": 48.58
+  },
+  {
+   "line": 14,
+   "text": "En el año 1200 no existe España tal como la conocemos.",
+   "voStart": 48.7,
+   "voEnd": 52.47,
+   "expected": 4.6,
+   "start": 48.58,
+   "end": 52.93
+  },
+  {
+   "line": 15,
+   "text": "La península está dividida en varios reinos cristianos —Castilla, León, Navarra, Aragón y Portugal— y, al sur, en Al-Ándalus, gobiernan los almohades.",
+   "voStart": 53.05,
+   "voEnd": 64.6,
+   "expected": 9.43,
+   "start": 52.93,
+   "end": 65.51
+  },
+  {
+   "line": 16,
+   "text": "Antes de seguir, una cosa.",
+   "voStart": 65.63,
+   "voEnd": 67.19,
+   "expected": 2.19,
+   "start": 65.51,
+   "end": 67.54
+  },
+  {
+   "line": 17,
+   "text": "En Hispania Cotidiana viajamos cada semana a un rincón distinto de nuestra historia.",
+   "voStart": 67.66,
+   "voEnd": 72.18,
+   "expected": 4.72,
+   "start": 67.54,
+   "end": 72.54
+  },
+  {
+   "line": 18,
+   "text": "Si te gusta descubrir cómo vivían nuestros antepasados, suscríbete y activa la campanita, así no te perderás el próximo viaje.",
+   "voStart": 72.66,
+   "voEnd": 79.89,
+   "expected": 7.24,
+   "start": 72.54,
+   "end": 80.31
+  },
+  {
+   "line": 19,
+   "text": "Y ahora sí, volvamos al año 1200.",
+   "voStart": 80.43,
+   "voEnd": 83.24,
+   "expected": 3.93,
+   "start": 80.31,
+   "end": 83.62
+  },
+  {
+   "line": 20,
+   "text": "En Castilla reina Alfonso octavo.",
+   "voStart": 83.74,
+   "voEnd": 85.9,
+   "expected": 2.3,
+   "start": 83.62,
+   "end": 86.34
+  },
+  {
+   "line": 21,
+   "text": "Hace apenas cinco años, en 1195, su ejército sufrió una dura derrota en Alarcos, y la frontera del sur sigue siendo un lugar peligroso.",
+   "voStart": 86.46,
+   "voEnd": 95.56,
+   "expected": 9.26,
+   "start": 86.34,
+   "end": 96.05
+  },
+  {
+   "line": 22,
+   "text": "Todavía faltan doce años para la batalla de Las Navas de Tolosa.",
+   "voStart": 96.17,
+   "voEnd": 99.44,
+   "expected": 3.65,
+   "start": 96.05,
+   "end": 99.92
+  },
+  {
+   "line": 23,
+   "text": "Nuestro pueblo está en la meseta, entre el Duero y la sierra.",
+   "voStart": 100.04,
+   "voEnd": 103.25,
+   "expected": 3.76,
+   "start": 99.92,
+   "end": 103.63
+  },
+  {
+   "line": 24,
+   "text": "Es una tierra repoblada en los siglos anteriores: reyes y señores ofrecían tierras y privilegios a quien quisiera venir a vivir aquí.",
+   "voStart": 103.75,
+   "voEnd": 110.86,
+   "expected": 7.24,
+   "start": 103.63,
+   "end": 111.31
+  },
+  {
+   "line": 25,
+   "text": "Por eso muchos pueblos y villas castellanas tienen un fuero, una especie de carta de derechos y obligaciones que dice cómo se reparte la tierra, qué multas se pagan y quién manda.",
+   "voStart": 111.43,
+   "voEnd": 119.4,
+   "expected": 9.54,
+   "start": 111.31,
+   "end": 119.59
+  },
+  {
+   "line": 26,
+   "text": "¿Y cómo es el pueblo?",
+   "voStart": 119.71,
+   "voEnd": 121.65,
+   "expected": 1.57,
+   "start": 119.59,
+   "end": 122.16
+  },
+  {
+   "line": 27,
+   "text": "Pequeño.",
+   "voStart": 122.28,
+   "voEnd": 123.53,
+   "expected": 1.12,
+   "start": 122.16,
+   "end": 123.92
+  },
+  {
+   "line": 28,
+   "text": "Quizá unas cuantas decenas de familias.",
+   "voStart": 124.04,
+   "voEnd": 127.4,
+   "expected": 2.58,
+   "start": 123.92,
+   "end": 127.8
+  },
+  {
+   "line": 29,
+   "text": "En el centro, la iglesia románica de piedra, el edificio más sólido del lugar.",
+   "voStart": 127.92,
+   "voEnd": 132.58,
+   "expected": 4.88,
+   "start": 127.8,
+   "end": 133.11
+  },
+  {
+   "line": 30,
+   "text": "Alrededor, casas bajas, corrales, huertos y eras.",
+   "voStart": 133.23,
+   "voEnd": 137.28,
+   "expected": 3.93,
+   "start": 133.11,
+   "end": 137.7
+  },
+  {
+   "line": 31,
+   "text": "Más allá, los campos de cereal, las viñas, el monte y el río, con su molino.",
+   "voStart": 137.82,
+   "voEnd": 143.17,
+   "expected": 5.22,
+   "start": 137.7,
+   "end": 143.73
+  },
+  {
+   "line": 32,
+   "text": "Casi todo lo que se come, se viste y se usa sale de este paisaje.",
+   "voStart": 143.85,
+   "voEnd": 147.99,
+   "expected": 3.82,
+   "start": 143.73,
+   "end": 148.68
+  },
+  {
+   "line": 33,
+   "text": "La jornada no la marca un reloj.",
+   "voStart": 148.8,
+   "voEnd": 150.52,
+   "expected": 2.13,
+   "start": 148.68,
+   "end": 150.82
+  },
+  {
+   "line": 34,
+   "text": "La marcan el sol, el canto del gallo y las campanas de la iglesia, que tocan a las horas de oración: al alba, a media mañana, a mediodía, por la tarde y al anochecer.",
+   "voStart": 150.94,
+   "voEnd": 161.44,
+   "expected": 9.82,
+   "start": 150.82,
+   "end": 162.28
+  },
+  {
+   "line": 35,
+   "text": "La casa de una familia campesina es sencilla.",
+   "voStart": 162.4,
+   "voEnd": 164.71,
+   "expected": 2.81,
+   "start": 162.28,
+   "end": 165.14
+  },
+  {
+   "line": 36,
+   "text": "Muros de piedra, de adobe o de tapial, es decir, tierra apisonada.",
+   "voStart": 165.26,
+   "voEnd": 169.61,
+   "expected": 4.6,
+   "start": 165.14,
+   "end": 170.11
+  },
+  {
+   "line": 37,
+   "text": "El tejado, de teja si hay recursos, o de paja y ramas si no los hay.",
+   "voStart": 170.23,
+   "voEnd": 174.39,
+   "expected": 4.21,
+   "start": 170.11,
+   "end": 175.0
+  },
+  {
+   "line": 38,
+   "text": "Muchas veces hay una sola estancia principal, con el suelo de tierra y el hogar en el centro.",
+   "voStart": 175.12,
+   "voEnd": 179.82,
+   "expected": 5.22,
+   "start": 175.0,
+   "end": 180.28
+  },
+  {
+   "line": 39,
+   "text": "No hay chimeneas como las de hoy: el humo busca salida por el tejado, y todo —la ropa, las vigas, el pelo— huele a leña.",
+   "voStart": 180.4,
+   "voEnd": 188.38,
+   "expected": 7.07,
+   "start": 180.28,
+   "end": 188.73
+  },
+  {
+   "line": 40,
+   "text": "Junto a la vivienda, o incluso bajo el mismo techo, duermen los animales: una mula o un par de bueyes si la familia tiene suerte, algunas gallinas, quizá un cerdo.",
+   "voStart": 188.85,
+   "voEnd": 199.16,
+   "expected": 9.6,
+   "start": 188.73,
+   "end": 199.7
+  },
+  {
+   "line": 41,
+   "text": "Son lo más valioso de la casa y, además, dan calor en invierno.",
+   "voStart": 199.82,
+   "voEnd": 203.67,
+   "expected": 4.1,
+   "start": 199.7,
+   "end": 204.26
+  },
+  {
+   "line": 42,
+   "text": "La familia duerme junta, en la misma cama o sobre jergones de paja.",
+   "voStart": 204.38,
+   "voEnd": 208.29,
+   "expected": 4.04,
+   "start": 204.26,
+   "end": 208.94
+  },
+  {
+   "line": 43,
+   "text": "Al levantarse no hay ducha ni cambio de ropa: se lavan la cara y las manos con agua del pozo o de la fuente.",
+   "voStart": 209.06,
+   "voEnd": 215.02,
+   "expected": 5.73,
+   "start": 208.94,
+   "end": 215.66
+  },
+  {
+   "line": 44,
+   "text": "Se visten con prendas de lana y de lino: una camisa, una saya o túnica, calzas, y en los pies, abarcas de cuero.",
+   "voStart": 215.78,
+   "voEnd": 223.66,
+   "expected": 7.13,
+   "start": 215.66,
+   "end": 224.33
+  },
+  {
+   "line": 45,
+   "text": "En invierno, un manto de lana gruesa.",
+   "voStart": 224.45,
+   "voEnd": 226.46,
+   "expected": 2.69,
+   "start": 224.33,
+   "end": 227.18
+  },
+  {
+   "line": 46,
+   "text": "El desayuno, si lo hay, es rápido: un trozo de pan y quizá un poco de vino aguado o lo que quedó de la cena.",
+   "voStart": 227.3,
+   "voEnd": 234.19,
+   "expected": 6.23,
+   "start": 227.18,
+   "end": 234.62
+  },
+  {
+   "line": 47,
+   "text": "Hay mucho que hacer.",
+   "voStart": 234.74,
+   "voEnd": 235.71,
+   "expected": 1.63,
+   "start": 234.62,
+   "end": 236.66
+  },
+  {
+   "line": 48,
+   "text": "Para la mayoría de los hombres, y también para muchas mujeres, el día transcurre en el campo.",
+   "voStart": 236.78,
+   "voEnd": 241.58,
+   "expected": 5.56,
+   "start": 236.66,
+   "end": 242.14
+  },
+  {
+   "line": 49,
+   "text": "Y en la Castilla de 1200, el campo significa sobre todo cereal: trigo, cebada y centeno.",
+   "voStart": 242.26,
+   "voEnd": 248.95,
+   "expected": 7.07,
+   "start": 242.14,
+   "end": 249.54
+  },
+  {
+   "line": 50,
+   "text": "Con ellos se hace el pan, la base de todo.",
+   "voStart": 249.66,
+   "voEnd": 252.28,
+   "expected": 2.81,
+   "start": 249.54,
+   "end": 252.58
+  },
+  {
+   "line": 51,
+   "text": "Se cultiva con el sistema de \"año y vez\": cada parcela se siembra un año y descansa al siguiente, en barbecho, para que la tierra recupere fuerzas.",
+   "voStart": 252.7,
+   "voEnd": 261.71,
+   "expected": 8.2,
+   "start": 252.58,
+   "end": 262.17
+  },
+  {
+   "line": 52,
+   "text": "No hay abonos químicos; solo el estiércol de los animales.",
+   "voStart": 262.29,
+   "voEnd": 265.76,
+   "expected": 3.71,
+   "start": 262.17,
+   "end": 266.32
+  },
+  {
+   "line": 53,
+   "text": "El trabajo cambia con las estaciones.",
+   "voStart": 266.44,
+   "voEnd": 268.38,
+   "expected": 2.47,
+   "start": 266.32,
+   "end": 268.63
+  },
+  {
+   "line": 54,
+   "text": "En otoño se ara y se siembra.",
+   "voStart": 268.75,
+   "voEnd": 270.59,
+   "expected": 1.96,
+   "start": 268.63,
+   "end": 270.98
+  },
+  {
+   "line": 55,
+   "text": "Se usa el arado romano, de madera, a veces con la punta de hierro, tirado por bueyes o por mulas.",
+   "voStart": 271.1,
+   "voEnd": 277.3,
+   "expected": 5.89,
+   "start": 270.98,
+   "end": 277.74
+  },
+  {
+   "line": 56,
+   "text": "No voltea la tierra en profundidad, solo la araña.",
+   "voStart": 277.86,
+   "voEnd": 280.82,
+   "expected": 3.31,
+   "start": 277.74,
+   "end": 281.12
+  },
+  {
+   "line": 57,
+   "text": "Por eso hay que pasar una y otra vez.",
+   "voStart": 281.24,
+   "voEnd": 283.67,
+   "expected": 2.3,
+   "start": 281.12,
+   "end": 284.24
+  },
+  {
+   "line": 58,
+   "text": "En primavera se escarda, es decir, se arrancan las malas hierbas a mano, y se cuidan las viñas.",
+   "voStart": 284.36,
+   "voEnd": 289.97,
+   "expected": 5.89,
+   "start": 284.24,
+   "end": 290.49
+  },
+  {
+   "line": 59,
+   "text": "Y en verano llega el momento más duro y más importante: la siega.",
+   "voStart": 290.61,
+   "voEnd": 295.07,
+   "expected": 3.93,
+   "start": 290.49,
+   "end": 295.49
+  },
+  {
+   "line": 60,
+   "text": "Con la hoz, bajo un sol abrasador, toda la familia trabaja de sol a sol.",
+   "voStart": 295.61,
+   "voEnd": 300.22,
+   "expected": 4.49,
+   "start": 295.49,
+   "end": 300.97
+  },
+  {
+   "line": 61,
+   "text": "Después, en la era, se trilla: los animales arrastran el trillo sobre la mies para separar el grano de la paja.",
+   "voStart": 301.09,
+   "voEnd": 307.64,
+   "expected": 6.62,
+   "start": 300.97,
+   "end": 308.05
+  },
+  {
+   "line": 62,
+   "text": "Luego se aventa, lanzando todo al aire para que el viento se lleve la paja y el grano caiga limpio.",
+   "voStart": 308.17,
+   "voEnd": 313.92,
+   "expected": 5.45,
+   "start": 308.05,
+   "end": 314.26
+  },
+  {
+   "line": 63,
+   "text": "De esa cosecha depende el año entero.",
+   "voStart": 314.38,
+   "voEnd": 316.62,
+   "expected": 2.41,
+   "start": 314.26,
+   "end": 317.03
+  },
+  {
+   "line": 64,
+   "text": "Una buena cosecha significa pan hasta el verano siguiente.",
+   "voStart": 317.15,
+   "voEnd": 320.2,
+   "expected": 3.48,
+   "start": 317.03,
+   "end": 320.8
+  },
+  {
+   "line": 65,
+   "text": "Una mala significa hambre.",
+   "voStart": 320.92,
+   "voEnd": 322.66,
+   "expected": 1.96,
+   "start": 320.8,
+   "end": 323.54
+  },
+  {
+   "line": 66,
+   "text": "Además del cereal, casi todas las familias tienen un huerto cerca de casa, con coles, ajos, cebollas, puerros y habas, y, si pueden, una pequeña viña.",
+   "voStart": 323.66,
+   "voEnd": 333.82,
+   "expected": 9.94,
+   "start": 323.54,
+   "end": 334.4
+  },
+  {
+   "line": 67,
+   "text": "El vino no es un lujo: es una bebida diaria, normalmente rebajada con agua.",
+   "voStart": 334.52,
+   "voEnd": 339.01,
+   "expected": 4.72,
+   "start": 334.4,
+   "end": 339.84
+  },
+  {
+   "line": 68,
+   "text": "Y luego está el monte.",
+   "voStart": 339.96,
+   "voEnd": 341.46,
+   "expected": 1.68,
+   "start": 339.84,
+   "end": 341.93
+  },
+  {
+   "line": 69,
+   "text": "Los bosques y pastos que rodean el pueblo suelen ser de uso común, y son vitales.",
+   "voStart": 342.05,
+   "voEnd": 346.94,
+   "expected": 4.66,
+   "start": 341.93,
+   "end": 347.36
+  },
+  {
+   "line": 70,
+   "text": "De allí sale la leña para cocinar y calentarse, la madera para las vigas y los aperos, las bellotas con las que engordan los cerdos en otoño y la hierba para las ovejas.",
+   "voStart": 347.48,
+   "voEnd": 357.11,
+   "expected": 8.93,
+   "start": 347.36,
+   "end": 357.61
+  },
+  {
+   "line": 71,
+   "text": "Pero su uso está muy regulado: quién puede cortar, cuánto y cuándo.",
+   "voStart": 357.73,
+   "voEnd": 362.3,
+   "expected": 4.38,
+   "start": 357.61,
+   "end": 362.88
+  },
+  {
+   "line": 72,
+   "text": "El vecino que tala un árbol sin permiso, o que mete su ganado donde no debe, puede acabar pagando una multa.",
+   "voStart": 363.0,
+   "voEnd": 368.68,
+   "expected": 6.18,
+   "start": 362.88,
+   "end": 369.15
+  },
+  {
+   "line": 73,
+   "text": "Los fueros lo detallan con mucho cuidado.",
+   "voStart": 369.27,
+   "voEnd": 371.46,
+   "expected": 2.64,
+   "start": 369.15,
+   "end": 372.26
+  },
+  {
+   "line": 74,
+   "text": "Mientras tanto, en el pueblo nadie se queda quieto.",
+   "voStart": 372.38,
+   "voEnd": 375.14,
+   "expected": 3.37,
+   "start": 372.26,
+   "end": 375.49
+  },
+  {
+   "line": 75,
+   "text": "Las mujeres sostienen buena parte de la economía familiar.",
+   "voStart": 375.61,
+   "voEnd": 378.53,
+   "expected": 3.48,
+   "start": 375.49,
+   "end": 378.9
+  },
+  {
+   "line": 76,
+   "text": "Van a por agua a la fuente o al río, cuidan de los niños, del huerto, de las gallinas y del cerdo.",
+   "voStart": 379.02,
+   "voEnd": 385.05,
+   "expected": 5.84,
+   "start": 378.9,
+   "end": 385.48
+  },
+  {
+   "line": 77,
+   "text": "Ordeñan las cabras o las ovejas y hacen queso.",
+   "voStart": 385.6,
+   "voEnd": 388.4,
+   "expected": 2.81,
+   "start": 385.48,
+   "end": 388.83
+  },
+  {
+   "line": 78,
+   "text": "Y hay una tarea que nunca se acaba: hilar.",
+   "voStart": 388.95,
+   "voEnd": 391.92,
+   "expected": 2.86,
+   "start": 388.83,
+   "end": 392.37
+  },
+  {
+   "line": 79,
+   "text": "Con la rueca y el huso, en cualquier momento libre, incluso caminando, las mujeres convierten la lana y el lino en hilo.",
+   "voStart": 392.49,
+   "voEnd": 399.67,
+   "expected": 7.07,
+   "start": 392.37,
+   "end": 400.18
+  },
+  {
+   "line": 80,
+   "text": "De ese hilo saldrá la tela de toda la familia.",
+   "voStart": 400.3,
+   "voEnd": 403.04,
+   "expected": 2.75,
+   "start": 400.18,
+   "end": 403.39
+  },
+  {
+   "line": 81,
+   "text": "Por eso la ropa se remienda una y otra vez, y se hereda.",
+   "voStart": 403.51,
+   "voEnd": 407.05,
+   "expected": 3.42,
+   "start": 403.39,
+   "end": 407.66
+  },
+  {
+   "line": 82,
+   "text": "Cada pocos días se amasa el pan.",
+   "voStart": 407.78,
+   "voEnd": 409.57,
+   "expected": 2.13,
+   "start": 407.66,
+   "end": 409.99
+  },
+  {
+   "line": 83,
+   "text": "Pero cocerlo en casa no siempre es posible.",
+   "voStart": 410.11,
+   "voEnd": 412.26,
+   "expected": 2.69,
+   "start": 409.99,
+   "end": 412.68
+  },
+  {
+   "line": 84,
+   "text": "En muchos pueblos hay un horno común, del señor o del concejo, y por usarlo hay que pagar, normalmente con una parte del pan.",
+   "voStart": 412.8,
+   "voEnd": 420.44,
+   "expected": 7.24,
+   "start": 412.68,
+   "end": 420.99
+  },
+  {
+   "line": 85,
+   "text": "Algo parecido ocurre con el molino: el molinero se queda con una porción de la harina, la maquila, como pago por moler el grano.",
+   "voStart": 421.11,
+   "voEnd": 428.45,
+   "expected": 7.41,
+   "start": 420.99,
+   "end": 428.98
+  },
+  {
+   "line": 86,
+   "text": "El molino y el horno son también lugares de encuentro.",
+   "voStart": 429.1,
+   "voEnd": 431.87,
+   "expected": 3.2,
+   "start": 428.98,
+   "end": 432.28
+  },
+  {
+   "line": 87,
+   "text": "Allí se esperan turnos, se cuentan noticias, se habla de bodas, de deudas y de quién ha discutido con quién.",
+   "voStart": 432.4,
+   "voEnd": 439.28,
+   "expected": 6.51,
+   "start": 432.28,
+   "end": 439.83
+  },
+  {
+   "line": 88,
+   "text": "En un mundo sin periódicos, las noticias viajan de boca en boca.",
+   "voStart": 439.95,
+   "voEnd": 443.46,
+   "expected": 3.93,
+   "start": 439.83,
+   "end": 444.3
+  },
+  {
+   "line": 89,
+   "text": "Los niños no van a la escuela.",
+   "voStart": 444.42,
+   "voEnd": 446.04,
+   "expected": 2.02,
+   "start": 444.3,
+   "end": 446.39
+  },
+  {
+   "line": 90,
+   "text": "Casi nadie en el pueblo sabe leer, salvo el clérigo.",
+   "voStart": 446.51,
+   "voEnd": 449.22,
+   "expected": 3.37,
+   "start": 446.39,
+   "end": 449.66
+  },
+  {
+   "line": 91,
+   "text": "Desde muy pequeños ayudan: cuidan del ganado, espantan a los pájaros de los sembrados, recogen leña.",
+   "voStart": 449.78,
+   "voEnd": 455.88,
+   "expected": 6.29,
+   "start": 449.66,
+   "end": 456.39
+  },
+  {
+   "line": 92,
+   "text": "Aprenden el oficio de sus padres trabajando a su lado.",
+   "voStart": 456.51,
+   "voEnd": 459.18,
+   "expected": 3.2,
+   "start": 456.39,
+   "end": 459.91
+  },
+  {
+   "line": 93,
+   "text": "En el pueblo hay también algunos oficios: el herrero, que arregla las rejas del arado, las hoces y las herraduras; el carpintero; quizá un tejedor.",
+   "voStart": 460.03,
+   "voEnd": 469.61,
+   "expected": 8.98,
+   "start": 459.91,
+   "end": 470.08
+  },
+  {
+   "line": 94,
+   "text": "Pero casi todos ellos son también campesinos, y trabajan en su oficio cuando el campo se lo permite.",
+   "voStart": 470.2,
+   "voEnd": 475.69,
+   "expected": 5.61,
+   "start": 470.08,
+   "end": 476.55
+  },
+  {
+   "line": 95,
+   "text": "A mediodía, el campesino come donde esté: a la sombra de un árbol, en el borde del campo.",
+   "voStart": 476.67,
+   "voEnd": 481.84,
+   "expected": 5.56,
+   "start": 476.55,
+   "end": 482.35
+  },
+  {
+   "line": 96,
+   "text": "Pan, un trozo de queso, una cebolla, quizá unas nueces o unos higos secos.",
+   "voStart": 482.47,
+   "voEnd": 487.7,
+   "expected": 4.94,
+   "start": 482.35,
+   "end": 488.33
+  },
+  {
+   "line": 97,
+   "text": "La comida principal llega al final del día, alrededor del fuego.",
+   "voStart": 488.45,
+   "voEnd": 492.18,
+   "expected": 3.99,
+   "start": 488.33,
+   "end": 492.76
+  },
+  {
+   "line": 98,
+   "text": "En el centro, la olla.",
+   "voStart": 492.88,
+   "voEnd": 494.33,
+   "expected": 1.96,
+   "start": 492.76,
+   "end": 494.65
+  },
+  {
+   "line": 99,
+   "text": "Dentro, lo que haya: legumbres como habas, lentejas o garbanzos, verduras del huerto, ajos, hierbas y, cuando se puede, un trozo de tocino para dar sabor.",
+   "voStart": 494.77,
+   "voEnd": 506.13,
+   "expected": 10.16,
+   "start": 494.65,
+   "end": 506.55
+  },
+  {
+   "line": 100,
+   "text": "La carne fresca queda para los días especiales.",
+   "voStart": 506.67,
+   "voEnd": 509.03,
+   "expected": 2.92,
+   "start": 506.55,
+   "end": 509.55
+  },
+  {
+   "line": 101,
+   "text": "El pan de cada día no es el pan blanco que imaginamos.",
+   "voStart": 509.67,
+   "voEnd": 512.53,
+   "expected": 3.09,
+   "start": 509.55,
+   "end": 512.83
+  },
+  {
+   "line": 102,
+   "text": "El mejor trigo se vende o se entrega como pago.",
+   "voStart": 512.95,
+   "voEnd": 515.58,
+   "expected": 2.81,
+   "start": 512.83,
+   "end": 515.96
+  },
+  {
+   "line": 103,
+   "text": "En casa se come muchas veces pan de centeno o de mezcla, más oscuro y más denso.",
+   "voStart": 516.08,
+   "voEnd": 520.95,
+   "expected": 4.55,
+   "start": 515.96,
+   "end": 521.43
+  },
+  {
+   "line": 104,
+   "text": "Y en noviembre, alrededor de San Martín, llega la matanza del cerdo.",
+   "voStart": 521.55,
+   "voEnd": 525.37,
+   "expected": 4.43,
+   "start": 521.43,
+   "end": 525.69
+  },
+  {
+   "line": 105,
+   "text": "Es casi una fiesta: los vecinos se ayudan, se preparan morcillas y embutidos, y el tocino se guarda en sal.",
+   "voStart": 525.81,
+   "voEnd": 532.06,
+   "expected": 6.46,
+   "start": 525.69,
+   "end": 532.46
+  },
+  {
+   "line": 106,
+   "text": "Esa carne tiene que durar todo el invierno.",
+   "voStart": 532.58,
+   "voEnd": 534.85,
+   "expected": 2.69,
+   "start": 532.46,
+   "end": 535.4
+  },
+  {
+   "line": 107,
+   "text": "¿Te suena?",
+   "voStart": 535.52,
+   "voEnd": 535.91,
+   "expected": 1.12,
+   "start": 535.4,
+   "end": 536.39
+  },
+  {
+   "line": 108,
+   "text": "Es una costumbre que en muchos pueblos de España ha llegado casi intacta hasta nuestros días.",
+   "voStart": 536.51,
+   "voEnd": 541.1,
+   "expected": 5.05,
+   "start": 536.39,
+   "end": 541.57
+  },
+  {
+   "line": 109,
+   "text": "Se come con cuchara de madera, con cuchillo y con las manos; el tenedor todavía no forma parte de la mesa.",
+   "voStart": 541.69,
+   "voEnd": 547.76,
+   "expected": 6.06,
+   "start": 541.57,
+   "end": 548.12
+  },
+  {
+   "line": 110,
+   "text": "Y a menudo toda la familia comparte el mismo cuenco.",
+   "voStart": 548.24,
+   "voEnd": 551.05,
+   "expected": 3.09,
+   "start": 548.12,
+   "end": 551.43
+  },
+  {
+   "line": 111,
+   "text": "El campesino trabaja la tierra, pero casi nunca es del todo suya.",
+   "voStart": 551.55,
+   "voEnd": 555.52,
+   "expected": 3.99,
+   "start": 551.43,
+   "end": 555.88
+  },
+  {
+   "line": 112,
+   "text": "Según el lugar, el señor puede ser el rey, un noble, un monasterio o un obispo.",
+   "voStart": 556.0,
+   "voEnd": 561.02,
+   "expected": 5.11,
+   "start": 555.88,
+   "end": 561.41
+  },
+  {
+   "line": 113,
+   "text": "Y a ese señor hay que pagarle.",
+   "voStart": 561.53,
+   "voEnd": 563.34,
+   "expected": 2.02,
+   "start": 561.41,
+   "end": 564.21
+  },
+  {
+   "line": 114,
+   "text": "Los pagos tienen nombres que hoy suenan extraños.",
+   "voStart": 564.33,
+   "voEnd": 566.82,
+   "expected": 3.03,
+   "start": 564.21,
+   "end": 567.13
+  },
+  {
+   "line": 115,
+   "text": "Al señor se le pagan rentas por la tierra, muchas veces en especie: trigo, cebada, gallinas o vino.",
+   "voStart": 567.25,
+   "voEnd": 573.94,
+   "expected": 6.4,
+   "start": 567.13,
+   "end": 574.44
+  },
+  {
+   "line": 116,
+   "text": "Uno de los tributos se paga por San Martín, en noviembre, y por eso se llama \"martiniega\".",
+   "voStart": 574.56,
+   "voEnd": 579.83,
+   "expected": 5.28,
+   "start": 574.44,
+   "end": 580.29
+  },
+  {
+   "line": 117,
+   "text": "Y a la Iglesia se le entrega el diezmo: en teoría, la décima parte de la cosecha y de las crías del ganado.",
+   "voStart": 580.41,
+   "voEnd": 586.24,
+   "expected": 6.01,
+   "start": 580.29,
+   "end": 586.7
+  },
+  {
+   "line": 118,
+   "text": "Quien paga estos tributos es un pechero.",
+   "voStart": 586.82,
+   "voEnd": 589.06,
+   "expected": 2.58,
+   "start": 586.7,
+   "end": 589.72
+  },
+  {
+   "line": 119,
+   "text": "Los nobles y el clero, en cambio, están libres de muchos de ellos.",
+   "voStart": 589.84,
+   "voEnd": 593.43,
+   "expected": 4.27,
+   "start": 589.72,
+   "end": 593.9
+  },
+  {
+   "line": 120,
+   "text": "Pero los vecinos no están del todo indefensos.",
+   "voStart": 594.02,
+   "voEnd": 596.41,
+   "expected": 2.86,
+   "start": 593.9,
+   "end": 596.65
+  },
+  {
+   "line": 121,
+   "text": "Muchos pueblos se organizan en concejo.",
+   "voStart": 596.77,
+   "voEnd": 598.81,
+   "expected": 2.58,
+   "start": 596.65,
+   "end": 599.23
+  },
+  {
+   "line": 122,
+   "text": "Los domingos, después de misa, los vecinos se reúnen, a veces bajo el pórtico de la iglesia, para decidir los asuntos comunes: el uso de los pastos y del monte, el arreglo de un camino, el turno del agua, las multas a quien deja entrar su ganado en un sembrado ajeno.",
+   "voStart": 599.35,
+   "voEnd": 615.22,
+   "expected": 15.1,
+   "start": 599.23,
+   "end": 615.84
+  },
+  {
+   "line": 123,
+   "text": "Es el concejo abierto, una forma de gobierno vecinal que todavía hoy existe en algunos pueblos pequeños de España.",
+   "voStart": 615.96,
+   "voEnd": 622.42,
+   "expected": 6.34,
+   "start": 615.84,
+   "end": 623.36
+  },
+  {
+   "line": 124,
+   "text": "El domingo es diferente.",
+   "voStart": 623.48,
+   "voEnd": 624.88,
+   "expected": 1.85,
+   "start": 623.36,
+   "end": 625.21
+  },
+  {
+   "line": 125,
+   "text": "No se trabaja en el campo.",
+   "voStart": 625.33,
+   "voEnd": 626.58,
+   "expected": 1.85,
+   "start": 625.21,
+   "end": 627.0
+  },
+  {
+   "line": 126,
+   "text": "Se va a misa, en latín, una lengua que casi nadie entiende pero que todos reconocen.",
+   "voStart": 627.12,
+   "voEnd": 632.57,
+   "expected": 5.11,
+   "start": 627.0,
+   "end": 633.33
+  },
+  {
+   "line": 127,
+   "text": "La iglesia no es solo un templo: es el centro del pueblo, el lugar donde se bautiza, se casa y se entierra a los vecinos.",
+   "voStart": 633.45,
+   "voEnd": 641.03,
+   "expected": 6.96,
+   "start": 633.33,
+   "end": 641.53
+  },
+  {
+   "line": 128,
+   "text": "El cementerio está justo al lado, junto a sus muros.",
+   "voStart": 641.65,
+   "voEnd": 644.43,
+   "expected": 3.37,
+   "start": 641.53,
+   "end": 645.11
+  },
+  {
+   "line": 129,
+   "text": "El calendario lo marcan las fiestas religiosas: la Navidad, la Cuaresma, la Pascua, San Juan en pleno verano, la fiesta del santo patrón.",
+   "voStart": 645.23,
+   "voEnd": 654.03,
+   "expected": 8.53,
+   "start": 645.11,
+   "end": 654.42
+  },
+  {
+   "line": 130,
+   "text": "Son los días de comer mejor, de bailar al son de la flauta y el tambor, de ir en romería a una ermita cercana.",
+   "voStart": 654.54,
+   "voEnd": 661.22,
+   "expected": 6.12,
+   "start": 654.42,
+   "end": 661.78
+  },
+  {
+   "line": 131,
+   "text": "En una vida tan dura, la fiesta es un respiro necesario.",
+   "voStart": 661.9,
+   "voEnd": 665.57,
+   "expected": 3.54,
+   "start": 661.78,
+   "end": 666.24
+  },
+  {
+   "line": 132,
+   "text": "Algunos días, la gente camina hasta la villa más cercana para ir al mercado.",
+   "voStart": 666.36,
+   "voEnd": 670.28,
+   "expected": 4.49,
+   "start": 666.24,
+   "end": 670.65
+  },
+  {
+   "line": 133,
+   "text": "Allí vende lo que le sobra —huevos, queso, lana, un cordero— y compra lo que no puede producir: sal, herramientas de hierro, alguna tela.",
+   "voStart": 670.77,
+   "voEnd": 680.7,
+   "expected": 8.65,
+   "start": 670.65,
+   "end": 681.31
+  },
+  {
+   "line": 134,
+   "text": "Es también la ocasión de ver caras nuevas y de enterarse de lo que pasa en el reino.",
+   "voStart": 681.43,
+   "voEnd": 685.48,
+   "expected": 4.43,
+   "start": 681.31,
+   "end": 686.31
+  },
+  {
+   "line": 135,
+   "text": "Al anochecer, el pueblo se queda casi a oscuras.",
+   "voStart": 686.43,
+   "voEnd": 689.27,
+   "expected": 3.2,
+   "start": 686.31,
+   "end": 689.69
+  },
+  {
+   "line": 136,
+   "text": "La luz es cara: un candil de aceite o una vela de sebo, y poco más que el resplandor del fuego.",
+   "voStart": 689.81,
+   "voEnd": 695.68,
+   "expected": 5.45,
+   "start": 689.69,
+   "end": 696.25
+  },
+  {
+   "line": 137,
+   "text": "Lo normal es acostarse pronto y levantarse con el sol.",
+   "voStart": 696.37,
+   "voEnd": 699.31,
+   "expected": 3.2,
+   "start": 696.25,
+   "end": 700.18
+  },
+  {
+   "line": 138,
+   "text": "Y en la oscuridad aparecen los miedos.",
+   "voStart": 700.3,
+   "voEnd": 702.71,
+   "expected": 2.47,
+   "start": 700.18,
+   "end": 703.21
+  },
+  {
+   "line": 139,
+   "text": "El primero, el hambre: una sequía, una helada tardía o una plaga pueden arruinar la cosecha.",
+   "voStart": 703.33,
+   "voEnd": 709.59,
+   "expected": 5.84,
+   "start": 703.21,
+   "end": 710.24
+  },
+  {
+   "line": 140,
+   "text": "El segundo, la enfermedad.",
+   "voStart": 710.36,
+   "voEnd": 711.94,
+   "expected": 2.25,
+   "start": 710.24,
+   "end": 712.55
+  },
+  {
+   "line": 141,
+   "text": "No hay médico en el pueblo; se recurre a remedios caseros, a hierbas y a la oración.",
+   "voStart": 712.67,
+   "voEnd": 717.75,
+   "expected": 5.05,
+   "start": 712.55,
+   "end": 718.14
+  },
+  {
+   "line": 142,
+   "text": "Muchos niños no llegan a la edad adulta, y una simple infección puede ser mortal.",
+   "voStart": 718.26,
+   "voEnd": 723.02,
+   "expected": 4.72,
+   "start": 718.14,
+   "end": 723.7
+  },
+  {
+   "line": 143,
+   "text": "Hay también miedos muy concretos: el fuego, que en casas de madera y paja se propaga en minutos; los lobos, que atacan al ganado en invierno; y la guerra.",
+   "voStart": 723.82,
+   "voEnd": 733.75,
+   "expected": 9.15,
+   "start": 723.7,
+   "end": 734.28
+  },
+  {
+   "line": 144,
+   "text": "La frontera no está tan lejos.",
+   "voStart": 734.4,
+   "voEnd": 735.92,
+   "expected": 2.08,
+   "start": 734.28,
+   "end": 736.19
+  },
+  {
+   "line": 145,
+   "text": "El rumor de una incursión, o el paso de soldados que necesitan comida, es una amenaza real.",
+   "voStart": 736.31,
+   "voEnd": 741.47,
+   "expected": 5.45,
+   "start": 736.19,
+   "end": 742.05
+  },
+  {
+   "line": 146,
+   "text": "Por eso la comunidad importa tanto.",
+   "voStart": 742.17,
+   "voEnd": 744.16,
+   "expected": 2.36,
+   "start": 742.05,
+   "end": 744.51
+  },
+  {
+   "line": 147,
+   "text": "Los vecinos se ayudan en la siega, en la matanza, en un incendio.",
+   "voStart": 744.63,
+   "voEnd": 748.3,
+   "expected": 4.21,
+   "start": 744.51,
+   "end": 748.68
+  },
+  {
+   "line": 148,
+   "text": "Nadie sobrevive solo.",
+   "voStart": 748.8,
+   "voEnd": 750.25,
+   "expected": 1.74,
+   "start": 748.68,
+   "end": 751.25
+  },
+  {
+   "line": 149,
+   "text": "Ochocientos años después, el mundo de aquel pueblo parece muy lejano.",
+   "voStart": 751.37,
+   "voEnd": 755.26,
+   "expected": 4.27,
+   "start": 751.25,
+   "end": 755.72
+  },
+  {
+   "line": 150,
+   "text": "Pero no ha desaparecido del todo.",
+   "voStart": 755.84,
+   "voEnd": 757.37,
+   "expected": 2.25,
+   "start": 755.72,
+   "end": 757.86
+  },
+  {
+   "line": 151,
+   "text": "Siguen en pie muchas de aquellas iglesias románicas, en Soria, en Segovia, en Palencia o en Burgos.",
+   "voStart": 757.98,
+   "voEnd": 764.11,
+   "expected": 6.18,
+   "start": 757.86,
+   "end": 764.64
+  },
+  {
+   "line": 152,
+   "text": "Siguen los campos de cereal de la meseta, la matanza en noviembre, las fiestas del patrón, las romerías y el concejo abierto en algunos pueblos pequeños.",
+   "voStart": 764.76,
+   "voEnd": 773.44,
+   "expected": 8.7,
+   "start": 764.64,
+   "end": 773.77
+  },
+  {
+   "line": 153,
+   "text": "Y muchas de las palabras que usaban —era, trillo, barbecho, maquila, pechero— siguen en nuestro idioma.",
+   "voStart": 773.89,
+   "voEnd": 780.73,
+   "expected": 6.62,
+   "start": 773.77,
+   "end": 781.22
+  },
+  {
+   "line": 154,
+   "text": "La próxima vez que pases por un pueblo de Castilla y veas su iglesia de piedra, piensa en esto: hace ochocientos años, alguien se despertó allí antes del amanecer, sopló las brasas del hogar y empezó un día muy parecido al que acabamos de vivir.",
+   "voStart": 781.34,
+   "voEnd": 795.37,
+   "expected": 13.08,
+   "start": 781.22,
+   "end": 796.23
+  },
+  {
+   "line": 155,
+   "text": "Y ahora cuéntanos tú: ¿en tu pueblo, o en el de tus abuelos, se conserva alguna de estas costumbres?",
+   "voStart": 796.35,
+   "voEnd": 801.96,
+   "expected": 6.06,
+   "start": 796.23,
+   "end": 802.31
+  },
+  {
+   "line": 156,
+   "text": "Te leemos en los comentarios.",
+   "voStart": 802.43,
+   "voEnd": 803.7,
+   "expected": 2.08,
+   "start": 802.31,
+   "end": 804.51
+  },
+  {
+   "line": 157,
+   "text": "Si te ha gustado este viaje, suscríbete a Hispania Cotidiana.",
+   "voStart": 804.63,
+   "voEnd": 807.63,
+   "expected": 3.87,
+   "start": 804.51,
+   "end": 807.93
+  },
+  {
+   "line": 158,
+   "text": "En el próximo capítulo de La España medieval descubriremos cómo se celebraba la Navidad hace ochocientos años.",
+   "voStart": 808.05,
+   "voEnd": 813.98,
+   "expected": 5.95,
+   "start": 807.93,
+   "end": 814.23
+  },
+  {
+   "line": 159,
+   "text": "Nos vemos allí.",
+   "voStart": 814.35,
+   "voEnd": 815.02,
+   "expected": 1.4,
+   "start": 814.23,
+   "end": 815.22
+  }
+ ]
+}

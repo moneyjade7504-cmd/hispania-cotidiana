@@ -1,0 +1,578 @@
+[
+  {
+    "id": "sit_down",
+    "status": "DESIGN_SPEC",
+    "phases": [
+      "anticipation",
+      "contact",
+      "action",
+      "release",
+      "settle"
+    ],
+    "qc": "Check feet, grip, occlusion, identity, root continuity"
+  },
+  {
+    "id": "stand_up",
+    "status": "DESIGN_SPEC",
+    "phases": [
+      "anticipation",
+      "contact",
+      "action",
+      "release",
+      "settle"
+    ],
+    "qc": "Check feet, grip, occlusion, identity, root continuity"
+  },
+  {
+    "id": "pick_up",
+    "status": "DESIGN_SPEC",
+    "phases": [
+      "anticipation",
+      "contact",
+      "action",
+      "release",
+      "settle"
+    ],
+    "qc": "Check feet, grip, occlusion, identity, root continuity"
+  },
+  {
+    "id": "put_down",
+    "status": "DESIGN_SPEC",
+    "phases": [
+      "anticipation",
+      "contact",
+      "action",
+      "release",
+      "settle"
+    ],
+    "qc": "Check feet, grip, occlusion, identity, root continuity"
+  },
+  {
+    "id": "hand_off",
+    "status": "DESIGN_SPEC",
+    "phases": [
+      "anticipation",
+      "contact",
+      "action",
+      "release",
+      "settle"
+    ],
+    "qc": "Check feet, grip, occlusion, identity, root continuity"
+  },
+  {
+    "id": "push_cart",
+    "status": "DESIGN_SPEC",
+    "phases": [
+      "anticipation",
+      "contact",
+      "action",
+      "release",
+      "settle"
+    ],
+    "qc": "Check feet, grip, occlusion, identity, root continuity"
+  },
+  {
+    "id": "pull_cart",
+    "status": "DESIGN_SPEC",
+    "phases": [
+      "anticipation",
+      "contact",
+      "action",
+      "release",
+      "settle"
+    ],
+    "qc": "Check feet, grip, occlusion, identity, root continuity"
+  },
+  {
+    "id": "climb_stairs",
+    "status": "DESIGN_SPEC",
+    "phases": [
+      "anticipation",
+      "contact",
+      "action",
+      "release",
+      "settle"
+    ],
+    "qc": "Check feet, grip, occlusion, identity, root continuity"
+  },
+  {
+    "id": "descend_stairs",
+    "status": "DESIGN_SPEC",
+    "phases": [
+      "anticipation",
+      "contact",
+      "action",
+      "release",
+      "settle"
+    ],
+    "qc": "Check feet, grip, occlusion, identity, root continuity"
+  },
+  {
+    "id": "kneel",
+    "status": "DESIGN_SPEC",
+    "phases": [
+      "anticipation",
+      "contact",
+      "action",
+      "release",
+      "settle"
+    ],
+    "qc": "Check feet, grip, occlusion, identity, root continuity"
+  },
+  {
+    "id": "hug",
+    "status": "DESIGN_SPEC",
+    "phases": [
+      "anticipation",
+      "contact",
+      "action",
+      "release",
+      "settle"
+    ],
+    "qc": "Check feet, grip, occlusion, identity, root continuity"
+  },
+  {
+    "id": "shake_hands",
+    "status": "DESIGN_SPEC",
+    "phases": [
+      "anticipation",
+      "contact",
+      "action",
+      "release",
+      "settle"
+    ],
+    "qc": "Check feet, grip, occlusion, identity, root continuity"
+  },
+  {
+    "id": "dance",
+    "status": "DESIGN_SPEC",
+    "phases": [
+      "anticipation",
+      "contact",
+      "action",
+      "release",
+      "settle"
+    ],
+    "qc": "Check feet, grip, occlusion, identity, root continuity"
+  },
+  {
+    "id": "row_boat",
+    "status": "DESIGN_SPEC",
+    "phases": [
+      "anticipation",
+      "contact",
+      "action",
+      "release",
+      "settle"
+    ],
+    "qc": "Check feet, grip, occlusion, identity, root continuity"
+  },
+  {
+    "id": "ride_horse",
+    "status": "DESIGN_SPEC",
+    "phases": [
+      "anticipation",
+      "contact",
+      "action",
+      "release",
+      "settle"
+    ],
+    "qc": "Check feet, grip, occlusion, identity, root continuity"
+  },
+  {
+    "id": "herd",
+    "status": "DESIGN_SPEC",
+    "phases": [
+      "anticipation",
+      "contact",
+      "action",
+      "release",
+      "settle"
+    ],
+    "qc": "Check feet, grip, occlusion, identity, root continuity"
+  },
+  {
+    "id": "weave",
+    "status": "DESIGN_SPEC",
+    "phases": [
+      "anticipation",
+      "contact",
+      "action",
+      "release",
+      "settle"
+    ],
+    "qc": "Check feet, grip, occlusion, identity, root continuity"
+  },
+  {
+    "id": "forge",
+    "status": "DESIGN_SPEC",
+    "phases": [
+      "anticipation",
+      "contact",
+      "action",
+      "release",
+      "settle"
+    ],
+    "qc": "Check feet, grip, occlusion, identity, root continuity"
+  },
+  {
+    "id": "pottery_wheel",
+    "status": "DESIGN_SPEC",
+    "phases": [
+      "anticipation",
+      "contact",
+      "action",
+      "release",
+      "settle"
+    ],
+    "qc": "Check feet, grip, occlusion, identity, root continuity"
+  },
+  {
+    "id": "harvest",
+    "status": "DESIGN_SPEC",
+    "phases": [
+      "anticipation",
+      "contact",
+      "action",
+      "release",
+      "settle"
+    ],
+    "qc": "Check feet, grip, occlusion, identity, root continuity"
+  },
+  {
+    "id": "dig",
+    "status": "DESIGN_SPEC",
+    "phases": [
+      "anticipation",
+      "contact",
+      "action",
+      "release",
+      "settle"
+    ],
+    "qc": "Check feet, grip, occlusion, identity, root continuity"
+  },
+  {
+    "id": "plant",
+    "status": "DESIGN_SPEC",
+    "phases": [
+      "anticipation",
+      "contact",
+      "action",
+      "release",
+      "settle"
+    ],
+    "qc": "Check feet, grip, occlusion, identity, root continuity"
+  },
+  {
+    "id": "fish",
+    "status": "DESIGN_SPEC",
+    "phases": [
+      "anticipation",
+      "contact",
+      "action",
+      "release",
+      "settle"
+    ],
+    "qc": "Check feet, grip, occlusion, identity, root continuity"
+  },
+  {
+    "id": "milk",
+    "status": "DESIGN_SPEC",
+    "phases": [
+      "anticipation",
+      "contact",
+      "action",
+      "release",
+      "settle"
+    ],
+    "qc": "Check feet, grip, occlusion, identity, root continuity"
+  },
+  {
+    "id": "cook",
+    "status": "DESIGN_SPEC",
+    "phases": [
+      "anticipation",
+      "contact",
+      "action",
+      "release",
+      "settle"
+    ],
+    "qc": "Check feet, grip, occlusion, identity, root continuity"
+  },
+  {
+    "id": "knead",
+    "status": "DESIGN_SPEC",
+    "phases": [
+      "anticipation",
+      "contact",
+      "action",
+      "release",
+      "settle"
+    ],
+    "qc": "Check feet, grip, occlusion, identity, root continuity"
+  },
+  {
+    "id": "pour",
+    "status": "DESIGN_SPEC",
+    "phases": [
+      "anticipation",
+      "contact",
+      "action",
+      "release",
+      "settle"
+    ],
+    "qc": "Check feet, grip, occlusion, identity, root continuity"
+  },
+  {
+    "id": "wash",
+    "status": "DESIGN_SPEC",
+    "phases": [
+      "anticipation",
+      "contact",
+      "action",
+      "release",
+      "settle"
+    ],
+    "qc": "Check feet, grip, occlusion, identity, root continuity"
+  },
+  {
+    "id": "open_door",
+    "status": "DESIGN_SPEC",
+    "phases": [
+      "anticipation",
+      "contact",
+      "action",
+      "release",
+      "settle"
+    ],
+    "qc": "Check feet, grip, occlusion, identity, root continuity"
+  },
+  {
+    "id": "close_door",
+    "status": "DESIGN_SPEC",
+    "phases": [
+      "anticipation",
+      "contact",
+      "action",
+      "release",
+      "settle"
+    ],
+    "qc": "Check feet, grip, occlusion, identity, root continuity"
+  },
+  {
+    "id": "tie_rope",
+    "status": "DESIGN_SPEC",
+    "phases": [
+      "anticipation",
+      "contact",
+      "action",
+      "release",
+      "settle"
+    ],
+    "qc": "Check feet, grip, occlusion, identity, root continuity"
+  },
+  {
+    "id": "carry_two_hands",
+    "status": "DESIGN_SPEC",
+    "phases": [
+      "anticipation",
+      "contact",
+      "action",
+      "release",
+      "settle"
+    ],
+    "qc": "Check feet, grip, occlusion, identity, root continuity"
+  },
+  {
+    "id": "shoulder_load",
+    "status": "DESIGN_SPEC",
+    "phases": [
+      "anticipation",
+      "contact",
+      "action",
+      "release",
+      "settle"
+    ],
+    "qc": "Check feet, grip, occlusion, identity, root continuity"
+  },
+  {
+    "id": "crowd_queue",
+    "status": "DESIGN_SPEC",
+    "phases": [
+      "anticipation",
+      "contact",
+      "action",
+      "release",
+      "settle"
+    ],
+    "qc": "Check feet, grip, occlusion, identity, root continuity"
+  },
+  {
+    "id": "crowd_scatter",
+    "status": "DESIGN_SPEC",
+    "phases": [
+      "anticipation",
+      "contact",
+      "action",
+      "release",
+      "settle"
+    ],
+    "qc": "Check feet, grip, occlusion, identity, root continuity"
+  },
+  {
+    "id": "crowd_gather",
+    "status": "DESIGN_SPEC",
+    "phases": [
+      "anticipation",
+      "contact",
+      "action",
+      "release",
+      "settle"
+    ],
+    "qc": "Check feet, grip, occlusion, identity, root continuity"
+  },
+  {
+    "id": "crowd_bypass",
+    "status": "DESIGN_SPEC",
+    "phases": [
+      "anticipation",
+      "contact",
+      "action",
+      "release",
+      "settle"
+    ],
+    "qc": "Check feet, grip, occlusion, identity, root continuity"
+  },
+  {
+    "id": "turn_45",
+    "status": "DESIGN_SPEC",
+    "phases": [
+      "anticipation",
+      "contact",
+      "action",
+      "release",
+      "settle"
+    ],
+    "qc": "Check feet, grip, occlusion, identity, root continuity"
+  },
+  {
+    "id": "turn_90",
+    "status": "DESIGN_SPEC",
+    "phases": [
+      "anticipation",
+      "contact",
+      "action",
+      "release",
+      "settle"
+    ],
+    "qc": "Check feet, grip, occlusion, identity, root continuity"
+  },
+  {
+    "id": "turn_180",
+    "status": "DESIGN_SPEC",
+    "phases": [
+      "anticipation",
+      "contact",
+      "action",
+      "release",
+      "settle"
+    ],
+    "qc": "Check feet, grip, occlusion, identity, root continuity"
+  },
+  {
+    "id": "walk_diagonal",
+    "status": "DESIGN_SPEC",
+    "phases": [
+      "anticipation",
+      "contact",
+      "action",
+      "release",
+      "settle"
+    ],
+    "qc": "Check feet, grip, occlusion, identity, root continuity"
+  },
+  {
+    "id": "walk_front",
+    "status": "DESIGN_SPEC",
+    "phases": [
+      "anticipation",
+      "contact",
+      "action",
+      "release",
+      "settle"
+    ],
+    "qc": "Check feet, grip, occlusion, identity, root continuity"
+  },
+  {
+    "id": "walk_back",
+    "status": "DESIGN_SPEC",
+    "phases": [
+      "anticipation",
+      "contact",
+      "action",
+      "release",
+      "settle"
+    ],
+    "qc": "Check feet, grip, occlusion, identity, root continuity"
+  },
+  {
+    "id": "run_front",
+    "status": "DESIGN_SPEC",
+    "phases": [
+      "anticipation",
+      "contact",
+      "action",
+      "release",
+      "settle"
+    ],
+    "qc": "Check feet, grip, occlusion, identity, root continuity"
+  },
+  {
+    "id": "run_back",
+    "status": "DESIGN_SPEC",
+    "phases": [
+      "anticipation",
+      "contact",
+      "action",
+      "release",
+      "settle"
+    ],
+    "qc": "Check feet, grip, occlusion, identity, root continuity"
+  },
+  {
+    "id": "climb_slope",
+    "status": "DESIGN_SPEC",
+    "phases": [
+      "anticipation",
+      "contact",
+      "action",
+      "release",
+      "settle"
+    ],
+    "qc": "Check feet, grip, occlusion, identity, root continuity"
+  },
+  {
+    "id": "stumble_recover",
+    "status": "DESIGN_SPEC",
+    "phases": [
+      "anticipation",
+      "contact",
+      "action",
+      "release",
+      "settle"
+    ],
+    "qc": "Check feet, grip, occlusion, identity, root continuity"
+  },
+  {
+    "id": "child_play",
+    "status": "DESIGN_SPEC",
+    "phases": [
+      "anticipation",
+      "contact",
+      "action",
+      "release",
+      "settle"
+    ],
+    "qc": "Check feet, grip, occlusion, identity, root continuity"
+  }
+]

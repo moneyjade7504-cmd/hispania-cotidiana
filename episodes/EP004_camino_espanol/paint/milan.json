@@ -1,0 +1,89 @@
+{
+ "seed": 5,
+ "items": [
+  {
+   "type": "sky",
+   "top": "#9DB8CC",
+   "bottom": "#EDE6D2",
+   "clouds": 4,
+   "cloud_y": [
+    0.05,
+    0.3
+   ]
+  },
+  {
+   "type": "mountains",
+   "y": 0.4,
+   "amp": 0.16,
+   "color": "#A3AEB8",
+   "haze": 0.6,
+   "snow": true,
+   "seed": 13,
+   "blur": 2
+  },
+  {
+   "type": "ground",
+   "y": 0.62,
+   "color": "#9DAE68",
+   "color2": "#8A9A58",
+   "seed": 7
+  },
+  {
+   "type": "city",
+   "x0": 0.5,
+   "x1": 0.98,
+   "y": 0.64,
+   "height": 0.1,
+   "domes": 1,
+   "haze": 0.25,
+   "seed": 3
+  },
+  {
+   "type": "tower",
+   "x": 0.72,
+   "w": 0.02,
+   "y_top": 0.44,
+   "y_base": 0.64,
+   "roof": "cone"
+  },
+  {
+   "type": "path",
+   "pts": [
+    [
+     0.55,
+     0.66
+    ],
+    [
+     0.35,
+     0.8
+    ],
+    [
+     -0.05,
+     0.97
+    ]
+   ],
+   "width": 0.07,
+   "color": "#C9B080"
+  },
+  {
+   "type": "cypress",
+   "pts": [
+    [
+     0.2,
+     0.7,
+     0.12
+    ],
+    [
+     0.26,
+     0.72,
+     0.1
+    ],
+    [
+     0.9,
+     0.74,
+     0.12
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,82 @@
+[
+  {
+    "id": "short",
+    "status": "PROCEDURAL"
+  },
+  {
+    "id": "bun",
+    "status": "PROCEDURAL"
+  },
+  {
+    "id": "cap",
+    "status": "PROCEDURAL"
+  },
+  {
+    "id": "bald",
+    "status": "PROCEDURAL"
+  },
+  {
+    "id": "hat",
+    "status": "PROCEDURAL"
+  },
+  {
+    "id": "curly",
+    "status": "PROCEDURAL"
+  },
+  {
+    "id": "braid",
+    "status": "PROCEDURAL"
+  },
+  {
+    "id": "wavy",
+    "status": "PROCEDURAL"
+  },
+  {
+    "id": "shaggy",
+    "status": "PROCEDURAL"
+  },
+  {
+    "id": "cropped",
+    "status": "PROCEDURAL"
+  },
+  {
+    "id": "headscarf",
+    "status": "PROCEDURAL"
+  },
+  {
+    "id": "sidepart",
+    "status": "PROCEDURAL"
+  },
+  {
+    "id": "fringe",
+    "status": "PROCEDURAL"
+  },
+  {
+    "id": "receding",
+    "status": "PROCEDURAL"
+  },
+  {
+    "id": "longhair",
+    "status": "PROCEDURAL"
+  },
+  {
+    "id": "doublebun",
+    "status": "PROCEDURAL"
+  },
+  {
+    "id": "ponytail",
+    "status": "PROCEDURAL"
+  },
+  {
+    "id": "hood",
+    "status": "PROCEDURAL"
+  },
+  {
+    "id": "band",
+    "status": "PROCEDURAL"
+  },
+  {
+    "id": "coiled",
+    "status": "PROCEDURAL"
+  }
+]

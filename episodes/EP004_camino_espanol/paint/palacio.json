@@ -1,0 +1,18 @@
+{
+ "seed": 7,
+ "items": [
+  {
+   "type": "interior",
+   "color": "#C2A57A",
+   "windows": 3,
+   "floor": 0.74,
+   "tapestry": [
+    0.38,
+    0.62
+   ],
+   "tile": "#8a6a4a",
+   "tile2": "#5e4630",
+   "curtain": true
+  }
+ ]
+}

@@ -1,0 +1,359 @@
+{
+ "base": "iberia_clean.json",
+ "overlay": true,
+ "partition": {
+  "seeds": [
+   {
+    "group": "Íberos",
+    "lon": 2.4,
+    "lat": 41.9,
+    "color": "#c4602f",
+    "alpha": 0.34
+   },
+   {
+    "group": "Íberos",
+    "lon": 1.0,
+    "lat": 41.2,
+    "color": "#c4602f",
+    "alpha": 0.34
+   },
+   {
+    "group": "Íberos",
+    "lon": 0.6,
+    "lat": 41.9,
+    "color": "#c4602f",
+    "alpha": 0.34
+   },
+   {
+    "group": "Íberos",
+    "lon": -0.4,
+    "lat": 39.7,
+    "color": "#c4602f",
+    "alpha": 0.34
+   },
+   {
+    "group": "Íberos",
+    "lon": -1.0,
+    "lat": 38.3,
+    "color": "#c4602f",
+    "alpha": 0.34
+   },
+   {
+    "group": "Íberos",
+    "lon": -2.4,
+    "lat": 37.3,
+    "color": "#c4602f",
+    "alpha": 0.34
+   },
+   {
+    "group": "Turdetanos",
+    "lon": -5.8,
+    "lat": 37.3,
+    "color": "#d9a032",
+    "alpha": 0.34
+   },
+   {
+    "group": "Turdetanos",
+    "lon": -4.6,
+    "lat": 37.2,
+    "color": "#d9a032",
+    "alpha": 0.34
+   },
+   {
+    "group": "Turdetanos",
+    "lon": -6.9,
+    "lat": 37.3,
+    "color": "#d9a032",
+    "alpha": 0.34
+   },
+   {
+    "group": "Celtíberos",
+    "lon": -2.3,
+    "lat": 41.4,
+    "color": "#8d4fa6",
+    "alpha": 0.34
+   },
+   {
+    "group": "Celtíberos",
+    "lon": -1.8,
+    "lat": 40.6,
+    "color": "#8d4fa6",
+    "alpha": 0.34
+   },
+   {
+    "group": "Celtíberos",
+    "lon": -2.6,
+    "lat": 41.8,
+    "color": "#8d4fa6",
+    "alpha": 0.34
+   },
+   {
+    "group": "Vacceos",
+    "lon": -4.9,
+    "lat": 41.8,
+    "color": "#b8a830",
+    "alpha": 0.34
+   },
+   {
+    "group": "Vacceos",
+    "lon": -4.2,
+    "lat": 41.4,
+    "color": "#b8a830",
+    "alpha": 0.34
+   },
+   {
+    "group": "Lusitanos",
+    "lon": -7.8,
+    "lat": 39.9,
+    "color": "#3f8f5c",
+    "alpha": 0.34
+   },
+   {
+    "group": "Lusitanos",
+    "lon": -7.4,
+    "lat": 40.8,
+    "color": "#3f8f5c",
+    "alpha": 0.34
+   },
+   {
+    "group": "Lusitanos",
+    "lon": -8.2,
+    "lat": 39.0,
+    "color": "#3f8f5c",
+    "alpha": 0.34
+   },
+   {
+    "group": "Galaicos",
+    "lon": -8.1,
+    "lat": 42.6,
+    "color": "#4f80ad",
+    "alpha": 0.34
+   },
+   {
+    "group": "Galaicos",
+    "lon": -7.6,
+    "lat": 43.2,
+    "color": "#4f80ad",
+    "alpha": 0.34
+   },
+   {
+    "group": "Astures",
+    "lon": -6.0,
+    "lat": 43.1,
+    "color": "#6766bd",
+    "alpha": 0.34
+   },
+   {
+    "group": "Astures",
+    "lon": -6.1,
+    "lat": 42.4,
+    "color": "#6766bd",
+    "alpha": 0.34
+   },
+   {
+    "group": "Cántabros",
+    "lon": -4.2,
+    "lat": 43.1,
+    "color": "#b0404f",
+    "alpha": 0.34
+   },
+   {
+    "group": "Vascones",
+    "lon": -1.6,
+    "lat": 42.8,
+    "color": "#9a8f7a",
+    "alpha": 0.18
+   },
+   {
+    "group": "Vettones",
+    "lon": -6.0,
+    "lat": 40.5,
+    "color": "#9a8f7a",
+    "alpha": 0.18
+   },
+   {
+    "group": "Carpetanos",
+    "lon": -3.7,
+    "lat": 40.0,
+    "color": "#9a8f7a",
+    "alpha": 0.18
+   },
+   {
+    "group": "Oretanos",
+    "lon": -3.3,
+    "lat": 38.6,
+    "color": "#9a8f7a",
+    "alpha": 0.18
+   },
+   {
+    "group": "Cynetes",
+    "lon": -8.3,
+    "lat": 37.3,
+    "color": "#9a8f7a",
+    "alpha": 0.18
+   }
+  ],
+  "maxdist": 3.2,
+  "warp": 30,
+  "within": [
+   [
+    -10.5,
+    44.5
+   ],
+   [
+    -1.78,
+    43.37
+   ],
+   [
+    -1.4,
+    43.05
+   ],
+   [
+    -0.7,
+    42.85
+   ],
+   [
+    0.7,
+    42.85
+   ],
+   [
+    1.7,
+    42.5
+   ],
+   [
+    3.18,
+    42.43
+   ],
+   [
+    3.6,
+    42.3
+   ],
+   [
+    3.6,
+    40.5
+   ],
+   [
+    0.9,
+    39.0
+   ],
+   [
+    -1.6,
+    36.0
+   ],
+   [
+    -6.0,
+    35.7
+   ],
+   [
+    -10.5,
+    35.7
+   ]
+  ]
+ },
+ "labels": [
+  {
+   "text": "Íberos",
+   "lon": 0.3,
+   "lat": 40.9,
+   "size": 30,
+   "style": "people",
+   "angle": -40
+  },
+  {
+   "text": "Turdetanos",
+   "lon": -5.3,
+   "lat": 37.35,
+   "size": 26,
+   "style": "people",
+   "angle": 0
+  },
+  {
+   "text": "Celtíberos",
+   "lon": -2.2,
+   "lat": 41.05,
+   "size": 28,
+   "style": "people",
+   "angle": 0
+  },
+  {
+   "text": "Vacceos",
+   "lon": -4.6,
+   "lat": 41.7,
+   "size": 24,
+   "style": "people",
+   "angle": 0
+  },
+  {
+   "text": "Lusitanos",
+   "lon": -7.8,
+   "lat": 40.0,
+   "size": 28,
+   "style": "people",
+   "angle": 0
+  },
+  {
+   "text": "Galaicos",
+   "lon": -8.1,
+   "lat": 42.6,
+   "size": 22,
+   "style": "people",
+   "angle": 0
+  },
+  {
+   "text": "Astures",
+   "lon": -6.0,
+   "lat": 42.95,
+   "size": 20,
+   "style": "people",
+   "angle": 0
+  },
+  {
+   "text": "Cántabros",
+   "lon": -4.2,
+   "lat": 43.05,
+   "size": 20,
+   "style": "people",
+   "angle": 0
+  },
+  {
+   "text": "vascones",
+   "lon": -1.5,
+   "lat": 42.75,
+   "size": 16,
+   "style": "people",
+   "angle": 0
+  },
+  {
+   "text": "vettones",
+   "lon": -6.0,
+   "lat": 40.6,
+   "size": 16,
+   "style": "people",
+   "angle": 0
+  },
+  {
+   "text": "carpetanos",
+   "lon": -3.6,
+   "lat": 40.1,
+   "size": 16,
+   "style": "people",
+   "angle": 0
+  },
+  {
+   "text": "oretanos",
+   "lon": -3.3,
+   "lat": 38.7,
+   "size": 16,
+   "style": "people",
+   "angle": 0
+  },
+  {
+   "text": "Territorios aproximados (siglo III antes de Cristo)",
+   "lon": -10.6,
+   "lat": 36.15,
+   "size": 18,
+   "style": "sea",
+   "angle": 0
+  }
+ ]
+}

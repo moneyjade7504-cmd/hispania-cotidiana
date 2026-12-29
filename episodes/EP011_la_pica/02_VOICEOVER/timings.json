@@ -1,0 +1,1256 @@
+{
+ "total": 742.24,
+ "lines": [
+  {
+   "line": 1,
+   "text": "27 de abril de 1522. En un parque a las afueras de Milán, junto a una casa de campo llamada La Bicoca, miles de piqueros suizos avanzan en bloques compactos.",
+   "voStart": 0.05,
+   "voEnd": 10.97,
+   "expected": 10.79,
+   "start": 0.0,
+   "end": 11.75
+  },
+  {
+   "line": 2,
+   "text": "Durante décadas, los suizos han sido la infantería más temida de Europa.",
+   "voStart": 11.87,
+   "voEnd": 15.79,
+   "expected": 4.29,
+   "start": 11.75,
+   "end": 16.38
+  },
+  {
+   "line": 3,
+   "text": "Cuando cargan con sus picas bajadas, los ejércitos enemigos suelen romperse antes del choque.",
+   "voStart": 16.5,
+   "voEnd": 21.17,
+   "expected": 5.34,
+   "start": 16.38,
+   "end": 22.01
+  },
+  {
+   "line": 4,
+   "text": "Pero esta vez, delante de ellos hay un terraplén.",
+   "voStart": 22.13,
+   "voEnd": 24.98,
+   "expected": 3.19,
+   "start": 22.01,
+   "end": 25.65
+  },
+  {
+   "line": 5,
+   "text": "Y detrás del terraplén, en filas de cuatro, esperan los arcabuceros españoles.",
+   "voStart": 25.77,
+   "voEnd": 30.38,
+   "expected": 4.9,
+   "start": 25.65,
+   "end": 31.33
+  },
+  {
+   "line": 6,
+   "text": "Las descargas caen una tras otra sobre los suizos.",
+   "voStart": 31.45,
+   "voEnd": 34.1,
+   "expected": 2.97,
+   "start": 31.33,
+   "end": 34.52
+  },
+  {
+   "line": 7,
+   "text": "Los que consiguen llegar arriba se encuentran con otra cosa: un muro de picas españolas y alemanas que no se mueve.",
+   "voStart": 34.64,
+   "voEnd": 40.68,
+   "expected": 6.17,
+   "start": 34.52,
+   "end": 41.62
+  },
+  {
+   "line": 8,
+   "text": "Al final del día, más de tres mil hombres del ejército francés han muerto.",
+   "voStart": 41.74,
+   "voEnd": 45.51,
+   "expected": 4.29,
+   "start": 41.62,
+   "end": 45.98
+  },
+  {
+   "line": 9,
+   "text": "Del lado imperial, apenas un par de centenares.",
+   "voStart": 46.1,
+   "voEnd": 48.75,
+   "expected": 3.14,
+   "start": 45.98,
+   "end": 49.59
+  },
+  {
+   "line": 10,
+   "text": "Una pica, en el fondo, no es más que un palo muy largo con una punta de hierro.",
+   "voStart": 49.71,
+   "voEnd": 54.18,
+   "expected": 4.62,
+   "start": 49.59,
+   "end": 54.51
+  },
+  {
+   "line": 11,
+   "text": "Entonces, ¿cómo pudo un arma tan sencilla convertirse en el símbolo de la infantería más temida de su tiempo?",
+   "voStart": 54.63,
+   "voEnd": 60.78,
+   "expected": 5.89,
+   "start": 54.51,
+   "end": 61.36
+  },
+  {
+   "line": 12,
+   "text": "Hoy te lo cuento.",
+   "voStart": 61.48,
+   "voEnd": 62.47,
+   "expected": 1.43,
+   "start": 61.36,
+   "end": 63.32
+  },
+  {
+   "line": 13,
+   "text": "El Diccionario histórico de la Real Academia la define así: un arma de asta larga, cuyo extremo superior tiene una punta de hierro pequeña y aguda.",
+   "voStart": 63.44,
+   "voEnd": 72.23,
+   "expected": 7.93,
+   "start": 63.32,
+   "end": 72.97
+  },
+  {
+   "line": 14,
+   "text": "Dicho así, parece poca cosa.",
+   "voStart": 73.09,
+   "voEnd": 74.75,
+   "expected": 2.26,
+   "start": 72.97,
+   "end": 75.29
+  },
+  {
+   "line": 15,
+   "text": "Pero el secreto estaba en el tamaño.",
+   "voStart": 75.41,
+   "voEnd": 77.43,
+   "expected": 2.31,
+   "start": 75.29,
+   "end": 78.23
+  },
+  {
+   "line": 16,
+   "text": "Sancho de Londoño, un maestre de campo veterano que escribió en 1568 un tratado sobre la disciplina militar, recomendaba picas de veintiséis palmos.",
+   "voStart": 78.35,
+   "voEnd": 87.95,
+   "expected": 9.58,
+   "start": 78.23,
+   "end": 88.5
+  },
+  {
+   "line": 17,
+   "text": "Eso son unos cinco metros y cuarenta centímetros.",
+   "voStart": 88.62,
+   "voEnd": 91.55,
+   "expected": 2.97,
+   "start": 88.5,
+   "end": 92.12
+  },
+  {
+   "line": 18,
+   "text": "Imagina un palo más largo que dos coches pequeños puestos en fila, y que tienes que manejar con las dos manos, durante horas, en medio de una batalla.",
+   "voStart": 92.24,
+   "voEnd": 100.9,
+   "expected": 8.26,
+   "start": 92.12,
+   "end": 101.71
+  },
+  {
+   "line": 19,
+   "text": "Otro tratadista de la época, Martín de Eguíluz, llamó a la pica «la reina de las armas en campaña».",
+   "voStart": 101.83,
+   "voEnd": 107.86,
+   "expected": 5.56,
+   "start": 101.71,
+   "end": 108.36
+  },
+  {
+   "line": 20,
+   "text": "Y no lo decía por decir.",
+   "voStart": 108.48,
+   "voEnd": 109.68,
+   "expected": 1.71,
+   "start": 108.36,
+   "end": 110.64
+  },
+  {
+   "line": 21,
+   "text": "Antes de seguir, una cosa.",
+   "voStart": 110.76,
+   "voEnd": 112.21,
+   "expected": 2.15,
+   "start": 110.64,
+   "end": 112.55
+  },
+  {
+   "line": 22,
+   "text": "En Hispania Cotidiana contamos la historia de España de forma sencilla y siempre con fuentes reales.",
+   "voStart": 112.67,
+   "voEnd": 117.87,
+   "expected": 5.34,
+   "start": 112.55,
+   "end": 118.18
+  },
+  {
+   "line": 23,
+   "text": "Si te gustan estas historias, suscríbete al canal y activa la campanita.",
+   "voStart": 118.3,
+   "voEnd": 121.63,
+   "expected": 4.29,
+   "start": 118.18,
+   "end": 121.9
+  },
+  {
+   "line": 24,
+   "text": "Es gratis, y nos ayuda muchísimo a seguir haciendo vídeos como este.",
+   "voStart": 122.02,
+   "voEnd": 125.28,
+   "expected": 4.07,
+   "start": 121.9,
+   "end": 125.72
+  },
+  {
+   "line": 25,
+   "text": "Y ahora, volvamos al campo de batalla.",
+   "voStart": 125.84,
+   "voEnd": 127.88,
+   "expected": 2.7,
+   "start": 125.72,
+   "end": 128.71
+  },
+  {
+   "line": 26,
+   "text": "La pica no la inventaron los españoles.",
+   "voStart": 128.83,
+   "voEnd": 131.18,
+   "expected": 2.48,
+   "start": 128.71,
+   "end": 131.62
+  },
+  {
+   "line": 27,
+   "text": "En el siglo quince, los suizos desarrollaron una forma de combatir con lanzas extremadamente largas, en formaciones muy cerradas, como las antiguas falanges macedonias.",
+   "voStart": 131.74,
+   "voEnd": 141.22,
+   "expected": 9.47,
+   "start": 131.62,
+   "end": 141.87
+  },
+  {
+   "line": 28,
+   "text": "Esto cambió la guerra. Durante siglos, el caballero con armadura había dominado el campo de batalla.",
+   "voStart": 141.99,
+   "voEnd": 148.15,
+   "expected": 6.06,
+   "start": 141.87,
+   "end": 148.42
+  },
+  {
+   "line": 29,
+   "text": "Su carga era imparable. Pero un caballo, por muy bien entrenado que esté, no se lanza contra un muro de puntas de hierro.",
+   "voStart": 148.54,
+   "voEnd": 156.16,
+   "expected": 7.1,
+   "start": 148.42,
+   "end": 156.62
+  },
+  {
+   "line": 30,
+   "text": "Frente a un bloque de picas bien formado, las cargas frontales de caballería a la manera medieval se volvieron inútiles.",
+   "voStart": 156.74,
+   "voEnd": 163.23,
+   "expected": 6.5,
+   "start": 156.62,
+   "end": 163.58
+  },
+  {
+   "line": 31,
+   "text": "Y todos los ejércitos de Europa empezaron a copiar a los suizos.",
+   "voStart": 163.7,
+   "voEnd": 167.08,
+   "expected": 3.58,
+   "start": 163.58,
+   "end": 167.38
+  },
+  {
+   "line": 32,
+   "text": "Los españoles también. Pero hicieron algo más que copiar.",
+   "voStart": 167.5,
+   "voEnd": 171.07,
+   "expected": 3.8,
+   "start": 167.38,
+   "end": 171.57
+  },
+  {
+   "line": 33,
+   "text": "En 1495, en Seminara, en el sur de Italia, un ejército francés con mercenarios suizos derrotó a las tropas españolas.",
+   "voStart": 171.69,
+   "voEnd": 180.16,
+   "expected": 8.31,
+   "start": 171.57,
+   "end": 180.67
+  },
+  {
+   "line": 34,
+   "text": "Su comandante era Gonzalo Fernández de Córdoba, el hombre que pasaría a la historia como el Gran Capitán.",
+   "voStart": 180.79,
+   "voEnd": 186.99,
+   "expected": 5.78,
+   "start": 180.67,
+   "end": 187.5
+  },
+  {
+   "line": 35,
+   "text": "Y aprendió la lección.",
+   "voStart": 187.62,
+   "voEnd": 188.71,
+   "expected": 1.71,
+   "start": 187.5,
+   "end": 189.34
+  },
+  {
+   "line": 36,
+   "text": "Gonzalo reorganizó su infantería.",
+   "voStart": 189.46,
+   "voEnd": 191.48,
+   "expected": 2.31,
+   "start": 189.34,
+   "end": 191.94
+  },
+  {
+   "line": 37,
+   "text": "Al preparar la guerra que empezó en 1502, puso la mitad de cada compañía con picas, y el resto con espada y rodela y con armas de fuego.",
+   "voStart": 192.06,
+   "voEnd": 200.55,
+   "expected": 8.64,
+   "start": 191.94,
+   "end": 201.18
+  },
+  {
+   "line": 38,
+   "text": "Su idea era unir la fuerza defensiva de las picas con la potencia de fuego de una nueva arma: el arcabuz.",
+   "voStart": 201.3,
+   "voEnd": 207.97,
+   "expected": 5.62,
+   "start": 201.18,
+   "end": 208.77
+  },
+  {
+   "line": 39,
+   "text": "La prueba llegó el 28 de abril de 1503, en Ceriñola, cerca de Bari.",
+   "voStart": 208.89,
+   "voEnd": 213.93,
+   "expected": 6.28,
+   "start": 208.77,
+   "end": 214.55
+  },
+  {
+   "line": 40,
+   "text": "El Gran Capitán eligió una colina, mandó cavar una zanja delante de sus líneas y colocó detrás a sus arcabuceros, protegidos por los piqueros.",
+   "voStart": 214.67,
+   "voEnd": 223.11,
+   "expected": 7.76,
+   "start": 214.55,
+   "end": 223.75
+  },
+  {
+   "line": 41,
+   "text": "Los franceses atacaron con su temible caballería pesada y con piqueros suizos.",
+   "voStart": 223.87,
+   "voEnd": 228.22,
+   "expected": 4.35,
+   "start": 223.75,
+   "end": 228.52
+  },
+  {
+   "line": 42,
+   "text": "Y las cargas se deshicieron bajo el fuego de los arcabuces.",
+   "voStart": 228.64,
+   "voEnd": 231.88,
+   "expected": 3.36,
+   "start": 228.52,
+   "end": 232.31
+  },
+  {
+   "line": 43,
+   "text": "Muchos historiadores militares ven en Ceriñola un momento clave: el día en que la infantería empezó a desplazar a la caballería como reina del campo de batalla.",
+   "voStart": 232.43,
+   "voEnd": 241.66,
+   "expected": 8.31,
+   "start": 232.31,
+   "end": 242.23
+  },
+  {
+   "line": 44,
+   "text": "Volvamos ahora a la escena del principio, en 1522.",
+   "voStart": 242.35,
+   "voEnd": 245.8,
+   "expected": 4.68,
+   "start": 242.23,
+   "end": 246.21
+  },
+  {
+   "line": 45,
+   "text": "¿Qué había pasado allí?",
+   "voStart": 246.33,
+   "voEnd": 247.25,
+   "expected": 1.71,
+   "start": 246.21,
+   "end": 247.77
+  },
+  {
+   "line": 46,
+   "text": "Los suizos servían como mercenarios en el ejército francés.",
+   "voStart": 247.89,
+   "voEnd": 251.17,
+   "expected": 3.47,
+   "start": 247.77,
+   "end": 251.46
+  },
+  {
+   "line": 47,
+   "text": "No habían cobrado. Y exigieron combatir de inmediato.",
+   "voStart": 251.58,
+   "voEnd": 254.66,
+   "expected": 3.63,
+   "start": 251.46,
+   "end": 255.05
+  },
+  {
+   "line": 48,
+   "text": "El comandante francés, Lautrec, no pudo convencerles de esperar.",
+   "voStart": 255.17,
+   "voEnd": 258.69,
+   "expected": 4.29,
+   "start": 255.05,
+   "end": 259.06
+  },
+  {
+   "line": 49,
+   "text": "Así que los suizos se lanzaron contra una posición fortificada, en el parque de la Bicoca, defendida por el veterano general Próspero Colonna.",
+   "voStart": 259.18,
+   "voEnd": 266.87,
+   "expected": 7.82,
+   "start": 259.06,
+   "end": 267.38
+  },
+  {
+   "line": 50,
+   "text": "Colonna había colocado a sus arcabuceros españoles en cuatro filas a lo largo del terraplén, para poder disparar por turnos, y detrás, como apoyo, los bloques de piqueros españoles y alemanes.",
+   "voStart": 267.5,
+   "voEnd": 278.48,
+   "expected": 10.68,
+   "start": 267.38,
+   "end": 278.81
+  },
+  {
+   "line": 51,
+   "text": "Algunos historiadores creen que en la Bicoca los arcabuceros españoles hicieron uno de los primeros fuegos por descargas de la historia de Europa.",
+   "voStart": 278.93,
+   "voEnd": 286.7,
+   "expected": 7.49,
+   "start": 278.81,
+   "end": 287.25
+  },
+  {
+   "line": 52,
+   "text": "Los suizos sufrieron pérdidas enormes y se retiraron.",
+   "voStart": 287.37,
+   "voEnd": 290.64,
+   "expected": 3.19,
+   "start": 287.25,
+   "end": 291.15
+  },
+  {
+   "line": 53,
+   "text": "Muchos volvieron desmoralizados a sus cantones.",
+   "voStart": 291.27,
+   "voEnd": 293.7,
+   "expected": 2.97,
+   "start": 291.15,
+   "end": 294.23
+  },
+  {
+   "line": 54,
+   "text": "La Bicoca marcó el fin del dominio de la infantería suiza en las guerras de Italia.",
+   "voStart": 294.35,
+   "voEnd": 298.54,
+   "expected": 4.4,
+   "start": 294.23,
+   "end": 298.94
+  },
+  {
+   "line": 55,
+   "text": "El testigo había pasado a otras manos.",
+   "voStart": 299.06,
+   "voEnd": 301.62,
+   "expected": 2.42,
+   "start": 298.94,
+   "end": 302.54
+  },
+  {
+   "line": 56,
+   "text": "Aquí está la primera clave de por qué la pica española era tan temida: nunca luchaba sola.",
+   "voStart": 302.66,
+   "voEnd": 308.81,
+   "expected": 5.01,
+   "start": 302.54,
+   "end": 309.44
+  },
+  {
+   "line": 57,
+   "text": "El arcabuz era lento. Cargarlo llevaba tiempo, y un arcabucero sin protección era una presa fácil para un jinete.",
+   "voStart": 309.56,
+   "voEnd": 316.63,
+   "expected": 6.61,
+   "start": 309.44,
+   "end": 317.13
+  },
+  {
+   "line": 58,
+   "text": "La pica, en cambio, no podía herir al enemigo a distancia.",
+   "voStart": 317.25,
+   "voEnd": 320.59,
+   "expected": 3.85,
+   "start": 317.13,
+   "end": 321.06
+  },
+  {
+   "line": 59,
+   "text": "Por separado, cada una tenía un punto débil.",
+   "voStart": 321.18,
+   "voEnd": 323.47,
+   "expected": 2.97,
+   "start": 321.06,
+   "end": 323.79
+  },
+  {
+   "line": 60,
+   "text": "Juntas, se completaban.",
+   "voStart": 323.91,
+   "voEnd": 325.44,
+   "expected": 2.09,
+   "start": 323.79,
+   "end": 326.07
+  },
+  {
+   "line": 61,
+   "text": "Los arcabuceros desgastaban al enemigo desde lejos.",
+   "voStart": 326.19,
+   "voEnd": 328.9,
+   "expected": 3.14,
+   "start": 326.07,
+   "end": 329.19
+  },
+  {
+   "line": 62,
+   "text": "Cuando la caballería o la infantería enemiga se acercaba, se refugiaban junto al bloque de picas.",
+   "voStart": 329.31,
+   "voEnd": 334.51,
+   "expected": 5.45,
+   "start": 329.19,
+   "end": 334.82
+  },
+  {
+   "line": 63,
+   "text": "Y el bloque de picas, un auténtico bosque de hierro, mantenía a todos a raya.",
+   "voStart": 334.94,
+   "voEnd": 340.14,
+   "expected": 4.68,
+   "start": 334.82,
+   "end": 340.57
+  },
+  {
+   "line": 64,
+   "text": "Algunos contemporáneos comparaban esta formación con un castillo que caminaba, con sus torres de arcabuceros en las esquinas.",
+   "voStart": 340.69,
+   "voEnd": 347.26,
+   "expected": 6.88,
+   "start": 340.57,
+   "end": 347.72
+  },
+  {
+   "line": 65,
+   "text": "Los suizos, en cambio, se habían especializado casi solo en la pica.",
+   "voStart": 347.84,
+   "voEnd": 351.79,
+   "expected": 4.35,
+   "start": 347.72,
+   "end": 352.16
+  },
+  {
+   "line": 66,
+   "text": "Y por eso su modelo quedó anticuado tan pronto.",
+   "voStart": 352.28,
+   "voEnd": 354.69,
+   "expected": 2.81,
+   "start": 352.16,
+   "end": 355.11
+  },
+  {
+   "line": 67,
+   "text": "Con el emperador Carlos quinto, esta forma de combatir se convirtió en un sistema.",
+   "voStart": 355.23,
+   "voEnd": 359.32,
+   "expected": 4.73,
+   "start": 355.11,
+   "end": 359.63
+  },
+  {
+   "line": 68,
+   "text": "En 1536, una ordenanza firmada en Génova organizó la infantería española de Italia en grandes unidades: los tercios.",
+   "voStart": 359.75,
+   "voEnd": 367.68,
+   "expected": 8.09,
+   "start": 359.63,
+   "end": 367.99
+  },
+  {
+   "line": 69,
+   "text": "Cada tercio combinaba piqueros, arcabuceros y, más adelante, mosqueteros, con un arma de fuego aún más potente.",
+   "voStart": 368.11,
+   "voEnd": 375.23,
+   "expected": 6.99,
+   "start": 367.99,
+   "end": 375.59
+  },
+  {
+   "line": 70,
+   "text": "Y la proporción fue cambiando con los años.",
+   "voStart": 375.71,
+   "voEnd": 377.74,
+   "expected": 2.64,
+   "start": 375.59,
+   "end": 377.98
+  },
+  {
+   "line": 71,
+   "text": "Al principio, los tiradores eran más o menos un tercio de la unidad.",
+   "voStart": 378.1,
+   "voEnd": 381.46,
+   "expected": 4.02,
+   "start": 377.98,
+   "end": 381.83
+  },
+  {
+   "line": 72,
+   "text": "Después, la mitad. Y con el tiempo, la mayoría.",
+   "voStart": 381.95,
+   "voEnd": 385.2,
+   "expected": 3.8,
+   "start": 381.83,
+   "end": 385.54
+  },
+  {
+   "line": 73,
+   "text": "Pero la pica siguió siendo el corazón del tercio.",
+   "voStart": 385.66,
+   "voEnd": 388.22,
+   "expected": 2.92,
+   "start": 385.54,
+   "end": 388.54
+  },
+  {
+   "line": 74,
+   "text": "Sin ella, los tiradores no tenían dónde refugiarse.",
+   "voStart": 388.66,
+   "voEnd": 391.6,
+   "expected": 3.36,
+   "start": 388.54,
+   "end": 391.97
+  },
+  {
+   "line": 75,
+   "text": "Londoño lo resumía así: dos partes de la compañía debían llevar picas, porque entre la gente de a pie, las picas eran la fuerza de los escuadrones.",
+   "voStart": 392.09,
+   "voEnd": 401.04,
+   "expected": 8.15,
+   "start": 391.97,
+   "end": 401.61
+  },
+  {
+   "line": 76,
+   "text": "Pero, ¿quién llevaba la pica?",
+   "voStart": 401.73,
+   "voEnd": 403.46,
+   "expected": 2.26,
+   "start": 401.61,
+   "end": 403.86
+  },
+  {
+   "line": 77,
+   "text": "No todos los piqueros eran iguales.",
+   "voStart": 403.98,
+   "voEnd": 405.89,
+   "expected": 2.31,
+   "start": 403.86,
+   "end": 406.26
+  },
+  {
+   "line": 78,
+   "text": "Los mejor equipados llevaban coselete: una media armadura con peto, espaldar, escarcelas para proteger los muslos y un casco, el morrión.",
+   "voStart": 406.38,
+   "voEnd": 414.96,
+   "expected": 8.2,
+   "start": 406.26,
+   "end": 415.57
+  },
+  {
+   "line": 79,
+   "text": "Según algunos estudios de uniformología, todo el conjunto podía pesar entre doce y dieciocho kilos.",
+   "voStart": 415.69,
+   "voEnd": 421.32,
+   "expected": 5.62,
+   "start": 415.57,
+   "end": 421.81
+  },
+  {
+   "line": 80,
+   "text": "Esos hombres formaban las primeras filas, las que recibían el choque.",
+   "voStart": 421.93,
+   "voEnd": 425.36,
+   "expected": 4.18,
+   "start": 421.81,
+   "end": 426.03
+  },
+  {
+   "line": 81,
+   "text": "Los que servían con la pica pero sin armadura recibían un nombre curioso: picas secas.",
+   "voStart": 426.15,
+   "voEnd": 431.21,
+   "expected": 4.9,
+   "start": 426.03,
+   "end": 431.62
+  },
+  {
+   "line": 82,
+   "text": "Así lo recoge todavía hoy el diccionario de la Real Academia: soldado que servía con la pica, sin ventaja ni grado, y que no iba armado de coselete.",
+   "voStart": 431.74,
+   "voEnd": 440.3,
+   "expected": 8.15,
+   "start": 431.62,
+   "end": 440.99
+  },
+  {
+   "line": 83,
+   "text": "Y a todo eso se sumaba el arma: más de cinco metros de madera con una punta de hierro, que había que llevar en marchas interminables por media Europa.",
+   "voStart": 441.11,
+   "voEnd": 449.62,
+   "expected": 7.93,
+   "start": 440.99,
+   "end": 450.02
+  },
+  {
+   "line": 84,
+   "text": "Uno podría pensar que manejar una pica era fácil: la apuntas hacia delante y esperas.",
+   "voStart": 450.14,
+   "voEnd": 455.11,
+   "expected": 4.84,
+   "start": 450.02,
+   "end": 455.5
+  },
+  {
+   "line": 85,
+   "text": "Nada más lejos de la realidad.",
+   "voStart": 455.62,
+   "voEnd": 457.4,
+   "expected": 2.04,
+   "start": 455.5,
+   "end": 458.07
+  },
+  {
+   "line": 86,
+   "text": "Los tratados de la época explicaban con detalle cómo hacerlo.",
+   "voStart": 458.19,
+   "voEnd": 461.37,
+   "expected": 3.52,
+   "start": 458.07,
+   "end": 461.81
+  },
+  {
+   "line": 87,
+   "text": "Londoño decía que la pica se sujetaba contra el pecho, con la mano izquierda cerca del codo y la mano derecha atrás, dejando detrás de ella un trozo del asta como contrapeso.",
+   "voStart": 461.93,
+   "voEnd": 471.43,
+   "expected": 9.08,
+   "start": 461.81,
+   "end": 472.05
+  },
+  {
+   "line": 88,
+   "text": "Eguíluz, otro veterano, aconsejaba dejar tres palmos.",
+   "voStart": 472.17,
+   "voEnd": 475.8,
+   "expected": 3.8,
+   "start": 472.05,
+   "end": 476.4
+  },
+  {
+   "line": 89,
+   "text": "El golpe principal se llamaba «bote».",
+   "voStart": 476.52,
+   "voEnd": 478.64,
+   "expected": 2.31,
+   "start": 476.4,
+   "end": 479.01
+  },
+  {
+   "line": 90,
+   "text": "El piquero adelantaba primero el pie izquierdo, después el derecho, inclinaba el cuerpo hacia delante, y el impulso salía de las caderas, no solo de los brazos.",
+   "voStart": 479.13,
+   "voEnd": 488.05,
+   "expected": 9.14,
+   "start": 479.01,
+   "end": 488.54
+  },
+  {
+   "line": 91,
+   "text": "Eguíluz lo dejó escrito: no hay ningún bote tan bueno y seguro como metiendo el pie.",
+   "voStart": 488.66,
+   "voEnd": 493.99,
+   "expected": 4.73,
+   "start": 488.54,
+   "end": 494.7
+  },
+  {
+   "line": 92,
+   "text": "Y en formación, la cosa se complicaba más.",
+   "voStart": 494.82,
+   "voEnd": 497.17,
+   "expected": 2.86,
+   "start": 494.7,
+   "end": 497.66
+  },
+  {
+   "line": 93,
+   "text": "Las picas eran tan largas que las de la cuarta fila llegaban más allá de las de la primera.",
+   "voStart": 497.78,
+   "voEnd": 502.21,
+   "expected": 4.68,
+   "start": 497.66,
+   "end": 502.62
+  },
+  {
+   "line": 94,
+   "text": "Así, cuatro filas de puntas de hierro defendían a la vez el frente.",
+   "voStart": 502.74,
+   "voEnd": 506.43,
+   "expected": 3.96,
+   "start": 502.62,
+   "end": 506.84
+  },
+  {
+   "line": 95,
+   "text": "Los soldados debían «medir bien las picas», coordinarse con el de delante y con el de detrás.",
+   "voStart": 506.96,
+   "voEnd": 512.72,
+   "expected": 5.06,
+   "start": 506.84,
+   "end": 513.22
+  },
+  {
+   "line": 96,
+   "text": "Eso no se aprendía en un día.",
+   "voStart": 513.34,
+   "voEnd": 514.7,
+   "expected": 1.93,
+   "start": 513.22,
+   "end": 514.98
+  },
+  {
+   "line": 97,
+   "text": "Hacía falta entrenamiento, disciplina y, sobre todo, experiencia.",
+   "voStart": 515.1,
+   "voEnd": 519.39,
+   "expected": 4.68,
+   "start": 514.98,
+   "end": 520.16
+  },
+  {
+   "line": 98,
+   "text": "Ahora podemos responder a la pregunta del principio.",
+   "voStart": 520.28,
+   "voEnd": 522.55,
+   "expected": 3.14,
+   "start": 520.16,
+   "end": 522.95
+  },
+  {
+   "line": 99,
+   "text": "La pica española era temida por cuatro razones.",
+   "voStart": 523.07,
+   "voEnd": 525.97,
+   "expected": 2.86,
+   "start": 522.95,
+   "end": 526.48
+  },
+  {
+   "line": 100,
+   "text": "La primera: el muro. Un bloque de cientos de picas bien formado era casi imposible de atravesar.",
+   "voStart": 526.6,
+   "voEnd": 533.01,
+   "expected": 5.78,
+   "start": 526.48,
+   "end": 533.36
+  },
+  {
+   "line": 101,
+   "text": "Ni la mejor caballería del mundo podía romperlo de frente.",
+   "voStart": 533.48,
+   "voEnd": 536.35,
+   "expected": 3.36,
+   "start": 533.36,
+   "end": 537.14
+  },
+  {
+   "line": 102,
+   "text": "La segunda: nunca estaba sola.",
+   "voStart": 537.26,
+   "voEnd": 539.39,
+   "expected": 2.37,
+   "start": 537.14,
+   "end": 539.81
+  },
+  {
+   "line": 103,
+   "text": "Las picas protegían a los arcabuceros, y los arcabuceros destrozaban al enemigo antes de que llegara a las picas.",
+   "voStart": 539.93,
+   "voEnd": 545.96,
+   "expected": 6.17,
+   "start": 539.81,
+   "end": 546.36
+  },
+  {
+   "line": 104,
+   "text": "Quien atacaba a un tercio recibía primero el fuego, y después el hierro.",
+   "voStart": 546.48,
+   "voEnd": 550.46,
+   "expected": 4.24,
+   "start": 546.36,
+   "end": 551.27
+  },
+  {
+   "line": 105,
+   "text": "La tercera: podía defenderse por todos los lados.",
+   "voStart": 551.39,
+   "voEnd": 554.66,
+   "expected": 3.25,
+   "start": 551.27,
+   "end": 554.96
+  },
+  {
+   "line": 106,
+   "text": "Un escuadrón de picas podía cerrarse como un erizo y apuntar en todas direcciones.",
+   "voStart": 555.08,
+   "voEnd": 559.45,
+   "expected": 4.46,
+   "start": 554.96,
+   "end": 559.66
+  },
+  {
+   "line": 107,
+   "text": "No había un flanco fácil.",
+   "voStart": 559.78,
+   "voEnd": 561.08,
+   "expected": 1.82,
+   "start": 559.66,
+   "end": 561.78
+  },
+  {
+   "line": 108,
+   "text": "Y la cuarta, quizá la más importante: los hombres.",
+   "voStart": 561.9,
+   "voEnd": 565.36,
+   "expected": 3.52,
+   "start": 561.78,
+   "end": 565.74
+  },
+  {
+   "line": 109,
+   "text": "Los tercios eran soldados profesionales, muchos de ellos veteranos con años de guerra a sus espaldas.",
+   "voStart": 565.86,
+   "voEnd": 571.84,
+   "expected": 5.67,
+   "start": 565.74,
+   "end": 572.34
+  },
+  {
+   "line": 110,
+   "text": "Sabían que, si el bloque se mantenía unido, sobrevivían.",
+   "voStart": 572.46,
+   "voEnd": 575.91,
+   "expected": 3.85,
+   "start": 572.34,
+   "end": 576.36
+  },
+  {
+   "line": 111,
+   "text": "Y si se rompía, morían. Esa disciplina era la que convertía un palo de cinco metros en un arma temible.",
+   "voStart": 576.48,
+   "voEnd": 583.72,
+   "expected": 6.0,
+   "start": 576.36,
+   "end": 584.57
+  },
+  {
+   "line": 112,
+   "text": "La fama de la pica fue tan grande que se quedó a vivir en el idioma español.",
+   "voStart": 584.69,
+   "voEnd": 588.35,
+   "expected": 3.96,
+   "start": 584.57,
+   "end": 588.9
+  },
+  {
+   "line": 113,
+   "text": "Seguro que has oído alguna vez la expresión «poner una pica en Flandes».",
+   "voStart": 589.02,
+   "voEnd": 592.7,
+   "expected": 3.85,
+   "start": 588.9,
+   "end": 593.12
+  },
+  {
+   "line": 114,
+   "text": "Hoy significa conseguir algo de especial dificultad.",
+   "voStart": 593.24,
+   "voEnd": 596.13,
+   "expected": 3.19,
+   "start": 593.12,
+   "end": 596.73
+  },
+  {
+   "line": 115,
+   "text": "Nació en la época de las largas guerras de Flandes, que duraron de 1568 a 1648.",
+   "voStart": 596.85,
+   "voEnd": 603.34,
+   "expected": 7.32,
+   "start": 596.73,
+   "end": 603.86
+  },
+  {
+   "line": 116,
+   "text": "La Real Academia la documenta ya en 1626.",
+   "voStart": 603.98,
+   "voEnd": 607.38,
+   "expected": 3.96,
+   "start": 603.86,
+   "end": 608.03
+  },
+  {
+   "line": 117,
+   "text": "También existía «pasar por las picas», que significaba pasar muchas penalidades.",
+   "voStart": 608.15,
+   "voEnd": 613.23,
+   "expected": 4.68,
+   "start": 608.03,
+   "end": 613.6
+  },
+  {
+   "line": 118,
+   "text": "Y «a pica seca», que quería decir trabajar mucho sin recibir recompensa.",
+   "voStart": 613.72,
+   "voEnd": 618.44,
+   "expected": 4.18,
+   "start": 613.6,
+   "end": 618.92
+  },
+  {
+   "line": 119,
+   "text": "Como aquellos piqueros sin armadura, que hacían el trabajo más duro sin ninguna ventaja.",
+   "voStart": 619.04,
+   "voEnd": 623.59,
+   "expected": 5.06,
+   "start": 618.92,
+   "end": 624.31
+  },
+  {
+   "line": 120,
+   "text": "Ninguna arma es eterna. El 19 de mayo de 1643, en Rocroi, al norte de Francia, un ejército francés mandado por el joven duque de Enghien derrotó al ejército español de Flandes.",
+   "voStart": 624.43,
+   "voEnd": 637.31,
+   "expected": 12.0,
+   "start": 624.31,
+   "end": 637.82
+  },
+  {
+   "line": 121,
+   "text": "Las tropas alemanas y valonas huyeron, pero los tercios veteranos españoles se mantuvieron en el campo con su comandante, resistiendo una carga tras otra.",
+   "voStart": 637.94,
+   "voEnd": 646.75,
+   "expected": 8.42,
+   "start": 637.82,
+   "end": 647.28
+  },
+  {
+   "line": 122,
+   "text": "Rocroi rompió el mito de la invencibilidad de los tercios, que habían dominado los campos de batalla de Europa durante más de un siglo.",
+   "voStart": 647.4,
+   "voEnd": 654.34,
+   "expected": 7.1,
+   "start": 647.28,
+   "end": 654.88
+  },
+  {
+   "line": 123,
+   "text": "Aunque hoy muchos historiadores recuerdan que fue una derrota importante, pero no el fin del poder español.",
+   "voStart": 655.0,
+   "voEnd": 660.78,
+   "expected": 5.95,
+   "start": 654.88,
+   "end": 661.43
+  },
+  {
+   "line": 124,
+   "text": "El golpe definitivo a la pica no vino de una batalla, sino de un invento.",
+   "voStart": 661.55,
+   "voEnd": 665.94,
+   "expected": 4.18,
+   "start": 661.43,
+   "end": 666.81
+  },
+  {
+   "line": 125,
+   "text": "A finales del siglo diecisiete, los ejércitos de Europa occidental adoptaron la bayoneta: un cuchillo que se encajaba en la boca del fusil.",
+   "voStart": 666.93,
+   "voEnd": 674.57,
+   "expected": 7.65,
+   "start": 666.81,
+   "end": 675.15
+  },
+  {
+   "line": 126,
+   "text": "Con ella, cada tirador podía convertirse en piquero en un momento.",
+   "voStart": 675.27,
+   "voEnd": 678.96,
+   "expected": 4.02,
+   "start": 675.15,
+   "end": 679.35
+  },
+  {
+   "line": 127,
+   "text": "Ya no hacía falta llevar un palo de cinco metros.",
+   "voStart": 679.47,
+   "voEnd": 681.72,
+   "expected": 2.86,
+   "start": 679.35,
+   "end": 682.11
+  },
+  {
+   "line": 128,
+   "text": "En España, el cambio llegó con la nueva dinastía.",
+   "voStart": 682.23,
+   "voEnd": 684.95,
+   "expected": 3.19,
+   "start": 682.11,
+   "end": 685.37
+  },
+  {
+   "line": 129,
+   "text": "En 1704, con Felipe quinto, los viejos tercios se reorganizaron siguiendo el modelo francés, y pasaron a ser regimientos.",
+   "voStart": 685.49,
+   "voEnd": 693.85,
+   "expected": 8.59,
+   "start": 685.37,
+   "end": 694.37
+  },
+  {
+   "line": 130,
+   "text": "Después de casi dos siglos, la pica se retiró del campo de batalla.",
+   "voStart": 694.49,
+   "voEnd": 698.65,
+   "expected": 3.96,
+   "start": 694.37,
+   "end": 699.4
+  },
+  {
+   "line": 131,
+   "text": "Así que la próxima vez que veas un cuadro de los tercios, con ese bosque de picas levantadas hacia el cielo, recuerda que no estás viendo solo armas.",
+   "voStart": 699.52,
+   "voEnd": 707.49,
+   "expected": 7.93,
+   "start": 699.4,
+   "end": 707.86
+  },
+  {
+   "line": 132,
+   "text": "Estás viendo un sistema: hierro, pólvora, entrenamiento y hombres que confiaban en el compañero de al lado.",
+   "voStart": 707.98,
+   "voEnd": 715.42,
+   "expected": 6.5,
+   "start": 707.86,
+   "end": 716.0
+  },
+  {
+   "line": 133,
+   "text": "Eso era lo que hacía temblar a sus enemigos.",
+   "voStart": 716.12,
+   "voEnd": 718.55,
+   "expected": 2.64,
+   "start": 716.0,
+   "end": 719.5
+  },
+  {
+   "line": 134,
+   "text": "Y ahora te pregunto: ¿conocías la expresión «poner una pica en Flandes»?",
+   "voStart": 719.62,
+   "voEnd": 723.74,
+   "expected": 4.13,
+   "start": 719.5,
+   "end": 724.28
+  },
+  {
+   "line": 135,
+   "text": "¿Usas alguna otra frase que venga de los tercios?",
+   "voStart": 724.4,
+   "voEnd": 726.58,
+   "expected": 2.86,
+   "start": 724.28,
+   "end": 727.08
+  },
+  {
+   "line": 136,
+   "text": "Te leo en los comentarios.",
+   "voStart": 727.2,
+   "voEnd": 728.24,
+   "expected": 1.87,
+   "start": 727.08,
+   "end": 728.8
+  },
+  {
+   "line": 137,
+   "text": "Si te ha gustado, dale a me gusta y compártelo con alguien a quien le guste la historia.",
+   "voStart": 728.92,
+   "voEnd": 733.0,
+   "expected": 4.84,
+   "start": 728.8,
+   "end": 733.44
+  },
+  {
+   "line": 138,
+   "text": "Y si quieres saber cómo los soldados españoles capturaron al rey de Francia en Pavía, aquí tienes el vídeo.",
+   "voStart": 733.56,
+   "voEnd": 738.95,
+   "expected": 5.84,
+   "start": 733.44,
+   "end": 739.35
+  },
+  {
+   "line": 139,
+   "text": "Nos vemos en el próximo capítulo de Los Tercios.",
+   "voStart": 739.47,
+   "voEnd": 742.07,
+   "expected": 2.86,
+   "start": 739.35,
+   "end": 742.24
+  }
+ ]
+}

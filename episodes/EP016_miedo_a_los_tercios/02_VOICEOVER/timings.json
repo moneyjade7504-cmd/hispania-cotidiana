@@ -1,0 +1,1760 @@
+{
+ "total": 1021.76,
+ "lines": [
+  {
+   "line": 1,
+   "text": "Veintiuno de julio de 1568.",
+   "voStart": 0.07,
+   "voEnd": 2.69,
+   "expected": 3.35,
+   "start": 0.0,
+   "end": 3.09
+  },
+  {
+   "line": 2,
+   "text": "Jemmingen, en el norte de Alemania, muy cerca de la frontera con los Países Bajos.",
+   "voStart": 3.21,
+   "voEnd": 7.81,
+   "expected": 4.94,
+   "start": 3.09,
+   "end": 8.63
+  },
+  {
+   "line": 3,
+   "text": "Un ejército rebelde de más de diez mil hombres espera a las tropas del duque de Alba con la espalda pegada a un río.",
+   "voStart": 8.75,
+   "voEnd": 14.91,
+   "expected": 5.76,
+   "start": 8.63,
+   "end": 15.79
+  },
+  {
+   "line": 4,
+   "text": "Pocas horas después, ese ejército ha dejado de existir.",
+   "voStart": 15.91,
+   "voEnd": 19.33,
+   "expected": 3.51,
+   "start": 15.79,
+   "end": 19.98
+  },
+  {
+   "line": 5,
+   "text": "Miles de hombres han muerto en el campo o se han ahogado intentando cruzar el río Ems.",
+   "voStart": 20.1,
+   "voEnd": 24.69,
+   "expected": 4.5,
+   "start": 19.98,
+   "end": 25.28
+  },
+  {
+   "line": 6,
+   "text": "Su comandante, Luis de Nassau, solo se salva disfrazándose y cruzando el río a nado.",
+   "voStart": 25.4,
+   "voEnd": 30.5,
+   "expected": 5.05,
+   "start": 25.28,
+   "end": 31.36
+  },
+  {
+   "line": 7,
+   "text": "¿Y cuántos muertos tuvieron los españoles?",
+   "voStart": 31.48,
+   "voEnd": 33.56,
+   "expected": 2.63,
+   "start": 31.36,
+   "end": 34.19
+  },
+  {
+   "line": 8,
+   "text": "Según las cifras que se suelen dar, ocho.",
+   "voStart": 34.31,
+   "voEnd": 36.59,
+   "expected": 2.8,
+   "start": 34.19,
+   "end": 37.03
+  },
+  {
+   "line": 9,
+   "text": "Ocho muertos y unos doscientos veinte heridos.",
+   "voStart": 37.15,
+   "voEnd": 39.85,
+   "expected": 2.85,
+   "start": 37.03,
+   "end": 40.64
+  },
+  {
+   "line": 10,
+   "text": "Batallas así fueron las que construyeron una reputación.",
+   "voStart": 40.76,
+   "voEnd": 43.68,
+   "expected": 3.35,
+   "start": 40.64,
+   "end": 44.23
+  },
+  {
+   "line": 11,
+   "text": "Durante más de un siglo, en los campos de batalla de Italia, de Alemania, de Flandes y de Francia, había un nombre que hacía que los enemigos se lo pensaran dos veces antes de atacar: los tercios españoles.",
+   "voStart": 44.35,
+   "voEnd": 56.21,
+   "expected": 11.3,
+   "start": 44.23,
+   "end": 56.52
+  },
+  {
+   "line": 12,
+   "text": "Sus enemigos los describieron en crónicas, los dibujaron en grabados, los temieron y, a veces, intentaron copiarlos.",
+   "voStart": 56.64,
+   "voEnd": 63.74,
+   "expected": 7.24,
+   "start": 56.52,
+   "end": 64.17
+  },
+  {
+   "line": 13,
+   "text": "Y en España, casi cuatro siglos después de que desaparecieran, todavía se habla de ellos con una mezcla de orgullo y de nostalgia.",
+   "voStart": 64.29,
+   "voEnd": 71.53,
+   "expected": 7.13,
+   "start": 64.17,
+   "end": 72.04
+  },
+  {
+   "line": 14,
+   "text": "Pero ¿por qué?",
+   "voStart": 72.16,
+   "voEnd": 73.18,
+   "expected": 1.26,
+   "start": 72.04,
+   "end": 73.66
+  },
+  {
+   "line": 15,
+   "text": "¿Qué tenían aquellos soldados que no tuvieran los demás?",
+   "voStart": 73.78,
+   "voEnd": 76.43,
+   "expected": 3.24,
+   "start": 73.66,
+   "end": 76.87
+  },
+  {
+   "line": 16,
+   "text": "¿Eran mejores armas, mejores generales, o algo más difícil de copiar?",
+   "voStart": 76.99,
+   "voEnd": 81.39,
+   "expected": 4.39,
+   "start": 76.87,
+   "end": 81.98
+  },
+  {
+   "line": 17,
+   "text": "Y, sobre todo, ¿a quién daban miedo realmente?",
+   "voStart": 82.1,
+   "voEnd": 84.96,
+   "expected": 3.29,
+   "start": 81.98,
+   "end": 85.48
+  },
+  {
+   "line": 18,
+   "text": "Porque, como veremos, no solo los temían los ejércitos enemigos.",
+   "voStart": 85.6,
+   "voEnd": 89.51,
+   "expected": 4.22,
+   "start": 85.48,
+   "end": 90.01
+  },
+  {
+   "line": 19,
+   "text": "Hoy vamos a responder a esas preguntas con seis razones.",
+   "voStart": 90.13,
+   "voEnd": 93.38,
+   "expected": 3.24,
+   "start": 90.01,
+   "end": 93.7
+  },
+  {
+   "line": 20,
+   "text": "Y la última es la que casi nadie cuenta.",
+   "voStart": 93.82,
+   "voEnd": 96.39,
+   "expected": 2.41,
+   "start": 93.7,
+   "end": 97.27
+  },
+  {
+   "line": 21,
+   "text": "Para entender a los tercios, hay que empezar por una idea muy sencilla: eran profesionales.",
+   "voStart": 97.39,
+   "voEnd": 102.68,
+   "expected": 5.43,
+   "start": 97.27,
+   "end": 103.32
+  },
+  {
+   "line": 22,
+   "text": "Hoy nos parece normal que un ejército esté formado por soldados de carrera.",
+   "voStart": 103.44,
+   "voEnd": 107.03,
+   "expected": 4.11,
+   "start": 103.32,
+   "end": 107.38
+  },
+  {
+   "line": 23,
+   "text": "Pero a comienzos del siglo dieciséis no lo era.",
+   "voStart": 107.5,
+   "voEnd": 109.9,
+   "expected": 2.8,
+   "start": 107.38,
+   "end": 110.32
+  },
+  {
+   "line": 24,
+   "text": "Muchos ejércitos se formaban para una campaña y se disolvían al terminarla.",
+   "voStart": 110.44,
+   "voEnd": 114.29,
+   "expected": 4.17,
+   "start": 110.32,
+   "end": 114.63
+  },
+  {
+   "line": 25,
+   "text": "Había levas de campesinos, milicias locales y, sobre todo, mercenarios que vendían su espada al mejor postor.",
+   "voStart": 114.75,
+   "voEnd": 121.57,
+   "expected": 6.58,
+   "start": 114.63,
+   "end": 122.04
+  },
+  {
+   "line": 26,
+   "text": "Los tercios eran otra cosa.",
+   "voStart": 122.16,
+   "voEnd": 123.75,
+   "expected": 1.92,
+   "start": 122.04,
+   "end": 124.18
+  },
+  {
+   "line": 27,
+   "text": "Su personal era voluntario y permanente.",
+   "voStart": 124.3,
+   "voEnd": 126.66,
+   "expected": 2.58,
+   "start": 124.18,
+   "end": 127.17
+  },
+  {
+   "line": 28,
+   "text": "Un hombre se alistaba en una compañía, cobraba un adelanto para equiparse y podía pasar en el ejército diez, veinte o treinta años.",
+   "voStart": 127.29,
+   "voEnd": 135.3,
+   "expected": 7.18,
+   "start": 127.17,
+   "end": 135.79
+  },
+  {
+   "line": 29,
+   "text": "Muchos morían en campaña.",
+   "voStart": 135.91,
+   "voEnd": 137.23,
+   "expected": 1.86,
+   "start": 135.79,
+   "end": 137.72
+  },
+  {
+   "line": 30,
+   "text": "Los que sobrevivían acababan sabiendo más de la guerra que casi nadie en Europa.",
+   "voStart": 137.84,
+   "voEnd": 142.24,
+   "expected": 4.33,
+   "start": 137.72,
+   "end": 143.0
+  },
+  {
+   "line": 31,
+   "text": "El nombre aparece por primera vez en un documento oficial en 1536, en la llamada Ordenanza de Génova, firmada en tiempos de Carlos quinto.",
+   "voStart": 143.12,
+   "voEnd": 151.81,
+   "expected": 8.94,
+   "start": 143.0,
+   "end": 152.32
+  },
+  {
+   "line": 32,
+   "text": "Pero el primer tercio, el de Lombardía, ya se había formado en 1534.",
+   "voStart": 152.44,
+   "voEnd": 157.11,
+   "expected": 5.7,
+   "start": 152.32,
+   "end": 157.55
+  },
+  {
+   "line": 33,
+   "text": "Y la idea venía de más atrás, de las reformas que el Gran Capitán, Gonzalo Fernández de Córdoba, había hecho en la infantería española durante las guerras de Italia, a finales del siglo quince y comienzos del dieciséis.",
+   "voStart": 157.67,
+   "voEnd": 169.58,
+   "expected": 11.74,
+   "start": 157.55,
+   "end": 169.92
+  },
+  {
+   "line": 34,
+   "text": "Sobre el papel, un tercio tenía unos tres mil hombres, repartidos en compañías de entre doscientos cincuenta y trescientos.",
+   "voStart": 170.04,
+   "voEnd": 177.29,
+   "expected": 6.97,
+   "start": 169.92,
+   "end": 177.81
+  },
+  {
+   "line": 35,
+   "text": "Al frente estaba el maestre de campo, nombrado directamente por el rey, con un sargento mayor como segundo.",
+   "voStart": 177.93,
+   "voEnd": 184.03,
+   "expected": 6.14,
+   "start": 177.81,
+   "end": 184.56
+  },
+  {
+   "line": 36,
+   "text": "Cada compañía tenía su capitán.",
+   "voStart": 184.68,
+   "voEnd": 186.38,
+   "expected": 2.14,
+   "start": 184.56,
+   "end": 187.21
+  },
+  {
+   "line": 37,
+   "text": "Un militar de la época, Sancho de Londoño, explicaba así el origen del nombre: antiguamente había tres mil soldados, y por eso se llamaban tercios.",
+   "voStart": 187.33,
+   "voEnd": 196.67,
+   "expected": 8.5,
+   "start": 187.21,
+   "end": 197.17
+  },
+  {
+   "line": 38,
+   "text": "Aunque, para ser sinceros, los historiadores todavía discuten de dónde viene exactamente la palabra.",
+   "voStart": 197.29,
+   "voEnd": 203.05,
+   "expected": 5.98,
+   "start": 197.17,
+   "end": 203.95
+  },
+  {
+   "line": 39,
+   "text": "En la práctica, los tercios casi nunca estaban completos.",
+   "voStart": 204.07,
+   "voEnd": 207.38,
+   "expected": 3.62,
+   "start": 203.95,
+   "end": 207.66
+  },
+  {
+   "line": 40,
+   "text": "Las enfermedades, las deserciones y las batallas los iban vaciando.",
+   "voStart": 207.78,
+   "voEnd": 211.75,
+   "expected": 4.11,
+   "start": 207.66,
+   "end": 212.23
+  },
+  {
+   "line": 41,
+   "text": "Pero lo que quedaba era lo más valioso: un núcleo de veteranos.",
+   "voStart": 212.35,
+   "voEnd": 216.39,
+   "expected": 3.78,
+   "start": 212.23,
+   "end": 217.16
+  },
+  {
+   "line": 42,
+   "text": "Y esos veteranos no luchaban solos.",
+   "voStart": 217.28,
+   "voEnd": 219.47,
+   "expected": 2.3,
+   "start": 217.16,
+   "end": 219.88
+  },
+  {
+   "line": 43,
+   "text": "Los soldados se organizaban en camaradas: grupos de cinco o seis hombres unidos por la amistad, que compartían la comida, el alojamiento y la campaña entera.",
+   "voStart": 220.0,
+   "voEnd": 229.46,
+   "expected": 8.72,
+   "start": 219.88,
+   "end": 229.78
+  },
+  {
+   "line": 44,
+   "text": "Los mandos favorecían esos lazos, porque sabían que un hombre lucha mejor cuando no quiere abandonar a sus amigos.",
+   "voStart": 229.9,
+   "voEnd": 236.22,
+   "expected": 6.2,
+   "start": 229.78,
+   "end": 237.02
+  },
+  {
+   "line": 45,
+   "text": "La segunda razón es táctica.",
+   "voStart": 237.14,
+   "voEnd": 238.85,
+   "expected": 1.97,
+   "start": 237.02,
+   "end": 239.25
+  },
+  {
+   "line": 46,
+   "text": "Los tercios supieron combinar como nadie dos armas muy distintas: la pica y el arma de fuego.",
+   "voStart": 239.37,
+   "voEnd": 245.21,
+   "expected": 5.16,
+   "start": 239.25,
+   "end": 245.76
+  },
+  {
+   "line": 47,
+   "text": "La pica era una lanza enorme, de varios metros de largo.",
+   "voStart": 245.88,
+   "voEnd": 249.3,
+   "expected": 3.46,
+   "start": 245.76,
+   "end": 249.74
+  },
+  {
+   "line": 48,
+   "text": "Formados en un bloque compacto, cientos de piqueros creaban un muro de puntas de acero contra el que la caballería no podía hacer nada.",
+   "voStart": 249.86,
+   "voEnd": 257.03,
+   "expected": 7.08,
+   "start": 249.74,
+   "end": 257.35
+  },
+  {
+   "line": 49,
+   "text": "Los caballos, sencillamente, no cargan contra eso.",
+   "voStart": 257.47,
+   "voEnd": 260.44,
+   "expected": 3.62,
+   "start": 257.35,
+   "end": 261.2
+  },
+  {
+   "line": 50,
+   "text": "No todos los piqueros eran iguales.",
+   "voStart": 261.32,
+   "voEnd": 263.08,
+   "expected": 2.3,
+   "start": 261.2,
+   "end": 263.38
+  },
+  {
+   "line": 51,
+   "text": "Estaba el coselete, con una armadura más completa, que formaba en las primeras filas.",
+   "voStart": 263.5,
+   "voEnd": 268.08,
+   "expected": 5.16,
+   "start": 263.38,
+   "end": 268.39
+  },
+  {
+   "line": 52,
+   "text": "Y estaba la pica seca, que solo llevaba casco, protección en el cuello y, a veces, un peto de acero.",
+   "voStart": 268.51,
+   "voEnd": 274.98,
+   "expected": 6.2,
+   "start": 268.39,
+   "end": 275.45
+  },
+  {
+   "line": 53,
+   "text": "Por supuesto, el coselete cobraba más.",
+   "voStart": 275.57,
+   "voEnd": 277.77,
+   "expected": 2.74,
+   "start": 275.45,
+   "end": 278.32
+  },
+  {
+   "line": 54,
+   "text": "Pero un bloque de picas era lento y vulnerable a los disparos.",
+   "voStart": 278.44,
+   "voEnd": 281.81,
+   "expected": 3.46,
+   "start": 278.32,
+   "end": 282.24
+  },
+  {
+   "line": 55,
+   "text": "Ahí entraban los arcabuceros.",
+   "voStart": 282.36,
+   "voEnd": 284.25,
+   "expected": 2.08,
+   "start": 282.24,
+   "end": 284.65
+  },
+  {
+   "line": 56,
+   "text": "Se colocaban en grupos llamados mangas, en las esquinas del cuadro de picas.",
+   "voStart": 284.77,
+   "voEnd": 288.77,
+   "expected": 4.44,
+   "start": 284.65,
+   "end": 289.1
+  },
+  {
+   "line": 57,
+   "text": "Disparaban, y cuando el enemigo se acercaba demasiado, se refugiaban detrás de las picas para recargar.",
+   "voStart": 289.22,
+   "voEnd": 294.72,
+   "expected": 6.03,
+   "start": 289.1,
+   "end": 295.19
+  },
+  {
+   "line": 58,
+   "text": "Era como una fortaleza que caminaba.",
+   "voStart": 295.31,
+   "voEnd": 297.68,
+   "expected": 2.36,
+   "start": 295.19,
+   "end": 298.19
+  },
+  {
+   "line": 59,
+   "text": "Las picas protegían a los tiradores.",
+   "voStart": 298.31,
+   "voEnd": 300.16,
+   "expected": 2.36,
+   "start": 298.19,
+   "end": 300.35
+  },
+  {
+   "line": 60,
+   "text": "Los tiradores destrozaban al enemigo a distancia.",
+   "voStart": 300.47,
+   "voEnd": 303.04,
+   "expected": 3.02,
+   "start": 300.35,
+   "end": 303.49
+  },
+  {
+   "line": 61,
+   "text": "Y varios de estos cuadros, colocados de forma escalonada, se cubrían unos a otros con fuego cruzado.",
+   "voStart": 303.61,
+   "voEnd": 309.01,
+   "expected": 5.81,
+   "start": 303.49,
+   "end": 309.92
+  },
+  {
+   "line": 62,
+   "text": "Con el tiempo, la proporción fue cambiando.",
+   "voStart": 310.04,
+   "voEnd": 312.09,
+   "expected": 2.96,
+   "start": 309.92,
+   "end": 312.41
+  },
+  {
+   "line": 63,
+   "text": "Cada vez había más armas de fuego y menos picas.",
+   "voStart": 312.53,
+   "voEnd": 315.15,
+   "expected": 2.8,
+   "start": 312.41,
+   "end": 315.62
+  },
+  {
+   "line": 64,
+   "text": "Hacia 1567, en tiempos del duque de Alba, empezó a usarse además el mosquete, un arma más pesada y más potente que el arcabuz, capaz de atravesar armaduras.",
+   "voStart": 315.74,
+   "voEnd": 325.92,
+   "expected": 10.26,
+   "start": 315.62,
+   "end": 326.75
+  },
+  {
+   "line": 65,
+   "text": "La primera gran demostración de lo que podía hacer la infantería española con armas de fuego llegó antes incluso de que existieran oficialmente los tercios.",
+   "voStart": 326.87,
+   "voEnd": 334.86,
+   "expected": 7.9,
+   "start": 326.75,
+   "end": 335.39
+  },
+  {
+   "line": 66,
+   "text": "El 24 de febrero de 1525, en Pavía, en el norte de Italia, el rey de Francia, Francisco primero, cargó con su caballería pesada, la más prestigiosa de Europa.",
+   "voStart": 335.51,
+   "voEnd": 346.29,
+   "expected": 11.52,
+   "start": 335.39,
+   "end": 346.69
+  },
+  {
+   "line": 67,
+   "text": "Pero sus jinetes quedaron atrapados entre los árboles de un parque, rodeados por piqueros y arcabuceros imperiales.",
+   "voStart": 346.81,
+   "voEnd": 352.97,
+   "expected": 6.36,
+   "start": 346.69,
+   "end": 353.43
+  },
+  {
+   "line": 68,
+   "text": "Fueron cayendo uno tras otro.",
+   "voStart": 353.55,
+   "voEnd": 355.29,
+   "expected": 2.03,
+   "start": 353.43,
+   "end": 355.79
+  },
+  {
+   "line": 69,
+   "text": "El propio rey de Francia terminó en el suelo, con su caballo muerto, herido y prisionero.",
+   "voStart": 355.91,
+   "voEnd": 360.9,
+   "expected": 5.27,
+   "start": 355.79,
+   "end": 361.49
+  },
+  {
+   "line": 70,
+   "text": "Desde su cautiverio escribió a su madre que lo había perdido todo, salvo el honor y la vida.",
+   "voStart": 361.61,
+   "voEnd": 366.68,
+   "expected": 5.05,
+   "start": 361.49,
+   "end": 367.33
+  },
+  {
+   "line": 71,
+   "text": "Un rey prisionero de unos soldados de a pie.",
+   "voStart": 367.45,
+   "voEnd": 370.0,
+   "expected": 2.63,
+   "start": 367.33,
+   "end": 370.61
+  },
+  {
+   "line": 72,
+   "text": "Europa tomó nota.",
+   "voStart": 370.73,
+   "voEnd": 372.02,
+   "expected": 1.48,
+   "start": 370.61,
+   "end": 372.93
+  },
+  {
+   "line": 73,
+   "text": "La tercera razón es la más simple de todas: ganaban.",
+   "voStart": 373.05,
+   "voEnd": 376.54,
+   "expected": 3.29,
+   "start": 372.93,
+   "end": 376.93
+  },
+  {
+   "line": 74,
+   "text": "Y a veces de una manera que parecía imposible.",
+   "voStart": 377.05,
+   "voEnd": 379.49,
+   "expected": 2.74,
+   "start": 376.93,
+   "end": 380.05
+  },
+  {
+   "line": 75,
+   "text": "Ya hemos visto Jemmingen, en 1568: un ejército rebelde aniquilado, y apenas ocho muertos españoles.",
+   "voStart": 380.17,
+   "voEnd": 387.15,
+   "expected": 7.57,
+   "start": 380.05,
+   "end": 387.63
+  },
+  {
+   "line": 76,
+   "text": "Seis años después, en 1574, en Mookerheyde, otra vez en los Países Bajos, unos cinco mil infantes españoles y ochocientos jinetes se enfrentaron a un ejército rebelde algo mayor.",
+   "voStart": 387.75,
+   "voEnd": 399.38,
+   "expected": 11.41,
+   "start": 387.63,
+   "end": 399.87
+  },
+  {
+   "line": 77,
+   "text": "Los rebeldes tuvieron unas tres mil bajas, y sus dos comandantes, Luis y Enrique de Nassau, murieron en la batalla.",
+   "voStart": 399.99,
+   "voEnd": 406.49,
+   "expected": 6.75,
+   "start": 399.87,
+   "end": 406.89
+  },
+  {
+   "line": 78,
+   "text": "Sus cuerpos nunca se encontraron.",
+   "voStart": 407.01,
+   "voEnd": 408.94,
+   "expected": 2.25,
+   "start": 406.89,
+   "end": 409.71
+  },
+  {
+   "line": 79,
+   "text": "Las bajas españolas: unas ciento cincuenta.",
+   "voStart": 409.83,
+   "voEnd": 412.91,
+   "expected": 3.02,
+   "start": 409.71,
+   "end": 413.35
+  },
+  {
+   "line": 80,
+   "text": "Y antes, en 1547, en Mühlberg, en el corazón de Alemania, el emperador Carlos quinto se enfrentaba a los príncipes protestantes.",
+   "voStart": 413.47,
+   "voEnd": 422.05,
+   "expected": 9.1,
+   "start": 413.35,
+   "end": 422.45
+  },
+  {
+   "line": 81,
+   "text": "Entre los dos ejércitos corría el río Elba.",
+   "voStart": 422.57,
+   "voEnd": 425.0,
+   "expected": 2.63,
+   "start": 422.45,
+   "end": 425.52
+  },
+  {
+   "line": 82,
+   "text": "Al amanecer, bajo la niebla, pequeños grupos de veteranos españoles e italianos cruzaron el río a nado y acabaron con los centinelas enemigos.",
+   "voStart": 425.64,
+   "voEnd": 433.67,
+   "expected": 7.79,
+   "start": 425.52,
+   "end": 434.11
+  },
+  {
+   "line": 83,
+   "text": "Otros encontraron un vado gracias a un campesino de la zona.",
+   "voStart": 434.23,
+   "voEnd": 437.21,
+   "expected": 3.4,
+   "start": 434.11,
+   "end": 437.68
+  },
+  {
+   "line": 84,
+   "text": "El ejército imperial pasó, y la batalla terminó con el príncipe elector de Sajonia herido en la cara y prisionero.",
+   "voStart": 437.8,
+   "voEnd": 443.87,
+   "expected": 6.14,
+   "start": 437.68,
+   "end": 444.36
+  },
+  {
+   "line": 85,
+   "text": "Las bajas imperiales se cuentan en unas pocas decenas.",
+   "voStart": 444.48,
+   "voEnd": 447.23,
+   "expected": 3.18,
+   "start": 444.36,
+   "end": 447.58
+  },
+  {
+   "line": 86,
+   "text": "Hay que decirlo con honestidad: estas cifras vienen muchas veces de fuentes favorables al bando vencedor, y los historiadores las discuten.",
+   "voStart": 447.7,
+   "voEnd": 454.88,
+   "expected": 7.73,
+   "start": 447.58,
+   "end": 455.37
+  },
+  {
+   "line": 87,
+   "text": "Pero incluso si las rebajamos, el patrón es claro.",
+   "voStart": 455.49,
+   "voEnd": 458.26,
+   "expected": 3.24,
+   "start": 455.37,
+   "end": 458.71
+  },
+  {
+   "line": 88,
+   "text": "Cuando los tercios ganaban, solían ganar de forma aplastante.",
+   "voStart": 458.83,
+   "voEnd": 462.27,
+   "expected": 3.84,
+   "start": 458.71,
+   "end": 462.63
+  },
+  {
+   "line": 89,
+   "text": "Y esa fama corría por toda Europa.",
+   "voStart": 462.75,
+   "voEnd": 464.92,
+   "expected": 2.19,
+   "start": 462.63,
+   "end": 465.23
+  },
+  {
+   "line": 90,
+   "text": "Había incluso un dicho que se atribuía a los lansquenetes, los famosos mercenarios alemanes.",
+   "voStart": 465.35,
+   "voEnd": 470.25,
+   "expected": 5.27,
+   "start": 465.23,
+   "end": 470.76
+  },
+  {
+   "line": 91,
+   "text": "Pedían a Dios cien años de guerra, pero ni un solo día de batalla.",
+   "voStart": 470.88,
+   "voEnd": 475.0,
+   "expected": 3.84,
+   "start": 470.76,
+   "end": 475.45
+  },
+  {
+   "line": 92,
+   "text": "Es decir: cobrar sin tener que enfrentarse a un enemigo de verdad.",
+   "voStart": 475.57,
+   "voEnd": 479.28,
+   "expected": 3.95,
+   "start": 475.45,
+   "end": 479.85
+  },
+  {
+   "line": 93,
+   "text": "Y pocos enemigos eran tan de verdad como los tercios.",
+   "voStart": 479.97,
+   "voEnd": 483.33,
+   "expected": 3.07,
+   "start": 479.85,
+   "end": 484.16
+  },
+  {
+   "line": 94,
+   "text": "Antes de seguir con la cuarta razón, una cosa rápida.",
+   "voStart": 484.28,
+   "voEnd": 486.88,
+   "expected": 3.35,
+   "start": 484.16,
+   "end": 487.24
+  },
+  {
+   "line": 95,
+   "text": "Bienvenido a Hispania Cotidiana.",
+   "voStart": 487.36,
+   "voEnd": 488.83,
+   "expected": 2.25,
+   "start": 487.24,
+   "end": 489.04
+  },
+  {
+   "line": 96,
+   "text": "Aquí contamos la historia de España con fuentes, con mapas y sin prisas, y si has llegado hasta aquí, este canal es para ti.",
+   "voStart": 489.16,
+   "voEnd": 495.83,
+   "expected": 7.02,
+   "start": 489.04,
+   "end": 496.18
+  },
+  {
+   "line": 97,
+   "text": "Si todavía no estás suscrito, suscríbete y activa la campanita, porque subimos vídeos nuevos cada semana y es la mejor manera de ayudar a que el canal siga creciendo.",
+   "voStart": 496.3,
+   "voEnd": 504.85,
+   "expected": 8.78,
+   "start": 496.18,
+   "end": 505.38
+  },
+  {
+   "line": 98,
+   "text": "Y ahora sí, vamos con la parte más humana de los tercios: el honor.",
+   "voStart": 505.5,
+   "voEnd": 509.74,
+   "expected": 4.17,
+   "start": 505.38,
+   "end": 510.59
+  },
+  {
+   "line": 99,
+   "text": "Para un soldado de los tercios, el honor no era una palabra bonita.",
+   "voStart": 510.71,
+   "voEnd": 514.54,
+   "expected": 3.95,
+   "start": 510.59,
+   "end": 514.84
+  },
+  {
+   "line": 100,
+   "text": "Era casi una obsesión.",
+   "voStart": 514.96,
+   "voEnd": 516.51,
+   "expected": 1.7,
+   "start": 514.84,
+   "end": 517.14
+  },
+  {
+   "line": 101,
+   "text": "Los soldados eran extremadamente sensibles a cualquier ofensa.",
+   "voStart": 517.26,
+   "voEnd": 521.0,
+   "expected": 3.67,
+   "start": 517.14,
+   "end": 521.33
+  },
+  {
+   "line": 102,
+   "text": "Preferían ser castigados con las armas antes que recibir un golpe con la mano o con una vara, que consideraban una humillación.",
+   "voStart": 521.45,
+   "voEnd": 528.14,
+   "expected": 6.75,
+   "start": 521.33,
+   "end": 528.62
+  },
+  {
+   "line": 103,
+   "text": "Y cuando combatían junto a tropas de otras naciones, se esperaba que los españoles ocuparan los puestos más peligrosos.",
+   "voStart": 528.74,
+   "voEnd": 534.81,
+   "expected": 6.47,
+   "start": 528.62,
+   "end": 535.64
+  },
+  {
+   "line": 104,
+   "text": "Ese sentido del honor podía llegar a extremos casi increíbles.",
+   "voStart": 535.76,
+   "voEnd": 539.35,
+   "expected": 3.56,
+   "start": 535.64,
+   "end": 539.84
+  },
+  {
+   "line": 105,
+   "text": "El mejor ejemplo es lo que pasó en diciembre de 1585, en una pequeña isla de los Países Bajos llamada Bommel.",
+   "voStart": 539.96,
+   "voEnd": 547.03,
+   "expected": 7.24,
+   "start": 539.84,
+   "end": 547.9
+  },
+  {
+   "line": 106,
+   "text": "Unos cinco mil soldados al mando del maestre de campo Francisco Arias de Bobadilla quedaron atrapados allí.",
+   "voStart": 548.02,
+   "voEnd": 554.18,
+   "expected": 5.65,
+   "start": 547.9,
+   "end": 554.83
+  },
+  {
+   "line": 107,
+   "text": "Los rebeldes holandeses, al mando del almirante Hohenlohe, rompieron los diques y la isla se inundó.",
+   "voStart": 554.95,
+   "voEnd": 560.77,
+   "expected": 5.87,
+   "start": 554.83,
+   "end": 561.41
+  },
+  {
+   "line": 108,
+   "text": "Los españoles tuvieron que refugiarse en un pequeño montículo junto al pueblo de Empel, sin comida, sin ropa seca, rodeados por una flota enemiga de más de cien barcos.",
+   "voStart": 561.53,
+   "voEnd": 571.39,
+   "expected": 9.16,
+   "start": 561.41,
+   "end": 572.18
+  },
+  {
+   "line": 109,
+   "text": "Hohenlohe les ofreció rendirse.",
+   "voStart": 572.3,
+   "voEnd": 574.02,
+   "expected": 2.19,
+   "start": 572.18,
+   "end": 574.55
+  },
+  {
+   "line": 110,
+   "text": "Les advirtió que, si no lo hacían, morirían de hambre y de frío.",
+   "voStart": 574.67,
+   "voEnd": 578.5,
+   "expected": 4.06,
+   "start": 574.55,
+   "end": 578.8
+  },
+  {
+   "line": 111,
+   "text": "Y Bobadilla respondió con una frase que se ha hecho famosa: que los infantes españoles preferían la muerte a la deshonra, y que ya hablarían de capitulación después de muertos.",
+   "voStart": 578.92,
+   "voEnd": 588.99,
+   "expected": 9.27,
+   "start": 578.8,
+   "end": 589.8
+  },
+  {
+   "line": 112,
+   "text": "Lo que pasó después es la parte que se ha convertido en leyenda.",
+   "voStart": 589.92,
+   "voEnd": 592.96,
+   "expected": 3.51,
+   "start": 589.8,
+   "end": 593.4
+  },
+  {
+   "line": 113,
+   "text": "Según las crónicas, un soldado que cavaba una trinchera encontró una tabla con una imagen de la Inmaculada Concepción.",
+   "voStart": 593.52,
+   "voEnd": 599.7,
+   "expected": 6.42,
+   "start": 593.4,
+   "end": 600.26
+  },
+  {
+   "line": 114,
+   "text": "Y esa misma noche llegó una helada tan fuerte que el agua se congeló.",
+   "voStart": 600.38,
+   "voEnd": 604.53,
+   "expected": 3.73,
+   "start": 600.26,
+   "end": 605.07
+  },
+  {
+   "line": 115,
+   "text": "Los barcos enemigos tuvieron que retirarse para no quedar atrapados en el hielo, y los españoles pudieron atacar y escapar caminando sobre el agua helada.",
+   "voStart": 605.19,
+   "voEnd": 613.19,
+   "expected": 8.06,
+   "start": 605.07,
+   "end": 613.72
+  },
+  {
+   "line": 116,
+   "text": "Según una crónica, los rebeldes, al verlos, llegaron a gritar que Dios debía de ser español.",
+   "voStart": 613.84,
+   "voEnd": 619.06,
+   "expected": 5.7,
+   "start": 613.72,
+   "end": 620.06
+  },
+  {
+   "line": 117,
+   "text": "Aquí hay que separar los hechos de la tradición.",
+   "voStart": 620.18,
+   "voEnd": 622.76,
+   "expected": 2.85,
+   "start": 620.06,
+   "end": 623.32
+  },
+  {
+   "line": 118,
+   "text": "Que hubo un asedio, una propuesta de rendición, una helada y una retirada española está bien documentado.",
+   "voStart": 623.44,
+   "voEnd": 629.65,
+   "expected": 6.09,
+   "start": 623.32,
+   "end": 630.0
+  },
+  {
+   "line": 119,
+   "text": "Que la tabla y el hielo fueran un milagro es una cuestión de fe, y la mayoría de los datos vienen de cronistas españoles de siglos posteriores.",
+   "voStart": 630.12,
+   "voEnd": 637.9,
+   "expected": 7.35,
+   "start": 630.0,
+   "end": 638.15
+  },
+  {
+   "line": 120,
+   "text": "Pero el episodio marcó tanto a la infantería española que, en 1892, la Inmaculada fue declarada oficialmente su patrona.",
+   "voStart": 638.27,
+   "voEnd": 646.99,
+   "expected": 8.23,
+   "start": 638.15,
+   "end": 647.44
+  },
+  {
+   "line": 121,
+   "text": "Y lo sigue siendo hoy.",
+   "voStart": 647.56,
+   "voEnd": 648.57,
+   "expected": 1.65,
+   "start": 647.44,
+   "end": 649.42
+  },
+  {
+   "line": 122,
+   "text": "Y ahora, la parte incómoda.",
+   "voStart": 649.54,
+   "voEnd": 651.25,
+   "expected": 2.19,
+   "start": 649.42,
+   "end": 651.77
+  },
+  {
+   "line": 123,
+   "text": "Porque a los tercios no solo los temían los ejércitos enemigos.",
+   "voStart": 651.89,
+   "voEnd": 655.75,
+   "expected": 3.56,
+   "start": 651.77,
+   "end": 656.14
+  },
+  {
+   "line": 124,
+   "text": "También los temían las ciudades.",
+   "voStart": 656.26,
+   "voEnd": 658.03,
+   "expected": 2.19,
+   "start": 656.14,
+   "end": 658.24
+  },
+  {
+   "line": 125,
+   "text": "A veces, incluso las ciudades de su propio rey.",
+   "voStart": 658.36,
+   "voEnd": 661.2,
+   "expected": 3.07,
+   "start": 658.24,
+   "end": 661.99
+  },
+  {
+   "line": 126,
+   "text": "El problema era el dinero.",
+   "voStart": 662.11,
+   "voEnd": 663.56,
+   "expected": 1.86,
+   "start": 661.99,
+   "end": 664.08
+  },
+  {
+   "line": 127,
+   "text": "La monarquía española tenía guerras abiertas en medio mundo, y muchas veces no podía pagar a sus soldados.",
+   "voStart": 664.2,
+   "voEnd": 670.35,
+   "expected": 5.81,
+   "start": 664.08,
+   "end": 670.63
+  },
+  {
+   "line": 128,
+   "text": "Pasaban meses, a veces años, sin cobrar.",
+   "voStart": 670.75,
+   "voEnd": 673.76,
+   "expected": 3.07,
+   "start": 670.63,
+   "end": 674.31
+  },
+  {
+   "line": 129,
+   "text": "Y un soldado sin paga tenía que pagar de su bolsillo la comida, la ropa y hasta sus propias armas.",
+   "voStart": 674.43,
+   "voEnd": 680.34,
+   "expected": 5.27,
+   "start": 674.31,
+   "end": 680.9
+  },
+  {
+   "line": 130,
+   "text": "Para hacernos una idea, una pica seca cobraba unos tres escudos al mes.",
+   "voStart": 681.02,
+   "voEnd": 685.35,
+   "expected": 4.17,
+   "start": 680.9,
+   "end": 685.81
+  },
+  {
+   "line": 131,
+   "text": "Un mosquetero, que llevaba el arma más cara y pesada, unos seis.",
+   "voStart": 685.93,
+   "voEnd": 689.78,
+   "expected": 4.11,
+   "start": 685.81,
+   "end": 690.12
+  },
+  {
+   "line": 132,
+   "text": "No era una fortuna.",
+   "voStart": 690.24,
+   "voEnd": 691.51,
+   "expected": 1.54,
+   "start": 690.12,
+   "end": 691.88
+  },
+  {
+   "line": 133,
+   "text": "Y cuando ni siquiera llegaba eso, la paciencia se acababa.",
+   "voStart": 692.0,
+   "voEnd": 695.31,
+   "expected": 3.62,
+   "start": 691.88,
+   "end": 695.78
+  },
+  {
+   "line": 134,
+   "text": "La respuesta de los soldados era el motín.",
+   "voStart": 695.9,
+   "voEnd": 697.99,
+   "expected": 2.58,
+   "start": 695.78,
+   "end": 698.51
+  },
+  {
+   "line": 135,
+   "text": "Curiosamente, solían amotinarse después de las batallas, no antes.",
+   "voStart": 698.63,
+   "voEnd": 702.86,
+   "expected": 4.39,
+   "start": 698.51,
+   "end": 703.22
+  },
+  {
+   "line": 136,
+   "text": "Primero cumplían.",
+   "voStart": 703.34,
+   "voEnd": 704.28,
+   "expected": 1.54,
+   "start": 703.22,
+   "end": 704.61
+  },
+  {
+   "line": 137,
+   "text": "Luego exigían lo que se les debía.",
+   "voStart": 704.73,
+   "voEnd": 706.83,
+   "expected": 2.19,
+   "start": 704.61,
+   "end": 707.29
+  },
+  {
+   "line": 138,
+   "text": "El peor de todos ocurrió en noviembre de 1576, en Amberes, entonces una de las ciudades más ricas de Europa.",
+   "voStart": 707.41,
+   "voEnd": 715.1,
+   "expected": 7.51,
+   "start": 707.29,
+   "end": 715.49
+  },
+  {
+   "line": 139,
+   "text": "El rey Felipe segundo había declarado la bancarrota y el dinero no llegaba.",
+   "voStart": 715.61,
+   "voEnd": 719.88,
+   "expected": 4.11,
+   "start": 715.49,
+   "end": 720.28
+  },
+  {
+   "line": 140,
+   "text": "Los soldados decidieron cobrarse los atrasos por su cuenta.",
+   "voStart": 720.4,
+   "voEnd": 723.49,
+   "expected": 3.46,
+   "start": 720.28,
+   "end": 723.9
+  },
+  {
+   "line": 141,
+   "text": "El 4 de noviembre entraron en la ciudad y la saquearon durante tres días.",
+   "voStart": 724.02,
+   "voEnd": 728.49,
+   "expected": 4.28,
+   "start": 723.9,
+   "end": 728.82
+  },
+  {
+   "line": 142,
+   "text": "Murieron al menos siete mil personas.",
+   "voStart": 728.94,
+   "voEnd": 731.33,
+   "expected": 2.41,
+   "start": 728.82,
+   "end": 731.74
+  },
+  {
+   "line": 143,
+   "text": "Un testigo inglés, el escritor George Gascoigne, llegó a calcular diecisiete mil.",
+   "voStart": 731.86,
+   "voEnd": 736.71,
+   "expected": 5.05,
+   "start": 731.74,
+   "end": 737.19
+  },
+  {
+   "line": 144,
+   "text": "El gran mercado de paños quedó arruinado, y Amberes perdió para siempre su lugar como gran ciudad comercial de la región, en beneficio de Ámsterdam.",
+   "voStart": 737.31,
+   "voEnd": 745.47,
+   "expected": 8.01,
+   "start": 737.19,
+   "end": 745.87
+  },
+  {
+   "line": 145,
+   "text": "Aquello se conoció como la Furia Española.",
+   "voStart": 745.99,
+   "voEnd": 748.54,
+   "expected": 2.63,
+   "start": 745.87,
+   "end": 748.87
+  },
+  {
+   "line": 146,
+   "text": "Alimentó durante siglos la leyenda negra sobre la crueldad de España.",
+   "voStart": 748.99,
+   "voEnd": 752.74,
+   "expected": 3.89,
+   "start": 748.87,
+   "end": 753.16
+  },
+  {
+   "line": 147,
+   "text": "Y tuvo una consecuencia política inmediata: apenas cuatro días después, las provincias de los Países Bajos, incluso las que seguían siendo fieles al rey, firmaron la Pacificación de Gante y exigieron la salida de las tropas españolas.",
+   "voStart": 753.28,
+   "voEnd": 766.5,
+   "expected": 12.61,
+   "start": 753.16,
+   "end": 767.11
+  },
+  {
+   "line": 148,
+   "text": "El miedo a los tercios, en este caso, se volvió contra la propia monarquía.",
+   "voStart": 767.23,
+   "voEnd": 771.37,
+   "expected": 4.61,
+   "start": 767.11,
+   "end": 772.1
+  },
+  {
+   "line": 149,
+   "text": "Y la sexta razón es la que casi nadie cuenta.",
+   "voStart": 772.22,
+   "voEnd": 774.8,
+   "expected": 2.63,
+   "start": 772.1,
+   "end": 775.27
+  },
+  {
+   "line": 150,
+   "text": "Porque cuando hablamos de los tercios españoles, imaginamos un ejército formado solo por españoles.",
+   "voStart": 775.39,
+   "voEnd": 780.48,
+   "expected": 5.65,
+   "start": 775.27,
+   "end": 780.86
+  },
+  {
+   "line": 151,
+   "text": "Y no es del todo así.",
+   "voStart": 780.98,
+   "voEnd": 782.47,
+   "expected": 1.54,
+   "start": 780.86,
+   "end": 783.06
+  },
+  {
+   "line": 152,
+   "text": "Al principio, los tercios sí estaban formados por españoles de la península.",
+   "voStart": 783.18,
+   "voEnd": 787.19,
+   "expected": 4.5,
+   "start": 783.06,
+   "end": 787.58
+  },
+  {
+   "line": 153,
+   "text": "Pero muy pronto aparecieron otros.",
+   "voStart": 787.7,
+   "voEnd": 789.51,
+   "expected": 2.3,
+   "start": 787.58,
+   "end": 789.97
+  },
+  {
+   "line": 154,
+   "text": "Hubo tercios de italianos, de valones, es decir, de los Países Bajos del sur, de alemanes, de borgoñones e incluso de irlandeses.",
+   "voStart": 790.09,
+   "voEnd": 798.52,
+   "expected": 7.95,
+   "start": 789.97,
+   "end": 798.88
+  },
+  {
+   "line": 155,
+   "text": "Un dato lo deja claro: en 1621, de cuarenta y siete unidades del ejército de la monarquía, solo siete estaban formadas por tropas de origen español.",
+   "voStart": 799.0,
+   "voEnd": 808.55,
+   "expected": 9.65,
+   "start": 798.88,
+   "end": 809.09
+  },
+  {
+   "line": 156,
+   "text": "Las demás eran de los Países Bajos, de Italia, de Alemania, de Borgoña o de Irlanda.",
+   "voStart": 809.21,
+   "voEnd": 814.27,
+   "expected": 5.27,
+   "start": 809.09,
+   "end": 815.09
+  },
+  {
+   "line": 157,
+   "text": "Ni siquiera el modelo del voluntario se mantuvo siempre puro.",
+   "voStart": 815.21,
+   "voEnd": 817.89,
+   "expected": 3.51,
+   "start": 815.09,
+   "end": 818.35
+  },
+  {
+   "line": 158,
+   "text": "En tiempos de Felipe segundo llegaron a formarse tercios con delincuentes catalanes, algo muy lejos del ideal del soldado que se alistaba por propia voluntad.",
+   "voStart": 818.47,
+   "voEnd": 826.6,
+   "expected": 8.28,
+   "start": 818.35,
+   "end": 827.24
+  },
+  {
+   "line": 159,
+   "text": "Y en el siglo diecisiete, con la monarquía agotada por tantas guerras, cada vez costaba más llenar las filas.",
+   "voStart": 827.36,
+   "voEnd": 833.31,
+   "expected": 6.2,
+   "start": 827.24,
+   "end": 833.76
+  },
+  {
+   "line": 160,
+   "text": "En Flandes, en 1636, las compañías se redujeron a doscientos hombres.",
+   "voStart": 833.88,
+   "voEnd": 838.97,
+   "expected": 5.87,
+   "start": 833.76,
+   "end": 839.38
+  },
+  {
+   "line": 161,
+   "text": "A finales de siglo, muchas no llegaban ni a cien.",
+   "voStart": 839.5,
+   "voEnd": 842.19,
+   "expected": 3.13,
+   "start": 839.38,
+   "end": 843.26
+  },
+  {
+   "line": 162,
+   "text": "Los tercios españoles eran el núcleo, la élite, los que marcaban el estilo y el nivel.",
+   "voStart": 843.38,
+   "voEnd": 848.36,
+   "expected": 5.1,
+   "start": 843.26,
+   "end": 848.9
+  },
+  {
+   "line": 163,
+   "text": "Pero el poder de la monarquía no se basaba solo en ellos.",
+   "voStart": 849.02,
+   "voEnd": 851.69,
+   "expected": 3.18,
+   "start": 848.9,
+   "end": 852.04
+  },
+  {
+   "line": 164,
+   "text": "Se basaba en la capacidad de juntar a soldados de media Europa bajo una misma disciplina.",
+   "voStart": 852.16,
+   "voEnd": 856.76,
+   "expected": 4.72,
+   "start": 852.04,
+   "end": 857.17
+  },
+  {
+   "line": 165,
+   "text": "Y eso es, quizá, lo que más miedo daba a sus enemigos.",
+   "voStart": 857.29,
+   "voEnd": 861.07,
+   "expected": 3.56,
+   "start": 857.17,
+   "end": 861.47
+  },
+  {
+   "line": 166,
+   "text": "No que hubiera unos pocos miles de españoles invencibles.",
+   "voStart": 861.59,
+   "voEnd": 864.37,
+   "expected": 3.35,
+   "start": 861.47,
+   "end": 864.63
+  },
+  {
+   "line": 167,
+   "text": "Sino que la monarquía había creado un sistema capaz de reclutar, entrenar, mover y mantener en campaña a decenas de miles de hombres, de muchos países, durante generaciones.",
+   "voStart": 864.75,
+   "voEnd": 876.01,
+   "expected": 9.76,
+   "start": 864.63,
+   "end": 876.81
+  },
+  {
+   "line": 168,
+   "text": "Ningún sistema dura para siempre.",
+   "voStart": 876.93,
+   "voEnd": 878.55,
+   "expected": 2.25,
+   "start": 876.81,
+   "end": 878.98
+  },
+  {
+   "line": 169,
+   "text": "A finales del siglo dieciséis, en los Países Bajos, el líder rebelde Mauricio de Nassau empezó a organizar su infantería en líneas más delgadas, con más tiradores y más capacidad de disparo.",
+   "voStart": 879.1,
+   "voEnd": 889.42,
+   "expected": 10.2,
+   "start": 878.98,
+   "end": 890.04
+  },
+  {
+   "line": 170,
+   "text": "En la batalla de Nieuwpoort, en 1600, ese nuevo sistema hizo mucho daño a los cuadros de los tercios, aunque los españoles estuvieron cerca de ganar.",
+   "voStart": 890.16,
+   "voEnd": 898.14,
+   "expected": 9.71,
+   "start": 890.04,
+   "end": 898.68
+  },
+  {
+   "line": 171,
+   "text": "En 1643 llegó Rocroi, la batalla que, según casi todos los libros, acabó con la leyenda de los tercios.",
+   "voStart": 898.8,
+   "voEnd": 906.11,
+   "expected": 7.57,
+   "start": 898.68,
+   "end": 906.55
+  },
+  {
+   "line": 172,
+   "text": "Ya le dedicamos un vídeo entero en este canal, y si no lo has visto, te lo dejo al final.",
+   "voStart": 906.67,
+   "voEnd": 910.77,
+   "expected": 5.05,
+   "start": 906.55,
+   "end": 911.16
+  },
+  {
+   "line": 173,
+   "text": "Allí explicamos que la derrota vino sobre todo del hundimiento de la caballería que debía protegerlos, y por qué fue más un golpe a la reputación que el final real de los tercios, que siguieron ganando batallas durante décadas.",
+   "voStart": 911.28,
+   "voEnd": 923.26,
+   "expected": 11.57,
+   "start": 911.16,
+   "end": 924.02
+  },
+  {
+   "line": 174,
+   "text": "El verdadero final llegó con un cambio de dinastía.",
+   "voStart": 924.14,
+   "voEnd": 926.86,
+   "expected": 3.02,
+   "start": 924.02,
+   "end": 927.39
+  },
+  {
+   "line": 175,
+   "text": "En 1704, el nuevo rey, Felipe quinto, primero de los Borbones españoles, reorganizó el ejército siguiendo el modelo francés.",
+   "voStart": 927.51,
+   "voEnd": 935.52,
+   "expected": 8.99,
+   "start": 927.39,
+   "end": 936.03
+  },
+  {
+   "line": 176,
+   "text": "Los tercios se convirtieron en regimientos.",
+   "voStart": 936.15,
+   "voEnd": 938.48,
+   "expected": 2.74,
+   "start": 936.03,
+   "end": 938.82
+  },
+  {
+   "line": 177,
+   "text": "Los maestres de campo pasaron a llamarse coroneles.",
+   "voStart": 938.94,
+   "voEnd": 941.58,
+   "expected": 3.07,
+   "start": 938.82,
+   "end": 941.96
+  },
+  {
+   "line": 178,
+   "text": "Y la pica desapareció como arma de infantería.",
+   "voStart": 942.08,
+   "voEnd": 944.69,
+   "expected": 2.8,
+   "start": 941.96,
+   "end": 945.56
+  },
+  {
+   "line": 179,
+   "text": "Entonces, ¿por qué toda Europa temía a los tercios?",
+   "voStart": 945.68,
+   "voEnd": 948.79,
+   "expected": 3.24,
+   "start": 945.56,
+   "end": 949.5
+  },
+  {
+   "line": 180,
+   "text": "Porque eran profesionales en una época de aficionados.",
+   "voStart": 949.62,
+   "voEnd": 952.53,
+   "expected": 3.24,
+   "start": 949.5,
+   "end": 952.95
+  },
+  {
+   "line": 181,
+   "text": "Porque supieron combinar la pica y el fuego mejor que nadie.",
+   "voStart": 953.07,
+   "voEnd": 956.13,
+   "expected": 3.4,
+   "start": 952.95,
+   "end": 956.55
+  },
+  {
+   "line": 182,
+   "text": "Porque ganaban, a veces de forma aplastante.",
+   "voStart": 956.67,
+   "voEnd": 959.27,
+   "expected": 3.02,
+   "start": 956.55,
+   "end": 959.7
+  },
+  {
+   "line": 183,
+   "text": "Porque llevaban el honor hasta el extremo.",
+   "voStart": 959.82,
+   "voEnd": 961.91,
+   "expected": 2.63,
+   "start": 959.7,
+   "end": 962.36
+  },
+  {
+   "line": 184,
+   "text": "Porque, cuando no cobraban, podían arrasar una ciudad entera.",
+   "voStart": 962.48,
+   "voEnd": 966.1,
+   "expected": 4.11,
+   "start": 962.36,
+   "end": 966.49
+  },
+  {
+   "line": 185,
+   "text": "Y porque detrás de ellos había un sistema capaz de reunir a soldados de media Europa bajo una misma bandera.",
+   "voStart": 966.61,
+   "voEnd": 972.64,
+   "expected": 5.54,
+   "start": 966.49,
+   "end": 973.14
+  },
+  {
+   "line": 186,
+   "text": "Se les atribuye un lema que resume muy bien su vida: España mi natura, Italia mi ventura, Flandes mi sepultura.",
+   "voStart": 973.26,
+   "voEnd": 980.81,
+   "expected": 6.53,
+   "start": 973.14,
+   "end": 981.65
+  },
+  {
+   "line": 187,
+   "text": "No sabemos si algún soldado lo dijo así.",
+   "voStart": 981.77,
+   "voEnd": 983.65,
+   "expected": 2.47,
+   "start": 981.65,
+   "end": 984.15
+  },
+  {
+   "line": 188,
+   "text": "Pero miles de ellos vivieron exactamente esa vida.",
+   "voStart": 984.27,
+   "voEnd": 987.2,
+   "expected": 3.02,
+   "start": 984.15,
+   "end": 987.63
+  },
+  {
+   "line": 189,
+   "text": "Salieron de un pueblo de Castilla, de Andalucía o de Galicia, buscaron fortuna en Italia y acabaron enterrados en algún campo de Flandes, lejos de casa, sin que nadie recordara su nombre.",
+   "voStart": 987.75,
+   "voEnd": 998.56,
+   "expected": 10.31,
+   "start": 987.63,
+   "end": 999.23
+  },
+  {
+   "line": 190,
+   "text": "Hoy, al menos, recordamos lo que fueron.",
+   "voStart": 999.35,
+   "voEnd": 1001.84,
+   "expected": 3.07,
+   "start": 999.23,
+   "end": 1002.83
+  },
+  {
+   "line": 191,
+   "text": "Ahora te pregunto a ti: de estas seis razones, ¿cuál crees que fue la más importante?",
+   "voStart": 1002.95,
+   "voEnd": 1007.58,
+   "expected": 4.99,
+   "start": 1002.83,
+   "end": 1008.03
+  },
+  {
+   "line": 192,
+   "text": "Déjamelo en los comentarios.",
+   "voStart": 1008.15,
+   "voEnd": 1009.28,
+   "expected": 2.03,
+   "start": 1008.03,
+   "end": 1009.8
+  },
+  {
+   "line": 193,
+   "text": "Y si te ha gustado este vídeo, aquí tienes el de Rocroi y el del Camino Español, la ruta por la que los tercios marchaban de Italia a Flandes.",
+   "voStart": 1009.92,
+   "voEnd": 1017.12,
+   "expected": 7.46,
+   "start": 1009.8,
+   "end": 1017.53
+  },
+  {
+   "line": 194,
+   "text": "Suscríbete a Hispania Cotidiana, y nos vemos en el próximo.",
+   "voStart": 1017.65,
+   "voEnd": 1020.63,
+   "expected": 3.67,
+   "start": 1017.53,
+   "end": 1020.93
+  },
+  {
+   "line": 195,
+   "text": "Hasta pronto.",
+   "voStart": 1021.05,
+   "voEnd": 1021.55,
+   "expected": 1.32,
+   "start": 1020.93,
+   "end": 1021.76
+  }
+ ]
+}

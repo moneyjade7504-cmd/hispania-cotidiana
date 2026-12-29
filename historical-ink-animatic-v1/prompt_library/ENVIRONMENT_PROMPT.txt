@@ -1,0 +1,14 @@
+Create a historically grounded 2D hand-drawn ink animatic background.
+
+Environment ID: [ID]
+Location: [Location]
+Period/year: [Period]
+Interior/exterior: [Type]
+Architecture/terrain: [Details]
+Materials: [Materials]
+Time/weather: [Time/weather]
+Mood: [Mood]
+Fixed props: [Props]
+Camera: [Shot and angle]
+
+Use organic charcoal ink outlines, restrained grayscale, selective muted sepia/indigo accents, subtle paper grain and minimal flat shading. Historically appropriate and visually readable. Separate sky/distant background, midground and foreground for parallax. Leave room for characters. Landscape 16:9, no text, no watermark.

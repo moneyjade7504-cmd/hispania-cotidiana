@@ -1,0 +1,1598 @@
+{
+ "total": 785.5,
+ "lines": [
+  {
+   "line": 1,
+   "text": "Invierno, en la Galia, en tierras de la actual Bélgica.",
+   "voStart": 0.06,
+   "voEnd": 3.46,
+   "expected": 3.67,
+   "start": 0.0,
+   "end": 3.92
+  },
+  {
+   "line": 2,
+   "text": "Es de noche.",
+   "voStart": 4.04,
+   "voEnd": 4.58,
+   "expected": 1.19,
+   "start": 3.92,
+   "end": 5.11
+  },
+  {
+   "line": 3,
+   "text": "Miles de guerreros nervios rodean un campamento romano en el que se refugia una sola legión.",
+   "voStart": 5.23,
+   "voEnd": 10.38,
+   "expected": 4.81,
+   "start": 5.11,
+   "end": 11.01
+  },
+  {
+   "line": 4,
+   "text": "Han llegado de repente.",
+   "voStart": 11.13,
+   "voEnd": 12.15,
+   "expected": 1.73,
+   "start": 11.01,
+   "end": 12.7
+  },
+  {
+   "line": 5,
+   "text": "Los romanos están solos, lejos de cualquier ayuda.",
+   "voStart": 12.82,
+   "voEnd": 15.77,
+   "expected": 3.24,
+   "start": 12.7,
+   "end": 16.33
+  },
+  {
+   "line": 6,
+   "text": "Y sin embargo, esa misma noche, dentro del campamento, nadie duerme.",
+   "voStart": 16.45,
+   "voEnd": 21.15,
+   "expected": 4.59,
+   "start": 16.33,
+   "end": 21.75
+  },
+  {
+   "line": 7,
+   "text": "Los legionarios cortan madera, levantan parapetos y construyen torres.",
+   "voStart": 21.87,
+   "voEnd": 25.83,
+   "expected": 4.27,
+   "start": 21.75,
+   "end": 26.38
+  },
+  {
+   "line": 8,
+   "text": "Al amanecer, los atacantes ven algo que no esperaban: según Julio César, en una sola noche los romanos han levantado hasta ciento veinte torres.",
+   "voStart": 26.5,
+   "voEnd": 36.12,
+   "expected": 7.99,
+   "start": 26.38,
+   "end": 36.76
+  },
+  {
+   "line": 9,
+   "text": "Aquel asedio duraría días.",
+   "voStart": 36.88,
+   "voEnd": 38.52,
+   "expected": 1.89,
+   "start": 36.76,
+   "end": 38.81
+  },
+  {
+   "line": 10,
+   "text": "Habría fuego, heridos y hambre.",
+   "voStart": 38.93,
+   "voEnd": 41.18,
+   "expected": 2.38,
+   "start": 38.81,
+   "end": 41.64
+  },
+  {
+   "line": 11,
+   "text": "Pero el campamento no caería.",
+   "voStart": 41.76,
+   "voEnd": 43.38,
+   "expected": 2.0,
+   "start": 41.64,
+   "end": 44.17
+  },
+  {
+   "line": 12,
+   "text": "Durante siglos, muchos pueblos pensaron lo mismo: si no podemos vencer a los romanos en campo abierto, les atacaremos de noche, mientras duermen.",
+   "voStart": 44.29,
+   "voEnd": 52.48,
+   "expected": 8.37,
+   "start": 44.17,
+   "end": 53.31
+  },
+  {
+   "line": 13,
+   "text": "Hoy te voy a contar por qué esa idea, que parecía tan lógica, era en realidad una trampa mortal.",
+   "voStart": 53.43,
+   "voEnd": 59.08,
+   "expected": 5.4,
+   "start": 53.31,
+   "end": 60.12
+  },
+  {
+   "line": 14,
+   "text": "Pongámonos primero en el lugar de los enemigos de Roma.",
+   "voStart": 60.24,
+   "voEnd": 62.82,
+   "expected": 3.13,
+   "start": 60.12,
+   "end": 63.23
+  },
+  {
+   "line": 15,
+   "text": "Frente a una legión formada, con sus escudos y sus filas ordenadas, tenían pocas posibilidades.",
+   "voStart": 63.35,
+   "voEnd": 68.99,
+   "expected": 5.56,
+   "start": 63.23,
+   "end": 69.57
+  },
+  {
+   "line": 16,
+   "text": "Pero por la noche todo parecía distinto.",
+   "voStart": 69.69,
+   "voEnd": 72.11,
+   "expected": 2.48,
+   "start": 69.57,
+   "end": 72.6
+  },
+  {
+   "line": 17,
+   "text": "De noche, los soldados duermen.",
+   "voStart": 72.72,
+   "voEnd": 74.39,
+   "expected": 2.38,
+   "start": 72.6,
+   "end": 74.75
+  },
+  {
+   "line": 18,
+   "text": "Se han quitado la armadura.",
+   "voStart": 74.87,
+   "voEnd": 75.94,
+   "expected": 1.89,
+   "start": 74.75,
+   "end": 76.26
+  },
+  {
+   "line": 19,
+   "text": "No ven bien.",
+   "voStart": 76.38,
+   "voEnd": 76.94,
+   "expected": 1.19,
+   "start": 76.26,
+   "end": 77.38
+  },
+  {
+   "line": 20,
+   "text": "No saben de dónde viene el ataque.",
+   "voStart": 77.5,
+   "voEnd": 79.05,
+   "expected": 2.16,
+   "start": 77.38,
+   "end": 79.54
+  },
+  {
+   "line": 21,
+   "text": "Un grito, un incendio, y el pánico puede hacer el resto.",
+   "voStart": 79.66,
+   "voEnd": 83.1,
+   "expected": 3.67,
+   "start": 79.54,
+   "end": 83.75
+  },
+  {
+   "line": 22,
+   "text": "En la historia de la guerra, muchas batallas se ganaron así.",
+   "voStart": 83.87,
+   "voEnd": 86.52,
+   "expected": 3.62,
+   "start": 83.75,
+   "end": 87.18
+  },
+  {
+   "line": 23,
+   "text": "El problema es que los romanos lo sabían perfectamente.",
+   "voStart": 87.3,
+   "voEnd": 90.41,
+   "expected": 3.19,
+   "start": 87.18,
+   "end": 90.86
+  },
+  {
+   "line": 24,
+   "text": "Y habían diseñado su forma de acampar precisamente para eso.",
+   "voStart": 90.98,
+   "voEnd": 94.12,
+   "expected": 3.4,
+   "start": 90.86,
+   "end": 94.98
+  },
+  {
+   "line": 25,
+   "text": "Antes de seguir, una cosa.",
+   "voStart": 95.1,
+   "voEnd": 96.48,
+   "expected": 2.11,
+   "start": 94.98,
+   "end": 96.85
+  },
+  {
+   "line": 26,
+   "text": "En Hispania Cotidiana contamos la historia de forma sencilla y siempre con fuentes reales, en este caso, los propios autores antiguos.",
+   "voStart": 96.97,
+   "voEnd": 103.77,
+   "expected": 7.35,
+   "start": 96.85,
+   "end": 104.11
+  },
+  {
+   "line": 27,
+   "text": "Si te gustan estas historias, suscríbete al canal y activa la campanita.",
+   "voStart": 104.23,
+   "voEnd": 107.49,
+   "expected": 4.21,
+   "start": 104.11,
+   "end": 107.69
+  },
+  {
+   "line": 28,
+   "text": "Es gratis, y nos ayuda muchísimo a seguir haciendo vídeos como este.",
+   "voStart": 107.81,
+   "voEnd": 111.24,
+   "expected": 4.0,
+   "start": 107.69,
+   "end": 111.71
+  },
+  {
+   "line": 29,
+   "text": "Y ahora, vamos a entrar en un campamento romano.",
+   "voStart": 111.83,
+   "voEnd": 114.44,
+   "expected": 3.08,
+   "start": 111.71,
+   "end": 114.8
+  },
+  {
+   "line": 30,
+   "text": "Uno de los mejores testigos que tenemos es Flavio Josefo, un historiador judío que combatió contra Roma en el siglo primero y después vivió entre los romanos.",
+   "voStart": 114.92,
+   "voEnd": 123.74,
+   "expected": 8.05,
+   "start": 114.8,
+   "end": 124.32
+  },
+  {
+   "line": 31,
+   "text": "Josefo quedó impresionado por algo muy concreto: los romanos no empezaban a luchar hasta haber amurallado su campamento.",
+   "voStart": 124.44,
+   "voEnd": 131.76,
+   "expected": 6.48,
+   "start": 124.32,
+   "end": 132.25
+  },
+  {
+   "line": 32,
+   "text": "Y no lo construían de cualquier manera.",
+   "voStart": 132.37,
+   "voEnd": 133.93,
+   "expected": 2.43,
+   "start": 132.25,
+   "end": 134.35
+  },
+  {
+   "line": 33,
+   "text": "Si el terreno era irregular, primero lo allanaban.",
+   "voStart": 134.47,
+   "voEnd": 136.99,
+   "expected": 3.24,
+   "start": 134.35,
+   "end": 137.49
+  },
+  {
+   "line": 34,
+   "text": "El campamento era un cuadrado medido con precisión, con cuatro puertas, torres a la misma distancia unas de otras, y alrededor, cuando hacía falta, un foso de unos cuatro codos de profundidad.",
+   "voStart": 137.61,
+   "voEnd": 148.79,
+   "expected": 10.7,
+   "start": 137.49,
+   "end": 149.19
+  },
+  {
+   "line": 35,
+   "text": "Es decir, casi dos metros.",
+   "voStart": 149.31,
+   "voEnd": 151.1,
+   "expected": 2.11,
+   "start": 149.19,
+   "end": 151.67
+  },
+  {
+   "line": 36,
+   "text": "Lo más asombroso era la rapidez.",
+   "voStart": 151.79,
+   "voEnd": 153.88,
+   "expected": 2.11,
+   "start": 151.67,
+   "end": 154.38
+  },
+  {
+   "line": 37,
+   "text": "Según Josefo, el campamento se levantaba antes de lo que uno podría imaginar, gracias al número y a la habilidad de los trabajadores.",
+   "voStart": 154.5,
+   "voEnd": 161.79,
+   "expected": 7.18,
+   "start": 154.38,
+   "end": 162.34
+  },
+  {
+   "line": 38,
+   "text": "Cada unidad sabía qué tramo del foso y de la empalizada le tocaba.",
+   "voStart": 162.46,
+   "voEnd": 165.97,
+   "expected": 3.57,
+   "start": 162.34,
+   "end": 166.34
+  },
+  {
+   "line": 39,
+   "text": "Y al terminar, decía Josefo, aquello parecía una ciudad construida de repente.",
+   "voStart": 166.46,
+   "voEnd": 171.19,
+   "expected": 4.81,
+   "start": 166.34,
+   "end": 171.58
+  },
+  {
+   "line": 40,
+   "text": "Piénsalo bien: cada noche, después de marchar todo el día, el ejército romano construía una pequeña fortaleza.",
+   "voStart": 171.7,
+   "voEnd": 178.73,
+   "expected": 6.54,
+   "start": 171.58,
+   "end": 179.1
+  },
+  {
+   "line": 41,
+   "text": "Y al día siguiente, la abandonaba para construir otra.",
+   "voStart": 179.22,
+   "voEnd": 182.14,
+   "expected": 3.4,
+   "start": 179.1,
+   "end": 183.0
+  },
+  {
+   "line": 42,
+   "text": "Hay otro detalle que parece pequeño, pero que en una noche de ataque era decisivo.",
+   "voStart": 183.12,
+   "voEnd": 187.61,
+   "expected": 4.59,
+   "start": 183.0,
+   "end": 188.12
+  },
+  {
+   "line": 43,
+   "text": "El historiador griego Polibio, que vivió en el siglo segundo antes de Cristo y conoció de cerca al ejército romano, explica que el campamento se trazaba siempre igual.",
+   "voStart": 188.24,
+   "voEnd": 197.54,
+   "expected": 8.75,
+   "start": 188.12,
+   "end": 197.95
+  },
+  {
+   "line": 44,
+   "text": "Las mismas calles, en el mismo orden, con cada unidad en su sitio.",
+   "voStart": 198.07,
+   "voEnd": 202.05,
+   "expected": 4.11,
+   "start": 197.95,
+   "end": 202.51
+  },
+  {
+   "line": 45,
+   "text": "Por eso cada soldado sabía exactamente dónde estaba su tienda, aunque el campamento estuviera en un lugar completamente nuevo.",
+   "voStart": 202.63,
+   "voEnd": 209.52,
+   "expected": 6.75,
+   "start": 202.51,
+   "end": 210.0
+  },
+  {
+   "line": 46,
+   "text": "Polibio dice que, con sus calles bien ordenadas, el campamento parecía una ciudad.",
+   "voStart": 210.12,
+   "voEnd": 215.1,
+   "expected": 4.97,
+   "start": 210.0,
+   "end": 216.09
+  },
+  {
+   "line": 47,
+   "text": "Ahora imagina el ataque.",
+   "voStart": 216.21,
+   "voEnd": 217.41,
+   "expected": 1.78,
+   "start": 216.09,
+   "end": 217.78
+  },
+  {
+   "line": 48,
+   "text": "Es noche cerrada.",
+   "voStart": 217.9,
+   "voEnd": 218.84,
+   "expected": 1.46,
+   "start": 217.78,
+   "end": 219.09
+  },
+  {
+   "line": 49,
+   "text": "Suenan gritos en la muralla.",
+   "voStart": 219.21,
+   "voEnd": 220.57,
+   "expected": 1.94,
+   "start": 219.09,
+   "end": 220.84
+  },
+  {
+   "line": 50,
+   "text": "Un ejército desorganizado se pisaría, se perdería y caería en el caos.",
+   "voStart": 220.96,
+   "voEnd": 225.62,
+   "expected": 4.11,
+   "start": 220.84,
+   "end": 225.92
+  },
+  {
+   "line": 51,
+   "text": "Pero un legionario romano no necesitaba ver: sabía dónde estaba su unidad, dónde estaba su puesto y por qué calle tenía que correr.",
+   "voStart": 226.04,
+   "voEnd": 233.77,
+   "expected": 7.08,
+   "start": 225.92,
+   "end": 234.3
+  },
+  {
+   "line": 52,
+   "text": "Y aquí viene uno de los secretos mejor pensados del campamento romano.",
+   "voStart": 234.42,
+   "voEnd": 238.14,
+   "expected": 3.84,
+   "start": 234.3,
+   "end": 238.5
+  },
+  {
+   "line": 53,
+   "text": "Entre las tiendas y la muralla, los romanos dejaban un gran espacio vacío: unos doscientos pies, es decir, unos sesenta metros.",
+   "voStart": 238.62,
+   "voEnd": 246.5,
+   "expected": 7.51,
+   "start": 238.5,
+   "end": 246.87
+  },
+  {
+   "line": 54,
+   "text": "Polibio explica para qué servía.",
+   "voStart": 246.99,
+   "voEnd": 248.61,
+   "expected": 2.16,
+   "start": 246.87,
+   "end": 249.01
+  },
+  {
+   "line": 55,
+   "text": "Permitía que las tropas salieran sin amontonarse.",
+   "voStart": 249.13,
+   "voEnd": 251.47,
+   "expected": 2.97,
+   "start": 249.01,
+   "end": 251.78
+  },
+  {
+   "line": 56,
+   "text": "Servía para guardar el ganado y el botín.",
+   "voStart": 251.9,
+   "voEnd": 254.04,
+   "expected": 2.48,
+   "start": 251.78,
+   "end": 254.37
+  },
+  {
+   "line": 57,
+   "text": "Y, sobre todo, en caso de ataque nocturno, mantenía las tiendas lejos del fuego y de la mayoría de los proyectiles enemigos.",
+   "voStart": 254.49,
+   "voEnd": 262.22,
+   "expected": 7.02,
+   "start": 254.37,
+   "end": 262.5
+  },
+  {
+   "line": 58,
+   "text": "Es decir: si un enemigo llegaba de noche y lanzaba flechas o antorchas por encima de la empalizada, la mayoría caería en ese espacio vacío, y no sobre los soldados dormidos.",
+   "voStart": 262.62,
+   "voEnd": 271.88,
+   "expected": 9.18,
+   "start": 262.5,
+   "end": 272.4
+  },
+  {
+   "line": 59,
+   "text": "Pero las murallas solas no bastan.",
+   "voStart": 272.52,
+   "voEnd": 274.18,
+   "expected": 2.21,
+   "start": 272.4,
+   "end": 274.5
+  },
+  {
+   "line": 60,
+   "text": "Hace falta alguien que vigile.",
+   "voStart": 274.62,
+   "voEnd": 276.14,
+   "expected": 2.05,
+   "start": 274.5,
+   "end": 276.52
+  },
+  {
+   "line": 61,
+   "text": "Polibio describe un sistema de guardia muy completo.",
+   "voStart": 276.64,
+   "voEnd": 279.36,
+   "expected": 3.08,
+   "start": 276.52,
+   "end": 279.73
+  },
+  {
+   "line": 62,
+   "text": "Los soldados más jóvenes y ligeros vigilaban la empalizada, con diez hombres en cada entrada.",
+   "voStart": 279.85,
+   "voEnd": 285.07,
+   "expected": 5.19,
+   "start": 279.73,
+   "end": 285.61
+  },
+  {
+   "line": 63,
+   "text": "Había guardias junto a las tiendas de los oficiales y del cónsul.",
+   "voStart": 285.73,
+   "voEnd": 288.78,
+   "expected": 3.57,
+   "start": 285.61,
+   "end": 289.35
+  },
+  {
+   "line": 64,
+   "text": "Y la noche se dividía en turnos.",
+   "voStart": 289.47,
+   "voEnd": 291.47,
+   "expected": 2.05,
+   "start": 289.35,
+   "end": 291.93
+  },
+  {
+   "line": 65,
+   "text": "El comienzo de cada turno se anunciaba con una trompeta.",
+   "voStart": 292.05,
+   "voEnd": 294.94,
+   "expected": 3.19,
+   "start": 291.93,
+   "end": 295.53
+  },
+  {
+   "line": 66,
+   "text": "Además, había una contraseña.",
+   "voStart": 295.65,
+   "voEnd": 297.61,
+   "expected": 2.32,
+   "start": 295.53,
+   "end": 298.21
+  },
+  {
+   "line": 67,
+   "text": "Cada noche se escribía en una tablilla de madera, la tésera, que pasaba de unidad en unidad.",
+   "voStart": 298.33,
+   "voEnd": 303.94,
+   "expected": 5.29,
+   "start": 298.21,
+   "end": 304.46
+  },
+  {
+   "line": 68,
+   "text": "Y el tribuno comprobaba que todas las tablillas volvían a sus manos.",
+   "voStart": 304.58,
+   "voEnd": 308.23,
+   "expected": 3.73,
+   "start": 304.46,
+   "end": 308.7
+  },
+  {
+   "line": 69,
+   "text": "Si faltaba una, se sabía exactamente en qué puesto se había detenido.",
+   "voStart": 308.82,
+   "voEnd": 313.37,
+   "expected": 4.05,
+   "start": 308.7,
+   "end": 314.22
+  },
+  {
+   "line": 70,
+   "text": "Un autor romano muy posterior, Vegecio, explica por qué se dividía la noche en turnos: porque era imposible que un hombre se mantuviera despierto y atento durante toda la noche.",
+   "voStart": 314.34,
+   "voEnd": 325.32,
+   "expected": 9.45,
+   "start": 314.22,
+   "end": 326.32
+  },
+  {
+   "line": 71,
+   "text": "Y a los vigilantes también se les vigilaba.",
+   "voStart": 326.44,
+   "voEnd": 328.88,
+   "expected": 2.59,
+   "start": 326.32,
+   "end": 329.42
+  },
+  {
+   "line": 72,
+   "text": "Cada noche, varios jinetes recibían la orden de hacer la ronda.",
+   "voStart": 329.54,
+   "voEnd": 332.98,
+   "expected": 3.78,
+   "start": 329.42,
+   "end": 333.43
+  },
+  {
+   "line": 73,
+   "text": "Llevaban unas fichas y recorrían cada uno de los puestos de guardia.",
+   "voStart": 333.55,
+   "voEnd": 337.13,
+   "expected": 3.73,
+   "start": 333.43,
+   "end": 337.46
+  },
+  {
+   "line": 74,
+   "text": "En cada puesto, el centinela debía estar despierto y en su lugar.",
+   "voStart": 337.58,
+   "voEnd": 341.25,
+   "expected": 3.84,
+   "start": 337.46,
+   "end": 341.67
+  },
+  {
+   "line": 75,
+   "text": "Si lo encontraban dormido o ausente, el jinete llamaba a testigos y se marchaba.",
+   "voStart": 341.79,
+   "voEnd": 346.31,
+   "expected": 4.54,
+   "start": 341.67,
+   "end": 346.98
+  },
+  {
+   "line": 76,
+   "text": "Al amanecer, los jinetes entregaban sus fichas.",
+   "voStart": 347.1,
+   "voEnd": 349.64,
+   "expected": 3.13,
+   "start": 346.98,
+   "end": 349.99
+  },
+  {
+   "line": 77,
+   "text": "Si faltaba alguna, se investigaba qué había pasado en ese puesto.",
+   "voStart": 350.11,
+   "voEnd": 353.47,
+   "expected": 3.89,
+   "start": 349.99,
+   "end": 353.81
+  },
+  {
+   "line": 78,
+   "text": "Nadie podía decir \"yo no estaba\".",
+   "voStart": 353.93,
+   "voEnd": 356.12,
+   "expected": 2.05,
+   "start": 353.81,
+   "end": 356.97
+  },
+  {
+   "line": 79,
+   "text": "¿Y qué pasaba con un centinela que se dormía?",
+   "voStart": 357.09,
+   "voEnd": 359.53,
+   "expected": 2.59,
+   "start": 356.97,
+   "end": 360.32
+  },
+  {
+   "line": 80,
+   "text": "Aquí está la parte más dura.",
+   "voStart": 360.44,
+   "voEnd": 362.0,
+   "expected": 1.89,
+   "start": 360.32,
+   "end": 362.55
+  },
+  {
+   "line": 81,
+   "text": "Según Polibio, los tribunos lo juzgaban en consejo de guerra.",
+   "voStart": 362.67,
+   "voEnd": 365.93,
+   "expected": 3.73,
+   "start": 362.55,
+   "end": 366.46
+  },
+  {
+   "line": 82,
+   "text": "Si era declarado culpable, sufría el castigo llamado fustuario.",
+   "voStart": 366.58,
+   "voEnd": 370.33,
+   "expected": 3.89,
+   "start": 366.46,
+   "end": 370.87
+  },
+  {
+   "line": 83,
+   "text": "El tribuno le tocaba ligeramente con un palo.",
+   "voStart": 370.99,
+   "voEnd": 373.55,
+   "expected": 2.7,
+   "start": 370.87,
+   "end": 374.16
+  },
+  {
+   "line": 84,
+   "text": "Y a esa señal, todos los soldados del campamento caían sobre él con palos y piedras.",
+   "voStart": 374.28,
+   "voEnd": 379.4,
+   "expected": 4.65,
+   "start": 374.16,
+   "end": 379.9
+  },
+  {
+   "line": 85,
+   "text": "Muchas veces moría allí mismo.",
+   "voStart": 380.02,
+   "voEnd": 381.89,
+   "expected": 2.05,
+   "start": 379.9,
+   "end": 382.49
+  },
+  {
+   "line": 86,
+   "text": "Y si sobrevivía, su vida estaba destrozada: no podía volver a su tierra, y nadie de su familia se atrevía a recibirlo en casa.",
+   "voStart": 382.61,
+   "voEnd": 390.36,
+   "expected": 7.02,
+   "start": 382.49,
+   "end": 391.19
+  },
+  {
+   "line": 87,
+   "text": "El castigo no se limitaba al centinela.",
+   "voStart": 391.31,
+   "voEnd": 393.34,
+   "expected": 2.43,
+   "start": 391.19,
+   "end": 393.85
+  },
+  {
+   "line": 88,
+   "text": "Si el oficial encargado no había dado las órdenes a tiempo, también era castigado.",
+   "voStart": 393.97,
+   "voEnd": 398.3,
+   "expected": 4.65,
+   "start": 393.85,
+   "end": 398.6
+  },
+  {
+   "line": 89,
+   "text": "El mensaje era muy claro.",
+   "voStart": 398.72,
+   "voEnd": 400.3,
+   "expected": 1.78,
+   "start": 398.6,
+   "end": 400.66
+  },
+  {
+   "line": 90,
+   "text": "En un campamento romano, dormirse de guardia no era un descuido.",
+   "voStart": 400.78,
+   "voEnd": 404.38,
+   "expected": 3.84,
+   "start": 400.66,
+   "end": 404.73
+  },
+  {
+   "line": 91,
+   "text": "Era poner en peligro la vida de todos.",
+   "voStart": 404.85,
+   "voEnd": 406.91,
+   "expected": 2.32,
+   "start": 404.73,
+   "end": 407.3
+  },
+  {
+   "line": 92,
+   "text": "Y todos participaban en el castigo.",
+   "voStart": 407.42,
+   "voEnd": 409.47,
+   "expected": 2.27,
+   "start": 407.3,
+   "end": 410.23
+  },
+  {
+   "line": 93,
+   "text": "Ahora bien, los romanos no eran máquinas.",
+   "voStart": 410.35,
+   "voEnd": 412.72,
+   "expected": 2.81,
+   "start": 410.23,
+   "end": 412.95
+  },
+  {
+   "line": 94,
+   "text": "También tenían miedo.",
+   "voStart": 413.07,
+   "voEnd": 414.13,
+   "expected": 1.67,
+   "start": 412.95,
+   "end": 414.48
+  },
+  {
+   "line": 95,
+   "text": "Y el historiador Tácito cuenta una historia que lo demuestra.",
+   "voStart": 414.6,
+   "voEnd": 417.27,
+   "expected": 3.46,
+   "start": 414.48,
+   "end": 418.17
+  },
+  {
+   "line": 96,
+   "text": "Año 15 después de Cristo, en Germania.",
+   "voStart": 418.29,
+   "voEnd": 420.63,
+   "expected": 3.3,
+   "start": 418.17,
+   "end": 421.06
+  },
+  {
+   "line": 97,
+   "text": "Un general veterano, Aulo Cecina, que llevaba cuarenta años de servicio, regresa hacia el Rin con sus legiones.",
+   "voStart": 421.18,
+   "voEnd": 427.44,
+   "expected": 6.54,
+   "start": 421.06,
+   "end": 427.87
+  },
+  {
+   "line": 98,
+   "text": "Le persigue Arminio, el jefe germano que pocos años antes había aniquilado tres legiones en el bosque de Teutoburgo.",
+   "voStart": 427.99,
+   "voEnd": 434.28,
+   "expected": 6.21,
+   "start": 427.87,
+   "end": 435.0
+  },
+  {
+   "line": 99,
+   "text": "Tras un día terrible en una zona de pantanos, los romanos montan el campamento como pueden.",
+   "voStart": 435.12,
+   "voEnd": 439.61,
+   "expected": 5.02,
+   "start": 435.0,
+   "end": 440.31
+  },
+  {
+   "line": 100,
+   "text": "De noche, un caballo se suelta, corre asustado entre las tiendas y derriba a varios hombres.",
+   "voStart": 440.43,
+   "voEnd": 445.36,
+   "expected": 5.35,
+   "start": 440.31,
+   "end": 445.76
+  },
+  {
+   "line": 101,
+   "text": "Alguien grita que los germanos han entrado.",
+   "voStart": 445.88,
+   "voEnd": 447.76,
+   "expected": 2.65,
+   "start": 445.76,
+   "end": 448.12
+  },
+  {
+   "line": 102,
+   "text": "Y cunde el pánico: los soldados corren hacia las puertas para huir.",
+   "voStart": 448.24,
+   "voEnd": 451.76,
+   "expected": 3.94,
+   "start": 448.12,
+   "end": 452.05
+  },
+  {
+   "line": 103,
+   "text": "Entonces Cecina hace algo extraordinario: se tumba en el suelo, atravesado en la puerta.",
+   "voStart": 452.17,
+   "voEnd": 457.71,
+   "expected": 5.24,
+   "start": 452.05,
+   "end": 458.09
+  },
+  {
+   "line": 104,
+   "text": "Si quieren huir, tendrán que pasar por encima de su general.",
+   "voStart": 458.21,
+   "voEnd": 461.35,
+   "expected": 3.62,
+   "start": 458.09,
+   "end": 462.28
+  },
+  {
+   "line": 105,
+   "text": "Los soldados se detienen.",
+   "voStart": 462.4,
+   "voEnd": 463.48,
+   "expected": 1.84,
+   "start": 462.28,
+   "end": 464.03
+  },
+  {
+   "line": 106,
+   "text": "Los oficiales les explican que ha sido una falsa alarma.",
+   "voStart": 464.15,
+   "voEnd": 466.69,
+   "expected": 3.19,
+   "start": 464.03,
+   "end": 467.09
+  },
+  {
+   "line": 107,
+   "text": "Y el orden vuelve.",
+   "voStart": 467.21,
+   "voEnd": 468.17,
+   "expected": 1.46,
+   "start": 467.09,
+   "end": 468.67
+  },
+  {
+   "line": 108,
+   "text": "Pero lo más interesante viene después.",
+   "voStart": 468.79,
+   "voEnd": 471.0,
+   "expected": 2.43,
+   "start": 468.67,
+   "end": 471.41
+  },
+  {
+   "line": 109,
+   "text": "Cecina reúne a sus hombres y les da una orden muy clara: quedarse dentro de la muralla hasta que el enemigo ataque, y entonces salir con todo.",
+   "voStart": 471.53,
+   "voEnd": 480.22,
+   "expected": 7.45,
+   "start": 471.41,
+   "end": 480.64
+  },
+  {
+   "line": 110,
+   "text": "La única salvación, les dice, está en la espada.",
+   "voStart": 480.76,
+   "voEnd": 483.62,
+   "expected": 3.35,
+   "start": 480.64,
+   "end": 484.37
+  },
+  {
+   "line": 111,
+   "text": "Mientras tanto, en el campo germano, los jefes discuten.",
+   "voStart": 484.49,
+   "voEnd": 487.42,
+   "expected": 3.78,
+   "start": 484.37,
+   "end": 487.96
+  },
+  {
+   "line": 112,
+   "text": "Arminio quiere dejar que los romanos salgan y atraparlos de nuevo en los pantanos.",
+   "voStart": 488.08,
+   "voEnd": 492.01,
+   "expected": 4.38,
+   "start": 487.96,
+   "end": 492.37
+  },
+  {
+   "line": 113,
+   "text": "Pero su tío, Inguiomero, prefiere algo más directo: asaltar el campamento.",
+   "voStart": 492.49,
+   "voEnd": 497.07,
+   "expected": 4.92,
+   "start": 492.37,
+   "end": 497.39
+  },
+  {
+   "line": 114,
+   "text": "Dice que será fácil.",
+   "voStart": 497.51,
+   "voEnd": 498.39,
+   "expected": 1.57,
+   "start": 497.39,
+   "end": 499.31
+  },
+  {
+   "line": 115,
+   "text": "Al amanecer, los germanos se lanzan contra la empalizada.",
+   "voStart": 499.43,
+   "voEnd": 502.34,
+   "expected": 3.57,
+   "start": 499.31,
+   "end": 502.68
+  },
+  {
+   "line": 116,
+   "text": "Empiezan a rellenar los fosos para trepar.",
+   "voStart": 502.8,
+   "voEnd": 504.86,
+   "expected": 2.59,
+   "start": 502.68,
+   "end": 505.26
+  },
+  {
+   "line": 117,
+   "text": "Y justo entonces suena la señal.",
+   "voStart": 505.38,
+   "voEnd": 507.45,
+   "expected": 2.11,
+   "start": 505.26,
+   "end": 507.85
+  },
+  {
+   "line": 118,
+   "text": "Las trompetas llaman a las armas, y los romanos se lanzan sobre la retaguardia de los germanos.",
+   "voStart": 507.97,
+   "voEnd": 513.15,
+   "expected": 5.19,
+   "start": 507.85,
+   "end": 513.64
+  },
+  {
+   "line": 119,
+   "text": "Los atacantes, metidos en los fosos y pegados a la muralla, no pueden maniobrar.",
+   "voStart": 513.76,
+   "voEnd": 518.59,
+   "expected": 4.81,
+   "start": 513.64,
+   "end": 519.0
+  },
+  {
+   "line": 120,
+   "text": "La derrota es total.",
+   "voStart": 519.12,
+   "voEnd": 520.59,
+   "expected": 1.57,
+   "start": 519.0,
+   "end": 521.32
+  },
+  {
+   "line": 121,
+   "text": "Arminio escapa ileso.",
+   "voStart": 521.44,
+   "voEnd": 522.79,
+   "expected": 1.67,
+   "start": 521.32,
+   "end": 523.18
+  },
+  {
+   "line": 122,
+   "text": "Inguiomero, el que quería asaltar el campamento, sale gravemente herido.",
+   "voStart": 523.3,
+   "voEnd": 527.36,
+   "expected": 4.59,
+   "start": 523.18,
+   "end": 527.95
+  },
+  {
+   "line": 123,
+   "text": "Esa es la trampa: el campamento no solo te para.",
+   "voStart": 528.07,
+   "voEnd": 531.25,
+   "expected": 3.02,
+   "start": 527.95,
+   "end": 531.67
+  },
+  {
+   "line": 124,
+   "text": "Te atrapa contra su muralla.",
+   "voStart": 531.79,
+   "voEnd": 533.29,
+   "expected": 1.94,
+   "start": 531.67,
+   "end": 534.43
+  },
+  {
+   "line": 125,
+   "text": "Volvamos ahora al principio, a aquella legión rodeada en la Galia.",
+   "voStart": 534.55,
+   "voEnd": 537.96,
+   "expected": 3.94,
+   "start": 534.43,
+   "end": 538.53
+  },
+  {
+   "line": 126,
+   "text": "La mandaba un legado de César llamado Quinto Cicerón, y la historia la cuenta el propio Julio César.",
+   "voStart": 538.65,
+   "voEnd": 544.04,
+   "expected": 5.4,
+   "start": 538.53,
+   "end": 545.04
+  },
+  {
+   "line": 127,
+   "text": "Los nervios y sus aliados atacaron por sorpresa su campamento de invierno.",
+   "voStart": 545.16,
+   "voEnd": 548.98,
+   "expected": 4.05,
+   "start": 545.04,
+   "end": 549.4
+  },
+  {
+   "line": 128,
+   "text": "Ofrecieron a Cicerón una salida pactada.",
+   "voStart": 549.52,
+   "voEnd": 551.65,
+   "expected": 2.54,
+   "start": 549.4,
+   "end": 552.13
+  },
+  {
+   "line": 129,
+   "text": "Su respuesta fue que no era costumbre del pueblo romano aceptar condiciones de un enemigo armado.",
+   "voStart": 552.25,
+   "voEnd": 557.38,
+   "expected": 5.08,
+   "start": 552.13,
+   "end": 557.83
+  },
+  {
+   "line": 130,
+   "text": "Los galos aprendieron rápido.",
+   "voStart": 557.95,
+   "voEnd": 559.71,
+   "expected": 2.05,
+   "start": 557.83,
+   "end": 560.02
+  },
+  {
+   "line": 131,
+   "text": "Gracias a unos prisioneros romanos, construyeron su propia muralla alrededor del campamento: una empalizada de once pies y un foso de trece, en un circuito de diez millas, en menos de tres horas.",
+   "voStart": 560.14,
+   "voEnd": 572.3,
+   "expected": 10.53,
+   "start": 560.02,
+   "end": 572.74
+  },
+  {
+   "line": 132,
+   "text": "Después levantaron torres de asedio.",
+   "voStart": 572.86,
+   "voEnd": 574.88,
+   "expected": 2.38,
+   "start": 572.74,
+   "end": 575.35
+  },
+  {
+   "line": 133,
+   "text": "El séptimo día lanzaron bolas de arcilla al rojo vivo y dardos encendidos sobre las cabañas de techo de paja del campamento.",
+   "voStart": 575.47,
+   "voEnd": 582.29,
+   "expected": 6.21,
+   "start": 575.35,
+   "end": 582.83
+  },
+  {
+   "line": 134,
+   "text": "Todo empezó a arder.",
+   "voStart": 582.95,
+   "voEnd": 584.32,
+   "expected": 1.57,
+   "start": 582.83,
+   "end": 584.86
+  },
+  {
+   "line": 135,
+   "text": "Y aun así, los legionarios no abandonaron la muralla.",
+   "voStart": 584.98,
+   "voEnd": 588.18,
+   "expected": 3.35,
+   "start": 584.86,
+   "end": 588.62
+  },
+  {
+   "line": 136,
+   "text": "Combatían mientras veían arder sus propias pertenencias.",
+   "voStart": 588.74,
+   "voEnd": 592.06,
+   "expected": 3.35,
+   "start": 588.62,
+   "end": 592.97
+  },
+  {
+   "line": 137,
+   "text": "César cuenta también la historia de dos centuriones rivales, Pulón y Voreno, que competían siempre por ser el más valiente.",
+   "voStart": 593.09,
+   "voEnd": 600.05,
+   "expected": 6.81,
+   "start": 592.97,
+   "end": 600.58
+  },
+  {
+   "line": 138,
+   "text": "En este asedio salieron a luchar, y cada uno acabó salvando la vida del otro.",
+   "voStart": 600.7,
+   "voEnd": 605.26,
+   "expected": 4.32,
+   "start": 600.58,
+   "end": 605.74
+  },
+  {
+   "line": 139,
+   "text": "Nadie pudo decir cuál de los dos era mejor.",
+   "voStart": 605.86,
+   "voEnd": 608.36,
+   "expected": 2.54,
+   "start": 605.74,
+   "end": 609.13
+  },
+  {
+   "line": 140,
+   "text": "Finalmente, un esclavo galo logró llevar un mensaje a César escondido en una jabalina.",
+   "voStart": 609.25,
+   "voEnd": 614.11,
+   "expected": 4.86,
+   "start": 609.13,
+   "end": 614.46
+  },
+  {
+   "line": 141,
+   "text": "César respondió con una carta escrita en letras griegas, atada a una lanza y lanzada dentro del campamento.",
+   "voStart": 614.58,
+   "voEnd": 620.88,
+   "expected": 5.78,
+   "start": 614.46,
+   "end": 621.43
+  },
+  {
+   "line": 142,
+   "text": "Se quedó clavada en una torre, y un soldado la encontró al tercer día.",
+   "voStart": 621.55,
+   "voEnd": 625.31,
+   "expected": 4.0,
+   "start": 621.43,
+   "end": 625.89
+  },
+  {
+   "line": 143,
+   "text": "Cicerón la leyó en voz alta: César estaba en camino.",
+   "voStart": 626.01,
+   "voEnd": 629.7,
+   "expected": 3.24,
+   "start": 625.89,
+   "end": 630.36
+  },
+  {
+   "line": 144,
+   "text": "Cuando los galos supieron que César llegaba, fueron a por él con unos sesenta mil hombres.",
+   "voStart": 630.48,
+   "voEnd": 635.12,
+   "expected": 4.97,
+   "start": 630.36,
+   "end": 635.53
+  },
+  {
+   "line": 145,
+   "text": "César tenía apenas siete mil.",
+   "voStart": 635.65,
+   "voEnd": 637.31,
+   "expected": 2.0,
+   "start": 635.53,
+   "end": 637.94
+  },
+  {
+   "line": 146,
+   "text": "Y decidió usar el campamento como cebo.",
+   "voStart": 638.06,
+   "voEnd": 640.05,
+   "expected": 2.43,
+   "start": 637.94,
+   "end": 640.57
+  },
+  {
+   "line": 147,
+   "text": "Construyó un campamento pequeño, con calles estrechas, para parecer todavía más débil.",
+   "voStart": 640.69,
+   "voEnd": 645.51,
+   "expected": 5.24,
+   "start": 640.57,
+   "end": 646.08
+  },
+  {
+   "line": 148,
+   "text": "Hizo que su caballería se retirara.",
+   "voStart": 646.2,
+   "voEnd": 647.86,
+   "expected": 2.27,
+   "start": 646.08,
+   "end": 648.27
+  },
+  {
+   "line": 149,
+   "text": "Mandó levantar la muralla y bloquear las puertas, fingiendo miedo.",
+   "voStart": 648.39,
+   "voEnd": 651.9,
+   "expected": 4.0,
+   "start": 648.27,
+   "end": 652.6
+  },
+  {
+   "line": 150,
+   "text": "Los galos cayeron en la trampa.",
+   "voStart": 652.72,
+   "voEnd": 654.4,
+   "expected": 2.05,
+   "start": 652.6,
+   "end": 654.8
+  },
+  {
+   "line": 151,
+   "text": "Se acercaron confiados, empezaron a arrancar la empalizada y a rellenar los fosos.",
+   "voStart": 654.92,
+   "voEnd": 659.27,
+   "expected": 4.7,
+   "start": 654.8,
+   "end": 659.76
+  },
+  {
+   "line": 152,
+   "text": "Y entonces César abrió todas las puertas a la vez.",
+   "voStart": 659.88,
+   "voEnd": 662.87,
+   "expected": 2.86,
+   "start": 659.76,
+   "end": 663.28
+  },
+  {
+   "line": 153,
+   "text": "Su infantería salió por todos lados, y su caballería persiguió a los que huían.",
+   "voStart": 663.4,
+   "voEnd": 667.68,
+   "expected": 4.48,
+   "start": 663.28,
+   "end": 668.21
+  },
+  {
+   "line": 154,
+   "text": "Según César, ninguno se detuvo a luchar.",
+   "voStart": 668.33,
+   "voEnd": 670.79,
+   "expected": 2.75,
+   "start": 668.21,
+   "end": 671.47
+  },
+  {
+   "line": 155,
+   "text": "Después llegó al campamento de Cicerón.",
+   "voStart": 671.59,
+   "voEnd": 673.64,
+   "expected": 2.48,
+   "start": 671.47,
+   "end": 674.01
+  },
+  {
+   "line": 156,
+   "text": "Y allí descubrió lo caro que había sido resistir: ni uno de cada diez soldados estaba sin herida.",
+   "voStart": 674.13,
+   "voEnd": 680.2,
+   "expected": 5.24,
+   "start": 674.01,
+   "end": 680.95
+  },
+  {
+   "line": 157,
+   "text": "Y hay una última historia, que demuestra todo esto al revés.",
+   "voStart": 681.07,
+   "voEnd": 684.15,
+   "expected": 3.62,
+   "start": 680.95,
+   "end": 684.65
+  },
+  {
+   "line": 158,
+   "text": "Ese mismo invierno, otros dos legados de César, Sabino y Cota, estaban en otro campamento.",
+   "voStart": 684.77,
+   "voEnd": 690.22,
+   "expected": 5.56,
+   "start": 684.65,
+   "end": 690.72
+  },
+  {
+   "line": 159,
+   "text": "Un jefe galo, Ambiórix, les convenció de que lo mejor era abandonarlo y marcharse, prometiéndoles paso libre.",
+   "voStart": 690.84,
+   "voEnd": 697.21,
+   "expected": 6.48,
+   "start": 690.72,
+   "end": 697.88
+  },
+  {
+   "line": 160,
+   "text": "Cota y otros oficiales se opusieron.",
+   "voStart": 698.0,
+   "voEnd": 699.89,
+   "expected": 2.32,
+   "start": 697.88,
+   "end": 700.35
+  },
+  {
+   "line": 161,
+   "text": "Pero Sabino insistió.",
+   "voStart": 700.47,
+   "voEnd": 701.76,
+   "expected": 1.67,
+   "start": 700.35,
+   "end": 702.43
+  },
+  {
+   "line": 162,
+   "text": "Al amanecer, las tropas salieron del campamento, cargadas con su equipaje.",
+   "voStart": 702.55,
+   "voEnd": 706.5,
+   "expected": 4.65,
+   "start": 702.43,
+   "end": 707.18
+  },
+  {
+   "line": 163,
+   "text": "En un bosque, los galos les tendieron una emboscada.",
+   "voStart": 707.3,
+   "voEnd": 709.99,
+   "expected": 3.3,
+   "start": 707.18,
+   "end": 710.5
+  },
+  {
+   "line": 164,
+   "text": "Sabino fue asesinado durante una negociación, Cota murió luchando, y casi todos sus hombres murieron.",
+   "voStart": 710.62,
+   "voEnd": 716.87,
+   "expected": 5.89,
+   "start": 710.5,
+   "end": 717.57
+  },
+  {
+   "line": 165,
+   "text": "Mientras estuvieron dentro del campamento, estaban a salvo.",
+   "voStart": 717.69,
+   "voEnd": 720.51,
+   "expected": 3.73,
+   "start": 717.57,
+   "end": 720.94
+  },
+  {
+   "line": 166,
+   "text": "Cuando salieron, estaban perdidos.",
+   "voStart": 721.06,
+   "voEnd": 723.01,
+   "expected": 2.59,
+   "start": 720.94,
+   "end": 723.87
+  },
+  {
+   "line": 167,
+   "text": "Así que, ¿por qué atacar un campamento romano de noche era una trampa mortal?",
+   "voStart": 723.99,
+   "voEnd": 728.37,
+   "expected": 4.32,
+   "start": 723.87,
+   "end": 729.07
+  },
+  {
+   "line": 168,
+   "text": "Porque detrás de la empalizada no había hombres dormidos y desprevenidos.",
+   "voStart": 729.19,
+   "voEnd": 732.93,
+   "expected": 4.05,
+   "start": 729.07,
+   "end": 733.25
+  },
+  {
+   "line": 169,
+   "text": "Había un foso, una muralla, un espacio vacío que detenía las flechas, centinelas que sabían lo que les esperaba si se dormían, rondas que comprobaban cada puesto, y miles de soldados que sabían exactamente dónde tenían que ir.",
+   "voStart": 733.37,
+   "voEnd": 747.84,
+   "expected": 12.21,
+   "start": 733.25,
+   "end": 748.25
+  },
+  {
+   "line": 170,
+   "text": "Y cuando el enemigo se metía en el foso, las puertas se abrían.",
+   "voStart": 748.37,
+   "voEnd": 751.42,
+   "expected": 3.67,
+   "start": 748.25,
+   "end": 751.99
+  },
+  {
+   "line": 171,
+   "text": "Josefo lo resumió con una frase famosa: para los romanos, los ejercicios eran batallas sin sangre, y las batallas, ejercicios con sangre.",
+   "voStart": 752.11,
+   "voEnd": 760.57,
+   "expected": 7.99,
+   "start": 751.99,
+   "end": 761.32
+  },
+  {
+   "line": 172,
+   "text": "Y ahora te pregunto: ¿conocías el castigo del fustuario?",
+   "voStart": 761.44,
+   "voEnd": 764.44,
+   "expected": 3.46,
+   "start": 761.32,
+   "end": 765.01
+  },
+  {
+   "line": 173,
+   "text": "¿Crees que hoy un ejército podría montar una fortaleza cada noche?",
+   "voStart": 765.13,
+   "voEnd": 768.48,
+   "expected": 3.62,
+   "start": 765.01,
+   "end": 769.07
+  },
+  {
+   "line": 174,
+   "text": "Te leo en los comentarios.",
+   "voStart": 769.19,
+   "voEnd": 770.24,
+   "expected": 1.84,
+   "start": 769.07,
+   "end": 770.75
+  },
+  {
+   "line": 175,
+   "text": "Si te ha gustado, dale a me gusta y compártelo con alguien a quien le guste la historia.",
+   "voStart": 770.87,
+   "voEnd": 774.76,
+   "expected": 4.75,
+   "start": 770.75,
+   "end": 775.0
+  },
+  {
+   "line": 176,
+   "text": "Y si quieres ver cómo los romanos usaron sus campamentos para rodear una ciudad entera en Hispania, aquí tienes la historia de Numancia.",
+   "voStart": 775.12,
+   "voEnd": 782.17,
+   "expected": 7.08,
+   "start": 775.0,
+   "end": 782.48
+  },
+  {
+   "line": 177,
+   "text": "Nos vemos en el próximo capítulo de Hispania romana.",
+   "voStart": 782.6,
+   "voEnd": 785.35,
+   "expected": 3.02,
+   "start": 782.48,
+   "end": 785.5
+  }
+ ]
+}

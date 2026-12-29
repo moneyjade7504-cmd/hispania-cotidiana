@@ -1,0 +1,1283 @@
+{
+ "total": 687.52,
+ "lines": [
+  {
+   "line": 1,
+   "text": "Jueves 7 de agosto de 1539, hacia el mediodía.",
+   "voStart": 0.1,
+   "voEnd": 3.99,
+   "expected": 4.73,
+   "start": 0.0,
+   "end": 4.82
+  },
+  {
+   "line": 2,
+   "text": "En lo alto de una fortaleza a orillas del Adriático, en la actual Montenegro, un hombre herido monta todavía a caballo.",
+   "voStart": 4.94,
+   "voEnd": 11.35,
+   "expected": 6.57,
+   "start": 4.82,
+   "end": 11.88
+  },
+  {
+   "line": 3,
+   "text": "Se llama Francisco de Sarmiento, y es el maestre de campo de un tercio español.",
+   "voStart": 12.0,
+   "voEnd": 16.31,
+   "expected": 4.46,
+   "start": 11.88,
+   "end": 17.1
+  },
+  {
+   "line": 4,
+   "text": "Lleva casi tres semanas resistiendo con sus hombres frente a uno de los mayores ejércitos de su tiempo.",
+   "voStart": 17.22,
+   "voEnd": 22.34,
+   "expected": 5.33,
+   "start": 17.1,
+   "end": 22.91
+  },
+  {
+   "line": 5,
+   "text": "Las murallas están destrozadas.",
+   "voStart": 23.03,
+   "voEnd": 24.85,
+   "expected": 2.17,
+   "start": 22.91,
+   "end": 25.13
+  },
+  {
+   "line": 6,
+   "text": "La mayoría de sus soldados han muerto.",
+   "voStart": 25.25,
+   "voEnd": 27.15,
+   "expected": 2.39,
+   "start": 25.13,
+   "end": 28.04
+  },
+  {
+   "line": 7,
+   "text": "Alguien le ofrece una cuerda para descolgarse por el muro y salvar la vida.",
+   "voStart": 28.16,
+   "voEnd": 31.48,
+   "expected": 4.02,
+   "start": 28.04,
+   "end": 32.08
+  },
+  {
+   "line": 8,
+   "text": "Sarmiento la rechaza.",
+   "voStart": 32.2,
+   "voEnd": 33.64,
+   "expected": 1.68,
+   "start": 32.08,
+   "end": 34.16
+  },
+  {
+   "line": 9,
+   "text": "Y se lanza contra los jenízaros.",
+   "voStart": 34.28,
+   "voEnd": 36.08,
+   "expected": 2.12,
+   "start": 34.16,
+   "end": 36.62
+  },
+  {
+   "line": 10,
+   "text": "Nunca se encontró su cuerpo.",
+   "voStart": 36.74,
+   "voEnd": 38.31,
+   "expected": 1.96,
+   "start": 36.62,
+   "end": 38.97
+  },
+  {
+   "line": 11,
+   "text": "Según las cifras más repetidas, eran unos tres mil quinientos españoles contra unos cincuenta mil soldados del Imperio otomano.",
+   "voStart": 39.09,
+   "voEnd": 46.01,
+   "expected": 6.85,
+   "start": 38.97,
+   "end": 46.55
+  },
+  {
+   "line": 12,
+   "text": "Por eso, siglos después, a esta historia se la llama las Termópilas españolas.",
+   "voStart": 46.67,
+   "voEnd": 51.79,
+   "expected": 4.78,
+   "start": 46.55,
+   "end": 52.53
+  },
+  {
+   "line": 13,
+   "text": "Hoy te cuento qué pasó de verdad en Castelnuovo.",
+   "voStart": 52.65,
+   "voEnd": 54.97,
+   "expected": 2.83,
+   "start": 52.53,
+   "end": 55.32
+  },
+  {
+   "line": 14,
+   "text": "Y si la comparación es justa.",
+   "voStart": 55.44,
+   "voEnd": 57.01,
+   "expected": 1.96,
+   "start": 55.32,
+   "end": 57.88
+  },
+  {
+   "line": 15,
+   "text": "Primero, recordemos de dónde viene la comparación.",
+   "voStart": 58.0,
+   "voEnd": 60.78,
+   "expected": 3.31,
+   "start": 57.88,
+   "end": 61.15
+  },
+  {
+   "line": 16,
+   "text": "En el año 480 antes de Cristo, el rey persa Jerjes invadió Grecia con un ejército enorme.",
+   "voStart": 61.27,
+   "voEnd": 67.58,
+   "expected": 5.87,
+   "start": 61.15,
+   "end": 68.1
+  },
+  {
+   "line": 17,
+   "text": "Para frenarlo, unos siete mil griegos, dirigidos por el rey espartano Leónidas, se colocaron en el paso de las Termópilas, un estrecho camino entre las montañas y el mar.",
+   "voStart": 68.22,
+   "voEnd": 77.84,
+   "expected": 9.45,
+   "start": 68.1,
+   "end": 78.39
+  },
+  {
+   "line": 18,
+   "text": "Aguantaron varios días.",
+   "voStart": 78.51,
+   "voEnd": 79.95,
+   "expected": 1.79,
+   "start": 78.39,
+   "end": 80.46
+  },
+  {
+   "line": 19,
+   "text": "Y cuando supieron que los persas les rodeaban por un sendero de montaña, Leónidas despidió a la mayor parte del ejército y se quedó a cubrir la retirada con sus trescientos espartanos, setecientos tespios y cuatrocientos tebanos.",
+   "voStart": 80.58,
+   "voEnd": 92.7,
+   "expected": 11.68,
+   "start": 80.46,
+   "end": 93.29
+  },
+  {
+   "line": 20,
+   "text": "Casi todos murieron.",
+   "voStart": 93.41,
+   "voEnd": 94.52,
+   "expected": 1.63,
+   "start": 93.29,
+   "end": 95.11
+  },
+  {
+   "line": 21,
+   "text": "Desde entonces, \"Termópilas\" significa eso: unos pocos que se niegan a rendirse ante un enemigo inmensamente superior.",
+   "voStart": 95.23,
+   "voEnd": 102.59,
+   "expected": 6.63,
+   "start": 95.11,
+   "end": 103.53
+  },
+  {
+   "line": 22,
+   "text": "Antes de seguir, una cosa.",
+   "voStart": 103.65,
+   "voEnd": 105.0,
+   "expected": 2.12,
+   "start": 103.53,
+   "end": 105.34
+  },
+  {
+   "line": 23,
+   "text": "En Hispania Cotidiana contamos la historia de España de forma sencilla y siempre con fuentes reales.",
+   "voStart": 105.46,
+   "voEnd": 110.32,
+   "expected": 5.27,
+   "start": 105.34,
+   "end": 110.63
+  },
+  {
+   "line": 24,
+   "text": "Si te gustan estas historias, suscríbete al canal y activa la campanita.",
+   "voStart": 110.75,
+   "voEnd": 114.1,
+   "expected": 4.24,
+   "start": 110.63,
+   "end": 114.47
+  },
+  {
+   "line": 25,
+   "text": "Es gratis, y nos ayuda muchísimo a seguir haciendo vídeos como este.",
+   "voStart": 114.59,
+   "voEnd": 118.11,
+   "expected": 4.02,
+   "start": 114.47,
+   "end": 118.53
+  },
+  {
+   "line": 26,
+   "text": "Y ahora, vamos a Castelnuovo.",
+   "voStart": 118.65,
+   "voEnd": 120.45,
+   "expected": 2.28,
+   "start": 118.53,
+   "end": 120.92
+  },
+  {
+   "line": 27,
+   "text": "Estamos en la primera mitad del siglo dieciséis.",
+   "voStart": 121.04,
+   "voEnd": 123.38,
+   "expected": 2.88,
+   "start": 120.92,
+   "end": 123.65
+  },
+  {
+   "line": 28,
+   "text": "El Imperio otomano de Solimán el Magnífico es la gran potencia del Mediterráneo oriental.",
+   "voStart": 123.77,
+   "voEnd": 128.37,
+   "expected": 4.78,
+   "start": 123.65,
+   "end": 128.82
+  },
+  {
+   "line": 29,
+   "text": "Y su almirante, Jayr al-Din, al que los cristianos llamaban Barbarroja, es el marino más temido de su época.",
+   "voStart": 128.94,
+   "voEnd": 135.3,
+   "expected": 6.3,
+   "start": 128.82,
+   "end": 135.81
+  },
+  {
+   "line": 30,
+   "text": "En febrero de 1538, el papa Pablo tercero impulsó una alianza para frenar a los otomanos: la Santa Liga, con el Papado, Venecia y el emperador Carlos quinto.",
+   "voStart": 135.93,
+   "voEnd": 146.59,
+   "expected": 10.22,
+   "start": 135.81,
+   "end": 147.01
+  },
+  {
+   "line": 31,
+   "text": "Pero el 28 de septiembre de ese año, en la batalla naval de Préveza, Barbarroja derrotó a la flota cristiana, que era más numerosa.",
+   "voStart": 147.13,
+   "voEnd": 154.27,
+   "expected": 7.99,
+   "start": 147.01,
+   "end": 154.76
+  },
+  {
+   "line": 32,
+   "text": "Poco después, como pequeño consuelo, las tropas de la Liga tomaron una ciudad fortificada en la costa del Adriático: Castelnuovo, que hoy se llama Herceg Novi, en Montenegro.",
+   "voStart": 154.88,
+   "voEnd": 164.94,
+   "expected": 10.0,
+   "start": 154.76,
+   "end": 165.33
+  },
+  {
+   "line": 33,
+   "text": "Pero la alianza se estaba rompiendo.",
+   "voStart": 165.45,
+   "voEnd": 167.3,
+   "expected": 2.34,
+   "start": 165.33,
+   "end": 167.61
+  },
+  {
+   "line": 34,
+   "text": "Venecia acabó abandonando la Liga y firmando un acuerdo con los otomanos.",
+   "voStart": 167.73,
+   "voEnd": 171.72,
+   "expected": 4.02,
+   "start": 167.61,
+   "end": 172.0
+  },
+  {
+   "line": 35,
+   "text": "Y Castelnuovo quedó como una isla cristiana, rodeada por territorio enemigo.",
+   "voStart": 172.12,
+   "voEnd": 176.42,
+   "expected": 4.51,
+   "start": 172.0,
+   "end": 177.36
+  },
+  {
+   "line": 36,
+   "text": "Para defender la ciudad se quedó un tercio español.",
+   "voStart": 177.48,
+   "voEnd": 180.15,
+   "expected": 2.99,
+   "start": 177.36,
+   "end": 180.55
+  },
+  {
+   "line": 37,
+   "text": "No era un tercio cualquiera.",
+   "voStart": 180.67,
+   "voEnd": 181.98,
+   "expected": 1.96,
+   "start": 180.55,
+   "end": 182.32
+  },
+  {
+   "line": 38,
+   "text": "Estaba formado por quince compañías de veteranos sacadas de otros tercios.",
+   "voStart": 182.44,
+   "voEnd": 186.81,
+   "expected": 4.13,
+   "start": 182.32,
+   "end": 187.24
+  },
+  {
+   "line": 39,
+   "text": "Entre ellos había hombres del Tercio Viejo de Lombardía, que el año anterior había sido disuelto tras un motín por falta de paga.",
+   "voStart": 187.36,
+   "voEnd": 194.33,
+   "expected": 6.74,
+   "start": 187.24,
+   "end": 195.19
+  },
+  {
+   "line": 40,
+   "text": "En total, la guarnición rondaba los cuatro mil hombres.",
+   "voStart": 195.31,
+   "voEnd": 198.3,
+   "expected": 3.48,
+   "start": 195.19,
+   "end": 198.68
+  },
+  {
+   "line": 41,
+   "text": "Unos tres mil quinientos eran infantes españoles.",
+   "voStart": 198.8,
+   "voEnd": 201.46,
+   "expected": 2.99,
+   "start": 198.68,
+   "end": 201.91
+  },
+  {
+   "line": 42,
+   "text": "Junto a ellos había unos ciento cincuenta jinetes ligeros, un pequeño grupo de soldados griegos, quince artilleros, y un obispo llamado Jeremías con unos cuarenta clérigos y comerciantes.",
+   "voStart": 202.03,
+   "voEnd": 213.3,
+   "expected": 10.16,
+   "start": 201.91,
+   "end": 213.82
+  },
+  {
+   "line": 43,
+   "text": "Aunque las crónicas de la época dan cifras distintas: algunas hablan de menos de tres mil soldados.",
+   "voStart": 213.94,
+   "voEnd": 219.54,
+   "expected": 5.43,
+   "start": 213.82,
+   "end": 219.88
+  },
+  {
+   "line": 44,
+   "text": "Al frente estaba Francisco de Sarmiento, un noble nacido en Burgos en 1498, con una larga experiencia de guerra.",
+   "voStart": 220.0,
+   "voEnd": 227.97,
+   "expected": 7.72,
+   "start": 219.88,
+   "end": 228.51
+  },
+  {
+   "line": 45,
+   "text": "Y Sarmiento sabía que vendrían a por él.",
+   "voStart": 228.63,
+   "voEnd": 230.9,
+   "expected": 2.45,
+   "start": 228.51,
+   "end": 231.54
+  },
+  {
+   "line": 46,
+   "text": "Las órdenes que recibió en noviembre de 1538 limitaban las obras, pero él fortificó la plaza todo lo que pudo.",
+   "voStart": 231.66,
+   "voEnd": 238.78,
+   "expected": 7.28,
+   "start": 231.54,
+   "end": 239.16
+  },
+  {
+   "line": 47,
+   "text": "Y envió mensajeros pidiendo refuerzos a España, a Sicilia y a Bríndisi, donde estaba la flota de Andrea Doria.",
+   "voStart": 239.28,
+   "voEnd": 245.14,
+   "expected": 6.19,
+   "start": 239.16,
+   "end": 245.68
+  },
+  {
+   "line": 48,
+   "text": "No llegó ninguno.",
+   "voStart": 245.8,
+   "voEnd": 246.77,
+   "expected": 1.47,
+   "start": 245.68,
+   "end": 247.6
+  },
+  {
+   "line": 49,
+   "text": "En el verano de 1539, aparecieron las primeras velas otomanas.",
+   "voStart": 247.72,
+   "voEnd": 252.05,
+   "expected": 5.22,
+   "start": 247.6,
+   "end": 252.39
+  },
+  {
+   "line": 50,
+   "text": "Una avanzadilla desembarcó cerca de la ciudad.",
+   "voStart": 252.51,
+   "voEnd": 254.7,
+   "expected": 2.83,
+   "start": 252.39,
+   "end": 255.24
+  },
+  {
+   "line": 51,
+   "text": "Y los españoles no esperaron detrás de las murallas: salieron a por ellos.",
+   "voStart": 255.36,
+   "voEnd": 259.76,
+   "expected": 4.29,
+   "start": 255.24,
+   "end": 260.25
+  },
+  {
+   "line": 52,
+   "text": "Uno de los capitanes que destacó en esos combates se llamaba Machín de Munguía.",
+   "voStart": 260.37,
+   "voEnd": 264.46,
+   "expected": 4.24,
+   "start": 260.25,
+   "end": 264.89
+  },
+  {
+   "line": 53,
+   "text": "Volveremos a oír su nombre.",
+   "voStart": 265.01,
+   "voEnd": 266.19,
+   "expected": 1.9,
+   "start": 264.89,
+   "end": 267.06
+  },
+  {
+   "line": 54,
+   "text": "A mediados de julio llegó el grueso de las fuerzas de Barbarroja.",
+   "voStart": 267.18,
+   "voEnd": 270.35,
+   "expected": 3.59,
+   "start": 267.06,
+   "end": 270.73
+  },
+  {
+   "line": 55,
+   "text": "Según las fuentes más citadas, unos doscientos barcos con unos veinte mil combatientes, entre ellos miles de jenízaros, la infantería de élite del sultán.",
+   "voStart": 270.85,
+   "voEnd": 280.1,
+   "expected": 8.59,
+   "start": 270.73,
+   "end": 280.48
+  },
+  {
+   "line": 56,
+   "text": "Y por tierra, otro ejército de unos treinta mil hombres.",
+   "voStart": 280.6,
+   "voEnd": 283.9,
+   "expected": 3.48,
+   "start": 280.48,
+   "end": 284.17
+  },
+  {
+   "line": 57,
+   "text": "De ahí sale la famosa cifra: unos cincuenta mil.",
+   "voStart": 284.29,
+   "voEnd": 287.24,
+   "expected": 3.1,
+   "start": 284.17,
+   "end": 287.9
+  },
+  {
+   "line": 58,
+   "text": "Hay que decir que las fuentes no se ponen de acuerdo.",
+   "voStart": 288.02,
+   "voEnd": 290.39,
+   "expected": 2.99,
+   "start": 287.9,
+   "end": 290.75
+  },
+  {
+   "line": 59,
+   "text": "Dos cabos españoles que sobrevivieron y escribieron un relato pocas semanas después dieron cifras todavía mayores.",
+   "voStart": 290.87,
+   "voEnd": 297.52,
+   "expected": 6.03,
+   "start": 290.75,
+   "end": 297.87
+  },
+  {
+   "line": 60,
+   "text": "Otras crónicas dan menos.",
+   "voStart": 297.99,
+   "voEnd": 299.52,
+   "expected": 1.85,
+   "start": 297.87,
+   "end": 300.0
+  },
+  {
+   "line": 61,
+   "text": "Pero en algo coinciden todas: los españoles estaban en una inferioridad aplastante.",
+   "voStart": 300.12,
+   "voEnd": 305.61,
+   "expected": 4.84,
+   "start": 300.0,
+   "end": 306.18
+  },
+  {
+   "line": 62,
+   "text": "Barbarroja conocía bien a los tercios.",
+   "voStart": 306.3,
+   "voEnd": 308.43,
+   "expected": 2.45,
+   "start": 306.18,
+   "end": 308.73
+  },
+  {
+   "line": 63,
+   "text": "Y antes de lanzar a sus hombres contra las murallas, hizo una oferta.",
+   "voStart": 308.85,
+   "voEnd": 312.18,
+   "expected": 4.02,
+   "start": 308.73,
+   "end": 312.76
+  },
+  {
+   "line": 64,
+   "text": "Si los españoles entregaban la ciudad, podrían marcharse a Italia sanos y salvos, con sus banderas y su equipaje, y cada soldado recibiría veinte ducados.",
+   "voStart": 312.88,
+   "voEnd": 322.34,
+   "expected": 8.53,
+   "start": 312.76,
+   "end": 322.85
+  },
+  {
+   "line": 65,
+   "text": "Era una oferta generosa.",
+   "voStart": 322.97,
+   "voEnd": 324.19,
+   "expected": 1.79,
+   "start": 322.85,
+   "end": 324.74
+  },
+  {
+   "line": 66,
+   "text": "Y fue rechazada.",
+   "voStart": 324.86,
+   "voEnd": 325.8,
+   "expected": 1.41,
+   "start": 324.74,
+   "end": 326.27
+  },
+  {
+   "line": 67,
+   "text": "La tradición ha conservado una respuesta muy famosa de los capitanes españoles: \"Que vengan cuando quieran\".",
+   "voStart": 326.39,
+   "voEnd": 332.26,
+   "expected": 5.87,
+   "start": 326.27,
+   "end": 332.71
+  },
+  {
+   "line": 68,
+   "text": "Pero el relato de aquellos dos cabos que estuvieron allí da otra versión, menos desafiante y quizá más impresionante: los oficiales contestaron que querían morir en servicio de Dios y de Su Majestad.",
+   "voStart": 332.83,
+   "voEnd": 344.59,
+   "expected": 10.27,
+   "start": 332.71,
+   "end": 345.59
+  },
+  {
+   "line": 69,
+   "text": "Comenzó entonces el asedio.",
+   "voStart": 345.71,
+   "voEnd": 347.07,
+   "expected": 1.96,
+   "start": 345.59,
+   "end": 347.45
+  },
+  {
+   "line": 70,
+   "text": "Los otomanos colocaron decenas de cañones alrededor de la ciudad.",
+   "voStart": 347.57,
+   "voEnd": 350.95,
+   "expected": 3.69,
+   "start": 347.45,
+   "end": 351.54
+  },
+  {
+   "line": 71,
+   "text": "Y a finales de julio empezó el bombardeo, día y noche.",
+   "voStart": 351.66,
+   "voEnd": 355.24,
+   "expected": 3.31,
+   "start": 351.54,
+   "end": 356.07
+  },
+  {
+   "line": 72,
+   "text": "Según el relato de los cabos, en solo siete días de cañoneo murieron unos mil defensores.",
+   "voStart": 356.19,
+   "voEnd": 361.64,
+   "expected": 4.94,
+   "start": 356.07,
+   "end": 362.16
+  },
+  {
+   "line": 73,
+   "text": "Las murallas, que ya eran débiles, se iban desmoronando.",
+   "voStart": 362.28,
+   "voEnd": 365.37,
+   "expected": 3.8,
+   "start": 362.16,
+   "end": 366.24
+  },
+  {
+   "line": 74,
+   "text": "Aun así, los españoles seguían saliendo.",
+   "voStart": 366.36,
+   "voEnd": 368.73,
+   "expected": 2.83,
+   "start": 366.24,
+   "end": 369.23
+  },
+  {
+   "line": 75,
+   "text": "En una de esas salidas sorprendieron a los jenízaros, y las pérdidas fueron tan grandes que Barbarroja prohibió a sus hombres seguir con las escaramuzas.",
+   "voStart": 369.35,
+   "voEnd": 377.36,
+   "expected": 7.93,
+   "start": 369.23,
+   "end": 377.77
+  },
+  {
+   "line": 76,
+   "text": "Prefería dejar que trabajara la artillería.",
+   "voStart": 377.89,
+   "voEnd": 379.79,
+   "expected": 2.72,
+   "start": 377.77,
+   "end": 380.73
+  },
+  {
+   "line": 77,
+   "text": "El 4 de agosto llegó el primer gran asalto, contra el fuerte de la parte alta de la ciudad.",
+   "voStart": 380.85,
+   "voEnd": 385.57,
+   "expected": 5.22,
+   "start": 380.73,
+   "end": 386.14
+  },
+  {
+   "line": 78,
+   "text": "Los defensores aguantaron hasta la noche.",
+   "voStart": 386.26,
+   "voEnd": 388.39,
+   "expected": 2.61,
+   "start": 386.14,
+   "end": 388.74
+  },
+  {
+   "line": 79,
+   "text": "El 5 de agosto, nuevo asalto contra las murallas.",
+   "voStart": 388.86,
+   "voEnd": 391.75,
+   "expected": 3.48,
+   "start": 388.74,
+   "end": 392.0
+  },
+  {
+   "line": 80,
+   "text": "Cayó una torre.",
+   "voStart": 392.12,
+   "voEnd": 392.97,
+   "expected": 1.36,
+   "start": 392.0,
+   "end": 393.33
+  },
+  {
+   "line": 81,
+   "text": "Los otomanos intentaron volar las defensas con una mina, pero fracasaron.",
+   "voStart": 393.45,
+   "voEnd": 397.2,
+   "expected": 4.35,
+   "start": 393.33,
+   "end": 397.73
+  },
+  {
+   "line": 82,
+   "text": "Según los cabos, aquel día murieron miles de atacantes.",
+   "voStart": 397.85,
+   "voEnd": 401.11,
+   "expected": 3.48,
+   "start": 397.73,
+   "end": 401.62
+  },
+  {
+   "line": 83,
+   "text": "Y entonces, la naturaleza se puso en contra de los españoles.",
+   "voStart": 401.74,
+   "voEnd": 405.39,
+   "expected": 3.69,
+   "start": 401.62,
+   "end": 405.88
+  },
+  {
+   "line": 84,
+   "text": "Según varias crónicas, el 6 de agosto cayó una tormenta, y la lluvia empapó las mechas de los arcabuces.",
+   "voStart": 406.0,
+   "voEnd": 412.12,
+   "expected": 6.19,
+   "start": 405.88,
+   "end": 412.56
+  },
+  {
+   "line": 85,
+   "text": "Sin fuego, los arcabuceros se quedaban casi indefensos.",
+   "voStart": 412.68,
+   "voEnd": 415.83,
+   "expected": 3.53,
+   "start": 412.56,
+   "end": 416.63
+  },
+  {
+   "line": 86,
+   "text": "El jueves 7 de agosto, hacia el mediodía, cayó el castillo alto.",
+   "voStart": 416.75,
+   "voEnd": 420.41,
+   "expected": 4.4,
+   "start": 416.63,
+   "end": 420.88
+  },
+  {
+   "line": 87,
+   "text": "Para entonces, de los miles de defensores solo quedaban con vida unos quinientos o seiscientos.",
+   "voStart": 421.0,
+   "voEnd": 426.47,
+   "expected": 5.33,
+   "start": 420.88,
+   "end": 426.84
+  },
+  {
+   "line": 88,
+   "text": "Y muchos de ellos estaban heridos.",
+   "voStart": 426.96,
+   "voEnd": 428.87,
+   "expected": 2.23,
+   "start": 426.84,
+   "end": 429.62
+  },
+  {
+   "line": 89,
+   "text": "En medio del caos, los últimos españoles se replegaron hacia la parte baja de la ciudad.",
+   "voStart": 429.74,
+   "voEnd": 434.04,
+   "expected": 4.89,
+   "start": 429.62,
+   "end": 434.63
+  },
+  {
+   "line": 90,
+   "text": "El capitán Juan Vizcaíno murió combatiendo.",
+   "voStart": 434.75,
+   "voEnd": 437.24,
+   "expected": 2.72,
+   "start": 434.63,
+   "end": 437.86
+  },
+  {
+   "line": 91,
+   "text": "Y aquí volvemos a la escena del principio.",
+   "voStart": 437.98,
+   "voEnd": 440.05,
+   "expected": 2.55,
+   "start": 437.86,
+   "end": 440.39
+  },
+  {
+   "line": 92,
+   "text": "Sarmiento, herido y todavía a caballo, rechazó la cuerda que le ofrecían para escapar por la muralla y cargó contra los jenízaros.",
+   "voStart": 440.51,
+   "voEnd": 447.95,
+   "expected": 7.12,
+   "start": 440.39,
+   "end": 448.49
+  },
+  {
+   "line": 93,
+   "text": "Los dos cabos lo dejaron escrito con una frase sencilla: no se le encontró, ni muerto ni vivo.",
+   "voStart": 448.61,
+   "voEnd": 454.73,
+   "expected": 5.38,
+   "start": 448.49,
+   "end": 455.55
+  },
+  {
+   "line": 94,
+   "text": "Algunos defensores se rindieron en el castillo bajo.",
+   "voStart": 455.67,
+   "voEnd": 458.21,
+   "expected": 3.1,
+   "start": 455.55,
+   "end": 458.77
+  },
+  {
+   "line": 95,
+   "text": "Pero no todos aceptaron.",
+   "voStart": 458.89,
+   "voEnd": 460.24,
+   "expected": 1.79,
+   "start": 458.77,
+   "end": 460.76
+  },
+  {
+   "line": 96,
+   "text": "Machín de Munguía, el capitán que tanto había destacado en los primeros combates, recibió de Barbarroja una oferta: la libertad a cambio de cambiar de religión y pasar a su servicio.",
+   "voStart": 460.88,
+   "voEnd": 471.08,
+   "expected": 9.73,
+   "start": 460.76,
+   "end": 471.63
+  },
+  {
+   "line": 97,
+   "text": "La rechazó.",
+   "voStart": 471.75,
+   "voEnd": 472.32,
+   "expected": 1.2,
+   "start": 471.63,
+   "end": 472.89
+  },
+  {
+   "line": 98,
+   "text": "Fue decapitado.",
+   "voStart": 473.01,
+   "voEnd": 473.74,
+   "expected": 1.41,
+   "start": 472.89,
+   "end": 474.27
+  },
+  {
+   "line": 99,
+   "text": "La misma suerte corrió el obispo Jeremías.",
+   "voStart": 474.39,
+   "voEnd": 476.58,
+   "expected": 2.61,
+   "start": 474.27,
+   "end": 477.31
+  },
+  {
+   "line": 100,
+   "text": "¿Cuántos sobrevivieron?",
+   "voStart": 477.43,
+   "voEnd": 478.39,
+   "expected": 1.79,
+   "start": 477.31,
+   "end": 478.92
+  },
+  {
+   "line": 101,
+   "text": "Tampoco aquí las fuentes coinciden.",
+   "voStart": 479.04,
+   "voEnd": 480.72,
+   "expected": 2.34,
+   "start": 478.92,
+   "end": 481.17
+  },
+  {
+   "line": 102,
+   "text": "Unas hablan de unos cien, otras de doscientos, otras de cuatrocientos u ochocientos prisioneros.",
+   "voStart": 481.29,
+   "voEnd": 486.96,
+   "expected": 5.71,
+   "start": 481.17,
+   "end": 487.47
+  },
+  {
+   "line": 103,
+   "text": "Lo que sí sabemos es que los jenízaros, que habían sufrido muchísimas bajas, querían vengarse.",
+   "voStart": 487.59,
+   "voEnd": 492.78,
+   "expected": 5.54,
+   "start": 487.47,
+   "end": 493.12
+  },
+  {
+   "line": 104,
+   "text": "Según un testimonio de la época, el propio Barbarroja tuvo que pagar cinco mil ducados para que no mataran a los prisioneros.",
+   "voStart": 493.24,
+   "voEnd": 500.19,
+   "expected": 6.57,
+   "start": 493.12,
+   "end": 500.79
+  },
+  {
+   "line": 105,
+   "text": "Los supervivientes fueron repartidos como esclavos.",
+   "voStart": 500.91,
+   "voEnd": 503.38,
+   "expected": 3.15,
+   "start": 500.79,
+   "end": 503.86
+  },
+  {
+   "line": 106,
+   "text": "Muchos acabaron remando en las galeras o encerrados en Constantinopla.",
+   "voStart": 503.98,
+   "voEnd": 507.72,
+   "expected": 3.97,
+   "start": 503.86,
+   "end": 508.58
+  },
+  {
+   "line": 107,
+   "text": "El emperador Carlos quinto intentó rescatarlos: en marzo de 1540 dio instrucciones a su enviado, Juan Gallego, para negociar su libertad, ofreciendo entre treinta y cuarenta ducados de oro por persona.",
+   "voStart": 508.7,
+   "voEnd": 520.9,
+   "expected": 12.44,
+   "start": 508.58,
+   "end": 521.42
+  },
+  {
+   "line": 108,
+   "text": "Pero muchos nunca volvieron.",
+   "voStart": 521.54,
+   "voEnd": 523.2,
+   "expected": 2.01,
+   "start": 521.42,
+   "end": 523.87
+  },
+  {
+   "line": 109,
+   "text": "Según un testimonio, todavía en 1556 quedaban españoles de Castelnuovo cautivos en Constantinopla.",
+   "voStart": 523.99,
+   "voEnd": 530.7,
+   "expected": 7.01,
+   "start": 523.87,
+   "end": 531.08
+  },
+  {
+   "line": 110,
+   "text": "Y una tradición cuenta que, seis años después de la caída, veinticinco de ellos lograron escapar y llegar a Mesina.",
+   "voStart": 531.2,
+   "voEnd": 537.85,
+   "expected": 6.41,
+   "start": 531.08,
+   "end": 538.74
+  },
+  {
+   "line": 111,
+   "text": "Y ahora, la gran pregunta: ¿cuántos hombres perdió el ejército otomano?",
+   "voStart": 538.86,
+   "voEnd": 543.34,
+   "expected": 4.46,
+   "start": 538.74,
+   "end": 543.8
+  },
+  {
+   "line": 112,
+   "text": "La cifra más repetida es enorme: unos veinte mil muertos.",
+   "voStart": 543.92,
+   "voEnd": 548.03,
+   "expected": 3.53,
+   "start": 543.8,
+   "end": 548.42
+  },
+  {
+   "line": 113,
+   "text": "Los propios turcos, según el relato de los cabos, reconocieron entre veinte y veinticinco mil.",
+   "voStart": 548.54,
+   "voEnd": 553.9,
+   "expected": 5.54,
+   "start": 548.42,
+   "end": 554.58
+  },
+  {
+   "line": 114,
+   "text": "Pero hay que ser prudentes.",
+   "voStart": 554.7,
+   "voEnd": 556.27,
+   "expected": 1.9,
+   "start": 554.58,
+   "end": 556.62
+  },
+  {
+   "line": 115,
+   "text": "Otras crónicas hablan de quince o diecisiete mil, y el informe de Andrea Doria da una cifra mucho menor, de unos tres mil.",
+   "voStart": 556.74,
+   "voEnd": 564.32,
+   "expected": 6.63,
+   "start": 556.62,
+   "end": 564.97
+  },
+  {
+   "line": 116,
+   "text": "Lo más probable es que nunca sepamos el número exacto.",
+   "voStart": 565.09,
+   "voEnd": 567.93,
+   "expected": 3.1,
+   "start": 564.97,
+   "end": 568.39
+  },
+  {
+   "line": 117,
+   "text": "Pero incluso la estimación más baja significa que cada defensor español le costó muy caro al enemigo.",
+   "voStart": 568.51,
+   "voEnd": 574.75,
+   "expected": 5.27,
+   "start": 568.39,
+   "end": 575.3
+  },
+  {
+   "line": 118,
+   "text": "Y lo que es seguro es que la resistencia de Castelnuovo asombró a Europa.",
+   "voStart": 575.42,
+   "voEnd": 579.41,
+   "expected": 3.91,
+   "start": 575.3,
+   "end": 579.94
+  },
+  {
+   "line": 119,
+   "text": "Poetas y canciones de toda la cristiandad celebraron el valor de aquel tercio.",
+   "voStart": 580.06,
+   "voEnd": 584.28,
+   "expected": 4.24,
+   "start": 579.94,
+   "end": 585.01
+  },
+  {
+   "line": 120,
+   "text": "Castelnuovo, en cambio, quedó en manos otomanas durante casi siglo y medio, hasta que los venecianos la tomaron en 1687.",
+   "voStart": 585.13,
+   "voEnd": 592.86,
+   "expected": 8.37,
+   "start": 585.01,
+   "end": 593.83
+  },
+  {
+   "line": 121,
+   "text": "Volvamos a la pregunta del título.",
+   "voStart": 593.95,
+   "voEnd": 595.48,
+   "expected": 2.23,
+   "start": 593.83,
+   "end": 596.11
+  },
+  {
+   "line": 122,
+   "text": "¿Es justo llamar a Castelnuovo las Termópilas españolas?",
+   "voStart": 596.23,
+   "voEnd": 599.64,
+   "expected": 3.26,
+   "start": 596.11,
+   "end": 600.49
+  },
+  {
+   "line": 123,
+   "text": "Hay diferencias.",
+   "voStart": 600.61,
+   "voEnd": 601.45,
+   "expected": 1.47,
+   "start": 600.49,
+   "end": 601.91
+  },
+  {
+   "line": 124,
+   "text": "En las Termópilas, Leónidas defendía un paso para dar tiempo al resto de Grecia.",
+   "voStart": 602.03,
+   "voEnd": 606.25,
+   "expected": 4.56,
+   "start": 601.91,
+   "end": 606.59
+  },
+  {
+   "line": 125,
+   "text": "En Castelnuovo no había un paso que defender, ni un ejército al que proteger.",
+   "voStart": 606.71,
+   "voEnd": 611.11,
+   "expected": 4.4,
+   "start": 606.59,
+   "end": 611.71
+  },
+  {
+   "line": 126,
+   "text": "Los españoles estaban solos porque sus aliados los habían dejado solos.",
+   "voStart": 611.83,
+   "voEnd": 615.65,
+   "expected": 3.97,
+   "start": 611.71,
+   "end": 616.26
+  },
+  {
+   "line": 127,
+   "text": "Y las cifras, tanto de unos como de otros, se han inflado con los siglos.",
+   "voStart": 616.38,
+   "voEnd": 620.43,
+   "expected": 4.4,
+   "start": 616.26,
+   "end": 621.02
+  },
+  {
+   "line": 128,
+   "text": "Pero en lo esencial, el parecido es real.",
+   "voStart": 621.14,
+   "voEnd": 623.07,
+   "expected": 2.77,
+   "start": 621.02,
+   "end": 623.68
+  },
+  {
+   "line": 129,
+   "text": "Un puñado de hombres, frente a un ejército muchísimo mayor.",
+   "voStart": 623.8,
+   "voEnd": 627.14,
+   "expected": 3.64,
+   "start": 623.68,
+   "end": 627.61
+  },
+  {
+   "line": 130,
+   "text": "Una oferta de rendición honrosa, rechazada.",
+   "voStart": 627.73,
+   "voEnd": 630.3,
+   "expected": 2.99,
+   "start": 627.61,
+   "end": 630.85
+  },
+  {
+   "line": 131,
+   "text": "Y una lucha hasta casi el último hombre.",
+   "voStart": 630.97,
+   "voEnd": 633.19,
+   "expected": 2.45,
+   "start": 630.85,
+   "end": 633.89
+  },
+  {
+   "line": 132,
+   "text": "Como los espartanos, los soldados de Castelnuovo eligieron morir antes que entregarse.",
+   "voStart": 634.01,
+   "voEnd": 638.65,
+   "expected": 5.0,
+   "start": 633.89,
+   "end": 639.54
+  },
+  {
+   "line": 133,
+   "text": "Y quizá hay una diferencia más, que hace esta historia todavía más dura: de Leónidas se acuerda todo el mundo.",
+   "voStart": 639.66,
+   "voEnd": 646.6,
+   "expected": 6.14,
+   "start": 639.54,
+   "end": 647.17
+  },
+  {
+   "line": 134,
+   "text": "De Francisco de Sarmiento y sus hombres, casi nadie.",
+   "voStart": 647.29,
+   "voEnd": 650.09,
+   "expected": 3.31,
+   "start": 647.17,
+   "end": 651.07
+  },
+  {
+   "line": 135,
+   "text": "Hoy, Herceg Novi es una tranquila ciudad turística junto al mar.",
+   "voStart": 651.19,
+   "voEnd": 654.79,
+   "expected": 3.86,
+   "start": 651.07,
+   "end": 655.34
+  },
+  {
+   "line": 136,
+   "text": "Pocos de los que pasean por sus calles saben que allí, en el verano de 1539, unos miles de soldados españoles resistieron hasta el final.",
+   "voStart": 655.46,
+   "voEnd": 663.73,
+   "expected": 8.75,
+   "start": 655.34,
+   "end": 664.14
+  },
+  {
+   "line": 137,
+   "text": "Y ahora te pregunto: ¿habías oído hablar alguna vez de Castelnuovo?",
+   "voStart": 664.26,
+   "voEnd": 668.2,
+   "expected": 3.97,
+   "start": 664.14,
+   "end": 668.64
+  },
+  {
+   "line": 138,
+   "text": "¿Crees que la comparación con las Termópilas es justa?",
+   "voStart": 668.76,
+   "voEnd": 671.26,
+   "expected": 3.1,
+   "start": 668.64,
+   "end": 671.69
+  },
+  {
+   "line": 139,
+   "text": "Te leo en los comentarios.",
+   "voStart": 671.81,
+   "voEnd": 672.88,
+   "expected": 1.85,
+   "start": 671.69,
+   "end": 673.32
+  },
+  {
+   "line": 140,
+   "text": "Si te ha gustado, dale a me gusta y compártelo con alguien a quien le guste la historia, para que estos hombres no caigan en el olvido.",
+   "voStart": 673.44,
+   "voEnd": 680.07,
+   "expected": 7.12,
+   "start": 673.32,
+   "end": 680.42
+  },
+  {
+   "line": 141,
+   "text": "Y si quieres saber cómo combatía un tercio por dentro, aquí tienes el vídeo.",
+   "voStart": 680.54,
+   "voEnd": 684.34,
+   "expected": 4.35,
+   "start": 680.42,
+   "end": 684.62
+  },
+  {
+   "line": 142,
+   "text": "Nos vemos en el próximo capítulo de Los Tercios.",
+   "voStart": 684.74,
+   "voEnd": 687.38,
+   "expected": 2.83,
+   "start": 684.62,
+   "end": 687.52
+  }
+ ]
+}

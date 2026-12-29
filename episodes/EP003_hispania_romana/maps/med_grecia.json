@@ -1,0 +1,50 @@
+{
+ "base": "mediterraneo.json",
+ "overlay": true,
+ "regions": [
+  {
+   "poly": [
+    [
+     19.3,
+     42.2
+    ],
+    [
+     23.5,
+     41.8
+    ],
+    [
+     24.6,
+     40.6
+    ],
+    [
+     24.8,
+     37.8
+    ],
+    [
+     23.0,
+     36.2
+    ],
+    [
+     21.3,
+     36.6
+    ],
+    [
+     19.9,
+     39.5
+    ]
+   ],
+   "smooth": 1,
+   "color": "#a8322b",
+   "alpha": 0.42
+  }
+ ],
+ "labels": [
+  {
+   "text": "146 antes de Cristo",
+   "lon": 22.0,
+   "lat": 43.0,
+   "size": 26,
+   "style": "region"
+  }
+ ]
+}

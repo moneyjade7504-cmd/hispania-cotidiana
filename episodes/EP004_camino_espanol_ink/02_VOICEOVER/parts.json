@@ -1,0 +1,134 @@
+[
+ {
+  "id": "P0",
+  "title": "Gancho: \"poner una pica en Flandes\", 1.000 km, 120.000 hombres; presentación",
+  "lines": [
+   1,
+   11
+  ],
+  "start": 0.0,
+  "end": 61.38,
+  "dur": 61.38,
+  "words": 154
+ },
+ {
+  "id": "P1",
+  "title": "Europa 1566: Felipe II, Países Bajos, iconoclasia, Alba y los tercios",
+  "lines": [
+   12,
+   22
+  ],
+  "start": 61.38,
+  "end": 118.22,
+  "dur": 56.84,
+  "words": 134
+ },
+ {
+  "id": "P2",
+  "title": "¿Mar o tierra? Ruta segura por el Mediterráneo, Granvela, nieve, reclutas",
+  "lines": [
+   23,
+   42
+  ],
+  "start": 118.22,
+  "end": 217.3,
+  "dur": 99.08,
+  "words": 273
+ },
+ {
+  "id": "P3",
+  "title": "Preparativos: agrimensores, ingeniero, zapadores; salida de Milán; mosquetes",
+  "lines": [
+   43,
+   52
+  ],
+  "start": 217.3,
+  "end": 278.25,
+  "dur": 60.95,
+  "words": 149
+ },
+ {
+  "id": "P4",
+  "title": "La marcha de 1567: ciudad en movimiento, Mont Cenis, Bruselas, resultados",
+  "lines": [
+   53,
+   76
+  ],
+  "start": 278.25,
+  "end": 378.61,
+  "dur": 100.36,
+  "words": 258
+ },
+ {
+  "id": "P5",
+  "title": "Tramo a tramo: Piamonte, Mont Cenis, Saboya, Franco Condado, Lorena, Flandes",
+  "lines": [
+   77,
+   93
+  ],
+  "start": 378.61,
+  "end": 453.74,
+  "dur": 75.13,
+  "words": 189
+ },
+ {
+  "id": "P6",
+  "title": "Ritmo y récords: 23 km/día, 40-60 días, Figueroa 32 días",
+  "lines": [
+   94,
+   105
+  ],
+  "start": 453.74,
+  "end": 521.88,
+  "dur": 68.14,
+  "words": 154
+ },
+ {
+  "id": "P7",
+  "title": "Logística: paradas, víveres, pagos, dormir, disciplina, la otra mitad",
+  "lines": [
+   106,
+   128
+  ],
+  "start": 521.88,
+  "end": 636.6,
+  "dur": 114.72,
+  "words": 311
+ },
+ {
+  "id": "P8",
+  "title": "Balance: Parker, 123.000 vs 17.600, coste, la expresión, la Armada",
+  "lines": [
+   129,
+   146
+  ],
+  "start": 636.6,
+  "end": 737.07,
+  "dur": 100.47,
+  "words": 260
+ },
+ {
+  "id": "P9",
+  "title": "El cierre: Lyon 1601, San Gotardo, Valtelina, peste, 1635, Dunas, Breisach, Rocroi",
+  "lines": [
+   147,
+   170
+  ],
+  "start": 737.07,
+  "end": 858.27,
+  "dur": 121.2,
+  "words": 320
+ },
+ {
+  "id": "P10",
+  "title": "Final: un sistema, Parker 1972, Chemin des Espagnols, preguntas y despedida",
+  "lines": [
+   171,
+   188
+  ],
+  "start": 858.27,
+  "end": 936.91,
+  "dur": 78.64,
+  "words": 204
+ }
+]

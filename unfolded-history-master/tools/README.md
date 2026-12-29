@@ -1,0 +1,2 @@
+# Local validator
+Python 3, standard library only. From package root: `python tools/validate_scene_map.py examples/scene_map.csv --duration 10`. Real project: substitute actual CSV and measured voice duration in seconds. Checks sequential IDs, timing continuity, field presence and hook count; does not validate fact claims, rights, asset existence, actual SRT content or visual quality. Review manually using QC checklist.

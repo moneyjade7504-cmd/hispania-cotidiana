@@ -1,0 +1,10 @@
+const { execFileSync } = require('child_process'); const path = require('path');
+const EP = 'D:/claude/episodes/EP001_pilot_constantinopla_1min'; const SFX = EP + '/audio/sfx/'; const T0 = 24.28, D = 6.96;
+const cues = [[0.0,'whoosh',-6],[1.05,'pop',-10],[2.15,'whoosh_hi',-10],[2.22,'ding',-6],[2.35,'ting',-12],[3.45,'whoosh_hi',-12],[3.6,'pop',-12],[5.3,'whoosh',-6],[5.92,'sting',-5],[5.95,'boom',-6]];
+const inputs = ['-ss', String(T0), '-t', String(D), '-i', EP + '/audio/vo_paced.wav', '-ss', String(T0), '-t', String(D), '-i', EP + '/audio/music_vidiq.mp3'];
+const fc = ['[0:a]aformat=sample_rates=48000:channel_layouts=stereo,asplit=2[vo][sc]', `[1:a]aformat=sample_rates=48000:channel_layouts=stereo,volume=-9dB,volume='if(gte(t,5.28),0,1)':eval=frame[m0]`, '[m0][sc]sidechaincompress=threshold=0.03:ratio=8:attack=20:release=300[m]'];
+const L = ['[vo]', '[m]']; cues.forEach(([t, n, db], k) => { inputs.push('-i', SFX + n + '.wav'); fc.push(`[${k + 2}:a]aformat=sample_rates=48000:channel_layouts=stereo,volume=${db}dB,adelay=${Math.round(t * 1000)}:all=1[s${k}]`); L.push(`[s${k}]`); });
+fc.push(`${L.join('')}amix=inputs=${L.length}:normalize=0,apad,atrim=0:${D},afade=t=out:st=${D - 0.3}:d=0.3,loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000[a]`);
+const wav = path.join(__dirname, 'mix_puppet.wav'); execFileSync('ffmpeg', ['-y', '-loglevel', 'error', ...inputs, '-filter_complex', fc.join(';'), '-map', '[a]', '-c:a', 'pcm_s16le', wav], { stdio: 'inherit' });
+execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-framerate', '25', '-i', path.join(__dirname, 'pframes', '%05d.jpg'), '-i', wav, '-c:v', 'libx264', '-preset', 'slow', '-crf', '18', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '192k', '-movflags', '+faststart', '-shortest', EP + '/EP001_test_v3_puppet_code_Mehmed.mp4'], { stdio: 'inherit' });
+console.log('ok');

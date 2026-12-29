@@ -1,0 +1,15 @@
+still S045 c3 218.6 2.58
+still S046 carlos_lejos 221.2 4.29
+still S047 socorro 225.5 4.12
+still S048 lannoy 229.6 3.46
+still S049 borbon 233.0 6.33
+still S050 pescara 239.4 7.71
+still S051 lansquenetes 247.1 5.25
+still S052 frundsberg 252.3 6.25
+still S053 infanteria_es 258.6 4.71
+still S054 arcabuz_demo 263.3 5.5
+still S055 llegan 268.8 5.33
+still S056 se_observan 274.1 7.38
+still S057 sin_dinero 281.5 3.71
+still S058 se_desharia 285.2 4.54
+still S059 hacerlo_ya 289.8 3.62

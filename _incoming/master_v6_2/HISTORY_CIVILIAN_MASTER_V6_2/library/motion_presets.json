@@ -1,0 +1,200 @@
+[
+  {
+    "id": "walk",
+    "kind": "locomotion",
+    "speed_factor": 1,
+    "period_factor": 1,
+    "lift": 12,
+    "status": "PROCEDURAL"
+  },
+  {
+    "id": "stroll",
+    "kind": "locomotion",
+    "speed_factor": 0.7,
+    "period_factor": 1.2,
+    "lift": 8,
+    "status": "PROCEDURAL"
+  },
+  {
+    "id": "hurry",
+    "kind": "locomotion",
+    "speed_factor": 1.25,
+    "period_factor": 0.84,
+    "lift": 15,
+    "status": "PROCEDURAL"
+  },
+  {
+    "id": "run",
+    "kind": "locomotion",
+    "speed_factor": 1.4,
+    "period_factor": 0.72,
+    "lift": 22,
+    "status": "PROCEDURAL"
+  },
+  {
+    "id": "carry",
+    "kind": "locomotion",
+    "speed_factor": 0.85,
+    "period_factor": 1.08,
+    "lift": 9,
+    "status": "PROCEDURAL"
+  },
+  {
+    "id": "elder_walk",
+    "kind": "locomotion",
+    "speed_factor": 0.6,
+    "period_factor": 1.35,
+    "lift": 6,
+    "status": "PROCEDURAL"
+  },
+  {
+    "id": "child_skip",
+    "kind": "locomotion",
+    "speed_factor": 1.1,
+    "period_factor": 0.85,
+    "lift": 23,
+    "status": "PROCEDURAL"
+  },
+  {
+    "id": "heavy_carry",
+    "kind": "locomotion",
+    "speed_factor": 0.65,
+    "period_factor": 1.3,
+    "lift": 7,
+    "status": "PROCEDURAL"
+  },
+  {
+    "id": "sneak",
+    "kind": "locomotion",
+    "speed_factor": 0.55,
+    "period_factor": 1.4,
+    "lift": 10,
+    "status": "PROCEDURAL"
+  },
+  {
+    "id": "tired_walk",
+    "kind": "locomotion",
+    "speed_factor": 0.65,
+    "period_factor": 1.35,
+    "lift": 5,
+    "status": "PROCEDURAL"
+  },
+  {
+    "id": "brisk_walk",
+    "kind": "locomotion",
+    "speed_factor": 1.15,
+    "period_factor": 0.9,
+    "lift": 13,
+    "status": "PROCEDURAL"
+  },
+  {
+    "id": "idle",
+    "kind": "pose",
+    "status": "PROCEDURAL"
+  },
+  {
+    "id": "wave",
+    "kind": "pose",
+    "status": "PROCEDURAL"
+  },
+  {
+    "id": "talk",
+    "kind": "pose",
+    "status": "PROCEDURAL"
+  },
+  {
+    "id": "point",
+    "kind": "pose",
+    "status": "PROCEDURAL"
+  },
+  {
+    "id": "work",
+    "kind": "pose",
+    "status": "PROCEDURAL"
+  },
+  {
+    "id": "offer",
+    "kind": "pose",
+    "status": "PROCEDURAL"
+  },
+  {
+    "id": "read",
+    "kind": "pose",
+    "status": "PROCEDURAL"
+  },
+  {
+    "id": "drink",
+    "kind": "pose",
+    "status": "PROCEDURAL"
+  },
+  {
+    "id": "eat",
+    "kind": "pose",
+    "status": "PROCEDURAL"
+  },
+  {
+    "id": "inspect",
+    "kind": "pose",
+    "status": "PROCEDURAL"
+  },
+  {
+    "id": "pray",
+    "kind": "pose",
+    "status": "PROCEDURAL"
+  },
+  {
+    "id": "reach",
+    "kind": "pose",
+    "status": "PROCEDURAL"
+  },
+  {
+    "id": "lift",
+    "kind": "pose",
+    "status": "PROCEDURAL"
+  },
+  {
+    "id": "rest",
+    "kind": "pose",
+    "status": "PROCEDURAL"
+  },
+  {
+    "id": "sweep",
+    "kind": "pose",
+    "status": "PROCEDURAL"
+  },
+  {
+    "id": "listen",
+    "kind": "pose",
+    "status": "PROCEDURAL"
+  },
+  {
+    "id": "count",
+    "kind": "pose",
+    "status": "PROCEDURAL"
+  },
+  {
+    "id": "beckon",
+    "kind": "pose",
+    "status": "PROCEDURAL"
+  },
+  {
+    "id": "celebrate",
+    "kind": "pose",
+    "status": "PROCEDURAL"
+  },
+  {
+    "id": "shelter",
+    "kind": "pose",
+    "status": "PROCEDURAL"
+  },
+  {
+    "id": "ponder",
+    "kind": "pose",
+    "status": "PROCEDURAL"
+  },
+  {
+    "id": "bow",
+    "kind": "pose",
+    "status": "PROCEDURAL"
+  }
+]

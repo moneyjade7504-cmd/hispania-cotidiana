@@ -1,0 +1,17 @@
+still S072 c5 350.7 3.83
+still S073 artilleria 354.5 6.88
+still S074 victoria_fr 361.4 4.0
+still S075 rey_caballero 365.4 6.79
+still S076 gendarmes 372.2 4.04
+still S077 carga 376.2 2.21
+still S078 rompe 378.5 4.67
+still S079 canones_callan 383.1 8.67
+still S080 arcabuceros 391.8 4.04
+still S081 grupos 395.8 5.38
+still S082 ciclo 401.2 5.33
+still S083 barro 406.5 6.38
+still S084 caen 412.9 3.33
+still S085 armadura 416.2 10.29
+still S086 lansquenetes_vencen 426.5 5.42
+still S087 leyva_sale 432.0 5.29
+still S088 hundido 437.2 4.25

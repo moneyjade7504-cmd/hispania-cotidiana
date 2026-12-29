@@ -1,0 +1,9 @@
+still S001 h_amanece 0.0 5.38
+still S002 h_cae 5.4 3.46
+still S003 h_jinete 8.8 4.25
+still S004 h_rodean 13.1 4.17
+still S005 h_quien 17.2 3.38
+still S006 h_francisco 20.6 7.0
+still S007 h_prisionero 27.6 5.46
+still S008 h_titulo 33.1 3.12
+still S009 h_infanteria 36.2 8.29

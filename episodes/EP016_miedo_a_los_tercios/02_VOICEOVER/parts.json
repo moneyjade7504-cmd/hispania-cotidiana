@@ -1,0 +1,92 @@
+[
+ {
+  "id": "P0",
+  "title": "Ocho muertos",
+  "lines": [
+   1,
+   20
+  ],
+  "start": 0.0,
+  "end": 97.27
+ },
+ {
+  "id": "P1",
+  "title": "Profesionales",
+  "lines": [
+   21,
+   44
+  ],
+  "start": 97.27,
+  "end": 237.02
+ },
+ {
+  "id": "P2",
+  "title": "La pica y el fuego",
+  "lines": [
+   45,
+   72
+  ],
+  "start": 237.02,
+  "end": 372.93
+ },
+ {
+  "id": "P3",
+  "title": "Ganaban",
+  "lines": [
+   73,
+   98
+  ],
+  "start": 372.93,
+  "end": 510.59
+ },
+ {
+  "id": "P4",
+  "title": "El honor",
+  "lines": [
+   99,
+   121
+  ],
+  "start": 510.59,
+  "end": 649.42
+ },
+ {
+  "id": "P5",
+  "title": "El miedo",
+  "lines": [
+   122,
+   148
+  ],
+  "start": 649.42,
+  "end": 772.1
+ },
+ {
+  "id": "P6",
+  "title": "Media Europa",
+  "lines": [
+   149,
+   167
+  ],
+  "start": 772.1,
+  "end": 876.81
+ },
+ {
+  "id": "P7",
+  "title": "El final",
+  "lines": [
+   168,
+   178
+  ],
+  "start": 876.81,
+  "end": 945.56
+ },
+ {
+  "id": "P8",
+  "title": "El balance",
+  "lines": [
+   179,
+   195
+  ],
+  "start": 945.56,
+  "end": 1021.76
+ }
+]

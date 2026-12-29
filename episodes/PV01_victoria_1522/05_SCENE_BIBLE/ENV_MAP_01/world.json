@@ -1,0 +1,8 @@
+{"bbox": [-180, -62, 180, 72], "size": [1920, 1080], "relief": 0.7, "seed": 4,
+ "places": [{"name": "Sanlúcar", "lon": -6.35, "lat": 36.78, "kind": "port", "dx": 1, "dy": -1},
+            {"name": "Cabo Verde", "lon": -23.5, "lat": 15.0, "kind": "port", "dx": -1, "dy": 0},
+            {"name": "Molucas", "lon": 127.4, "lat": 0.7, "kind": "port", "dx": 1, "dy": 0}],
+ "labels": [{"text": "OCÉANO ATLÁNTICO", "lon": -38, "lat": 28, "size": 26, "style": "sea"},
+            {"text": "OCÉANO PACÍFICO", "lon": -140, "lat": -10, "size": 26, "style": "sea"},
+            {"text": "OCÉANO ÍNDICO", "lon": 78, "lat": -25, "size": 26, "style": "sea"}],
+ "note": "Costa actual · ruta aproximada", "compass": true}

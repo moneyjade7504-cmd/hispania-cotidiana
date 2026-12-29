@@ -1,0 +1,1697 @@
+{
+ "total": 936.91,
+ "lines": [
+  {
+   "line": 1,
+   "text": "En España, cuando algo es casi imposible, decimos que es como poner una pica en Flandes.",
+   "voStart": 0.04,
+   "voEnd": 5.48,
+   "expected": 5.24,
+   "start": 0.0,
+   "end": 5.93
+  },
+  {
+   "line": 2,
+   "text": "Pero ¿te has preguntado alguna vez de dónde viene esa frase?",
+   "voStart": 6.05,
+   "voEnd": 9.33,
+   "expected": 3.37,
+   "start": 5.93,
+   "end": 10.11
+  },
+  {
+   "line": 3,
+   "text": "Hace más de cuatrocientos cincuenta años, llevar a un solo soldado con su pica desde Italia hasta Flandes era una de las empresas más caras y difíciles de Europa.",
+   "voStart": 10.23,
+   "voEnd": 19.88,
+   "expected": 8.34,
+   "start": 10.11,
+   "end": 20.38
+  },
+  {
+   "line": 4,
+   "text": "Había que cruzar los Alpes, atravesar territorios con señores distintos y dar de comer a miles de personas cada día.",
+   "voStart": 20.5,
+   "voEnd": 27.39,
+   "expected": 6.29,
+   "start": 20.38,
+   "end": 27.84
+  },
+  {
+   "line": 5,
+   "text": "Sin carreteras, sin mapas modernos y sin un solo cuartel por el camino.",
+   "voStart": 27.96,
+   "voEnd": 32.3,
+   "expected": 4.2,
+   "start": 27.84,
+   "end": 32.89
+  },
+  {
+   "line": 6,
+   "text": "Y aun así se hizo.",
+   "voStart": 33.01,
+   "voEnd": 34.45,
+   "expected": 1.44,
+   "start": 32.89,
+   "end": 34.84
+  },
+  {
+   "line": 7,
+   "text": "Una y otra vez.",
+   "voStart": 34.96,
+   "voEnd": 36.2,
+   "expected": 1.32,
+   "start": 34.84,
+   "end": 36.72
+  },
+  {
+   "line": 8,
+   "text": "Entre 1567 y 1620, más de ciento veinte mil hombres recorrieron a pie unos mil kilómetros, de Milán a Flandes.",
+   "voStart": 36.84,
+   "voEnd": 46.06,
+   "expected": 9.11,
+   "start": 36.72,
+   "end": 46.47
+  },
+  {
+   "line": 9,
+   "text": "Lo llamaron el Camino Español.",
+   "voStart": 46.59,
+   "voEnd": 48.46,
+   "expected": 2.1,
+   "start": 46.47,
+   "end": 49.28
+  },
+  {
+   "line": 10,
+   "text": "Hoy lo vamos a recorrer contigo, tramo a tramo: por qué existió, cómo se organizaba, cuánto se tardaba y por qué un día se cerró para siempre.",
+   "voStart": 49.4,
+   "voEnd": 58.49,
+   "expected": 8.17,
+   "start": 49.28,
+   "end": 59.01
+  },
+  {
+   "line": 11,
+   "text": "Bienvenido a Hispania Cotidiana.",
+   "voStart": 59.13,
+   "voEnd": 60.98,
+   "expected": 2.26,
+   "start": 59.01,
+   "end": 61.38
+  },
+  {
+   "line": 12,
+   "text": "Para entender el Camino Español hay que mirar el mapa de Europa en 1566.",
+   "voStart": 61.5,
+   "voEnd": 66.47,
+   "expected": 5.36,
+   "start": 61.38,
+   "end": 67.3
+  },
+  {
+   "line": 13,
+   "text": "Felipe segundo es el rey más poderoso del mundo.",
+   "voStart": 67.42,
+   "voEnd": 70.23,
+   "expected": 2.87,
+   "start": 67.3,
+   "end": 70.65
+  },
+  {
+   "line": 14,
+   "text": "Gobierna España, buena parte de Italia, las Américas y también los Países Bajos: lo que hoy son Bélgica, Holanda y Luxemburgo.",
+   "voStart": 70.77,
+   "voEnd": 79.03,
+   "expected": 7.62,
+   "start": 70.65,
+   "end": 79.79
+  },
+  {
+   "line": 15,
+   "text": "Aquella tierra de ciudades ricas y puertos llenos de barcos era una de las joyas de la Corona.",
+   "voStart": 79.91,
+   "voEnd": 85.34,
+   "expected": 4.91,
+   "start": 79.79,
+   "end": 86.01
+  },
+  {
+   "line": 16,
+   "text": "Y en 1566 empezó a arder.",
+   "voStart": 86.13,
+   "voEnd": 89.12,
+   "expected": 3.2,
+   "start": 86.01,
+   "end": 89.93
+  },
+  {
+   "line": 17,
+   "text": "Ese verano, grupos de protestantes asaltaron iglesias por todo el país y destrozaron imágenes.",
+   "voStart": 90.05,
+   "voEnd": 95.59,
+   "expected": 5.41,
+   "start": 89.93,
+   "end": 96.3
+  },
+  {
+   "line": 18,
+   "text": "Muchos nobles, además, protestaban por los impuestos y por cómo se gobernaba desde Madrid.",
+   "voStart": 96.42,
+   "voEnd": 101.15,
+   "expected": 5.47,
+   "start": 96.3,
+   "end": 102.13
+  },
+  {
+   "line": 19,
+   "text": "Felipe segundo decidió responder con fuerza.",
+   "voStart": 102.25,
+   "voEnd": 104.76,
+   "expected": 2.82,
+   "start": 102.13,
+   "end": 105.38
+  },
+  {
+   "line": 20,
+   "text": "Enviaría a su general más temido, el duque de Alba, con los mejores soldados que tenía: los veteranos de los tercios que guardaban Italia.",
+   "voStart": 105.5,
+   "voEnd": 113.68,
+   "expected": 7.84,
+   "start": 105.38,
+   "end": 114.53
+  },
+  {
+   "line": 21,
+   "text": "Pero había un problema.",
+   "voStart": 114.65,
+   "voEnd": 115.51,
+   "expected": 1.77,
+   "start": 114.53,
+   "end": 116.08
+  },
+  {
+   "line": 22,
+   "text": "¿Cómo llevarlos hasta allí?",
+   "voStart": 116.2,
+   "voEnd": 117.35,
+   "expected": 1.93,
+   "start": 116.08,
+   "end": 118.22
+  },
+  {
+   "line": 23,
+   "text": "El camino más corto era el mar.",
+   "voStart": 118.34,
+   "voEnd": 120.18,
+   "expected": 2.04,
+   "start": 118.22,
+   "end": 120.67
+  },
+  {
+   "line": 24,
+   "text": "Salir del norte de España, subir por el golfo de Vizcaya y cruzar el canal de la Mancha.",
+   "voStart": 120.79,
+   "voEnd": 125.79,
+   "expected": 4.86,
+   "start": 120.67,
+   "end": 126.2
+  },
+  {
+   "line": 25,
+   "text": "Pero aquellas aguas eran peligrosas.",
+   "voStart": 126.32,
+   "voEnd": 128.32,
+   "expected": 2.43,
+   "start": 126.2,
+   "end": 128.62
+  },
+  {
+   "line": 26,
+   "text": "Francia era una rival.",
+   "voStart": 128.74,
+   "voEnd": 130.08,
+   "expected": 1.71,
+   "start": 128.62,
+   "end": 130.35
+  },
+  {
+   "line": 27,
+   "text": "Inglaterra se volvía cada vez más hostil.",
+   "voStart": 130.47,
+   "voEnd": 132.73,
+   "expected": 2.59,
+   "start": 130.35,
+   "end": 133.23
+  },
+  {
+   "line": 28,
+   "text": "Y los rebeldes de los Países Bajos tenían barcos y conocían cada puerto.",
+   "voStart": 133.35,
+   "voEnd": 137.29,
+   "expected": 3.97,
+   "start": 133.23,
+   "end": 137.78
+  },
+  {
+   "line": 29,
+   "text": "Un convoy lleno de soldados podía perderse en una sola tormenta o en un solo ataque.",
+   "voStart": 137.9,
+   "voEnd": 142.49,
+   "expected": 4.47,
+   "start": 137.78,
+   "end": 143.2
+  },
+  {
+   "line": 30,
+   "text": "Así que en la corte alguien miró el mapa de otra manera.",
+   "voStart": 143.32,
+   "voEnd": 146.29,
+   "expected": 3.15,
+   "start": 143.2,
+   "end": 146.75
+  },
+  {
+   "line": 31,
+   "text": "De España a Italia, el Mediterráneo occidental era un mar seguro para los barcos del rey.",
+   "voStart": 146.87,
+   "voEnd": 151.87,
+   "expected": 5.02,
+   "start": 146.75,
+   "end": 152.27
+  },
+  {
+   "line": 32,
+   "text": "Y desde el norte de Italia, a través de tierras propias, aliadas o neutrales, se podía llegar a los Países Bajos por tierra, sin pisar Francia.",
+   "voStart": 152.39,
+   "voEnd": 160.5,
+   "expected": 8.28,
+   "start": 152.27,
+   "end": 160.99
+  },
+  {
+   "line": 33,
+   "text": "Solo faltaba una cosa: demostrar que se podía recorrer.",
+   "voStart": 161.11,
+   "voEnd": 164.5,
+   "expected": 3.53,
+   "start": 160.99,
+   "end": 165.33
+  },
+  {
+   "line": 34,
+   "text": "El cardenal Granvela, uno de los consejeros del rey, lo defendió con un argumento sencillo: la ruta desde Italia por el Piamonte, Saboya y el paso del Mont Cenis era más de un tercio más corta que las otras alternativas.",
+   "voStart": 165.45,
+   "voEnd": 178.49,
+   "expected": 11.76,
+   "start": 165.33,
+   "end": 179.11
+  },
+  {
+   "line": 35,
+   "text": "El plan inicial era salir en otoño de 1566.",
+   "voStart": 179.23,
+   "voEnd": 183.15,
+   "expected": 4.03,
+   "start": 179.11,
+   "end": 183.5
+  },
+  {
+   "line": 36,
+   "text": "Pero la nieve cerró los Alpes y hubo que esperar a la primavera.",
+   "voStart": 183.62,
+   "voEnd": 186.83,
+   "expected": 3.53,
+   "start": 183.5,
+   "end": 187.26
+  },
+  {
+   "line": 37,
+   "text": "Mientras tanto, se puso en marcha una idea muy práctica.",
+   "voStart": 187.38,
+   "voEnd": 190.47,
+   "expected": 3.53,
+   "start": 187.26,
+   "end": 190.82
+  },
+  {
+   "line": 38,
+   "text": "Los veteranos que guardaban Italia irían al norte.",
+   "voStart": 190.94,
+   "voEnd": 193.72,
+   "expected": 3.04,
+   "start": 190.82,
+   "end": 194.12
+  },
+  {
+   "line": 39,
+   "text": "Y para ocupar su lugar, desde España se enviarían reclutas nuevos.",
+   "voStart": 194.24,
+   "voEnd": 197.95,
+   "expected": 4.03,
+   "start": 194.12,
+   "end": 198.77
+  },
+  {
+   "line": 40,
+   "text": "En abril de 1567, el duque de Alba se reunió con el rey en Aranjuez.",
+   "voStart": 198.89,
+   "voEnd": 203.72,
+   "expected": 5.36,
+   "start": 198.77,
+   "end": 204.19
+  },
+  {
+   "line": 41,
+   "text": "Pocos días después se embarcó rumbo a Italia con casi ocho mil reclutas.",
+   "voStart": 204.31,
+   "voEnd": 208.38,
+   "expected": 3.97,
+   "start": 204.19,
+   "end": 209.05
+  },
+  {
+   "line": 42,
+   "text": "Italia se convertía así en una especie de escuela: allí los novatos aprendían el oficio, y los veteranos salían hacia Flandes.",
+   "voStart": 209.17,
+   "voEnd": 216.37,
+   "expected": 7.07,
+   "start": 209.05,
+   "end": 217.3
+  },
+  {
+   "line": 43,
+   "text": "Antes de enviar a un solo soldado, el rey envió a otros especialistas.",
+   "voStart": 217.42,
+   "voEnd": 221.42,
+   "expected": 4.14,
+   "start": 217.3,
+   "end": 221.8
+  },
+  {
+   "line": 44,
+   "text": "El gobernador de Milán mandó agrimensores, y hasta un pintor, para dibujar el terreno.",
+   "voStart": 221.92,
+   "voEnd": 226.41,
+   "expected": 5.24,
+   "start": 221.8,
+   "end": 226.91
+  },
+  {
+   "line": 45,
+   "text": "Desde Madrid llegó un ingeniero militar para revisar puentes y caminos.",
+   "voStart": 227.03,
+   "voEnd": 230.84,
+   "expected": 4.03,
+   "start": 226.91,
+   "end": 231.34
+  },
+  {
+   "line": 46,
+   "text": "Trescientos zapadores ensancharon el sendero que subía a los Alpes, para que pudieran pasar hombres, caballos y carros.",
+   "voStart": 231.46,
+   "voEnd": 237.96,
+   "expected": 6.85,
+   "start": 231.34,
+   "end": 238.32
+  },
+  {
+   "line": 47,
+   "text": "En el Franco Condado, un oficial preparó un mapa especial solo para esta marcha.",
+   "voStart": 238.44,
+   "voEnd": 243.01,
+   "expected": 4.64,
+   "start": 238.32,
+   "end": 243.85
+  },
+  {
+   "line": 48,
+   "text": "A mediados de junio de 1567, el duque de Alba salió de Milán.",
+   "voStart": 243.97,
+   "voEnd": 248.29,
+   "expected": 5.08,
+   "start": 243.85,
+   "end": 248.88
+  },
+  {
+   "line": 49,
+   "text": "Con él iban unos 8.600 soldados veteranos de infantería española, de los tercios de Lombardía, Nápoles, Sicilia y Cerdeña, y unos 1.200 jinetes.",
+   "voStart": 249.0,
+   "voEnd": 259.41,
+   "expected": 12.04,
+   "start": 248.88,
+   "end": 260.25
+  },
+  {
+   "line": 50,
+   "text": "Alba aprovechó aquel viaje para introducir una novedad.",
+   "voStart": 260.37,
+   "voEnd": 263.15,
+   "expected": 3.31,
+   "start": 260.25,
+   "end": 263.68
+  },
+  {
+   "line": 51,
+   "text": "En cada compañía, quince hombres recibieron mosquetes, un arma de fuego más pesada y potente que el arcabuz.",
+   "voStart": 263.8,
+   "voEnd": 270.39,
+   "expected": 6.24,
+   "start": 263.68,
+   "end": 271.16
+  },
+  {
+   "line": 52,
+   "text": "Pocos años después, en 1571, los mosqueteros ya eran más del diez por ciento de aquel ejército.",
+   "voStart": 271.28,
+   "voEnd": 277.46,
+   "expected": 7.01,
+   "start": 271.16,
+   "end": 278.25
+  },
+  {
+   "line": 53,
+   "text": "Pero detrás de los soldados viajaba una ciudad entera.",
+   "voStart": 278.37,
+   "voEnd": 281.27,
+   "expected": 3.2,
+   "start": 278.25,
+   "end": 281.68
+  },
+  {
+   "line": 54,
+   "text": "Criados, mujeres, familias, vendedores, mulas y carros.",
+   "voStart": 281.8,
+   "voEnd": 286.7,
+   "expected": 4.47,
+   "start": 281.68,
+   "end": 287.2
+  },
+  {
+   "line": 55,
+   "text": "Los encargados de los víveres tuvieron que calcular comida para unas dieciséis mil bocas y tres mil caballos.",
+   "voStart": 287.32,
+   "voEnd": 293.26,
+   "expected": 5.74,
+   "start": 287.2,
+   "end": 293.66
+  },
+  {
+   "line": 56,
+   "text": "Cada día.",
+   "voStart": 293.78,
+   "voEnd": 294.41,
+   "expected": 1.1,
+   "start": 293.66,
+   "end": 294.75
+  },
+  {
+   "line": 57,
+   "text": "Durante semanas.",
+   "voStart": 294.87,
+   "voEnd": 295.98,
+   "expected": 1.49,
+   "start": 294.75,
+   "end": 296.74
+  },
+  {
+   "line": 58,
+   "text": "Seis días después de salir, las primeras compañías subían el paso del Mont Cenis, a más de dos mil metros de altura.",
+   "voStart": 296.86,
+   "voEnd": 303.19,
+   "expected": 6.46,
+   "start": 296.74,
+   "end": 303.56
+  },
+  {
+   "line": 59,
+   "text": "Un testigo lo describió como cuatro leguas y media de muy mal camino: una subida empinada, una cresta interminable y una bajada difícil.",
+   "voStart": 303.68,
+   "voEnd": 312.28,
+   "expected": 7.51,
+   "start": 303.56,
+   "end": 312.75
+  },
+  {
+   "line": 60,
+   "text": "Nevó.",
+   "voStart": 312.87,
+   "voEnd": 313.32,
+   "expected": 0.94,
+   "start": 312.75,
+   "end": 313.7
+  },
+  {
+   "line": 61,
+   "text": "Y el duque de Alba, que tenía casi sesenta años y sufría de gota, cruzó igual.",
+   "voStart": 313.82,
+   "voEnd": 318.31,
+   "expected": 4.69,
+   "start": 313.7,
+   "end": 318.73
+  },
+  {
+   "line": 62,
+   "text": "Al otro lado del puerto, el camino bajaba hasta Lanslebourg, ya en Saboya.",
+   "voStart": 318.85,
+   "voEnd": 322.77,
+   "expected": 4.64,
+   "start": 318.73,
+   "end": 323.18
+  },
+  {
+   "line": 63,
+   "text": "A finales de junio llegaron a Chambéry y descansaron tres días.",
+   "voStart": 323.3,
+   "voEnd": 326.73,
+   "expected": 3.59,
+   "start": 323.18,
+   "end": 327.03
+  },
+  {
+   "line": 64,
+   "text": "Después cruzaron el Franco Condado.",
+   "voStart": 327.15,
+   "voEnd": 329.05,
+   "expected": 2.37,
+   "start": 327.03,
+   "end": 329.63
+  },
+  {
+   "line": 65,
+   "text": "La parte más delicada llegó al salir del Franco Condado.",
+   "voStart": 329.75,
+   "voEnd": 332.64,
+   "expected": 3.26,
+   "start": 329.63,
+   "end": 332.98
+  },
+  {
+   "line": 66,
+   "text": "Allí ya no había tierra del rey, así que el ejército se reagrupó en una sola columna, más fácil de defender.",
+   "voStart": 333.1,
+   "voEnd": 339.02,
+   "expected": 6.07,
+   "start": 332.98,
+   "end": 339.36
+  },
+  {
+   "line": 67,
+   "text": "Desde entonces, la mayoría de los soldados durmieron al raso.",
+   "voStart": 339.48,
+   "voEnd": 342.43,
+   "expected": 3.81,
+   "start": 339.36,
+   "end": 343.02
+  },
+  {
+   "line": 68,
+   "text": "A finales de julio estaban en Lorena.",
+   "voStart": 343.14,
+   "voEnd": 345.02,
+   "expected": 2.37,
+   "start": 343.02,
+   "end": 345.32
+  },
+  {
+   "line": 69,
+   "text": "A principios de agosto entraron en los Países Bajos.",
+   "voStart": 345.44,
+   "voEnd": 348.12,
+   "expected": 3.09,
+   "start": 345.32,
+   "end": 348.4
+  },
+  {
+   "line": 70,
+   "text": "Y el 22 de agosto de 1567, el duque de Alba entraba a caballo en Bruselas.",
+   "voStart": 348.52,
+   "voEnd": 354.38,
+   "expected": 6.29,
+   "start": 348.4,
+   "end": 354.9
+  },
+  {
+   "line": 71,
+   "text": "Unas ocho semanas de marcha.",
+   "voStart": 355.02,
+   "voEnd": 356.78,
+   "expected": 1.99,
+   "start": 354.9,
+   "end": 357.11
+  },
+  {
+   "line": 72,
+   "text": "Mil kilómetros a pie.",
+   "voStart": 357.23,
+   "voEnd": 358.63,
+   "expected": 1.66,
+   "start": 357.11,
+   "end": 359.04
+  },
+  {
+   "line": 73,
+   "text": "Y aquella marcha cambió la guerra.",
+   "voStart": 359.16,
+   "voEnd": 361.07,
+   "expected": 2.26,
+   "start": 359.04,
+   "end": 361.48
+  },
+  {
+   "line": 74,
+   "text": "Alba dejó diez mil soldados españoles como guarnición permanente en los Países Bajos.",
+   "voStart": 361.6,
+   "voEnd": 366.4,
+   "expected": 4.69,
+   "start": 361.48,
+   "end": 366.82
+  },
+  {
+   "line": 75,
+   "text": "Al año siguiente, en 1568, ya pudo movilizar unos setenta mil hombres contra el príncipe de Orange, el líder de los rebeldes.",
+   "voStart": 366.94,
+   "voEnd": 375.24,
+   "expected": 8.67,
+   "start": 366.82,
+   "end": 375.72
+  },
+  {
+   "line": 76,
+   "text": "El Camino Español acababa de nacer.",
+   "voStart": 375.84,
+   "voEnd": 378.2,
+   "expected": 2.32,
+   "start": 375.72,
+   "end": 378.61
+  },
+  {
+   "line": 77,
+   "text": "Pero ¿por dónde pasaba exactamente?",
+   "voStart": 378.73,
+   "voEnd": 381.09,
+   "expected": 2.32,
+   "start": 378.61,
+   "end": 381.72
+  },
+  {
+   "line": 78,
+   "text": "El recorrido clásico de aquellos primeros años era este.",
+   "voStart": 381.84,
+   "voEnd": 384.69,
+   "expected": 3.31,
+   "start": 381.72,
+   "end": 385.22
+  },
+  {
+   "line": 79,
+   "text": "Primero, el Piamonte, cuesta arriba hacia los Alpes.",
+   "voStart": 385.34,
+   "voEnd": 388.46,
+   "expected": 3.7,
+   "start": 385.22,
+   "end": 388.81
+  },
+  {
+   "line": 80,
+   "text": "Después, el Mont Cenis, la gran prueba: frío, viento y precipicios, incluso en verano.",
+   "voStart": 388.93,
+   "voEnd": 395.26,
+   "expected": 6.07,
+   "start": 388.81,
+   "end": 395.73
+  },
+  {
+   "line": 81,
+   "text": "Al otro lado, el ducado de Saboya, aliado del rey, con sus lagos y sus valles.",
+   "voStart": 395.85,
+   "voEnd": 400.71,
+   "expected": 4.97,
+   "start": 395.73,
+   "end": 401.13
+  },
+  {
+   "line": 82,
+   "text": "Luego, el Franco Condado, en torno a Besanzón, que pertenecía a la propia corona española.",
+   "voStart": 401.25,
+   "voEnd": 406.43,
+   "expected": 5.69,
+   "start": 401.13,
+   "end": 406.77
+  },
+  {
+   "line": 83,
+   "text": "Allí los soldados se sentían casi en casa.",
+   "voStart": 406.89,
+   "voEnd": 409.19,
+   "expected": 2.59,
+   "start": 406.77,
+   "end": 409.63
+  },
+  {
+   "line": 84,
+   "text": "Más al norte, el ducado de Lorena, un estado independiente pero amigo, que dejaba pasar a las tropas.",
+   "voStart": 409.75,
+   "voEnd": 415.35,
+   "expected": 6.13,
+   "start": 409.63,
+   "end": 415.73
+  },
+  {
+   "line": 85,
+   "text": "Y por fin, Luxemburgo y las tierras de Flandes.",
+   "voStart": 415.85,
+   "voEnd": 418.93,
+   "expected": 3.09,
+   "start": 415.73,
+   "end": 419.49
+  },
+  {
+   "line": 86,
+   "text": "¿Y por qué un territorio en mitad de Francia y Alemania era español?",
+   "voStart": 419.61,
+   "voEnd": 423.16,
+   "expected": 3.7,
+   "start": 419.49,
+   "end": 423.53
+  },
+  {
+   "line": 87,
+   "text": "Por herencia.",
+   "voStart": 423.65,
+   "voEnd": 424.34,
+   "expected": 1.32,
+   "start": 423.53,
+   "end": 424.69
+  },
+  {
+   "line": 88,
+   "text": "El Franco Condado había pertenecido a los duques de Borgoña, y esa herencia pasó a Carlos quinto y después a su hijo, Felipe segundo.",
+   "voStart": 424.81,
+   "voEnd": 432.75,
+   "expected": 7.29,
+   "start": 424.69,
+   "end": 433.2
+  },
+  {
+   "line": 89,
+   "text": "Gracias a esa pieza del mapa, el camino tenía un refugio seguro justo a mitad de recorrido.",
+   "voStart": 433.32,
+   "voEnd": 438.72,
+   "expected": 5.08,
+   "start": 433.2,
+   "end": 439.59
+  },
+  {
+   "line": 90,
+   "text": "Cada tramo tenía su señor, sus leyes y su moneda.",
+   "voStart": 439.71,
+   "voEnd": 443.04,
+   "expected": 3.15,
+   "start": 439.59,
+   "end": 443.49
+  },
+  {
+   "line": 91,
+   "text": "Cada frontera exigía cartas, permisos y paciencia.",
+   "voStart": 443.61,
+   "voEnd": 447.29,
+   "expected": 3.37,
+   "start": 443.49,
+   "end": 447.82
+  },
+  {
+   "line": 92,
+   "text": "Por eso el Camino Español no era una carretera.",
+   "voStart": 447.94,
+   "voEnd": 450.74,
+   "expected": 2.82,
+   "start": 447.82,
+   "end": 451.06
+  },
+  {
+   "line": 93,
+   "text": "Era una cadena de acuerdos.",
+   "voStart": 451.18,
+   "voEnd": 452.84,
+   "expected": 1.93,
+   "start": 451.06,
+   "end": 453.74
+  },
+  {
+   "line": 94,
+   "text": "Los soldados avanzaban de media unos veintitrés kilómetros al día.",
+   "voStart": 453.86,
+   "voEnd": 457.86,
+   "expected": 3.81,
+   "start": 453.74,
+   "end": 458.31
+  },
+  {
+   "line": 95,
+   "text": "Parece poco, pero piensa en lo que significa: hacerlo cargando armas y equipo, día tras día, con lluvia o con sol, con miles de personas, caballos y carros detrás.",
+   "voStart": 458.43,
+   "voEnd": 470.01,
+   "expected": 9.77,
+   "start": 458.31,
+   "end": 470.79
+  },
+  {
+   "line": 96,
+   "text": "La mayoría de las expediciones tardaban entre cuarenta y sesenta días en recorrer el camino entero.",
+   "voStart": 470.91,
+   "voEnd": 476.41,
+   "expected": 5.3,
+   "start": 470.79,
+   "end": 477.02
+  },
+  {
+   "line": 97,
+   "text": "Hubo récords.",
+   "voStart": 477.14,
+   "voEnd": 477.93,
+   "expected": 1.32,
+   "start": 477.02,
+   "end": 478.26
+  },
+  {
+   "line": 98,
+   "text": "En 1578, una columna de cinco mil hombres mandada por Figueroa lo recorrió en solo treinta y dos días.",
+   "voStart": 478.38,
+   "voEnd": 485.69,
+   "expected": 7.01,
+   "start": 478.26,
+   "end": 486.08
+  },
+  {
+   "line": 99,
+   "text": "Y lo hizo entre febrero y marzo, en pleno invierno.",
+   "voStart": 486.2,
+   "voEnd": 489.52,
+   "expected": 3.26,
+   "start": 486.08,
+   "end": 489.87
+  },
+  {
+   "line": 100,
+   "text": "Otras, en cambio, tardaron dos meses enteros.",
+   "voStart": 489.99,
+   "voEnd": 493.17,
+   "expected": 3.37,
+   "start": 489.87,
+   "end": 493.71
+  },
+  {
+   "line": 101,
+   "text": "Los registros de aquellos viajes son muy precisos.",
+   "voStart": 493.83,
+   "voEnd": 496.38,
+   "expected": 3.04,
+   "start": 493.71,
+   "end": 496.8
+  },
+  {
+   "line": 102,
+   "text": "En 1573, Acuña llevó cinco mil hombres en cuarenta y dos días.",
+   "voStart": 496.92,
+   "voEnd": 501.72,
+   "expected": 5.19,
+   "start": 496.8,
+   "end": 502.09
+  },
+  {
+   "line": 103,
+   "text": "En 1582 salieron dos columnas: una tardó cuarenta días y la otra, treinta y cuatro.",
+   "voStart": 502.21,
+   "voEnd": 508.2,
+   "expected": 6.46,
+   "start": 502.09,
+   "end": 508.56
+  },
+  {
+   "line": 104,
+   "text": "En cambio, en 1587 y en 1593, dos expediciones que viajaron en otoño e invierno necesitaron unos sesenta días.",
+   "voStart": 508.68,
+   "voEnd": 517.87,
+   "expected": 9.16,
+   "start": 508.56,
+   "end": 518.33
+  },
+  {
+   "line": 105,
+   "text": "El calendario importaba tanto como la distancia.",
+   "voStart": 518.45,
+   "voEnd": 521.01,
+   "expected": 2.98,
+   "start": 518.33,
+   "end": 521.88
+  },
+  {
+   "line": 106,
+   "text": "Ahora viene la gran pregunta.",
+   "voStart": 522.0,
+   "voEnd": 523.54,
+   "expected": 2.04,
+   "start": 521.88,
+   "end": 524.03
+  },
+  {
+   "line": 107,
+   "text": "¿Cómo se daba de comer a una ciudad en movimiento?",
+   "voStart": 524.15,
+   "voEnd": 526.51,
+   "expected": 2.87,
+   "start": 524.03,
+   "end": 527.23
+  },
+  {
+   "line": 108,
+   "text": "En el camino no había cuarteles ni grandes almacenes del ejército.",
+   "voStart": 527.35,
+   "voEnd": 530.72,
+   "expected": 3.75,
+   "start": 527.23,
+   "end": 531.11
+  },
+  {
+   "line": 109,
+   "text": "No merecía la pena construirlos, porque las tropas pasaban solo una o dos veces al año.",
+   "voStart": 531.23,
+   "voEnd": 535.5,
+   "expected": 4.91,
+   "start": 531.11,
+   "end": 536.01
+  },
+  {
+   "line": 110,
+   "text": "Así que cada marcha se preparaba como una operación nueva.",
+   "voStart": 536.13,
+   "voEnd": 539.25,
+   "expected": 3.37,
+   "start": 536.01,
+   "end": 539.9
+  },
+  {
+   "line": 111,
+   "text": "Antes de que llegaran los soldados, los oficiales del rey recorrían la ruta y fijaban los puntos de parada.",
+   "voStart": 540.02,
+   "voEnd": 545.18,
+   "expected": 5.85,
+   "start": 539.9,
+   "end": 545.52
+  },
+  {
+   "line": 112,
+   "text": "En cada uno, alguien se comprometía a tener preparado pan, vino, carne y forraje para los caballos.",
+   "voStart": 545.64,
+   "voEnd": 551.82,
+   "expected": 6.07,
+   "start": 545.52,
+   "end": 552.15
+  },
+  {
+   "line": 113,
+   "text": "En Saboya había estaciones permanentes que daban comida y refugio a soldados y comerciantes.",
+   "voStart": 552.27,
+   "voEnd": 557.5,
+   "expected": 5.02,
+   "start": 552.15,
+   "end": 557.89
+  },
+  {
+   "line": 114,
+   "text": "En el Franco Condado, en Lorena y en los Países Bajos se contrataba a proveedores privados para cada expedición, según el número de hombres y el calendario de la marcha.",
+   "voStart": 558.01,
+   "voEnd": 567.17,
+   "expected": 8.94,
+   "start": 557.89,
+   "end": 567.54
+  },
+  {
+   "line": 115,
+   "text": "Y todo se pagaba.",
+   "voStart": 567.66,
+   "voEnd": 569.15,
+   "expected": 1.44,
+   "start": 567.54,
+   "end": 569.65
+  },
+  {
+   "line": 116,
+   "text": "En 1567, el oficial que organizó la marcha por el Franco Condado pagó a cada pueblo en dinero, o le descontó lo entregado de sus impuestos.",
+   "voStart": 569.77,
+   "voEnd": 578.59,
+   "expected": 8.94,
+   "start": 569.65,
+   "end": 579.01
+  },
+  {
+   "line": 117,
+   "text": "Sus cuentas de aquel verano llenaron cuatrocientos once folios.",
+   "voStart": 579.13,
+   "voEnd": 583.29,
+   "expected": 3.7,
+   "start": 579.01,
+   "end": 583.95
+  },
+  {
+   "line": 118,
+   "text": "¿Y dónde dormían?",
+   "voStart": 584.07,
+   "voEnd": 585.09,
+   "expected": 1.44,
+   "start": 583.95,
+   "end": 585.58
+  },
+  {
+   "line": 119,
+   "text": "Los oficiales, a veces, en las posadas y casas de los pueblos.",
+   "voStart": 585.7,
+   "voEnd": 589.31,
+   "expected": 4.03,
+   "start": 585.58,
+   "end": 589.66
+  },
+  {
+   "line": 120,
+   "text": "La tropa, casi siempre, al raso o en chozas que levantaban ellos mismos al final de la jornada.",
+   "voStart": 589.78,
+   "voEnd": 595.32,
+   "expected": 5.52,
+   "start": 589.66,
+   "end": 595.95
+  },
+  {
+   "line": 121,
+   "text": "Para los vecinos, ver llegar a miles de soldados extranjeros daba miedo.",
+   "voStart": 596.07,
+   "voEnd": 600.08,
+   "expected": 4.31,
+   "start": 595.95,
+   "end": 600.52
+  },
+  {
+   "line": 122,
+   "text": "Por eso los mandos intentaban mantener la disciplina: pagar lo que se comía, no entrar en las casas y no salirse de la ruta.",
+   "voStart": 600.64,
+   "voEnd": 607.79,
+   "expected": 6.79,
+   "start": 600.52,
+   "end": 608.14
+  },
+  {
+   "line": 123,
+   "text": "En algunos territorios las condiciones eran todavía más estrictas.",
+   "voStart": 608.26,
+   "voEnd": 612.02,
+   "expected": 3.86,
+   "start": 608.14,
+   "end": 612.41
+  },
+  {
+   "line": 124,
+   "text": "Cuando los tercios pasaron por Suiza, los suizos les exigieron marchar desarmados y en grupos de no más de doscientos hombres.",
+   "voStart": 612.53,
+   "voEnd": 619.21,
+   "expected": 6.79,
+   "start": 612.41,
+   "end": 619.66
+  },
+  {
+   "line": 125,
+   "text": "Y no hay que olvidar la otra mitad de la columna.",
+   "voStart": 619.78,
+   "voEnd": 621.91,
+   "expected": 2.82,
+   "start": 619.66,
+   "end": 622.29
+  },
+  {
+   "line": 126,
+   "text": "Detrás de los soldados caminaban mujeres, criados, niños y comerciantes.",
+   "voStart": 622.41,
+   "voEnd": 627.04,
+   "expected": 4.69,
+   "start": 622.29,
+   "end": 627.41
+  },
+  {
+   "line": 127,
+   "text": "Cocinaban, lavaban, cuidaban a los enfermos y vendían de todo.",
+   "voStart": 627.53,
+   "voEnd": 631.61,
+   "expected": 4.14,
+   "start": 627.41,
+   "end": 632.06
+  },
+  {
+   "line": 128,
+   "text": "Sin ellos, aquel ejército no habría llegado a ninguna parte.",
+   "voStart": 632.18,
+   "voEnd": 635.67,
+   "expected": 3.75,
+   "start": 632.06,
+   "end": 636.6
+  },
+  {
+   "line": 129,
+   "text": "Si te está gustando este viaje, dale a me gusta: nos ayuda a que esta historia llegue a más gente.",
+   "voStart": 636.72,
+   "voEnd": 641.8,
+   "expected": 5.58,
+   "start": 636.6,
+   "end": 642.69
+  },
+  {
+   "line": 130,
+   "text": "Un dato curioso: el historiador británico Geoffrey Parker, que dedicó un libro entero a este camino, lo recorrió él mismo dos veces.",
+   "voStart": 642.81,
+   "voEnd": 650.84,
+   "expected": 7.62,
+   "start": 642.69,
+   "end": 651.16
+  },
+  {
+   "line": 131,
+   "text": "Gracias a su trabajo sabemos cuántos hombres pasaron por él y cuánto tardaron.",
+   "voStart": 651.28,
+   "voEnd": 655.51,
+   "expected": 4.31,
+   "start": 651.16,
+   "end": 656.1
+  },
+  {
+   "line": 132,
+   "text": "El resultado fue un éxito asombroso para la época.",
+   "voStart": 656.22,
+   "voEnd": 659.3,
+   "expected": 2.98,
+   "start": 656.1,
+   "end": 659.71
+  },
+  {
+   "line": 133,
+   "text": "Entre 1567 y 1620, más de ciento veintitrés mil hombres llegaron a los Países Bajos por este camino de tierra.",
+   "voStart": 659.83,
+   "voEnd": 667.84,
+   "expected": 8.83,
+   "start": 659.71,
+   "end": 668.19
+  },
+  {
+   "line": 134,
+   "text": "Por mar, en el mismo tiempo, apenas diecisiete mil seiscientos.",
+   "voStart": 668.31,
+   "voEnd": 672.32,
+   "expected": 4.2,
+   "start": 668.19,
+   "end": 672.66
+  },
+  {
+   "line": 135,
+   "text": "Dicho de otra forma: por cada soldado que llegaba por mar, unos siete llegaban a pie, cruzando los Alpes.",
+   "voStart": 672.78,
+   "voEnd": 679.23,
+   "expected": 6.29,
+   "start": 672.66,
+   "end": 679.76
+  },
+  {
+   "line": 136,
+   "text": "Pero también fue carísimo.",
+   "voStart": 679.88,
+   "voEnd": 681.47,
+   "expected": 1.93,
+   "start": 679.76,
+   "end": 681.626
+  },
+  {
+   "line": 137,
+   "text": "Mover, alimentar y pagar a cada soldado durante semanas costaba una fortuna a la Hacienda real, y esa fortuna la pagaban, al final, los contribuyentes.",
+   "voStart": 681.73,
+   "voEnd": 691.76,
+   "expected": 8.78,
+   "start": 681.626,
+   "end": 692.23
+  },
+  {
+   "line": 138,
+   "text": "De ahí nació nuestra expresión.",
+   "voStart": 692.35,
+   "voEnd": 693.69,
+   "expected": 2.15,
+   "start": 692.23,
+   "end": 694.14
+  },
+  {
+   "line": 139,
+   "text": "Poner una pica en Flandes significaba conseguir algo dificilísimo, casi imposible.",
+   "voStart": 694.26,
+   "voEnd": 699.64,
+   "expected": 4.91,
+   "start": 694.14,
+   "end": 700.44
+  },
+  {
+   "line": 140,
+   "text": "Felipe segundo intentó otras soluciones.",
+   "voStart": 700.56,
+   "voEnd": 702.57,
+   "expected": 2.65,
+   "start": 700.44,
+   "end": 702.82
+  },
+  {
+   "line": 141,
+   "text": "En 1588 quiso resolver el problema de golpe, por mar, con la Armada Invencible.",
+   "voStart": 702.94,
+   "voEnd": 708.28,
+   "expected": 6.29,
+   "start": 702.82,
+   "end": 708.71
+  },
+  {
+   "line": 142,
+   "text": "Esa historia te la contaré en otro vídeo de este canal.",
+   "voStart": 708.83,
+   "voEnd": 711.18,
+   "expected": 3.15,
+   "start": 708.71,
+   "end": 711.68
+  },
+  {
+   "line": 143,
+   "text": "Lo que sí está claro es que, mientras el mar fuera peligroso, la infantería que defendía los Países Bajos dependía de un camino de tierra que atravesaba media Europa.",
+   "voStart": 711.8,
+   "voEnd": 721.04,
+   "expected": 8.83,
+   "start": 711.68,
+   "end": 721.42
+  },
+  {
+   "line": 144,
+   "text": "Y ese camino dependía, a su vez, de que cada duque y cada ciudad siguieran dejando pasar a los tercios.",
+   "voStart": 721.54,
+   "voEnd": 727.9,
+   "expected": 5.85,
+   "start": 721.42,
+   "end": 728.28
+  },
+  {
+   "line": 145,
+   "text": "Mientras tanto, el Camino Español seguía siendo la arteria del imperio en el norte de Europa.",
+   "voStart": 728.4,
+   "voEnd": 733.17,
+   "expected": 5.24,
+   "start": 728.28,
+   "end": 734.02
+  },
+  {
+   "line": 146,
+   "text": "Hasta que el mapa empezó a cambiar.",
+   "voStart": 734.14,
+   "voEnd": 736.24,
+   "expected": 2.26,
+   "start": 734.02,
+   "end": 737.07
+  },
+  {
+   "line": 147,
+   "text": "En 1601, el duque de Saboya perdió una guerra contra Francia.",
+   "voStart": 737.19,
+   "voEnd": 740.96,
+   "expected": 5.19,
+   "start": 737.07,
+   "end": 741.54
+  },
+  {
+   "line": 148,
+   "text": "En el tratado de Lyon tuvo que entregar a los franceses las tierras de Bresse y Bugey.",
+   "voStart": 741.66,
+   "voEnd": 745.96,
+   "expected": 4.53,
+   "start": 741.54,
+   "end": 746.54
+  },
+  {
+   "line": 149,
+   "text": "De repente, una parte del camino quedaba en manos de un rival, y el paso por Saboya se volvió estrecho y vigilado.",
+   "voStart": 746.66,
+   "voEnd": 753.43,
+   "expected": 6.35,
+   "start": 746.54,
+   "end": 754.25
+  },
+  {
+   "line": 150,
+   "text": "España buscó otras rutas.",
+   "voStart": 754.37,
+   "voEnd": 755.9,
+   "expected": 1.88,
+   "start": 754.25,
+   "end": 756.42
+  },
+  {
+   "line": 151,
+   "text": "Una subía desde Milán por el paso de San Gotardo y cruzaba Suiza hasta el Rin.",
+   "voStart": 756.54,
+   "voEnd": 760.9,
+   "expected": 4.14,
+   "start": 756.42,
+   "end": 761.38
+  },
+  {
+   "line": 152,
+   "text": "Pero los cantones protestantes protestaban, las condiciones eran durísimas y solo seis grandes expediciones lograron usarla.",
+   "voStart": 761.5,
+   "voEnd": 768.46,
+   "expected": 6.96,
+   "start": 761.38,
+   "end": 769.1
+  },
+  {
+   "line": 153,
+   "text": "Otra ruta subía por el valle de la Valtelina y los Alpes hasta el Tirol y Alsacia.",
+   "voStart": 769.22,
+   "voEnd": 773.71,
+   "expected": 4.31,
+   "start": 769.1,
+   "end": 774.39
+  },
+  {
+   "line": 154,
+   "text": "Por controlar ese valle, España y Francia acabaron enfrentándose en la década de 1620.",
+   "voStart": 774.51,
+   "voEnd": 779.61,
+   "expected": 6.4,
+   "start": 774.39,
+   "end": 780.4
+  },
+  {
+   "line": 155,
+   "text": "En aquella lucha, el duque de Feria, gobernador de Milán, ocupó la Valtelina.",
+   "voStart": 780.52,
+   "voEnd": 784.95,
+   "expected": 5.08,
+   "start": 780.4,
+   "end": 785.37
+  },
+  {
+   "line": 156,
+   "text": "En 1626, el tratado de Monzón devolvió el valle a sus antiguos señores, los Grisones, pero España consiguió que volviera a abrirse el paso hacia el Tirol.",
+   "voStart": 785.49,
+   "voEnd": 794.87,
+   "expected": 9.99,
+   "start": 785.37,
+   "end": 795.89
+  },
+  {
+   "line": 157,
+   "text": "Por el camino no viajaban solo soldados y mercancías.",
+   "voStart": 796.01,
+   "voEnd": 798.91,
+   "expected": 3.15,
+   "start": 795.89,
+   "end": 799.16
+  },
+  {
+   "line": 158,
+   "text": "También viajaban las enfermedades.",
+   "voStart": 799.28,
+   "voEnd": 800.95,
+   "expected": 2.37,
+   "start": 799.16,
+   "end": 801.58
+  },
+  {
+   "line": 159,
+   "text": "Tras la guerra de la Valtelina, la peste se extendió por aquellos valles.",
+   "voStart": 801.7,
+   "voEnd": 805.38,
+   "expected": 4.31,
+   "start": 801.58,
+   "end": 805.79
+  },
+  {
+   "line": 160,
+   "text": "Cada paso de tropas podía traer consigo una epidemia.",
+   "voStart": 805.91,
+   "voEnd": 808.7,
+   "expected": 3.15,
+   "start": 805.79,
+   "end": 809.64
+  },
+  {
+   "line": 161,
+   "text": "El golpe final llegó en 1635.",
+   "voStart": 809.76,
+   "voEnd": 812.51,
+   "expected": 3.42,
+   "start": 809.64,
+   "end": 812.94
+  },
+  {
+   "line": 162,
+   "text": "Francia entró en la guerra contra España, y el camino quedó cortado.",
+   "voStart": 813.06,
+   "voEnd": 816.57,
+   "expected": 4.09,
+   "start": 812.94,
+   "end": 817.5
+  },
+  {
+   "line": 163,
+   "text": "A finales de esa década, las tropas francesas cerraron también los pasos de la Valtelina y de Alsacia.",
+   "voStart": 817.62,
+   "voEnd": 822.71,
+   "expected": 5.63,
+   "start": 817.5,
+   "end": 823.3
+  },
+  {
+   "line": 164,
+   "text": "Y en 1639, en la batalla de las Dunas, frente a la costa inglesa, la flota holandesa destruyó la escolta de un gran convoy español que llevaba refuerzos por mar.",
+   "voStart": 823.42,
+   "voEnd": 833.04,
+   "expected": 10.21,
+   "start": 823.3,
+   "end": 834.02
+  },
+  {
+   "line": 165,
+   "text": "En el norte, tras el asedio de Breisach, junto al Rin, Francia se quedó con Alsacia.",
+   "voStart": 834.14,
+   "voEnd": 838.94,
+   "expected": 5.3,
+   "start": 834.02,
+   "end": 839.49
+  },
+  {
+   "line": 166,
+   "text": "Por el sur y por el norte, las puertas del camino se habían cerrado.",
+   "voStart": 839.61,
+   "voEnd": 843.26,
+   "expected": 3.97,
+   "start": 839.49,
+   "end": 843.74
+  },
+  {
+   "line": 167,
+   "text": "Flandes quedaba aislado.",
+   "voStart": 843.86,
+   "voEnd": 845.32,
+   "expected": 1.88,
+   "start": 843.74,
+   "end": 845.69
+  },
+  {
+   "line": 168,
+   "text": "Los tercios que ya estaban allí tendrían que arreglárselas solos.",
+   "voStart": 845.81,
+   "voEnd": 849.04,
+   "expected": 3.75,
+   "start": 845.69,
+   "end": 849.37
+  },
+  {
+   "line": 169,
+   "text": "Y pocos años después llegaría una batalla que todavía hoy se recuerda: Rocroi, en 1643.",
+   "voStart": 849.49,
+   "voEnd": 856.46,
+   "expected": 6.68,
+   "start": 849.37,
+   "end": 856.86
+  },
+  {
+   "line": 170,
+   "text": "También te la contaré.",
+   "voStart": 856.98,
+   "voEnd": 857.84,
+   "expected": 1.71,
+   "start": 856.86,
+   "end": 858.27
+  },
+  {
+   "line": 171,
+   "text": "Así que, ¿qué fue de verdad el Camino Español?",
+   "voStart": 858.39,
+   "voEnd": 861.11,
+   "expected": 2.98,
+   "start": 858.27,
+   "end": 861.66
+  },
+  {
+   "line": 172,
+   "text": "No fue una carretera.",
+   "voStart": 861.78,
+   "voEnd": 862.96,
+   "expected": 1.66,
+   "start": 861.66,
+   "end": 863.33
+  },
+  {
+   "line": 173,
+   "text": "Fue un sistema.",
+   "voStart": 863.45,
+   "voEnd": 864.44,
+   "expected": 1.38,
+   "start": 863.33,
+   "end": 864.8
+  },
+  {
+   "line": 174,
+   "text": "Mapas dibujados a mano, puentes reparados, acuerdos con duques y ciudades, pan y forraje esperando en cada parada, y miles de personas moviéndose como una ciudad entera a través de los Alpes.",
+   "voStart": 864.92,
+   "voEnd": 876.98,
+   "expected": 10.6,
+   "start": 864.8,
+   "end": 877.22
+  },
+  {
+   "line": 175,
+   "text": "Durante más de medio siglo, funcionó.",
+   "voStart": 877.34,
+   "voEnd": 879.82,
+   "expected": 2.71,
+   "start": 877.22,
+   "end": 880.29
+  },
+  {
+   "line": 176,
+   "text": "Por eso, cuando Geoffrey Parker publicó su estudio sobre el Camino Español en 1972, cambió la forma de contar la historia militar.",
+   "voStart": 880.41,
+   "voEnd": 888.27,
+   "expected": 8.67,
+   "start": 880.29,
+   "end": 888.6
+  },
+  {
+   "line": 177,
+   "text": "Ya no bastaba con hablar de batallas y generales.",
+   "voStart": 888.72,
+   "voEnd": 891.15,
+   "expected": 2.93,
+   "start": 888.6,
+   "end": 891.4
+  },
+  {
+   "line": 178,
+   "text": "Había que hablar también de caminos, sueldos, pan y forraje.",
+   "voStart": 891.52,
+   "voEnd": 895.57,
+   "expected": 4.03,
+   "start": 891.4,
+   "end": 895.93
+  },
+  {
+   "line": 179,
+   "text": "Porque muchas guerras se ganaron, o se perdieron, mucho antes de llegar al campo de batalla.",
+   "voStart": 896.05,
+   "voEnd": 900.88,
+   "expected": 5.47,
+   "start": 895.93,
+   "end": 901.26
+  },
+  {
+   "line": 180,
+   "text": "Hoy todavía quedan sus huellas.",
+   "voStart": 901.38,
+   "voEnd": 903.14,
+   "expected": 2.15,
+   "start": 901.26,
+   "end": 903.46
+  },
+  {
+   "line": 181,
+   "text": "En Francia hay caminos rurales que siguen llamándose Chemin des Espagnols, el camino de los españoles.",
+   "voStart": 903.58,
+   "voEnd": 909.75,
+   "expected": 5.74,
+   "start": 903.46,
+   "end": 910.18
+  },
+  {
+   "line": 182,
+   "text": "Hay caminantes que lo recorren a pie, tramo a tramo, como hicieron los tercios.",
+   "voStart": 910.3,
+   "voEnd": 914.5,
+   "expected": 4.86,
+   "start": 910.18,
+   "end": 914.99
+  },
+  {
+   "line": 183,
+   "text": "Y en nuestro idioma sigue viva aquella frase que resume toda esta historia: poner una pica en Flandes.",
+   "voStart": 915.11,
+   "voEnd": 921.5,
+   "expected": 5.63,
+   "start": 914.99,
+   "end": 922.38
+  },
+  {
+   "line": 184,
+   "text": "Ahora te pregunto a ti.",
+   "voStart": 922.5,
+   "voEnd": 923.44,
+   "expected": 1.71,
+   "start": 922.38,
+   "end": 923.91
+  },
+  {
+   "line": 185,
+   "text": "¿Habrías aguantado cincuenta días de marcha, cruzando los Alpes a pie?",
+   "voStart": 924.03,
+   "voEnd": 927.95,
+   "expected": 4.2,
+   "start": 923.91,
+   "end": 928.52
+  },
+  {
+   "line": 186,
+   "text": "Cuéntamelo en los comentarios.",
+   "voStart": 928.64,
+   "voEnd": 929.86,
+   "expected": 2.15,
+   "start": 928.52,
+   "end": 930.77
+  },
+  {
+   "line": 187,
+   "text": "Si te ha gustado este viaje, suscríbete a Hispania Cotidiana para no perderte el próximo.",
+   "voStart": 930.89,
+   "voEnd": 935.31,
+   "expected": 5.08,
+   "start": 930.77,
+   "end": 935.59
+  },
+  {
+   "line": 188,
+   "text": "Nos vemos en el camino.",
+   "voStart": 935.71,
+   "voEnd": 936.7,
+   "expected": 1.71,
+   "start": 935.59,
+   "end": 936.91
+  }
+ ]
+}

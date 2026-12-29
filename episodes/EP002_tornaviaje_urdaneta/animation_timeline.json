@@ -1,0 +1,2416 @@
+{
+  "schema_version": "1.0",
+  "timing_units": "scene_local_seconds",
+  "fps": 24,
+  "status": "planned",
+  "scenes": [
+    {
+      "scene_id": "S001",
+      "duration": 2.5,
+      "cues": [
+        {
+          "target": "glass",
+          "preset": "prop_rotate",
+          "start": 0.4,
+          "end": 1.0,
+          "easing": "ease_in_out",
+          "parameters": {
+            "degrees": 180,
+            "pivot": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        {
+          "target": "hand",
+          "preset": "follow_parent",
+          "start": 0.4,
+          "end": 1.0,
+          "easing": "ease_in_out",
+          "parameters": {
+            "parent": "glass",
+            "grip_anchor": [
+              0.5,
+              0.15
+            ]
+          }
+        },
+        {
+          "target": "date",
+          "preset": "date_stamp",
+          "start": 1.4,
+          "end": 1.7,
+          "easing": "ease_out",
+          "parameters": {
+            "scale_from": 1.15,
+            "scale_to": 1.0
+          }
+        },
+        {
+          "target": "book",
+          "preset": "pose_swap",
+          "start": 1.9,
+          "end": 2.1,
+          "easing": "ease_in",
+          "parameters": {
+            "to": "closed"
+          }
+        }
+      ],
+      "sfx": [
+        {
+          "id": "wood_creak_small",
+          "at": 0.4,
+          "status": "planned"
+        },
+        {
+          "id": "sand_trickle_loop",
+          "at": 1.0,
+          "status": "planned"
+        },
+        {
+          "id": "ink_stamp_thud",
+          "at": 1.4,
+          "status": "planned"
+        },
+        {
+          "id": "book_slap_leather",
+          "at": 2.05,
+          "status": "planned"
+        }
+      ],
+      "lip_sync_status": "OFFSCREEN_NARRATION"
+    },
+    {
+      "scene_id": "S002",
+      "duration": 2.75,
+      "cues": [
+        {
+          "target": "ship",
+          "preset": "pose_swap",
+          "start": 0.3,
+          "end": 0.5,
+          "easing": "ease_in_out",
+          "parameters": {
+            "to": "sails_open"
+          }
+        },
+        {
+          "target": "ship",
+          "preset": "translate",
+          "start": 0.8,
+          "end": 2.75,
+          "easing": "ease_in",
+          "parameters": {
+            "dx": 0.08,
+            "dy": 0.0
+          }
+        },
+        {
+          "target": "s_a",
+          "preset": "wave_loop",
+          "start": 0.2,
+          "end": 2.6,
+          "easing": "ease_in_out",
+          "parameters": {
+            "cycles": 3
+          }
+        },
+        {
+          "target": "s_b",
+          "preset": "wave_loop",
+          "start": 0.3,
+          "end": 1.7,
+          "easing": "ease_in_out",
+          "parameters": {
+            "cycles": 2
+          }
+        },
+        {
+          "target": "s_b",
+          "preset": "surprise",
+          "start": 1.7,
+          "end": 2.2,
+          "easing": "ease_in_out",
+          "parameters": {
+            "rise_px": 8
+          }
+        },
+        {
+          "target": "s_b",
+          "preset": "prop_detach",
+          "start": 1.7,
+          "end": 2.5,
+          "easing": "ease_out",
+          "parameters": {
+            "prop": "headwear",
+            "arc_px": [
+              60,
+              -120
+            ]
+          }
+        }
+      ],
+      "sfx": [
+        {
+          "id": "sail_canvas_flap",
+          "at": 0.3,
+          "status": "planned"
+        },
+        {
+          "id": "seagulls_bed",
+          "at": 0.0,
+          "status": "planned"
+        },
+        {
+          "id": "cartoon_pop_soft",
+          "at": 1.7,
+          "status": "planned"
+        }
+      ],
+      "lip_sync_status": "OFFSCREEN_NARRATION"
+    },
+    {
+      "scene_id": "S003",
+      "duration": 2.5,
+      "cues": [
+        {
+          "target": "r1",
+          "preset": "route_draw",
+          "start": 0.0,
+          "end": 0.9,
+          "easing": "ease_out",
+          "parameters": {
+            "style": "dashed",
+            "ends": "curl_back"
+          }
+        },
+        {
+          "target": "r2",
+          "preset": "route_draw",
+          "start": 0.1,
+          "end": 1.0,
+          "easing": "ease_out",
+          "parameters": {
+            "style": "dashed",
+            "ends": "curl_back"
+          }
+        },
+        {
+          "target": "r3",
+          "preset": "route_draw",
+          "start": 0.2,
+          "end": 1.1,
+          "easing": "ease_out",
+          "parameters": {
+            "style": "dashed",
+            "ends": "curl_back"
+          }
+        },
+        {
+          "target": "x1",
+          "preset": "ink_cross",
+          "start": 0.9,
+          "end": 1.2,
+          "easing": "ease_out",
+          "parameters": {}
+        },
+        {
+          "target": "x2",
+          "preset": "ink_cross",
+          "start": 1.25,
+          "end": 1.55,
+          "easing": "ease_out",
+          "parameters": {}
+        },
+        {
+          "target": "x3",
+          "preset": "ink_cross",
+          "start": 1.6,
+          "end": 1.9,
+          "easing": "ease_out",
+          "parameters": {}
+        }
+      ],
+      "sfx": [
+        {
+          "id": "pen_scratch_fast",
+          "at": 0.0,
+          "status": "planned"
+        },
+        {
+          "id": "brush_slash",
+          "at": 0.9,
+          "status": "planned"
+        },
+        {
+          "id": "brush_slash",
+          "at": 1.25,
+          "status": "planned"
+        },
+        {
+          "id": "brush_slash",
+          "at": 1.6,
+          "status": "planned"
+        }
+      ],
+      "lip_sync_status": "OFFSCREEN_NARRATION"
+    },
+    {
+      "scene_id": "S004",
+      "duration": 2.5,
+      "cues": [
+        {
+          "target": "host",
+          "preset": "speak",
+          "start": 0.0,
+          "end": 2.3,
+          "easing": "ease_in_out",
+          "parameters": {
+            "lip": "PENDING_AUDIO"
+          }
+        },
+        {
+          "target": "host",
+          "preset": "eyebrow_raise",
+          "start": 0.2,
+          "end": 0.55,
+          "easing": "ease_out",
+          "parameters": {
+            "lift_px": 6
+          }
+        },
+        {
+          "target": "host",
+          "preset": "head_tilt",
+          "start": 0.3,
+          "end": 0.8,
+          "easing": "ease_in_out",
+          "parameters": {
+            "degrees": 7
+          }
+        },
+        {
+          "target": "ship_i",
+          "preset": "bump_back",
+          "start": 0.6,
+          "end": 1.3,
+          "easing": "ease_in_out",
+          "parameters": {
+            "dx": 0.05
+          }
+        },
+        {
+          "target": "q",
+          "preset": "question_pop",
+          "start": 1.5,
+          "end": 1.95,
+          "easing": "ease_out",
+          "parameters": {}
+        }
+      ],
+      "sfx": [
+        {
+          "id": "wood_bonk",
+          "at": 0.95,
+          "status": "planned"
+        },
+        {
+          "id": "soft_pop",
+          "at": 1.5,
+          "status": "planned"
+        }
+      ],
+      "lip_sync_status": "PENDING_AUDIO"
+    },
+    {
+      "scene_id": "S005",
+      "duration": 3.5,
+      "cues": [
+        {
+          "target": "rose",
+          "preset": "rotate_loop",
+          "start": 0.0,
+          "end": 3.5,
+          "easing": "linear",
+          "parameters": {
+            "degrees": 25
+          }
+        },
+        {
+          "target": "scroll",
+          "preset": "title_scroll",
+          "start": 0.3,
+          "end": 1.05,
+          "easing": "ease_out",
+          "parameters": {}
+        },
+        {
+          "target": "title",
+          "preset": "fade_in",
+          "start": 1.05,
+          "end": 1.25,
+          "easing": "ease_in_out",
+          "parameters": {}
+        },
+        {
+          "target": "sub",
+          "preset": "date_stamp",
+          "start": 1.6,
+          "end": 1.9,
+          "easing": "ease_out",
+          "parameters": {
+            "scale_from": 1.15,
+            "scale_to": 1.0
+          }
+        }
+      ],
+      "sfx": [
+        {
+          "id": "paper_unroll",
+          "at": 0.3,
+          "status": "planned"
+        },
+        {
+          "id": "ink_stamp_thud",
+          "at": 1.6,
+          "status": "planned"
+        },
+        {
+          "id": "music_theme_sting",
+          "at": 1.05,
+          "status": "planned"
+        }
+      ],
+      "lip_sync_status": "OFFSCREEN_NARRATION"
+    },
+    {
+      "scene_id": "S006",
+      "duration": 5.0,
+      "cues": [
+        {
+          "target": "map",
+          "preset": "map_reveal",
+          "start": 0.0,
+          "end": 0.4,
+          "easing": "ease_in_out",
+          "parameters": {}
+        },
+        {
+          "target": "pin_asia",
+          "preset": "map_pin",
+          "start": 0.6,
+          "end": 0.9,
+          "easing": "ease_out",
+          "parameters": {}
+        },
+        {
+          "target": "pin_am",
+          "preset": "map_pin",
+          "start": 0.8,
+          "end": 1.1,
+          "easing": "ease_out",
+          "parameters": {}
+        },
+        {
+          "target": "lbl_asia",
+          "preset": "fade_in",
+          "start": 0.75,
+          "end": 0.95,
+          "easing": "ease_in_out",
+          "parameters": {}
+        },
+        {
+          "target": "lbl_am",
+          "preset": "fade_in",
+          "start": 0.95,
+          "end": 1.15,
+          "easing": "ease_in_out",
+          "parameters": {}
+        },
+        {
+          "target": "lbl_pac",
+          "preset": "fade_in",
+          "start": 1.6,
+          "end": 1.9,
+          "easing": "ease_in_out",
+          "parameters": {}
+        },
+        {
+          "target": "host",
+          "preset": "arms_stretch_wide",
+          "start": 2.6,
+          "end": 3.6,
+          "easing": "ease_in_out",
+          "parameters": {
+            "shoulder_deg": 80
+          }
+        },
+        {
+          "target": "host",
+          "preset": "sigh",
+          "start": 3.8,
+          "end": 4.9,
+          "easing": "ease_in_out",
+          "parameters": {}
+        }
+      ],
+      "sfx": [
+        {
+          "id": "paper_soft",
+          "at": 0.0,
+          "status": "planned"
+        },
+        {
+          "id": "pin_tick",
+          "at": 0.6,
+          "status": "planned"
+        },
+        {
+          "id": "pin_tick",
+          "at": 0.8,
+          "status": "planned"
+        },
+        {
+          "id": "strain_grunt_small",
+          "at": 2.9,
+          "status": "planned"
+        },
+        {
+          "id": "deflate_whistle",
+          "at": 3.8,
+          "status": "planned"
+        }
+      ],
+      "lip_sync_status": "OFFSCREEN_NARRATION"
+    },
+    {
+      "scene_id": "S007",
+      "duration": 5.5,
+      "cues": [
+        {
+          "target": "eq",
+          "preset": "route_draw",
+          "start": 0.0,
+          "end": 1.0,
+          "easing": "ease_in_out",
+          "parameters": {
+            "style": "dotted"
+          }
+        },
+        {
+          "target": "lbl_eq",
+          "preset": "fade_in",
+          "start": 0.8,
+          "end": 1.0,
+          "easing": "ease_in_out",
+          "parameters": {}
+        },
+        {
+          "target": "puff",
+          "preset": "inhale_exhale",
+          "start": 1.2,
+          "end": 2.4,
+          "easing": "ease_in_out",
+          "parameters": {}
+        },
+        {
+          "target": "w1",
+          "preset": "arrow_flow_loop",
+          "start": 1.8,
+          "end": 5.5,
+          "easing": "linear",
+          "parameters": {
+            "direction": "west"
+          }
+        },
+        {
+          "target": "w2",
+          "preset": "arrow_flow_loop",
+          "start": 2.0,
+          "end": 5.5,
+          "easing": "linear",
+          "parameters": {
+            "direction": "west"
+          }
+        },
+        {
+          "target": "w3",
+          "preset": "arrow_flow_loop",
+          "start": 2.2,
+          "end": 5.5,
+          "easing": "linear",
+          "parameters": {
+            "direction": "west"
+          }
+        },
+        {
+          "target": "lbl_w",
+          "preset": "fade_in",
+          "start": 2.6,
+          "end": 2.9,
+          "easing": "ease_in_out",
+          "parameters": {}
+        }
+      ],
+      "sfx": [
+        {
+          "id": "wind_whoosh_long",
+          "at": 1.8,
+          "status": "planned"
+        }
+      ],
+      "lip_sync_status": "OFFSCREEN_NARRATION"
+    },
+    {
+      "scene_id": "S008",
+      "duration": 3.5,
+      "cues": [
+        {
+          "target": "ship",
+          "preset": "translate",
+          "start": 0.9,
+          "end": 2.2,
+          "easing": "ease_in",
+          "parameters": {
+            "dx": -0.6,
+            "dy": 0.28
+          }
+        },
+        {
+          "target": "s_a",
+          "preset": "follow_parent",
+          "start": 0.9,
+          "end": 2.2,
+          "easing": "ease_in_out",
+          "parameters": {
+            "parent": "ship"
+          }
+        },
+        {
+          "target": "lines",
+          "preset": "fade_in",
+          "start": 1.0,
+          "end": 1.2,
+          "easing": "ease_in_out",
+          "parameters": {}
+        },
+        {
+          "target": "ship",
+          "preset": "settle_bounce",
+          "start": 2.2,
+          "end": 2.55,
+          "easing": "ease_out",
+          "parameters": {
+            "px": 10
+          }
+        },
+        {
+          "target": "s_a",
+          "preset": "laugh",
+          "start": 2.6,
+          "end": 3.4,
+          "easing": "ease_in_out",
+          "parameters": {}
+        }
+      ],
+      "sfx": [
+        {
+          "id": "slide_whistle_down",
+          "at": 0.9,
+          "status": "planned"
+        },
+        {
+          "id": "wood_thump_soft",
+          "at": 2.2,
+          "status": "planned"
+        },
+        {
+          "id": "tiny_cheer",
+          "at": 2.6,
+          "status": "planned"
+        }
+      ],
+      "lip_sync_status": "OFFSCREEN_NARRATION"
+    },
+    {
+      "scene_id": "S009",
+      "duration": 4.0,
+      "cues": [
+        {
+          "target": "s_b",
+          "preset": "push_loop",
+          "start": 0.0,
+          "end": 1.9,
+          "easing": "ease_in_out",
+          "parameters": {
+            "cycles": 2
+          }
+        },
+        {
+          "target": "ship",
+          "preset": "translate",
+          "start": 0.3,
+          "end": 1.3,
+          "easing": "ease_out",
+          "parameters": {
+            "dx": 0.08,
+            "dy": -0.04
+          }
+        },
+        {
+          "target": "puff",
+          "preset": "inhale_exhale",
+          "start": 1.5,
+          "end": 2.5,
+          "easing": "ease_in_out",
+          "parameters": {}
+        },
+        {
+          "target": "w1",
+          "preset": "arrow_flow_loop",
+          "start": 1.9,
+          "end": 3.0,
+          "easing": "linear",
+          "parameters": {
+            "direction": "west"
+          }
+        },
+        {
+          "target": "ship",
+          "preset": "translate",
+          "start": 2.4,
+          "end": 3.0,
+          "easing": "ease_in",
+          "parameters": {
+            "dx": -0.08,
+            "dy": 0.04
+          }
+        },
+        {
+          "target": "s_b",
+          "preset": "recoil",
+          "start": 2.4,
+          "end": 3.0,
+          "easing": "ease_in_out",
+          "parameters": {}
+        },
+        {
+          "target": "sweat",
+          "preset": "pop_drip",
+          "start": 3.2,
+          "end": 3.8,
+          "easing": "ease_in_out",
+          "parameters": {}
+        },
+        {
+          "target": "s_b",
+          "preset": "pose_swap",
+          "start": 3.2,
+          "end": 3.4,
+          "easing": "ease_in_out",
+          "parameters": {
+            "to": "exhausted"
+          }
+        }
+      ],
+      "sfx": [
+        {
+          "id": "effort_grunt",
+          "at": 0.2,
+          "status": "planned"
+        },
+        {
+          "id": "wind_gust_cartoon",
+          "at": 1.9,
+          "status": "planned"
+        },
+        {
+          "id": "slide_whistle_down",
+          "at": 2.4,
+          "status": "planned"
+        },
+        {
+          "id": "sad_trombone_short",
+          "at": 3.2,
+          "status": "planned"
+        }
+      ],
+      "lip_sync_status": "OFFSCREEN_NARRATION"
+    },
+    {
+      "scene_id": "S010",
+      "duration": 5.5,
+      "cues": [
+        {
+          "target": "tl",
+          "preset": "timeline_reveal",
+          "start": 0.0,
+          "end": 0.5,
+          "easing": "ease_in_out",
+          "parameters": {}
+        },
+        {
+          "target": "y1522",
+          "preset": "date_stamp",
+          "start": 0.6,
+          "end": 0.9,
+          "easing": "ease_out",
+          "parameters": {}
+        },
+        {
+          "target": "ship",
+          "preset": "slide_enter",
+          "start": 1.4,
+          "end": 1.9,
+          "easing": "ease_out",
+          "parameters": {
+            "from": "left"
+          }
+        },
+        {
+          "target": "name",
+          "preset": "fade_in",
+          "start": 1.6,
+          "end": 1.8,
+          "easing": "ease_in_out",
+          "parameters": {}
+        },
+        {
+          "target": "route",
+          "preset": "route_draw",
+          "start": 2.4,
+          "end": 4.4,
+          "easing": "ease_in_out",
+          "parameters": {
+            "style": "dashed"
+          }
+        },
+        {
+          "target": "ship",
+          "preset": "follow_path",
+          "start": 2.4,
+          "end": 4.4,
+          "easing": "ease_in_out",
+          "parameters": {
+            "path": "route"
+          }
+        }
+      ],
+      "sfx": [
+        {
+          "id": "pen_scratch",
+          "at": 0.0,
+          "status": "planned"
+        },
+        {
+          "id": "ink_stamp_thud",
+          "at": 0.6,
+          "status": "planned"
+        },
+        {
+          "id": "wood_creak_ship",
+          "at": 1.4,
+          "status": "planned"
+        },
+        {
+          "id": "sea_wash",
+          "at": 2.4,
+          "status": "planned"
+        }
+      ],
+      "lip_sync_status": "OFFSCREEN_NARRATION"
+    },
+    {
+      "scene_id": "S011",
+      "duration": 4.5,
+      "cues": [
+        {
+          "target": "deck",
+          "preset": "rock_loop",
+          "start": 0.0,
+          "end": 4.5,
+          "easing": "ease_in_out",
+          "parameters": {
+            "degrees": 3,
+            "period": 2.2
+          }
+        },
+        {
+          "target": "s_a",
+          "preset": "grip_hold",
+          "start": 0.0,
+          "end": 2.4,
+          "easing": "ease_in_out",
+          "parameters": {
+            "anchor": "rope"
+          }
+        },
+        {
+          "target": "s_b",
+          "preset": "prop_tilt",
+          "start": 1.3,
+          "end": 2.1,
+          "easing": "ease_in_out",
+          "parameters": {
+            "prop": "barrel",
+            "degrees": -35
+          }
+        },
+        {
+          "target": "s_a",
+          "preset": "sigh",
+          "start": 2.4,
+          "end": 3.4,
+          "easing": "ease_in_out",
+          "parameters": {}
+        },
+        {
+          "target": "arrow",
+          "preset": "route_draw",
+          "start": 3.2,
+          "end": 4.2,
+          "easing": "ease_out",
+          "parameters": {}
+        }
+      ],
+      "sfx": [
+        {
+          "id": "storm_bed",
+          "at": 0.0,
+          "status": "planned"
+        },
+        {
+          "id": "wave_crash",
+          "at": 0.4,
+          "status": "planned"
+        },
+        {
+          "id": "single_drip",
+          "at": 1.9,
+          "status": "planned"
+        },
+        {
+          "id": "brush_slash",
+          "at": 3.2,
+          "status": "planned"
+        }
+      ],
+      "lip_sync_status": "OFFSCREEN_NARRATION"
+    },
+    {
+      "scene_id": "S012",
+      "duration": 7.0,
+      "cues": [
+        {
+          "target": "tl",
+          "preset": "timeline_reveal",
+          "start": 0.0,
+          "end": 0.5,
+          "easing": "ease_in_out",
+          "parameters": {}
+        },
+        {
+          "target": "t1",
+          "preset": "fade_in",
+          "start": 0.0,
+          "end": 0.2,
+          "easing": "ease_in_out",
+          "parameters": {}
+        },
+        {
+          "target": "t2",
+          "preset": "date_stamp",
+          "start": 0.8,
+          "end": 1.1,
+          "easing": "ease_in_out",
+          "parameters": {}
+        },
+        {
+          "target": "sh2",
+          "preset": "bump_back",
+          "start": 0.9,
+          "end": 1.5,
+          "easing": "ease_in_out",
+          "parameters": {
+            "dx": 0.03
+          }
+        },
+        {
+          "target": "t3",
+          "preset": "date_stamp",
+          "start": 1.8,
+          "end": 2.1,
+          "easing": "ease_in_out",
+          "parameters": {}
+        },
+        {
+          "target": "sh3",
+          "preset": "bump_back",
+          "start": 1.9,
+          "end": 2.5,
+          "easing": "ease_in_out",
+          "parameters": {
+            "dx": 0.03
+          }
+        },
+        {
+          "target": "t4",
+          "preset": "date_stamp",
+          "start": 2.8,
+          "end": 3.1,
+          "easing": "ease_in_out",
+          "parameters": {}
+        },
+        {
+          "target": "sh4",
+          "preset": "bump_back",
+          "start": 2.9,
+          "end": 3.5,
+          "easing": "ease_in_out",
+          "parameters": {
+            "dx": 0.03
+          }
+        },
+        {
+          "target": "t5",
+          "preset": "date_stamp",
+          "start": 3.8,
+          "end": 4.1,
+          "easing": "ease_in_out",
+          "parameters": {}
+        },
+        {
+          "target": "sh5",
+          "preset": "bump_back",
+          "start": 3.9,
+          "end": 4.5,
+          "easing": "ease_in_out",
+          "parameters": {
+            "dx": 0.03
+          }
+        },
+        {
+          "target": "x",
+          "preset": "ink_cross",
+          "start": 5.0,
+          "end": 5.4,
+          "easing": "ease_out",
+          "parameters": {}
+        },
+        {
+          "target": "nope",
+          "preset": "question_pop",
+          "start": 5.4,
+          "end": 5.8,
+          "easing": "ease_out",
+          "parameters": {}
+        }
+      ],
+      "sfx": [
+        {
+          "id": "ink_stamp_thud",
+          "at": 0.8,
+          "status": "planned"
+        },
+        {
+          "id": "wood_bonk",
+          "at": 1.2,
+          "status": "planned"
+        },
+        {
+          "id": "ink_stamp_thud",
+          "at": 1.8,
+          "status": "planned"
+        },
+        {
+          "id": "wood_bonk",
+          "at": 2.2,
+          "status": "planned"
+        },
+        {
+          "id": "ink_stamp_thud",
+          "at": 2.8,
+          "status": "planned"
+        },
+        {
+          "id": "wood_bonk",
+          "at": 3.2,
+          "status": "planned"
+        },
+        {
+          "id": "ink_stamp_thud",
+          "at": 3.8,
+          "status": "planned"
+        },
+        {
+          "id": "wood_bonk",
+          "at": 4.2,
+          "status": "planned"
+        },
+        {
+          "id": "brush_slash_heavy",
+          "at": 5.0,
+          "status": "planned"
+        }
+      ],
+      "lip_sync_status": "OFFSCREEN_NARRATION"
+    },
+    {
+      "scene_id": "S013",
+      "duration": 5.0,
+      "cues": [
+        {
+          "target": "host",
+          "preset": "speak",
+          "start": 0.0,
+          "end": 4.6,
+          "easing": "ease_in_out",
+          "parameters": {
+            "lip": "PENDING_AUDIO"
+          }
+        },
+        {
+          "target": "host",
+          "preset": "point",
+          "start": 0.0,
+          "end": 0.6,
+          "easing": "ease_in_out",
+          "parameters": {
+            "target": "arrow_go"
+          }
+        },
+        {
+          "target": "arrow_go",
+          "preset": "route_draw",
+          "start": 0.5,
+          "end": 1.2,
+          "easing": "ease_in_out",
+          "parameters": {
+            "direction": "west"
+          }
+        },
+        {
+          "target": "ok",
+          "preset": "question_pop",
+          "start": 1.2,
+          "end": 1.6,
+          "easing": "ease_in_out",
+          "parameters": {}
+        },
+        {
+          "target": "arrow_back",
+          "preset": "route_draw_fail",
+          "start": 2.3,
+          "end": 2.9,
+          "easing": "ease_in_out",
+          "parameters": {
+            "direction": "east",
+            "stop_at": 0.6
+          }
+        },
+        {
+          "target": "q",
+          "preset": "question_pop",
+          "start": 2.9,
+          "end": 3.3,
+          "easing": "ease_in_out",
+          "parameters": {}
+        },
+        {
+          "target": "host",
+          "preset": "shrug",
+          "start": 3.4,
+          "end": 4.3,
+          "easing": "ease_in_out",
+          "parameters": {}
+        }
+      ],
+      "sfx": [
+        {
+          "id": "pen_scratch",
+          "at": 0.5,
+          "status": "planned"
+        },
+        {
+          "id": "ding_soft",
+          "at": 1.2,
+          "status": "planned"
+        },
+        {
+          "id": "fizzle",
+          "at": 2.6,
+          "status": "planned"
+        },
+        {
+          "id": "soft_pop",
+          "at": 2.9,
+          "status": "planned"
+        }
+      ],
+      "lip_sync_status": "PENDING_AUDIO"
+    },
+    {
+      "scene_id": "S014",
+      "duration": 5.0,
+      "cues": [
+        {
+          "target": "b1",
+          "preset": "compare_cards",
+          "start": 1.4,
+          "end": 1.75,
+          "easing": "ease_in_out",
+          "parameters": {}
+        },
+        {
+          "target": "i1",
+          "preset": "fade_in",
+          "start": 1.5,
+          "end": 1.7,
+          "easing": "ease_in_out",
+          "parameters": {}
+        },
+        {
+          "target": "l1",
+          "preset": "fade_in",
+          "start": 1.5,
+          "end": 1.7,
+          "easing": "ease_in_out",
+          "parameters": {}
+        },
+        {
+          "target": "x1",
+          "preset": "ink_cross",
+          "start": 2.0,
+          "end": 2.3,
+          "easing": "ease_in_out",
+          "parameters": {}
+        },
+        {
+          "target": "b2",
+          "preset": "compare_cards",
+          "start": 2.6,
+          "end": 2.95,
+          "easing": "ease_in_out",
+          "parameters": {}
+        },
+        {
+          "target": "i2",
+          "preset": "fade_in",
+          "start": 2.7,
+          "end": 2.9,
+          "easing": "ease_in_out",
+          "parameters": {}
+        },
+        {
+          "target": "l2",
+          "preset": "fade_in",
+          "start": 2.7,
+          "end": 2.9,
+          "easing": "ease_in_out",
+          "parameters": {}
+        },
+        {
+          "target": "x2",
+          "preset": "ink_cross",
+          "start": 3.1,
+          "end": 3.4,
+          "easing": "ease_in_out",
+          "parameters": {}
+        },
+        {
+          "target": "b3",
+          "preset": "compare_cards",
+          "start": 3.6,
+          "end": 3.95,
+          "easing": "ease_in_out",
+          "parameters": {}
+        },
+        {
+          "target": "i3",
+          "preset": "fade_in",
+          "start": 3.7,
+          "end": 3.9,
+          "easing": "ease_in_out",
+          "parameters": {}
+        },
+        {
+          "target": "l3",
+          "preset": "fade_in",
+          "start": 3.7,
+          "end": 3.9,
+          "easing": "ease_in_out",
+          "parameters": {}
+        },
+        {
+          "target": "x3",
+          "preset": "ink_cross",
+          "start": 4.0,
+          "end": 4.3,
+          "easing": "ease_in_out",
+          "parameters": {}
+        }
+      ],
+      "sfx": [
+        {
+          "id": "card_flip",
+          "at": 1.4,
+          "status": "planned"
+        },
+        {
+          "id": "brush_slash",
+          "at": 2.0,
+          "status": "planned"
+        },
+        {
+          "id": "card_flip",
+          "at": 2.6,
+          "status": "planned"
+        },
+        {
+          "id": "brush_slash",
+          "at": 3.1,
+          "status": "planned"
+        },
+        {
+          "id": "card_flip",
+          "at": 3.6,
+          "status": "planned"
+        },
+        {
+          "id": "brush_slash",
+          "at": 4.0,
+          "status": "planned"
+        }
+      ],
+      "lip_sync_status": "OFFSCREEN_NARRATION"
+    },
+    {
+      "scene_id": "S015",
+      "duration": 3.5,
+      "cues": [
+        {
+          "target": "scroll",
+          "preset": "title_scroll",
+          "start": 0.3,
+          "end": 1.0,
+          "easing": "ease_out",
+          "parameters": {}
+        },
+        {
+          "target": "ch",
+          "preset": "fade_in",
+          "start": 1.0,
+          "end": 1.2,
+          "easing": "ease_in_out",
+          "parameters": {}
+        },
+        {
+          "target": "u_sil",
+          "preset": "slide_enter",
+          "start": 1.8,
+          "end": 2.4,
+          "easing": "ease_out",
+          "parameters": {
+            "from": "bottom"
+          }
+        }
+      ],
+      "sfx": [
+        {
+          "id": "paper_unroll",
+          "at": 0.3,
+          "status": "planned"
+        },
+        {
+          "id": "mystery_pluck",
+          "at": 1.8,
+          "status": "planned"
+        }
+      ],
+      "lip_sync_status": "OFFSCREEN_NARRATION"
+    },
+    {
+      "scene_id": "S016",
+      "duration": 6.0,
+      "cues": [
+        {
+          "target": "urd",
+          "preset": "walk_in",
+          "start": 0.0,
+          "end": 1.6,
+          "easing": "ease_out",
+          "parameters": {
+            "from_x": -0.1,
+            "to_x": 0.38,
+            "stride_px": 90
+          }
+        },
+        {
+          "target": "plate",
+          "preset": "nameplate",
+          "start": 1.6,
+          "end": 1.9,
+          "easing": "ease_out",
+          "parameters": {}
+        },
+        {
+          "target": "nm",
+          "preset": "fade_in",
+          "start": 1.8,
+          "end": 2.0,
+          "easing": "ease_in_out",
+          "parameters": {}
+        },
+        {
+          "target": "role",
+          "preset": "fade_in",
+          "start": 1.9,
+          "end": 2.1,
+          "easing": "ease_in_out",
+          "parameters": {}
+        },
+        {
+          "target": "tag1",
+          "preset": "fade_in",
+          "start": 2.2,
+          "end": 2.4,
+          "easing": "ease_in_out",
+          "parameters": {}
+        },
+        {
+          "target": "urd",
+          "preset": "glance",
+          "start": 3.2,
+          "end": 3.6,
+          "easing": "ease_in_out",
+          "parameters": {
+            "target": "astro"
+          }
+        },
+        {
+          "target": "tag2",
+          "preset": "fade_in",
+          "start": 3.2,
+          "end": 3.4,
+          "easing": "ease_in_out",
+          "parameters": {}
+        },
+        {
+          "target": "urd",
+          "preset": "pose_swap",
+          "start": 4.6,
+          "end": 4.9,
+          "easing": "ease_in_out",
+          "parameters": {
+            "to": "hood_up"
+          }
+        },
+        {
+          "target": "tag3",
+          "preset": "fade_in",
+          "start": 4.6,
+          "end": 4.8,
+          "easing": "ease_in_out",
+          "parameters": {}
+        },
+        {
+          "target": "urd",
+          "preset": "head_nod",
+          "start": 5.1,
+          "end": 5.7,
+          "easing": "ease_in_out",
+          "parameters": {
+            "degrees": 5
+          }
+        }
+      ],
+      "sfx": [
+        {
+          "id": "footsteps_sandal",
+          "at": 0.0,
+          "status": "planned"
+        },
+        {
+          "id": "paper_tick",
+          "at": 2.2,
+          "status": "planned"
+        },
+        {
+          "id": "brass_clink",
+          "at": 3.2,
+          "status": "planned"
+        },
+        {
+          "id": "cloth_rustle",
+          "at": 4.6,
+          "status": "planned"
+        },
+        {
+          "id": "choir_hm_short",
+          "at": 4.7,
+          "status": "planned"
+        }
+      ],
+      "lip_sync_status": "OFFSCREEN_NARRATION"
+    },
+    {
+      "scene_id": "S017",
+      "duration": 5.0,
+      "cues": [
+        {
+          "target": "young",
+          "preset": "prop_raise_to_face",
+          "start": 0.8,
+          "end": 1.5,
+          "easing": "ease_in_out",
+          "parameters": {
+            "prop": "clove"
+          }
+        },
+        {
+          "target": "young",
+          "preset": "sneeze",
+          "start": 1.8,
+          "end": 2.4,
+          "easing": "ease_in_out",
+          "parameters": {
+            "rise_px": 10
+          }
+        },
+        {
+          "target": "old",
+          "preset": "head_nod",
+          "start": 2.6,
+          "end": 3.2,
+          "easing": "ease_in_out",
+          "parameters": {
+            "degrees": 5
+          }
+        },
+        {
+          "target": "old",
+          "preset": "expression_swap",
+          "start": 2.6,
+          "end": 2.8,
+          "easing": "ease_in_out",
+          "parameters": {
+            "to": "pleased"
+          }
+        },
+        {
+          "target": "stamp",
+          "preset": "date_stamp",
+          "start": 3.2,
+          "end": 3.5,
+          "easing": "ease_in_out",
+          "parameters": {}
+        },
+        {
+          "target": "yrs",
+          "preset": "fade_in",
+          "start": 3.3,
+          "end": 3.5,
+          "easing": "ease_in_out",
+          "parameters": {}
+        }
+      ],
+      "sfx": [
+        {
+          "id": "tropical_birds_bed",
+          "at": 0.0,
+          "status": "planned"
+        },
+        {
+          "id": "sniff",
+          "at": 0.9,
+          "status": "planned"
+        },
+        {
+          "id": "sneeze_cartoon",
+          "at": 1.9,
+          "status": "planned"
+        },
+        {
+          "id": "ink_stamp_thud",
+          "at": 3.2,
+          "status": "planned"
+        }
+      ],
+      "lip_sync_status": "OFFSCREEN_NARRATION"
+    },
+    {
+      "scene_id": "S018",
+      "duration": 4.0,
+      "cues": [
+        {
+          "target": "urd",
+          "preset": "prop_pickup",
+          "start": 0.9,
+          "end": 1.5,
+          "easing": "ease_in_out",
+          "parameters": {
+            "prop": "cap"
+          }
+        },
+        {
+          "target": "urd",
+          "preset": "sigh",
+          "start": 1.7,
+          "end": 2.7,
+          "easing": "ease_in_out",
+          "parameters": {}
+        },
+        {
+          "target": "urd",
+          "preset": "prop_place",
+          "start": 2.8,
+          "end": 3.3,
+          "easing": "ease_in_out",
+          "parameters": {
+            "prop": "cap",
+            "to": [
+              0.8,
+              0.4
+            ]
+          }
+        },
+        {
+          "target": "dust",
+          "preset": "fade_in",
+          "start": 3.2,
+          "end": 3.4,
+          "easing": "ease_in_out",
+          "parameters": {}
+        },
+        {
+          "target": "urd",
+          "preset": "pose_swap",
+          "start": 3.3,
+          "end": 3.5,
+          "easing": "ease_in_out",
+          "parameters": {
+            "to": "hands_folded"
+          }
+        }
+      ],
+      "sfx": [
+        {
+          "id": "church_bell_far",
+          "at": 0.0,
+          "status": "planned"
+        },
+        {
+          "id": "cloth_rustle",
+          "at": 0.9,
+          "status": "planned"
+        },
+        {
+          "id": "sigh_breath",
+          "at": 1.8,
+          "status": "planned"
+        },
+        {
+          "id": "wood_tap",
+          "at": 3.2,
+          "status": "planned"
+        }
+      ],
+      "lip_sync_status": "OFFSCREEN_NARRATION"
+    },
+    {
+      "scene_id": "S019",
+      "duration": 5.5,
+      "cues": [
+        {
+          "target": "letter",
+          "preset": "document_reveal",
+          "start": 0.0,
+          "end": 0.4,
+          "easing": "ease_out",
+          "parameters": {}
+        },
+        {
+          "target": "seal",
+          "preset": "crack_split",
+          "start": 1.0,
+          "end": 1.3,
+          "easing": "ease_in_out",
+          "parameters": {}
+        },
+        {
+          "target": "letter",
+          "preset": "pose_swap",
+          "start": 1.6,
+          "end": 1.9,
+          "easing": "ease_in_out",
+          "parameters": {
+            "to": "unfolded"
+          }
+        },
+        {
+          "target": "hl",
+          "preset": "fade_in",
+          "start": 3.0,
+          "end": 3.3,
+          "easing": "ease_in_out",
+          "parameters": {}
+        },
+        {
+          "target": "doc",
+          "preset": "fade_in",
+          "start": 3.0,
+          "end": 3.2,
+          "easing": "ease_in_out",
+          "parameters": {}
+        }
+      ],
+      "sfx": [
+        {
+          "id": "paper_slide",
+          "at": 0.0,
+          "status": "planned"
+        },
+        {
+          "id": "wax_crack",
+          "at": 1.0,
+          "status": "planned"
+        },
+        {
+          "id": "paper_unfold",
+          "at": 1.6,
+          "status": "planned"
+        },
+        {
+          "id": "royal_fanfare_tiny",
+          "at": 3.0,
+          "status": "planned"
+        }
+      ],
+      "lip_sync_status": "OFFSCREEN_NARRATION"
+    },
+    {
+      "scene_id": "S020",
+      "duration": 4.0,
+      "cues": [
+        {
+          "target": "urd",
+          "preset": "read_scroll",
+          "start": 0.0,
+          "end": 1.2,
+          "easing": "ease_in_out",
+          "parameters": {
+            "prop": "letter"
+          }
+        },
+        {
+          "target": "urd",
+          "preset": "surprise",
+          "start": 1.3,
+          "end": 1.8,
+          "easing": "ease_in_out",
+          "parameters": {
+            "rise_px": 8
+          }
+        },
+        {
+          "target": "urd",
+          "preset": "glance",
+          "start": 2.2,
+          "end": 2.6,
+          "easing": "ease_in_out",
+          "parameters": {
+            "target": "cap"
+          }
+        },
+        {
+          "target": "urd",
+          "preset": "expression_swap",
+          "start": 3.3,
+          "end": 3.5,
+          "easing": "ease_in_out",
+          "parameters": {
+            "to": "smug"
+          }
+        }
+      ],
+      "sfx": [
+        {
+          "id": "paper_rustle",
+          "at": 0.0,
+          "status": "planned"
+        },
+        {
+          "id": "violin_pluck_up",
+          "at": 1.3,
+          "status": "planned"
+        },
+        {
+          "id": "seagull_far",
+          "at": 2.4,
+          "status": "planned"
+        }
+      ],
+      "lip_sync_status": "OFFSCREEN_NARRATION"
+    },
+    {
+      "scene_id": "S021",
+      "duration": 6.5,
+      "cues": [
+        {
+          "target": "urd",
+          "preset": "head_nod",
+          "start": 0.0,
+          "end": 0.6,
+          "easing": "ease_in_out",
+          "parameters": {
+            "degrees": 5
+          }
+        },
+        {
+          "target": "urd",
+          "preset": "head_shake",
+          "start": 1.3,
+          "end": 2.2,
+          "easing": "ease_in_out",
+          "parameters": {
+            "degrees": 5
+          }
+        },
+        {
+          "target": "leg",
+          "preset": "walk_in",
+          "start": 2.6,
+          "end": 3.7,
+          "easing": "ease_out",
+          "parameters": {
+            "from_x": 1.1,
+            "to_x": 0.62
+          }
+        },
+        {
+          "target": "urd",
+          "preset": "handover",
+          "start": 3.7,
+          "end": 4.5,
+          "easing": "ease_in_out",
+          "parameters": {
+            "prop": "baton",
+            "to": "leg",
+            "contact_at": 4.1
+          }
+        },
+        {
+          "target": "leg",
+          "preset": "handover",
+          "start": 3.7,
+          "end": 4.5,
+          "easing": "ease_in_out",
+          "parameters": {
+            "prop": "baton",
+            "from": "urd",
+            "contact_at": 4.1
+          }
+        },
+        {
+          "target": "plate",
+          "preset": "nameplate",
+          "start": 4.6,
+          "end": 4.9,
+          "easing": "ease_in_out",
+          "parameters": {}
+        },
+        {
+          "target": "nm",
+          "preset": "fade_in",
+          "start": 4.8,
+          "end": 5.0,
+          "easing": "ease_in_out",
+          "parameters": {}
+        },
+        {
+          "target": "role",
+          "preset": "fade_in",
+          "start": 4.9,
+          "end": 5.1,
+          "easing": "ease_in_out",
+          "parameters": {}
+        },
+        {
+          "target": "leg",
+          "preset": "bow",
+          "start": 5.2,
+          "end": 6.2,
+          "easing": "ease_in_out",
+          "parameters": {
+            "degrees": 18
+          }
+        }
+      ],
+      "sfx": [
+        {
+          "id": "footsteps_boots",
+          "at": 2.6,
+          "status": "planned"
+        },
+        {
+          "id": "wood_tap",
+          "at": 4.1,
+          "status": "planned"
+        },
+        {
+          "id": "paper_tick",
+          "at": 4.6,
+          "status": "planned"
+        }
+      ],
+      "lip_sync_status": "OFFSCREEN_NARRATION"
+    },
+    {
+      "scene_id": "S022",
+      "duration": 6.0,
+      "cues": [
+        {
+          "target": "map",
+          "preset": "map_zoom",
+          "start": 0.0,
+          "end": 1.0,
+          "easing": "ease_in_out",
+          "parameters": {}
+        },
+        {
+          "target": "pin",
+          "preset": "map_pin",
+          "start": 1.0,
+          "end": 1.3,
+          "easing": "ease_out",
+          "parameters": {}
+        },
+        {
+          "target": "lbl",
+          "preset": "fade_in",
+          "start": 1.1,
+          "end": 1.3,
+          "easing": "ease_in_out",
+          "parameters": {}
+        },
+        {
+          "target": "stamp",
+          "preset": "date_stamp",
+          "start": 2.0,
+          "end": 2.3,
+          "easing": "ease_in_out",
+          "parameters": {}
+        },
+        {
+          "target": "date",
+          "preset": "fade_in",
+          "start": 2.0,
+          "end": 2.2,
+          "easing": "ease_in_out",
+          "parameters": {}
+        },
+        {
+          "target": "route",
+          "preset": "route_draw",
+          "start": 2.8,
+          "end": 5.8,
+          "easing": "ease_in_out",
+          "parameters": {
+            "style": "solid",
+            "direction": "west"
+          }
+        },
+        {
+          "target": "fleet",
+          "preset": "follow_path",
+          "start": 2.8,
+          "end": 5.8,
+          "easing": "ease_in_out",
+          "parameters": {
+            "path": "route"
+          }
+        }
+      ],
+      "sfx": [
+        {
+          "id": "pin_tick",
+          "at": 1.0,
+          "status": "planned"
+        },
+        {
+          "id": "ink_stamp_thud",
+          "at": 2.0,
+          "status": "planned"
+        },
+        {
+          "id": "sails_whoosh",
+          "at": 2.8,
+          "status": "planned"
+        }
+      ],
+      "lip_sync_status": "OFFSCREEN_NARRATION"
+    },
+    {
+      "scene_id": "S023",
+      "duration": 5.5,
+      "cues": [
+        {
+          "target": "route",
+          "preset": "route_draw",
+          "start": 0.0,
+          "end": 3.4,
+          "easing": "linear",
+          "parameters": {
+            "direction": "west"
+          }
+        },
+        {
+          "target": "fleet",
+          "preset": "follow_path",
+          "start": 0.0,
+          "end": 3.4,
+          "easing": "linear",
+          "parameters": {
+            "path": "route"
+          }
+        },
+        {
+          "target": "s_a",
+          "preset": "follow_parent",
+          "start": 0.0,
+          "end": 3.4,
+          "easing": "ease_in_out",
+          "parameters": {
+            "parent": "fleet"
+          }
+        },
+        {
+          "target": "w1",
+          "preset": "arrow_flow_loop",
+          "start": 0.0,
+          "end": 3.4,
+          "easing": "linear",
+          "parameters": {
+            "direction": "west"
+          }
+        },
+        {
+          "target": "s_a",
+          "preset": "pose_swap",
+          "start": 1.2,
+          "end": 1.4,
+          "easing": "ease_in_out",
+          "parameters": {
+            "to": "lounge_hands_behind_head"
+          }
+        },
+        {
+          "target": "pin",
+          "preset": "map_pin",
+          "start": 3.4,
+          "end": 3.7,
+          "easing": "ease_in_out",
+          "parameters": {}
+        },
+        {
+          "target": "lbl",
+          "preset": "fade_in",
+          "start": 3.5,
+          "end": 3.7,
+          "easing": "ease_in_out",
+          "parameters": {}
+        },
+        {
+          "target": "days",
+          "preset": "counter",
+          "start": 3.9,
+          "end": 4.6,
+          "easing": "ease_in_out",
+          "parameters": {
+            "from": 0,
+            "to": 3,
+            "unit": "meses",
+            "approx": true
+          }
+        }
+      ],
+      "sfx": [
+        {
+          "id": "calm_sea_bed",
+          "at": 0.0,
+          "status": "planned"
+        },
+        {
+          "id": "content_hum",
+          "at": 1.2,
+          "status": "planned"
+        },
+        {
+          "id": "pin_tick",
+          "at": 3.4,
+          "status": "planned"
+        }
+      ],
+      "lip_sync_status": "OFFSCREEN_NARRATION"
+    },
+    {
+      "scene_id": "S024",
+      "duration": 3.5,
+      "cues": [
+        {
+          "target": "host",
+          "preset": "speak",
+          "start": 0.4,
+          "end": 1.5,
+          "easing": "ease_in_out",
+          "parameters": {
+            "lip": "PENDING_AUDIO"
+          }
+        },
+        {
+          "target": "host",
+          "preset": "expression_swap",
+          "start": 1.5,
+          "end": 1.7,
+          "easing": "ease_in_out",
+          "parameters": {
+            "to": "concerned"
+          }
+        },
+        {
+          "target": "mask",
+          "preset": "focus_mask",
+          "start": 1.6,
+          "end": 3.5,
+          "easing": "ease_in",
+          "parameters": {
+            "strength": 0.25
+          }
+        }
+      ],
+      "sfx": [
+        {
+          "id": "low_drum_hit",
+          "at": 1.5,
+          "status": "planned"
+        }
+      ],
+      "lip_sync_status": "PENDING_AUDIO"
+    },
+    {
+      "scene_id": "S025",
+      "duration": 6.5,
+      "cues": [
+        {
+          "target": "flame",
+          "preset": "flicker_loop",
+          "start": 0.0,
+          "end": 6.5,
+          "easing": "linear",
+          "parameters": {}
+        },
+        {
+          "target": "urd",
+          "preset": "point",
+          "start": 1.4,
+          "end": 2.0,
+          "easing": "ease_in_out",
+          "parameters": {
+            "target": "chart"
+          }
+        },
+        {
+          "target": "route",
+          "preset": "route_draw",
+          "start": 1.6,
+          "end": 2.6,
+          "easing": "ease_out",
+          "parameters": {
+            "segment": "north"
+          }
+        },
+        {
+          "target": "leg",
+          "preset": "eyebrow_raise",
+          "start": 2.6,
+          "end": 3.0,
+          "easing": "ease_in_out",
+          "parameters": {
+            "lift_px": 6
+          }
+        },
+        {
+          "target": "s_b",
+          "preset": "recoil",
+          "start": 2.6,
+          "end": 3.2,
+          "easing": "ease_in_out",
+          "parameters": {}
+        },
+        {
+          "target": "route",
+          "preset": "route_draw",
+          "start": 4.0,
+          "end": 5.0,
+          "easing": "ease_out",
+          "parameters": {
+            "segment": "east"
+          }
+        },
+        {
+          "target": "urd",
+          "preset": "glance",
+          "start": 4.0,
+          "end": 4.4,
+          "easing": "ease_in_out",
+          "parameters": {
+            "target": "leg"
+          }
+        },
+        {
+          "target": "s_b",
+          "preset": "head_turn_wrong_way",
+          "start": 4.8,
+          "end": 5.6,
+          "easing": "ease_in_out",
+          "parameters": {}
+        },
+        {
+          "target": "leg",
+          "preset": "think",
+          "start": 5.0,
+          "end": 6.4,
+          "easing": "ease_in_out",
+          "parameters": {}
+        }
+      ],
+      "sfx": [
+        {
+          "id": "night_waves_hull",
+          "at": 0.0,
+          "status": "planned"
+        },
+        {
+          "id": "finger_drag_paper",
+          "at": 1.6,
+          "status": "planned"
+        },
+        {
+          "id": "violin_pluck_question",
+          "at": 2.6,
+          "status": "planned"
+        },
+        {
+          "id": "finger_drag_paper",
+          "at": 4.0,
+          "status": "planned"
+        },
+        {
+          "id": "comic_tick",
+          "at": 4.8,
+          "status": "planned"
+        }
+      ],
+      "lip_sync_status": "OFFSCREEN_NARRATION"
+    },
+    {
+      "scene_id": "S026",
+      "duration": 6.0,
+      "cues": [
+        {
+          "target": "route",
+          "preset": "route_draw",
+          "start": 0.0,
+          "end": 1.8,
+          "easing": "ease_in_out",
+          "parameters": {}
+        },
+        {
+          "target": "ship",
+          "preset": "follow_path",
+          "start": 0.0,
+          "end": 1.8,
+          "easing": "ease_in_out",
+          "parameters": {
+            "path": "route"
+          }
+        },
+        {
+          "target": "coin",
+          "preset": "coin_drop",
+          "start": 1.8,
+          "end": 2.3,
+          "easing": "ease_in",
+          "parameters": {}
+        },
+        {
+          "target": "silk",
+          "preset": "slide_enter",
+          "start": 2.6,
+          "end": 3.0,
+          "easing": "ease_out",
+          "parameters": {
+            "from": "left"
+          }
+        },
+        {
+          "target": "jar",
+          "preset": "question_pop",
+          "start": 2.8,
+          "end": 3.2,
+          "easing": "ease_in_out",
+          "parameters": {}
+        },
+        {
+          "target": "merch",
+          "preset": "expression_swap",
+          "start": 3.4,
+          "end": 3.6,
+          "easing": "ease_in_out",
+          "parameters": {
+            "to": "pleased"
+          }
+        },
+        {
+          "target": "yrs",
+          "preset": "date_stamp",
+          "start": 4.0,
+          "end": 4.3,
+          "easing": "ease_in_out",
+          "parameters": {}
+        }
+      ],
+      "sfx": [
+        {
+          "id": "music_theme_rise",
+          "at": 0.0,
+          "status": "planned"
+        },
+        {
+          "id": "coin_contact",
+          "at": 2.3,
+          "status": "planned"
+        },
+        {
+          "id": "cloth_swish",
+          "at": 2.6,
+          "status": "planned"
+        },
+        {
+          "id": "porcelain_clink",
+          "at": 3.0,
+          "status": "planned"
+        },
+        {
+          "id": "ink_stamp_thud",
+          "at": 4.0,
+          "status": "planned"
+        }
+      ],
+      "lip_sync_status": "OFFSCREEN_NARRATION"
+    },
+    {
+      "scene_id": "S027",
+      "duration": 4.5,
+      "cues": [
+        {
+          "target": "host",
+          "preset": "speak",
+          "start": 0.0,
+          "end": 3.2,
+          "easing": "ease_in_out",
+          "parameters": {
+            "lip": "PENDING_AUDIO"
+          }
+        },
+        {
+          "target": "host",
+          "preset": "prop_pickup",
+          "start": 0.2,
+          "end": 0.8,
+          "easing": "ease_in_out",
+          "parameters": {
+            "prop": "glass"
+          }
+        },
+        {
+          "target": "glass",
+          "preset": "prop_rotate",
+          "start": 0.8,
+          "end": 1.3,
+          "easing": "ease_in_out",
+          "parameters": {
+            "degrees": 180
+          }
+        },
+        {
+          "target": "ship",
+          "preset": "translate",
+          "start": 1.8,
+          "end": 3.6,
+          "easing": "ease_in",
+          "parameters": {
+            "dx": 0.15,
+            "dy": -0.05
+          }
+        },
+        {
+          "target": "barrel",
+          "preset": "level_drain",
+          "start": 1.8,
+          "end": 3.6,
+          "easing": "linear",
+          "parameters": {
+            "from": 1.0,
+            "to": 0.3
+          }
+        },
+        {
+          "target": "host",
+          "preset": "eyebrow_raise",
+          "start": 3.4,
+          "end": 3.8,
+          "easing": "ease_in_out",
+          "parameters": {
+            "lift_px": 6
+          }
+        },
+        {
+          "target": "host",
+          "preset": "glance",
+          "start": 3.4,
+          "end": 3.8,
+          "easing": "ease_in_out",
+          "parameters": {
+            "target": "camera"
+          }
+        }
+      ],
+      "sfx": [
+        {
+          "id": "wood_creak_small",
+          "at": 0.8,
+          "status": "planned"
+        },
+        {
+          "id": "sand_trickle_loop",
+          "at": 1.3,
+          "status": "planned"
+        },
+        {
+          "id": "drain_glug",
+          "at": 2.2,
+          "status": "planned"
+        },
+        {
+          "id": "music_sting_end",
+          "at": 3.6,
+          "status": "planned"
+        }
+      ],
+      "lip_sync_status": "PENDING_AUDIO"
+    }
+  ]
+}

@@ -1,0 +1,2534 @@
+{
+ "total": 1002.4,
+ "lines": [
+  {
+   "line": 1,
+   "text": "Un ejército romano llega a la orilla de un río, en el noroeste de Hispania.",
+   "voStart": 0.07,
+   "voEnd": 4.39,
+   "expected": 4.22,
+   "start": 0.0,
+   "end": 4.87
+  },
+  {
+   "line": 2,
+   "text": "Delante no hay murallas.",
+   "voStart": 4.99,
+   "voEnd": 6.58,
+   "expected": 1.78,
+   "start": 4.87,
+   "end": 7.08
+  },
+  {
+   "line": 3,
+   "text": "Solo hay agua.",
+   "voStart": 7.2,
+   "voEnd": 7.94,
+   "expected": 1.3,
+   "start": 7.08,
+   "end": 8.67
+  },
+  {
+   "line": 4,
+   "text": "El general da la orden de cruzar.",
+   "voStart": 8.79,
+   "voEnd": 10.65,
+   "expected": 2.11,
+   "start": 8.67,
+   "end": 11.65
+  },
+  {
+   "line": 5,
+   "text": "Y nadie se mueve.",
+   "voStart": 11.77,
+   "voEnd": 12.82,
+   "expected": 1.41,
+   "start": 11.65,
+   "end": 13.64
+  },
+  {
+   "line": 6,
+   "text": "Son hombres que han atravesado Lusitania asaltando una ciudad tras otra.",
+   "voStart": 13.76,
+   "voEnd": 17.49,
+   "expected": 4.0,
+   "start": 13.64,
+   "end": 17.8
+  },
+  {
+   "line": 7,
+   "text": "Han llegado hasta el océano.",
+   "voStart": 17.92,
+   "voEnd": 19.07,
+   "expected": 1.95,
+   "start": 17.8,
+   "end": 19.45
+  },
+  {
+   "line": 8,
+   "text": "Y ahora se niegan a entrar en un río que hoy cruzamos por un puente en unos segundos.",
+   "voStart": 19.57,
+   "voEnd": 23.93,
+   "expected": 4.33,
+   "start": 19.45,
+   "end": 24.4
+  },
+  {
+   "line": 9,
+   "text": "¿Por qué?",
+   "voStart": 24.52,
+   "voEnd": 24.97,
+   "expected": 1.03,
+   "start": 24.4,
+   "end": 25.67
+  },
+  {
+   "line": 10,
+   "text": "Porque aquel río tenía un nombre terrible.",
+   "voStart": 25.79,
+   "voEnd": 28.28,
+   "expected": 2.6,
+   "start": 25.67,
+   "end": 28.85
+  },
+  {
+   "line": 11,
+   "text": "Lo llamaban el río del Olvido.",
+   "voStart": 28.97,
+   "voEnd": 31.22,
+   "expected": 2.0,
+   "start": 28.85,
+   "end": 32.06
+  },
+  {
+   "line": 12,
+   "text": "Hoy es el Limia.",
+   "voStart": 32.18,
+   "voEnd": 33.25,
+   "expected": 1.35,
+   "start": 32.06,
+   "end": 33.53
+  },
+  {
+   "line": 13,
+   "text": "Nace en Ourense, en Galicia, y desemboca en el Atlántico, ya en Portugal.",
+   "voStart": 33.65,
+   "voEnd": 37.66,
+   "expected": 4.76,
+   "start": 33.53,
+   "end": 38.3
+  },
+  {
+   "line": 14,
+   "text": "Lo que ocurrió en su orilla hace más de dos mil años se representa todavía cada verano.",
+   "voStart": 38.42,
+   "voEnd": 43.21,
+   "expected": 4.49,
+   "start": 38.3,
+   "end": 43.72
+  },
+  {
+   "line": 15,
+   "text": "Pero la historia que casi todos conocen guarda una sorpresa.",
+   "voStart": 43.84,
+   "voEnd": 46.88,
+   "expected": 3.41,
+   "start": 43.72,
+   "end": 47.17
+  },
+  {
+   "line": 16,
+   "text": "Su escena más famosa no aparece donde uno esperaría encontrarla.",
+   "voStart": 47.29,
+   "voEnd": 50.88,
+   "expected": 3.62,
+   "start": 47.17,
+   "end": 51.41
+  },
+  {
+   "line": 17,
+   "text": "Hoy vamos a separar lo que cuentan los antiguos de lo que se añadió después.",
+   "voStart": 51.53,
+   "voEnd": 55.42,
+   "expected": 4.0,
+   "start": 51.41,
+   "end": 56.73
+  },
+  {
+   "line": 18,
+   "text": "El general se llamaba Décimo Junio Bruto.",
+   "voStart": 56.85,
+   "voEnd": 59.33,
+   "expected": 2.54,
+   "start": 56.73,
+   "end": 59.74
+  },
+  {
+   "line": 19,
+   "text": "No es el Bruto que apuñaló a Julio César: para eso faltaba casi un siglo.",
+   "voStart": 59.86,
+   "voEnd": 64.02,
+   "expected": 4.11,
+   "start": 59.74,
+   "end": 64.24
+  },
+  {
+   "line": 20,
+   "text": "Este Bruto fue cónsul en el año ciento treinta y ocho antes de Cristo.",
+   "voStart": 64.36,
+   "voEnd": 68.12,
+   "expected": 3.73,
+   "start": 64.24,
+   "end": 68.52
+  },
+  {
+   "line": 21,
+   "text": "Y su mandato empezó muy mal.",
+   "voStart": 68.64,
+   "voEnd": 70.91,
+   "expected": 1.89,
+   "start": 68.52,
+   "end": 71.57
+  },
+  {
+   "line": 22,
+   "text": "Roma necesitaba soldados.",
+   "voStart": 71.69,
+   "voEnd": 73.44,
+   "expected": 1.89,
+   "start": 71.57,
+   "end": 73.81
+  },
+  {
+   "line": 23,
+   "text": "El resumen antiguo de la obra de Tito Livio cuenta lo que pasó durante el reclutamiento.",
+   "voStart": 73.93,
+   "voEnd": 77.99,
+   "expected": 4.6,
+   "start": 73.81,
+   "end": 78.59
+  },
+  {
+   "line": 24,
+   "text": "A un hombre llamado Cayo Matieno lo acusaron de haber desertado del ejército de Hispania.",
+   "voStart": 78.71,
+   "voEnd": 83.3,
+   "expected": 4.7,
+   "start": 78.59,
+   "end": 83.63
+  },
+  {
+   "line": 25,
+   "text": "Lo condenaron.",
+   "voStart": 83.75,
+   "voEnd": 84.42,
+   "expected": 1.35,
+   "start": 83.63,
+   "end": 84.76
+  },
+  {
+   "line": 26,
+   "text": "Lo azotaron con varas.",
+   "voStart": 84.88,
+   "voEnd": 86.16,
+   "expected": 1.68,
+   "start": 84.76,
+   "end": 86.5
+  },
+  {
+   "line": 27,
+   "text": "Y después lo vendieron por un sestercio.",
+   "voStart": 86.62,
+   "voEnd": 88.78,
+   "expected": 2.49,
+   "start": 86.5,
+   "end": 89.09
+  },
+  {
+   "line": 28,
+   "text": "Una sola moneda.",
+   "voStart": 89.21,
+   "voEnd": 90.33,
+   "expected": 1.41,
+   "start": 89.09,
+   "end": 90.9
+  },
+  {
+   "line": 29,
+   "text": "Todo ocurrió a la vista de los reclutas.",
+   "voStart": 91.02,
+   "voEnd": 92.96,
+   "expected": 2.43,
+   "start": 90.9,
+   "end": 93.18
+  },
+  {
+   "line": 30,
+   "text": "El mensaje era sencillo: esto es lo que vale un desertor.",
+   "voStart": 93.3,
+   "voEnd": 96.95,
+   "expected": 3.46,
+   "start": 93.18,
+   "end": 97.54
+  },
+  {
+   "line": 31,
+   "text": "Pero la tensión no terminó ahí.",
+   "voStart": 97.66,
+   "voEnd": 99.12,
+   "expected": 2.05,
+   "start": 97.54,
+   "end": 99.5
+  },
+  {
+   "line": 32,
+   "text": "Los tribunos de la plebe querían librar del servicio a diez hombres cada uno, los que ellos eligieran.",
+   "voStart": 99.62,
+   "voEnd": 104.91,
+   "expected": 5.51,
+   "start": 99.5,
+   "end": 105.28
+  },
+  {
+   "line": 33,
+   "text": "No se lo permitieron.",
+   "voStart": 105.4,
+   "voEnd": 106.39,
+   "expected": 1.62,
+   "start": 105.28,
+   "end": 106.83
+  },
+  {
+   "line": 34,
+   "text": "¿Y qué hicieron los tribunos?",
+   "voStart": 106.95,
+   "voEnd": 108.46,
+   "expected": 1.95,
+   "start": 106.83,
+   "end": 108.73
+  },
+  {
+   "line": 35,
+   "text": "Mandaron a prisión a los dos cónsules.",
+   "voStart": 108.85,
+   "voEnd": 111.27,
+   "expected": 2.38,
+   "start": 108.73,
+   "end": 111.62
+  },
+  {
+   "line": 36,
+   "text": "Sí.",
+   "voStart": 111.74,
+   "voEnd": 112.14,
+   "expected": 0.81,
+   "start": 111.62,
+   "end": 112.6
+  },
+  {
+   "line": 37,
+   "text": "El hombre que iba a dirigir aquella campaña pasó antes por la cárcel, por una pelea sobre quién tenía que ir a la guerra.",
+   "voStart": 112.72,
+   "voEnd": 119.19,
+   "expected": 6.22,
+   "start": 112.6,
+   "end": 119.73
+  },
+  {
+   "line": 38,
+   "text": "Guarda este detalle, porque importa.",
+   "voStart": 119.85,
+   "voEnd": 121.95,
+   "expected": 2.65,
+   "start": 119.73,
+   "end": 122.55
+  },
+  {
+   "line": 39,
+   "text": "Cualquier soldado de aquel ejército podía imaginar lo que Roma hacía con quien desobedecía.",
+   "voStart": 122.67,
+   "voEnd": 127.31,
+   "expected": 4.87,
+   "start": 122.55,
+   "end": 127.77
+  },
+  {
+   "line": 40,
+   "text": "Y aun así, delante de un río, desobedecieron.",
+   "voStart": 127.89,
+   "voEnd": 131.25,
+   "expected": 3.24,
+   "start": 127.77,
+   "end": 132.37
+  },
+  {
+   "line": 41,
+   "text": "¿Qué clase de guerra les esperaba en Hispania?",
+   "voStart": 132.49,
+   "voEnd": 134.66,
+   "expected": 2.7,
+   "start": 132.37,
+   "end": 135.29
+  },
+  {
+   "line": 42,
+   "text": "Una guerra sin frente.",
+   "voStart": 135.41,
+   "voEnd": 136.66,
+   "expected": 1.68,
+   "start": 135.29,
+   "end": 137.46
+  },
+  {
+   "line": 43,
+   "text": "Viriato, el gran jefe lusitano, había muerto asesinado mientras dormía.",
+   "voStart": 137.58,
+   "voEnd": 141.93,
+   "expected": 4.54,
+   "start": 137.46,
+   "end": 142.39
+  },
+  {
+   "line": 44,
+   "text": "Lo mataron hombres de su confianza, comprados por el bando romano.",
+   "voStart": 142.51,
+   "voEnd": 145.81,
+   "expected": 3.95,
+   "start": 142.39,
+   "end": 146.3
+  },
+  {
+   "line": 45,
+   "text": "Pero su ejemplo seguía vivo.",
+   "voStart": 146.42,
+   "voEnd": 147.99,
+   "expected": 1.95,
+   "start": 146.3,
+   "end": 148.45
+  },
+  {
+   "line": 46,
+   "text": "El historiador Apiano cuenta que muchas bandas lo imitaban y recorrían Lusitania atacando y desapareciendo.",
+   "voStart": 148.57,
+   "voEnd": 154.32,
+   "expected": 5.68,
+   "start": 148.45,
+   "end": 154.96
+  },
+  {
+   "line": 47,
+   "text": "Bruto hizo sus cálculos.",
+   "voStart": 155.08,
+   "voEnd": 156.51,
+   "expected": 1.78,
+   "start": 154.96,
+   "end": 156.86
+  },
+  {
+   "line": 48,
+   "text": "Perseguir a esas bandas era casi imposible: se movían demasiado rápido, en un territorio enorme, entre grandes ríos.",
+   "voStart": 156.98,
+   "voEnd": 163.74,
+   "expected": 6.81,
+   "start": 156.86,
+   "end": 164.16
+  },
+  {
+   "line": 49,
+   "text": "Si no las alcanzaba, haría el ridículo.",
+   "voStart": 164.28,
+   "voEnd": 166.31,
+   "expected": 2.7,
+   "start": 164.16,
+   "end": 166.62
+  },
+  {
+   "line": 50,
+   "text": "Y si las alcanzaba, tampoco ganaría mucha gloria.",
+   "voStart": 166.74,
+   "voEnd": 169.48,
+   "expected": 3.19,
+   "start": 166.62,
+   "end": 169.86
+  },
+  {
+   "line": 51,
+   "text": "Así que tomó una decisión fría.",
+   "voStart": 169.98,
+   "voEnd": 172.03,
+   "expected": 2.05,
+   "start": 169.86,
+   "end": 172.37
+  },
+  {
+   "line": 52,
+   "text": "No perseguiría a los guerreros.",
+   "voStart": 172.49,
+   "voEnd": 174.05,
+   "expected": 2.11,
+   "start": 172.37,
+   "end": 174.36
+  },
+  {
+   "line": 53,
+   "text": "Atacaría sus ciudades.",
+   "voStart": 174.48,
+   "voEnd": 175.93,
+   "expected": 1.73,
+   "start": 174.36,
+   "end": 176.31
+  },
+  {
+   "line": 54,
+   "text": "Allí estaban sus familias, y también el botín para sus soldados.",
+   "voStart": 176.43,
+   "voEnd": 179.86,
+   "expected": 3.84,
+   "start": 176.31,
+   "end": 180.23
+  },
+  {
+   "line": 55,
+   "text": "Y antes de avanzar, preparó el terreno.",
+   "voStart": 180.35,
+   "voEnd": 182.39,
+   "expected": 2.7,
+   "start": 180.23,
+   "end": 182.81
+  },
+  {
+   "line": 56,
+   "text": "Estrabón cuenta que usó como base una ciudad junto al Tajo, llamada Morón.",
+   "voStart": 182.93,
+   "voEnd": 187.16,
+   "expected": 4.27,
+   "start": 182.81,
+   "end": 187.43
+  },
+  {
+   "line": 57,
+   "text": "Y que fortificó Olisipo, la actual Lisboa, para controlar la entrada del río.",
+   "voStart": 187.55,
+   "voEnd": 192.12,
+   "expected": 4.7,
+   "start": 187.43,
+   "end": 192.4
+  },
+  {
+   "line": 58,
+   "text": "Así los barcos podían subir con provisiones.",
+   "voStart": 192.52,
+   "voEnd": 194.92,
+   "expected": 2.7,
+   "start": 192.4,
+   "end": 195.35
+  },
+  {
+   "line": 59,
+   "text": "Es un detalle importante.",
+   "voStart": 195.47,
+   "voEnd": 196.71,
+   "expected": 1.84,
+   "start": 195.35,
+   "end": 196.98
+  },
+  {
+   "line": 60,
+   "text": "Bruto no era un loco que corría hacia lo desconocido.",
+   "voStart": 197.1,
+   "voEnd": 199.95,
+   "expected": 3.03,
+   "start": 196.98,
+   "end": 200.25
+  },
+  {
+   "line": 61,
+   "text": "Era un general que aseguraba el pan de sus soldados antes de dar el siguiente paso.",
+   "voStart": 200.37,
+   "voEnd": 204.49,
+   "expected": 4.33,
+   "start": 200.25,
+   "end": 205.04
+  },
+  {
+   "line": 62,
+   "text": "Lo que encontró no fue una victoria fácil.",
+   "voStart": 205.16,
+   "voEnd": 207.48,
+   "expected": 2.54,
+   "start": 205.04,
+   "end": 207.81
+  },
+  {
+   "line": 63,
+   "text": "Apiano dice que las mujeres luchaban junto a los hombres, y que morían sin un grito.",
+   "voStart": 207.93,
+   "voEnd": 212.45,
+   "expected": 4.65,
+   "start": 207.81,
+   "end": 212.89
+  },
+  {
+   "line": 64,
+   "text": "Otros huyeron a las montañas.",
+   "voStart": 213.01,
+   "voEnd": 214.69,
+   "expected": 2.0,
+   "start": 212.89,
+   "end": 215.12
+  },
+  {
+   "line": 65,
+   "text": "Cuando pidieron perdón, Bruto les perdonó la vida, pero se quedó con sus bienes.",
+   "voStart": 215.24,
+   "voEnd": 219.66,
+   "expected": 4.81,
+   "start": 215.12,
+   "end": 220.02
+  },
+  {
+   "line": 66,
+   "text": "Mientras tanto, en otra parte de Hispania, Roma vivía una pesadilla.",
+   "voStart": 220.14,
+   "voEnd": 224.61,
+   "expected": 4.33,
+   "start": 220.02,
+   "end": 224.97
+  },
+  {
+   "line": 67,
+   "text": "Se llamaba Numancia.",
+   "voStart": 225.09,
+   "voEnd": 226.69,
+   "expected": 1.62,
+   "start": 224.97,
+   "end": 227.06
+  },
+  {
+   "line": 68,
+   "text": "En esos mismos años, el cónsul Mancino fue derrotado por los numantinos y tuvo que firmar la paz.",
+   "voStart": 227.18,
+   "voEnd": 232.69,
+   "expected": 5.24,
+   "start": 227.06,
+   "end": 233.42
+  },
+  {
+   "line": 69,
+   "text": "El resumen de Livio habla de cuarenta mil romanos vencidos por cuatro mil numantinos.",
+   "voStart": 233.54,
+   "voEnd": 238.55,
+   "expected": 4.54,
+   "start": 233.42,
+   "end": 239.44
+  },
+  {
+   "line": 70,
+   "text": "La cifra puede estar exagerada.",
+   "voStart": 239.56,
+   "voEnd": 241.33,
+   "expected": 2.11,
+   "start": 239.44,
+   "end": 241.83
+  },
+  {
+   "line": 71,
+   "text": "La humillación, no.",
+   "voStart": 241.95,
+   "voEnd": 243.32,
+   "expected": 1.84,
+   "start": 241.83,
+   "end": 244.0
+  },
+  {
+   "line": 72,
+   "text": "Ese era el ambiente.",
+   "voStart": 244.12,
+   "voEnd": 245.29,
+   "expected": 1.57,
+   "start": 244.0,
+   "end": 245.75
+  },
+  {
+   "line": 73,
+   "text": "Un país donde Roma podía perder.",
+   "voStart": 245.87,
+   "voEnd": 248.06,
+   "expected": 2.11,
+   "start": 245.75,
+   "end": 248.66
+  },
+  {
+   "line": 74,
+   "text": "Y Bruto decidió ir todavía más lejos.",
+   "voStart": 248.78,
+   "voEnd": 251.57,
+   "expected": 2.32,
+   "start": 248.66,
+   "end": 253.07
+  },
+  {
+   "line": 75,
+   "text": "Hacia el año ciento treinta y siete antes de Cristo, Bruto cruzó el Duero.",
+   "voStart": 253.19,
+   "voEnd": 257.12,
+   "expected": 4.22,
+   "start": 253.07,
+   "end": 257.72
+  },
+  {
+   "line": 76,
+   "text": "Para un romano de entonces, aquello era avanzar hacia el borde del mundo conocido.",
+   "voStart": 257.84,
+   "voEnd": 262.04,
+   "expected": 4.65,
+   "start": 257.72,
+   "end": 262.67
+  },
+  {
+   "line": 77,
+   "text": "Apiano dice que llevó la guerra por todas partes, y que tomaba rehenes de quienes se rendían.",
+   "voStart": 262.79,
+   "voEnd": 267.83,
+   "expected": 5.08,
+   "start": 262.67,
+   "end": 268.43
+  },
+  {
+   "line": 78,
+   "text": "¿Y qué había allí arriba?",
+   "voStart": 268.55,
+   "voEnd": 270.18,
+   "expected": 1.73,
+   "start": 268.43,
+   "end": 270.94
+  },
+  {
+   "line": 79,
+   "text": "Estrabón describe a los pueblos de las montañas del norte.",
+   "voStart": 271.06,
+   "voEnd": 273.81,
+   "expected": 3.3,
+   "start": 270.94,
+   "end": 274.31
+  },
+  {
+   "line": 80,
+   "text": "Dice que durante dos terceras partes del año comían pan de bellota.",
+   "voStart": 274.43,
+   "voEnd": 278.32,
+   "expected": 3.68,
+   "start": 274.31,
+   "end": 278.75
+  },
+  {
+   "line": 81,
+   "text": "Que bebían agua y cerveza, porque el vino era escaso.",
+   "voStart": 278.87,
+   "voEnd": 281.61,
+   "expected": 3.3,
+   "start": 278.75,
+   "end": 282.09
+  },
+  {
+   "line": 82,
+   "text": "Que usaban manteca en lugar de aceite.",
+   "voStart": 282.21,
+   "voEnd": 284.1,
+   "expected": 2.38,
+   "start": 282.09,
+   "end": 284.66
+  },
+  {
+   "line": 83,
+   "text": "Y que dormían en el suelo.",
+   "voStart": 284.78,
+   "voEnd": 286.01,
+   "expected": 1.78,
+   "start": 284.66,
+   "end": 286.41
+  },
+  {
+   "line": 84,
+   "text": "Estrabón nunca estuvo en Hispania, y seguramente escribía con algo de prejuicio.",
+   "voStart": 286.53,
+   "voEnd": 291.03,
+   "expected": 4.65,
+   "start": 286.41,
+   "end": 291.59
+  },
+  {
+   "line": 85,
+   "text": "Pero nos ayuda a mirar con los ojos de aquellos soldados.",
+   "voStart": 291.71,
+   "voEnd": 294.29,
+   "expected": 3.19,
+   "start": 291.59,
+   "end": 294.92
+  },
+  {
+   "line": 86,
+   "text": "Para alguien que venía de Italia, una tierra casi sin vino y sin aceite era otro mundo.",
+   "voStart": 295.04,
+   "voEnd": 300.13,
+   "expected": 4.76,
+   "start": 294.92,
+   "end": 300.79
+  },
+  {
+   "line": 87,
+   "text": "Cada día de marcha los alejaba un poco más de todo lo que conocían.",
+   "voStart": 300.91,
+   "voEnd": 304.45,
+   "expected": 3.57,
+   "start": 300.79,
+   "end": 305.12
+  },
+  {
+   "line": 88,
+   "text": "Y así, marchando hacia el norte, el ejército llegó a otro río.",
+   "voStart": 305.24,
+   "voEnd": 309.1,
+   "expected": 3.95,
+   "start": 305.12,
+   "end": 309.69
+  },
+  {
+   "line": 89,
+   "text": "Apiano deja una frase muy reveladora.",
+   "voStart": 309.81,
+   "voEnd": 312.11,
+   "expected": 2.38,
+   "start": 309.69,
+   "end": 312.58
+  },
+  {
+   "line": 90,
+   "text": "Dice que Bruto fue el primer romano que pensó en cruzarlo.",
+   "voStart": 312.7,
+   "voEnd": 315.79,
+   "expected": 3.24,
+   "start": 312.58,
+   "end": 316.35
+  },
+  {
+   "line": 91,
+   "text": "Fíjate bien: no el primero que lo cruzó.",
+   "voStart": 316.47,
+   "voEnd": 318.94,
+   "expected": 2.7,
+   "start": 316.35,
+   "end": 319.38
+  },
+  {
+   "line": 92,
+   "text": "El primero al que se le ocurrió.",
+   "voStart": 319.5,
+   "voEnd": 321.16,
+   "expected": 2.05,
+   "start": 319.38,
+   "end": 321.97
+  },
+  {
+   "line": 93,
+   "text": "Los griegos llamaban a ese río Lete.",
+   "voStart": 322.09,
+   "voEnd": 324.16,
+   "expected": 2.27,
+   "start": 321.97,
+   "end": 324.62
+  },
+  {
+   "line": 94,
+   "text": "Los romanos, Oblivio.",
+   "voStart": 324.74,
+   "voEnd": 326.35,
+   "expected": 1.95,
+   "start": 324.62,
+   "end": 326.9
+  },
+  {
+   "line": 95,
+   "text": "En las dos lenguas significaba lo mismo: olvido.",
+   "voStart": 327.02,
+   "voEnd": 329.76,
+   "expected": 3.14,
+   "start": 326.9,
+   "end": 330.44
+  },
+  {
+   "line": 96,
+   "text": "El resumen de Livio lo cuenta en muy pocas palabras: los soldados se negaron a cruzar el río del Olvido.",
+   "voStart": 330.56,
+   "voEnd": 336.56,
+   "expected": 5.51,
+   "start": 330.44,
+   "end": 337.07
+  },
+  {
+   "line": 97,
+   "text": "Nada más.",
+   "voStart": 337.19,
+   "voEnd": 337.68,
+   "expected": 1.08,
+   "start": 337.07,
+   "end": 338.18
+  },
+  {
+   "line": 98,
+   "text": "No dice cuánto duró.",
+   "voStart": 338.3,
+   "voEnd": 339.48,
+   "expected": 1.57,
+   "start": 338.18,
+   "end": 339.642
+  },
+  {
+   "line": 99,
+   "text": "No dice si gritaron o si guardaron silencio.",
+   "voStart": 339.75,
+   "voEnd": 342.1,
+   "expected": 2.65,
+   "start": 339.642,
+   "end": 342.48
+  },
+  {
+   "line": 100,
+   "text": "No dice quién fue el primero en plantarse.",
+   "voStart": 342.6,
+   "voEnd": 344.72,
+   "expected": 2.54,
+   "start": 342.48,
+   "end": 345.15
+  },
+  {
+   "line": 101,
+   "text": "Solo sabemos que un ejército entero se detuvo, y que su general se quedó delante del agua, con una orden que nadie cumplía.",
+   "voStart": 345.27,
+   "voEnd": 352.78,
+   "expected": 6.65,
+   "start": 345.15,
+   "end": 353.75
+  },
+  {
+   "line": 102,
+   "text": "Dentro de un momento vas a ver qué hizo Bruto.",
+   "voStart": 353.87,
+   "voEnd": 356.2,
+   "expected": 2.65,
+   "start": 353.75,
+   "end": 356.45
+  },
+  {
+   "line": 103,
+   "text": "Pero antes, un favor pequeño, y muy apropiado para este río: que no se te olvide suscribirte.",
+   "voStart": 356.57,
+   "voEnd": 362.21,
+   "expected": 5.62,
+   "start": 356.45,
+   "end": 362.44
+  },
+  {
+   "line": 104,
+   "text": "Si te gusta la historia de España contada con sus fuentes, pulsa el botón y activa la campana.",
+   "voStart": 362.56,
+   "voEnd": 367.14,
+   "expected": 5.08,
+   "start": 362.44,
+   "end": 367.39
+  },
+  {
+   "line": 105,
+   "text": "Así, cuando salga el próximo vídeo, nosotros te refrescamos la memoria.",
+   "voStart": 367.51,
+   "voEnd": 371.39,
+   "expected": 4.49,
+   "start": 367.39,
+   "end": 371.82
+  },
+  {
+   "line": 106,
+   "text": "Y ahora, volvamos a la orilla.",
+   "voStart": 371.94,
+   "voEnd": 373.67,
+   "expected": 2.27,
+   "start": 371.82,
+   "end": 373.96
+  },
+  {
+   "line": 107,
+   "text": "Porque para entender el gesto del general, primero hay que entender el miedo de sus hombres.",
+   "voStart": 374.08,
+   "voEnd": 379.05,
+   "expected": 5.08,
+   "start": 373.96,
+   "end": 380.44
+  },
+  {
+   "line": 108,
+   "text": "Para nosotros, Lete es solo un nombre.",
+   "voStart": 380.56,
+   "voEnd": 383.06,
+   "expected": 2.65,
+   "start": 380.44,
+   "end": 383.61
+  },
+  {
+   "line": 109,
+   "text": "Para un hombre de la Antigüedad, era un lugar.",
+   "voStart": 383.73,
+   "voEnd": 386.22,
+   "expected": 2.97,
+   "start": 383.61,
+   "end": 386.85
+  },
+  {
+   "line": 110,
+   "text": "En la mitología griega, el Lete era uno de los ríos del más allá.",
+   "voStart": 386.97,
+   "voEnd": 390.69,
+   "expected": 3.73,
+   "start": 386.85,
+   "end": 391.15
+  },
+  {
+   "line": 111,
+   "text": "Platón, dos siglos antes de nuestra historia, cuenta el mito de Er, un soldado que muere y regresa.",
+   "voStart": 391.27,
+   "voEnd": 397.46,
+   "expected": 5.89,
+   "start": 391.15,
+   "end": 397.99
+  },
+  {
+   "line": 112,
+   "text": "Er vio a las almas beber de aquella agua antes de volver a nacer.",
+   "voStart": 398.11,
+   "voEnd": 401.95,
+   "expected": 3.46,
+   "start": 397.99,
+   "end": 402.28
+  },
+  {
+   "line": 113,
+   "text": "Y al beber, lo olvidaban todo.",
+   "voStart": 402.4,
+   "voEnd": 404.28,
+   "expected": 2.27,
+   "start": 402.28,
+   "end": 404.68
+  },
+  {
+   "line": 114,
+   "text": "Él no bebió.",
+   "voStart": 404.8,
+   "voEnd": 405.4,
+   "expected": 1.19,
+   "start": 404.68,
+   "end": 405.79
+  },
+  {
+   "line": 115,
+   "text": "Por eso pudo contarlo.",
+   "voStart": 405.91,
+   "voEnd": 406.97,
+   "expected": 1.68,
+   "start": 405.79,
+   "end": 407.31
+  },
+  {
+   "line": 116,
+   "text": "Imagina ahora a un soldado a cientos de kilómetros de su casa.",
+   "voStart": 407.43,
+   "voEnd": 411.14,
+   "expected": 3.41,
+   "start": 407.31,
+   "end": 411.66
+  },
+  {
+   "line": 117,
+   "text": "¿Qué le queda?",
+   "voStart": 411.78,
+   "voEnd": 412.34,
+   "expected": 1.24,
+   "start": 411.66,
+   "end": 412.75
+  },
+  {
+   "line": 118,
+   "text": "El nombre de su madre.",
+   "voStart": 412.87,
+   "voEnd": 413.9,
+   "expected": 1.62,
+   "start": 412.75,
+   "end": 414.21
+  },
+  {
+   "line": 119,
+   "text": "La cara de sus hijos.",
+   "voStart": 414.33,
+   "voEnd": 415.46,
+   "expected": 1.57,
+   "start": 414.21,
+   "end": 415.67
+  },
+  {
+   "line": 120,
+   "text": "El camino de vuelta.",
+   "voStart": 415.79,
+   "voEnd": 416.73,
+   "expected": 1.57,
+   "start": 415.67,
+   "end": 417.15
+  },
+  {
+   "line": 121,
+   "text": "Y alguien le dice que el agua que tiene delante borra precisamente eso.",
+   "voStart": 417.27,
+   "voEnd": 421.21,
+   "expected": 3.84,
+   "start": 417.15,
+   "end": 421.53
+  },
+  {
+   "line": 122,
+   "text": "¿Creían de verdad que era el río de los muertos?",
+   "voStart": 421.65,
+   "voEnd": 424.01,
+   "expected": 2.7,
+   "start": 421.53,
+   "end": 424.34
+  },
+  {
+   "line": 123,
+   "text": "No podemos saberlo.",
+   "voStart": 424.46,
+   "voEnd": 425.42,
+   "expected": 1.57,
+   "start": 424.34,
+   "end": 425.7
+  },
+  {
+   "line": 124,
+   "text": "Livio no explica el motivo de la negativa.",
+   "voStart": 425.82,
+   "voEnd": 427.84,
+   "expected": 2.54,
+   "start": 425.7,
+   "end": 428.16
+  },
+  {
+   "line": 125,
+   "text": "Otro autor romano, Floro, sí dice que el río daba miedo a los soldados.",
+   "voStart": 428.28,
+   "voEnd": 432.4,
+   "expected": 4.33,
+   "start": 428.16,
+   "end": 432.66
+  },
+  {
+   "line": 126,
+   "text": "El resto lo sugiere el nombre.",
+   "voStart": 432.78,
+   "voEnd": 434.4,
+   "expected": 2.0,
+   "start": 432.66,
+   "end": 435.29
+  },
+  {
+   "line": 127,
+   "text": "Hay otra pista, y viene de un poeta.",
+   "voStart": 435.41,
+   "voEnd": 437.35,
+   "expected": 2.49,
+   "start": 435.29,
+   "end": 437.68
+  },
+  {
+   "line": 128,
+   "text": "Silio Itálico, un romano del siglo primero después de Cristo, habla de un río de esta tierra que arrastra arenas brillantes.",
+   "voStart": 437.8,
+   "voEnd": 444.91,
+   "expected": 6.81,
+   "start": 437.68,
+   "end": 445.13
+  },
+  {
+   "line": 129,
+   "text": "Y lo compara con el Lete del infierno y su olvido.",
+   "voStart": 445.25,
+   "voEnd": 447.87,
+   "expected": 2.81,
+   "start": 445.13,
+   "end": 448.43
+  },
+  {
+   "line": 130,
+   "text": "Silio escribió más de doscientos años después de Bruto, así que no es un testigo.",
+   "voStart": 448.55,
+   "voEnd": 452.99,
+   "expected": 4.54,
+   "start": 448.43,
+   "end": 453.41
+  },
+  {
+   "line": 131,
+   "text": "Pero demuestra que los propios romanos llegaron a unir los dos ríos: el de Hispania y el de los muertos.",
+   "voStart": 453.53,
+   "voEnd": 459.3,
+   "expected": 5.51,
+   "start": 453.41,
+   "end": 459.87
+  },
+  {
+   "line": 132,
+   "text": "Pero queda una pregunta mejor.",
+   "voStart": 459.99,
+   "voEnd": 461.71,
+   "expected": 2.05,
+   "start": 459.87,
+   "end": 462.19
+  },
+  {
+   "line": 133,
+   "text": "¿Por qué un río de Galicia se llamaba así?",
+   "voStart": 462.31,
+   "voEnd": 464.63,
+   "expected": 2.43,
+   "start": 462.19,
+   "end": 465.38
+  },
+  {
+   "line": 134,
+   "text": "La respuesta más antigua la da el geógrafo Estrabón.",
+   "voStart": 465.5,
+   "voEnd": 468.28,
+   "expected": 3.03,
+   "start": 465.38,
+   "end": 468.69
+  },
+  {
+   "line": 135,
+   "text": "Y no habla de magia.",
+   "voStart": 468.81,
+   "voEnd": 469.93,
+   "expected": 1.51,
+   "start": 468.69,
+   "end": 470.37
+  },
+  {
+   "line": 136,
+   "text": "Habla de un desastre.",
+   "voStart": 470.49,
+   "voEnd": 472.02,
+   "expected": 1.62,
+   "start": 470.37,
+   "end": 472.84
+  },
+  {
+   "line": 137,
+   "text": "Cuenta que dos pueblos del sur, los célticos y los túrdulos, hicieron juntos una expedición hacia el noroeste.",
+   "voStart": 472.96,
+   "voEnd": 478.97,
+   "expected": 6.22,
+   "start": 472.84,
+   "end": 479.46
+  },
+  {
+   "line": 138,
+   "text": "Cruzaron el Limia.",
+   "voStart": 479.58,
+   "voEnd": 480.59,
+   "expected": 1.51,
+   "start": 479.46,
+   "end": 481.01
+  },
+  {
+   "line": 139,
+   "text": "Y al otro lado, se pelearon entre ellos.",
+   "voStart": 481.13,
+   "voEnd": 483.29,
+   "expected": 2.7,
+   "start": 481.01,
+   "end": 484.07
+  },
+  {
+   "line": 140,
+   "text": "Después, los célticos perdieron a su jefe.",
+   "voStart": 484.19,
+   "voEnd": 486.48,
+   "expected": 2.87,
+   "start": 484.07,
+   "end": 487.05
+  },
+  {
+   "line": 141,
+   "text": "Sin él, el grupo se deshizo.",
+   "voStart": 487.17,
+   "voEnd": 488.85,
+   "expected": 2.16,
+   "start": 487.05,
+   "end": 489.31
+  },
+  {
+   "line": 142,
+   "text": "Se dispersaron y se quedaron a vivir allí.",
+   "voStart": 489.43,
+   "voEnd": 491.49,
+   "expected": 2.54,
+   "start": 489.31,
+   "end": 492.06
+  },
+  {
+   "line": 143,
+   "text": "Nunca regresaron.",
+   "voStart": 492.18,
+   "voEnd": 493.26,
+   "expected": 1.51,
+   "start": 492.06,
+   "end": 493.92
+  },
+  {
+   "line": 144,
+   "text": "Por eso, dice Estrabón, el río recibió el nombre de Olvido.",
+   "voStart": 494.04,
+   "voEnd": 498.13,
+   "expected": 3.84,
+   "start": 493.92,
+   "end": 498.71
+  },
+  {
+   "line": 145,
+   "text": "Piénsalo.",
+   "voStart": 498.83,
+   "voEnd": 499.3,
+   "expected": 1.14,
+   "start": 498.71,
+   "end": 499.68
+  },
+  {
+   "line": 146,
+   "text": "Vista desde el sur, la historia era inquietante: hombres que cruzaron ese río y no volvieron jamás.",
+   "voStart": 499.8,
+   "voEnd": 505.93,
+   "expected": 5.68,
+   "start": 499.68,
+   "end": 506.83
+  },
+  {
+   "line": 147,
+   "text": "Un investigador español, Juan Carlos Olivares, ha propuesto algo muy sugerente.",
+   "voStart": 506.95,
+   "voEnd": 511.29,
+   "expected": 4.92,
+   "start": 506.83,
+   "end": 511.7
+  },
+  {
+   "line": 148,
+   "text": "Aquella migración pudo ocurrir hacia el año ciento cuarenta y uno antes de Cristo, muy pocos años antes de que llegara Bruto.",
+   "voStart": 511.82,
+   "voEnd": 518.61,
+   "expected": 6.54,
+   "start": 511.7,
+   "end": 519.11
+  },
+  {
+   "line": 149,
+   "text": "Es una hipótesis, y no todos la comparten.",
+   "voStart": 519.23,
+   "voEnd": 521.7,
+   "expected": 2.81,
+   "start": 519.11,
+   "end": 522.21
+  },
+  {
+   "line": 150,
+   "text": "Pero si es correcta, los soldados no temían solo a un mito griego.",
+   "voStart": 522.33,
+   "voEnd": 526.28,
+   "expected": 3.84,
+   "start": 522.21,
+   "end": 526.7
+  },
+  {
+   "line": 151,
+   "text": "Temían una historia reciente.",
+   "voStart": 526.82,
+   "voEnd": 528.75,
+   "expected": 2.05,
+   "start": 526.7,
+   "end": 529.58
+  },
+  {
+   "line": 152,
+   "text": "El propio Olivares añade un matiz: la leyenda del río podría ser más antigua que aquella migración.",
+   "voStart": 529.7,
+   "voEnd": 535.44,
+   "expected": 5.41,
+   "start": 529.58,
+   "end": 535.99
+  },
+  {
+   "line": 153,
+   "text": "Y otro investigador, Marco García Quintela, de la Universidad de Santiago, va más lejos.",
+   "voStart": 536.11,
+   "voEnd": 541.08,
+   "expected": 5.51,
+   "start": 535.99,
+   "end": 541.58
+  },
+  {
+   "line": 154,
+   "text": "Cree que lo que cuenta Estrabón no es historia, sino un mito.",
+   "voStart": 541.7,
+   "voEnd": 545.32,
+   "expected": 3.62,
+   "start": 541.58,
+   "end": 545.82
+  },
+  {
+   "line": 155,
+   "text": "Una vieja idea de los pueblos celtas: un agua que separa este mundo del otro.",
+   "voStart": 545.94,
+   "voEnd": 551.02,
+   "expected": 4.33,
+   "start": 545.82,
+   "end": 551.72
+  },
+  {
+   "line": 156,
+   "text": "Según él, los griegos oyeron un nombre indígena, les sonó a Lete, y lo entendieron a su manera.",
+   "voStart": 551.84,
+   "voEnd": 557.94,
+   "expected": 5.68,
+   "start": 551.72,
+   "end": 558.69
+  },
+  {
+   "line": 157,
+   "text": "Fíjate en lo que significaría eso.",
+   "voStart": 558.81,
+   "voEnd": 560.42,
+   "expected": 2.22,
+   "start": 558.69,
+   "end": 560.97
+  },
+  {
+   "line": 158,
+   "text": "Los romanos no habrían llevado su miedo hasta allí.",
+   "voStart": 561.09,
+   "voEnd": 563.83,
+   "expected": 2.97,
+   "start": 560.97,
+   "end": 564.65
+  },
+  {
+   "line": 159,
+   "text": "Se lo habrían encontrado esperándolos, en la orilla.",
+   "voStart": 564.77,
+   "voEnd": 567.79,
+   "expected": 3.35,
+   "start": 564.65,
+   "end": 568.63
+  },
+  {
+   "line": 160,
+   "text": "También hay una explicación de lingüistas.",
+   "voStart": 568.75,
+   "voEnd": 570.69,
+   "expected": 2.65,
+   "start": 568.63,
+   "end": 571.09
+  },
+  {
+   "line": 161,
+   "text": "El nombre indígena del río, parecido a Limia, quizá tenía que ver con el agua que inunda.",
+   "voStart": 571.21,
+   "voEnd": 576.6,
+   "expected": 5.14,
+   "start": 571.09,
+   "end": 577.23
+  },
+  {
+   "line": 162,
+   "text": "Y pudo confundirse con otra palabra que significaba olvidar.",
+   "voStart": 577.35,
+   "voEnd": 580.7,
+   "expected": 3.46,
+   "start": 577.23,
+   "end": 581.45
+  },
+  {
+   "line": 163,
+   "text": "Un malentendido, repetido de boca en boca, hasta convertirse en leyenda.",
+   "voStart": 581.57,
+   "voEnd": 586.16,
+   "expected": 4.54,
+   "start": 581.45,
+   "end": 588.41
+  },
+  {
+   "line": 164,
+   "text": "Volvamos a la orilla.",
+   "voStart": 588.53,
+   "voEnd": 589.42,
+   "expected": 1.62,
+   "start": 588.41,
+   "end": 590.01
+  },
+  {
+   "line": 165,
+   "text": "El ejército sigue quieto.",
+   "voStart": 590.13,
+   "voEnd": 591.43,
+   "expected": 1.84,
+   "start": 590.01,
+   "end": 592.06
+  },
+  {
+   "line": 166,
+   "text": "Bruto tenía varias salidas.",
+   "voStart": 592.18,
+   "voEnd": 593.74,
+   "expected": 1.95,
+   "start": 592.06,
+   "end": 594.1
+  },
+  {
+   "line": 167,
+   "text": "Podía castigar.",
+   "voStart": 594.22,
+   "voEnd": 595.04,
+   "expected": 1.41,
+   "start": 594.1,
+   "end": 595.38
+  },
+  {
+   "line": 168,
+   "text": "Podía amenazar.",
+   "voStart": 595.5,
+   "voEnd": 596.56,
+   "expected": 1.41,
+   "start": 595.38,
+   "end": 597.05
+  },
+  {
+   "line": 169,
+   "text": "Ya hemos visto que Roma sabía ser cruel con quien no obedecía.",
+   "voStart": 597.17,
+   "voEnd": 600.22,
+   "expected": 3.41,
+   "start": 597.05,
+   "end": 601.05
+  },
+  {
+   "line": 170,
+   "text": "También podía dar la vuelta y decir que la campaña había terminado.",
+   "voStart": 601.17,
+   "voEnd": 604.57,
+   "expected": 3.68,
+   "start": 601.05,
+   "end": 605.98
+  },
+  {
+   "line": 171,
+   "text": "No hizo nada de eso.",
+   "voStart": 606.1,
+   "voEnd": 607.56,
+   "expected": 1.51,
+   "start": 605.98,
+   "end": 608.4
+  },
+  {
+   "line": 172,
+   "text": "Según el resumen de Livio, le quitó el estandarte al hombre que lo llevaba.",
+   "voStart": 608.52,
+   "voEnd": 612.57,
+   "expected": 4.27,
+   "start": 608.4,
+   "end": 613.05
+  },
+  {
+   "line": 173,
+   "text": "Y con él en la mano, cruzó el río.",
+   "voStart": 613.17,
+   "voEnd": 615.37,
+   "expected": 2.32,
+   "start": 613.05,
+   "end": 616.32
+  },
+  {
+   "line": 174,
+   "text": "La escena es fácil de imaginar.",
+   "voStart": 616.44,
+   "voEnd": 617.99,
+   "expected": 2.05,
+   "start": 616.32,
+   "end": 618.41
+  },
+  {
+   "line": 175,
+   "text": "El general, dentro del agua.",
+   "voStart": 618.53,
+   "voEnd": 620.29,
+   "expected": 2.22,
+   "start": 618.41,
+   "end": 620.7
+  },
+  {
+   "line": 176,
+   "text": "La insignia, alejándose.",
+   "voStart": 620.82,
+   "voEnd": 622.47,
+   "expected": 2.11,
+   "start": 620.7,
+   "end": 622.97
+  },
+  {
+   "line": 177,
+   "text": "Y miles de ojos mirando desde la orilla, esperando a ver qué pasaba.",
+   "voStart": 623.09,
+   "voEnd": 627.29,
+   "expected": 3.95,
+   "start": 622.97,
+   "end": 628.88
+  },
+  {
+   "line": 178,
+   "text": "No pasó nada.",
+   "voStart": 629.0,
+   "voEnd": 629.84,
+   "expected": 1.24,
+   "start": 628.88,
+   "end": 630.45
+  },
+  {
+   "line": 179,
+   "text": "Bruto llegó al otro lado.",
+   "voStart": 630.57,
+   "voEnd": 631.9,
+   "expected": 1.78,
+   "start": 630.45,
+   "end": 632.53
+  },
+  {
+   "line": 180,
+   "text": "Y así, dice Livio, los convenció de que lo siguieran.",
+   "voStart": 632.65,
+   "voEnd": 635.99,
+   "expected": 3.57,
+   "start": 632.53,
+   "end": 636.42
+  },
+  {
+   "line": 181,
+   "text": "Es un gesto muy inteligente.",
+   "voStart": 636.54,
+   "voEnd": 638.36,
+   "expected": 1.95,
+   "start": 636.42,
+   "end": 638.55
+  },
+  {
+   "line": 182,
+   "text": "El estandarte era lo que aquellos hombres habían aprendido a seguir.",
+   "voStart": 638.67,
+   "voEnd": 641.94,
+   "expected": 3.78,
+   "start": 638.55,
+   "end": 642.4
+  },
+  {
+   "line": 183,
+   "text": "Bruto no discutió con el miedo.",
+   "voStart": 642.52,
+   "voEnd": 644.25,
+   "expected": 2.05,
+   "start": 642.4,
+   "end": 644.57
+  },
+  {
+   "line": 184,
+   "text": "Se puso delante de él.",
+   "voStart": 644.69,
+   "voEnd": 645.8,
+   "expected": 1.62,
+   "start": 644.57,
+   "end": 646.17
+  },
+  {
+   "line": 185,
+   "text": "García Quintela propone, además, algo sorprendente: quizá en aquella orilla hubo un rito.",
+   "voStart": 646.29,
+   "voEnd": 651.94,
+   "expected": 5.62,
+   "start": 646.17,
+   "end": 652.102
+  },
+  {
+   "line": 186,
+   "text": "Los romanos tenían una fórmula para llamar a los dioses del enemigo y pedirles que abandonaran a su pueblo.",
+   "voStart": 652.21,
+   "voEnd": 657.5,
+   "expected": 5.46,
+   "start": 652.102,
+   "end": 657.89
+  },
+  {
+   "line": 187,
+   "text": "La conserva un autor tardío, Macrobio.",
+   "voStart": 658.01,
+   "voEnd": 659.96,
+   "expected": 2.7,
+   "start": 657.89,
+   "end": 660.092
+  },
+  {
+   "line": 188,
+   "text": "Y en ella se pide a esos dioses que lancen sobre el enemigo tres cosas: miedo, terror y olvido.",
+   "voStart": 660.18,
+   "voEnd": 666.93,
+   "expected": 5.35,
+   "start": 660.092,
+   "end": 667.4
+  },
+  {
+   "line": 189,
+   "text": "Olvido.",
+   "voStart": 667.52,
+   "voEnd": 668.18,
+   "expected": 1.03,
+   "start": 667.4,
+   "end": 668.67
+  },
+  {
+   "line": 190,
+   "text": "La misma palabra del río.",
+   "voStart": 668.79,
+   "voEnd": 670.31,
+   "expected": 1.78,
+   "start": 668.67,
+   "end": 670.89
+  },
+  {
+   "line": 191,
+   "text": "No hay prueba de que aquella fórmula se pronunciara allí.",
+   "voStart": 671.01,
+   "voEnd": 673.31,
+   "expected": 3.24,
+   "start": 670.89,
+   "end": 673.69
+  },
+  {
+   "line": 192,
+   "text": "Pero la coincidencia da escalofríos.",
+   "voStart": 673.81,
+   "voEnd": 675.86,
+   "expected": 2.38,
+   "start": 673.69,
+   "end": 677.16
+  },
+  {
+   "line": 193,
+   "text": "Y aquí llega la parte que seguramente conocías.",
+   "voStart": 677.28,
+   "voEnd": 679.95,
+   "expected": 2.81,
+   "start": 677.16,
+   "end": 680.42
+  },
+  {
+   "line": 194,
+   "text": "La leyenda cuenta que Bruto, desde la otra orilla, se volvió hacia sus hombres y empezó a llamarlos por su nombre.",
+   "voStart": 680.54,
+   "voEnd": 686.34,
+   "expected": 6.27,
+   "start": 680.42,
+   "end": 686.72
+  },
+  {
+   "line": 195,
+   "text": "Uno por uno.",
+   "voStart": 686.84,
+   "voEnd": 687.67,
+   "expected": 1.19,
+   "start": 686.72,
+   "end": 687.93
+  },
+  {
+   "line": 196,
+   "text": "Así demostró que no había perdido la memoria.",
+   "voStart": 688.05,
+   "voEnd": 690.43,
+   "expected": 2.7,
+   "start": 687.93,
+   "end": 690.81
+  },
+  {
+   "line": 197,
+   "text": "Y entonces, por fin, cruzaron.",
+   "voStart": 690.93,
+   "voEnd": 693.26,
+   "expected": 2.6,
+   "start": 690.81,
+   "end": 693.68
+  },
+  {
+   "line": 198,
+   "text": "Es una escena preciosa.",
+   "voStart": 693.8,
+   "voEnd": 695.4,
+   "expected": 1.73,
+   "start": 693.68,
+   "end": 695.71
+  },
+  {
+   "line": 199,
+   "text": "La repiten periódicos, guías de viaje y fiestas populares.",
+   "voStart": 695.83,
+   "voEnd": 699.65,
+   "expected": 3.62,
+   "start": 695.71,
+   "end": 699.818
+  },
+  {
+   "line": 200,
+   "text": "Y casi siempre se cuenta como si viniera de los autores antiguos.",
+   "voStart": 699.93,
+   "voEnd": 703.04,
+   "expected": 3.57,
+   "start": 699.818,
+   "end": 703.34
+  },
+  {
+   "line": 201,
+   "text": "Pero cuando vamos al resumen de Livio, no está.",
+   "voStart": 703.46,
+   "voEnd": 706.4,
+   "expected": 3.03,
+   "start": 703.34,
+   "end": 706.83
+  },
+  {
+   "line": 202,
+   "text": "Habla del estandarte, y de nada más.",
+   "voStart": 706.95,
+   "voEnd": 708.94,
+   "expected": 2.54,
+   "start": 706.83,
+   "end": 709.36
+  },
+  {
+   "line": 203,
+   "text": "Apiano tampoco la cuenta.",
+   "voStart": 709.48,
+   "voEnd": 710.7,
+   "expected": 1.84,
+   "start": 709.36,
+   "end": 710.93
+  },
+  {
+   "line": 204,
+   "text": "De hecho, Apiano ni siquiera menciona que los soldados se negaran.",
+   "voStart": 711.05,
+   "voEnd": 714.28,
+   "expected": 3.95,
+   "start": 710.93,
+   "end": 714.62
+  },
+  {
+   "line": 205,
+   "text": "¿De dónde salió entonces?",
+   "voStart": 714.74,
+   "voEnd": 716.13,
+   "expected": 1.78,
+   "start": 714.62,
+   "end": 716.45
+  },
+  {
+   "line": 206,
+   "text": "No hemos encontrado su origen.",
+   "voStart": 716.57,
+   "voEnd": 717.98,
+   "expected": 2.05,
+   "start": 716.45,
+   "end": 718.29
+  },
+  {
+   "line": 207,
+   "text": "Lo que sí podemos decir es que circula con fuerza en las dos orillas de la frontera, en Galicia y en Portugal, y que el escritor portugués Almada Negreiros la dejó contada en una versión muy citada.",
+   "voStart": 718.41,
+   "voEnd": 729.02,
+   "expected": 9.95,
+   "start": 718.29,
+   "end": 729.51
+  },
+  {
+   "line": 208,
+   "text": "¿Es mentira?",
+   "voStart": 729.63,
+   "voEnd": 730.22,
+   "expected": 1.19,
+   "start": 729.51,
+   "end": 730.62
+  },
+  {
+   "line": 209,
+   "text": "Digamos que es una leyenda.",
+   "voStart": 730.74,
+   "voEnd": 732.78,
+   "expected": 1.89,
+   "start": 730.62,
+   "end": 733.03
+  },
+  {
+   "line": 210,
+   "text": "Y una muy buena, porque responde a la pregunta que todos nos hacemos: si el agua borra la memoria, ¿cómo demuestras que todavía recuerdas?",
+   "voStart": 733.15,
+   "voEnd": 741.08,
+   "expected": 7.62,
+   "start": 733.03,
+   "end": 741.73
+  },
+  {
+   "line": 211,
+   "text": "Hay otra duda, y conviene decirla con claridad.",
+   "voStart": 741.85,
+   "voEnd": 744.38,
+   "expected": 3.08,
+   "start": 741.73,
+   "end": 744.79
+  },
+  {
+   "line": 212,
+   "text": "¿En qué punto exacto cruzaron?",
+   "voStart": 744.91,
+   "voEnd": 746.56,
+   "expected": 2.0,
+   "start": 744.79,
+   "end": 747.0
+  },
+  {
+   "line": 213,
+   "text": "No lo sabemos.",
+   "voStart": 747.12,
+   "voEnd": 747.96,
+   "expected": 1.3,
+   "start": 747.0,
+   "end": 748.27
+  },
+  {
+   "line": 214,
+   "text": "Las fuentes antiguas dan el nombre del río, pero no el lugar.",
+   "voStart": 748.39,
+   "voEnd": 751.85,
+   "expected": 3.62,
+   "start": 748.27,
+   "end": 752.41
+  },
+  {
+   "line": 215,
+   "text": "En Galicia, la memoria de aquel día vive en Xinzo de Limia.",
+   "voStart": 752.53,
+   "voEnd": 756.19,
+   "expected": 3.51,
+   "start": 752.41,
+   "end": 756.64
+  },
+  {
+   "line": 216,
+   "text": "En Portugal, en Ponte de Lima, unas estatuas de soldados romanos esperan en una orilla, mientras Bruto, a caballo, los mira desde la otra.",
+   "voStart": 756.76,
+   "voEnd": 765.29,
+   "expected": 8.22,
+   "start": 756.64,
+   "end": 765.94
+  },
+  {
+   "line": 217,
+   "text": "Los dos pueblos comparten el mismo río y la misma historia.",
+   "voStart": 766.06,
+   "voEnd": 769.34,
+   "expected": 3.3,
+   "start": 765.94,
+   "end": 769.78
+  },
+  {
+   "line": 218,
+   "text": "Y la frontera que hoy los separa, en tiempos de Bruto, sencillamente no existía.",
+   "voStart": 769.9,
+   "voEnd": 774.89,
+   "expected": 4.81,
+   "start": 769.78,
+   "end": 777.08
+  },
+  {
+   "line": 219,
+   "text": "El ejército cruzó.",
+   "voStart": 777.2,
+   "voEnd": 778.26,
+   "expected": 1.51,
+   "start": 777.08,
+   "end": 778.86
+  },
+  {
+   "line": 220,
+   "text": "Nadie olvidó su nombre.",
+   "voStart": 778.98,
+   "voEnd": 780.27,
+   "expected": 1.73,
+   "start": 778.86,
+   "end": 780.85
+  },
+  {
+   "line": 221,
+   "text": "Pero lo que había al otro lado no era un cuento.",
+   "voStart": 780.97,
+   "voEnd": 783.32,
+   "expected": 2.7,
+   "start": 780.85,
+   "end": 784.19
+  },
+  {
+   "line": 222,
+   "text": "Bruto siguió hacia el norte, hasta otro río, probablemente el Miño.",
+   "voStart": 784.31,
+   "voEnd": 788.21,
+   "expected": 4.27,
+   "start": 784.19,
+   "end": 788.72
+  },
+  {
+   "line": 223,
+   "text": "Allí atacó a los brácaros, porque habían asaltado sus provisiones.",
+   "voStart": 788.84,
+   "voEnd": 792.4,
+   "expected": 4.0,
+   "start": 788.72,
+   "end": 792.86
+  },
+  {
+   "line": 224,
+   "text": "Apiano los describe como un pueblo muy combativo.",
+   "voStart": 792.98,
+   "voEnd": 795.73,
+   "expected": 2.92,
+   "start": 792.86,
+   "end": 796.12
+  },
+  {
+   "line": 225,
+   "text": "Las mujeres llevaban armas, como los hombres, y no daban la espalda al enemigo.",
+   "voStart": 796.24,
+   "voEnd": 800.35,
+   "expected": 4.76,
+   "start": 796.12,
+   "end": 800.82
+  },
+  {
+   "line": 226,
+   "text": "Cuenta también que algunas prisioneras prefirieron la muerte a la esclavitud.",
+   "voStart": 800.94,
+   "voEnd": 804.96,
+   "expected": 4.27,
+   "start": 800.82,
+   "end": 805.33
+  },
+  {
+   "line": 227,
+   "text": "Otro autor, Orosio, habla de una gran batalla contra sesenta mil galaicos, con cincuenta mil muertos.",
+   "voStart": 805.45,
+   "voEnd": 812.49,
+   "expected": 6.11,
+   "start": 805.33,
+   "end": 813.18
+  },
+  {
+   "line": 228,
+   "text": "Escribió más de cinco siglos después, así que esas cifras hay que tomarlas con mucha cautela.",
+   "voStart": 813.3,
+   "voEnd": 818.26,
+   "expected": 5.14,
+   "start": 813.18,
+   "end": 818.88
+  },
+  {
+   "line": 229,
+   "text": "Pero dejan claro cómo quiso recordar Roma aquella campaña: como algo enorme.",
+   "voStart": 819.0,
+   "voEnd": 823.92,
+   "expected": 4.43,
+   "start": 818.88,
+   "end": 824.76
+  },
+  {
+   "line": 230,
+   "text": "Estrabón dice que el Miño fue el límite.",
+   "voStart": 824.88,
+   "voEnd": 827.38,
+   "expected": 2.43,
+   "start": 824.76,
+   "end": 827.74
+  },
+  {
+   "line": 231,
+   "text": "Hasta allí llegó Bruto.",
+   "voStart": 827.86,
+   "voEnd": 829.3,
+   "expected": 1.73,
+   "start": 827.74,
+   "end": 829.87
+  },
+  {
+   "line": 232,
+   "text": "Y Floro añade una última imagen, casi de película.",
+   "voStart": 829.99,
+   "voEnd": 833.19,
+   "expected": 3.19,
+   "start": 829.87,
+   "end": 833.77
+  },
+  {
+   "line": 233,
+   "text": "Dice que Bruto no quiso volver hasta ver el sol caer en el océano y apagarse en el agua.",
+   "voStart": 833.89,
+   "voEnd": 839.18,
+   "expected": 4.43,
+   "start": 833.77,
+   "end": 839.81
+  },
+  {
+   "line": 234,
+   "text": "Y que lo miró con cierto temor, como si hubiera visto algo prohibido para los hombres.",
+   "voStart": 839.93,
+   "voEnd": 844.4,
+   "expected": 4.76,
+   "start": 839.81,
+   "end": 845.15
+  },
+  {
+   "line": 235,
+   "text": "Es curioso.",
+   "voStart": 845.27,
+   "voEnd": 845.87,
+   "expected": 1.19,
+   "start": 845.15,
+   "end": 846.38
+  },
+  {
+   "line": 236,
+   "text": "El general que había vencido el miedo de sus soldados sintió el suyo delante del mar.",
+   "voStart": 846.5,
+   "voEnd": 851.14,
+   "expected": 4.43,
+   "start": 846.38,
+   "end": 852.42
+  },
+  {
+   "line": 237,
+   "text": "Y antes de que Bruto vuelva a Roma, Apiano nos guarda otra escena.",
+   "voStart": 852.54,
+   "voEnd": 856.08,
+   "expected": 3.84,
+   "start": 852.42,
+   "end": 856.79
+  },
+  {
+   "line": 238,
+   "text": "Había una ciudad llamada Talábriga, que se rendía y se rebelaba una y otra vez.",
+   "voStart": 856.91,
+   "voEnd": 861.93,
+   "expected": 4.43,
+   "start": 856.79,
+   "end": 862.26
+  },
+  {
+   "line": 239,
+   "text": "Cuando Bruto se acercó, sus habitantes pidieron perdón y se entregaron sin condiciones.",
+   "voStart": 862.38,
+   "voEnd": 867.28,
+   "expected": 4.97,
+   "start": 862.26,
+   "end": 867.81
+  },
+  {
+   "line": 240,
+   "text": "Bruto les exigió los desertores, los prisioneros, las armas y rehenes.",
+   "voStart": 867.93,
+   "voEnd": 872.29,
+   "expected": 4.43,
+   "start": 867.81,
+   "end": 872.81
+  },
+  {
+   "line": 241,
+   "text": "Después les ordenó salir de la ciudad con sus mujeres y sus hijos.",
+   "voStart": 872.93,
+   "voEnd": 876.21,
+   "expected": 3.57,
+   "start": 872.81,
+   "end": 876.65
+  },
+  {
+   "line": 242,
+   "text": "Obedecieron.",
+   "voStart": 876.77,
+   "voEnd": 877.35,
+   "expected": 1.3,
+   "start": 876.65,
+   "end": 877.84
+  },
+  {
+   "line": 243,
+   "text": "Y entonces los rodeó con su ejército.",
+   "voStart": 877.96,
+   "voEnd": 880.26,
+   "expected": 2.32,
+   "start": 877.84,
+   "end": 880.76
+  },
+  {
+   "line": 244,
+   "text": "Imagina ese momento.",
+   "voStart": 880.88,
+   "voEnd": 882.25,
+   "expected": 1.62,
+   "start": 880.76,
+   "end": 882.69
+  },
+  {
+   "line": 245,
+   "text": "Familias enteras en campo abierto, y un general que les recuerda todas las veces que se han rebelado.",
+   "voStart": 882.81,
+   "voEnd": 888.28,
+   "expected": 5.46,
+   "start": 882.69,
+   "end": 888.81
+  },
+  {
+   "line": 246,
+   "text": "Esperaban lo peor.",
+   "voStart": 888.93,
+   "voEnd": 889.87,
+   "expected": 1.51,
+   "start": 888.81,
+   "end": 890.77
+  },
+  {
+   "line": 247,
+   "text": "Y lo peor no llegó.",
+   "voStart": 890.89,
+   "voEnd": 892.32,
+   "expected": 1.46,
+   "start": 890.77,
+   "end": 892.81
+  },
+  {
+   "line": 248,
+   "text": "Bruto se detuvo.",
+   "voStart": 892.93,
+   "voEnd": 893.79,
+   "expected": 1.41,
+   "start": 892.81,
+   "end": 894.16
+  },
+  {
+   "line": 249,
+   "text": "Les quitó los caballos, la comida y el dinero público.",
+   "voStart": 894.28,
+   "voEnd": 897.23,
+   "expected": 3.35,
+   "start": 894.16,
+   "end": 897.55
+  },
+  {
+   "line": 250,
+   "text": "Y les devolvió la ciudad, para que siguieran viviendo en ella.",
+   "voStart": 897.67,
+   "voEnd": 900.51,
+   "expected": 3.73,
+   "start": 897.55,
+   "end": 901.15
+  },
+  {
+   "line": 251,
+   "text": "Es el mismo hombre del río.",
+   "voStart": 901.27,
+   "voEnd": 902.87,
+   "expected": 1.84,
+   "start": 901.15,
+   "end": 903.3
+  },
+  {
+   "line": 252,
+   "text": "Sabía muy bien cuánto pesa el miedo.",
+   "voStart": 903.42,
+   "voEnd": 905.37,
+   "expected": 2.27,
+   "start": 903.3,
+   "end": 905.83
+  },
+  {
+   "line": 253,
+   "text": "A sus soldados se lo quitó.",
+   "voStart": 905.95,
+   "voEnd": 907.41,
+   "expected": 1.84,
+   "start": 905.83,
+   "end": 907.81
+  },
+  {
+   "line": 254,
+   "text": "A sus enemigos se lo dejó grabado.",
+   "voStart": 907.93,
+   "voEnd": 909.96,
+   "expected": 2.16,
+   "start": 907.81,
+   "end": 910.75
+  },
+  {
+   "line": 255,
+   "text": "Bruto volvió a Roma y celebró su triunfo.",
+   "voStart": 910.87,
+   "voEnd": 912.93,
+   "expected": 2.49,
+   "start": 910.75,
+   "end": 913.24
+  },
+  {
+   "line": 256,
+   "text": "Mandó levantar un templo a Marte.",
+   "voStart": 913.36,
+   "voEnd": 914.88,
+   "expected": 2.16,
+   "start": 913.24,
+   "end": 915.24
+  },
+  {
+   "line": 257,
+   "text": "Y recibió un nombre nuevo, un nombre que venía de aquí: Galaico.",
+   "voStart": 915.36,
+   "voEnd": 919.34,
+   "expected": 4.06,
+   "start": 915.24,
+   "end": 919.69
+  },
+  {
+   "line": 258,
+   "text": "El vencedor de los galaicos.",
+   "voStart": 919.81,
+   "voEnd": 921.49,
+   "expected": 1.95,
+   "start": 919.69,
+   "end": 921.88
+  },
+  {
+   "line": 259,
+   "text": "Y queda un detalle que parece inventado, pero lo recoge Plutarco, que cita a Cicerón.",
+   "voStart": 922.0,
+   "voEnd": 926.62,
+   "expected": 5.03,
+   "start": 921.88,
+   "end": 927.09
+  },
+  {
+   "line": 260,
+   "text": "Los romanos hacían las ofrendas a sus muertos en febrero.",
+   "voStart": 927.21,
+   "voEnd": 929.95,
+   "expected": 3.24,
+   "start": 927.09,
+   "end": 930.33
+  },
+  {
+   "line": 261,
+   "text": "Bruto las hacía en diciembre.",
+   "voStart": 930.45,
+   "voEnd": 931.87,
+   "expected": 2.0,
+   "start": 930.33,
+   "end": 932.28
+  },
+  {
+   "line": 262,
+   "text": "Plutarco se preguntó por qué.",
+   "voStart": 932.4,
+   "voEnd": 933.76,
+   "expected": 2.0,
+   "start": 932.28,
+   "end": 934.02
+  },
+  {
+   "line": 263,
+   "text": "Y para que nadie dudara de quién hablaba, recordó que aquel Bruto fue el primero en cruzar el río Lete con un ejército.",
+   "voStart": 934.14,
+   "voEnd": 940.15,
+   "expected": 6.16,
+   "start": 934.02,
+   "end": 940.6
+  },
+  {
+   "line": 264,
+   "text": "Propuso varias explicaciones, y ninguna segura.",
+   "voStart": 940.72,
+   "voEnd": 943.33,
+   "expected": 3.19,
+   "start": 940.6,
+   "end": 943.62
+  },
+  {
+   "line": 265,
+   "text": "Nosotros tampoco la tenemos.",
+   "voStart": 943.74,
+   "voEnd": 945.09,
+   "expected": 2.0,
+   "start": 943.62,
+   "end": 945.43
+  },
+  {
+   "line": 266,
+   "text": "Pero piénsalo: el hombre que atravesó el río del Olvido fue recordado también por no olvidar a sus muertos.",
+   "voStart": 945.55,
+   "voEnd": 951.55,
+   "expected": 5.73,
+   "start": 945.43,
+   "end": 951.96
+  },
+  {
+   "line": 267,
+   "text": "El río del Olvido hizo justo lo contrario de lo que prometía.",
+   "voStart": 952.08,
+   "voEnd": 955.27,
+   "expected": 3.35,
+   "start": 951.96,
+   "end": 955.7
+  },
+  {
+   "line": 268,
+   "text": "Le dio un nombre para siempre.",
+   "voStart": 955.82,
+   "voEnd": 957.41,
+   "expected": 2.0,
+   "start": 955.7,
+   "end": 958.33
+  },
+  {
+   "line": 269,
+   "text": "Hoy, cada mes de agosto, Xinzo de Limia celebra la Festa do Esquecemento, la Fiesta del Olvido.",
+   "voStart": 958.45,
+   "voEnd": 964.2,
+   "expected": 5.73,
+   "start": 958.33,
+   "end": 964.56
+  },
+  {
+   "line": 270,
+   "text": "Desde el año dos mil uno, sus vecinos se visten de romanos y de galaicos.",
+   "voStart": 964.68,
+   "voEnd": 968.37,
+   "expected": 4.11,
+   "start": 964.56,
+   "end": 968.57
+  },
+  {
+   "line": 271,
+   "text": "Y Bruto vuelve a levantar el estandarte, y vuelve a cruzar.",
+   "voStart": 968.69,
+   "voEnd": 972.21,
+   "expected": 3.57,
+   "start": 968.57,
+   "end": 972.57
+  },
+  {
+   "line": 272,
+   "text": "Entonces, ¿por qué un ejército romano se negó a cruzar un río de Galicia?",
+   "voStart": 972.69,
+   "voEnd": 977.72,
+   "expected": 4.11,
+   "start": 972.57,
+   "end": 978.44
+  },
+  {
+   "line": 273,
+   "text": "Por un nombre.",
+   "voStart": 978.56,
+   "voEnd": 979.2,
+   "expected": 1.3,
+   "start": 978.44,
+   "end": 979.73
+  },
+  {
+   "line": 274,
+   "text": "Por una historia de hombres que se fueron y no regresaron.",
+   "voStart": 979.85,
+   "voEnd": 982.66,
+   "expected": 3.24,
+   "start": 979.73,
+   "end": 983.14
+  },
+  {
+   "line": 275,
+   "text": "Y por algo muy humano: el miedo a olvidar quiénes somos.",
+   "voStart": 983.26,
+   "voEnd": 986.92,
+   "expected": 3.41,
+   "start": 983.14,
+   "end": 987.45
+  },
+  {
+   "line": 276,
+   "text": "Las espadas no pudieron con ese miedo.",
+   "voStart": 987.57,
+   "voEnd": 989.53,
+   "expected": 2.38,
+   "start": 987.45,
+   "end": 990.19
+  },
+  {
+   "line": 277,
+   "text": "Pudo un hombre que entró primero en el agua.",
+   "voStart": 990.31,
+   "voEnd": 992.45,
+   "expected": 2.6,
+   "start": 990.19,
+   "end": 992.92
+  },
+  {
+   "line": 278,
+   "text": "Y ahora te toca a ti.",
+   "voStart": 993.04,
+   "voEnd": 993.98,
+   "expected": 1.51,
+   "start": 992.92,
+   "end": 994.35
+  },
+  {
+   "line": 279,
+   "text": "Si tuvieras que cruzar el río del Olvido y pudieras salvar un solo recuerdo, ¿cuál sería?",
+   "voStart": 994.47,
+   "voEnd": 998.43,
+   "expected": 4.87,
+   "start": 994.35,
+   "end": 998.73
+  },
+  {
+   "line": 280,
+   "text": "Te leo en los comentarios.",
+   "voStart": 998.85,
+   "voEnd": 1000.88,
+   "expected": 1.84,
+   "start": 998.73,
+   "end": 1001.036
+  },
+  {
+   "line": 281,
+   "text": "Hasta la próxima historia.",
+   "voStart": 1001.14,
+   "voEnd": 1002.26,
+   "expected": 1.89,
+   "start": 1001.036,
+   "end": 1002.4
+  }
+ ]
+}

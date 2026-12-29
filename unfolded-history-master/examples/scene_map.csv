@@ -1,0 +1,5 @@
+﻿scene_id,start_s,end_s,speech_es,visual_type,shot,fact_ids,asset_ids,image_prompt,motion_prompt,audio_cue,status
+S001,0,2.5,Una carta llegó al puerto.,V08,wide,FICTIONAL,ENV_PORT;PROP_LETTER,"Fictional port, courier carries sealed letter, 2D clean cartoon, no text","slow push, courier enters, stable architecture",sea ambience,PLANNED
+S002,2.5,5,Nadie esperaba su contenido.,V03,close,FICTIONAL,CHR_COURIER;PROP_LETTER,"same courier, worried look, letter in hand","eye widen, small head turn, hold",soft accent,PLANNED
+S003,5,7.5,La noticia dividió al consejo.,V01,medium,FICTIONAL,ENV_COUNCIL;CHR_COUNCIL,"fictional council arguing in chamber, clear silhouettes","two gestures, others hold, static camera",room tone,PLANNED
+S004,7.5,10,¿Qué decisión tomarían?,V06,close,FICTIONAL,PROP_LETTER;PROP_SEAL,sealed letter on table with two hands reaching,"slow push, hands stop before touching",music tension,PLANNED

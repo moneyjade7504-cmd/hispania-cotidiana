@@ -1,0 +1,7 @@
+# Edit Master — proposed, software-agnostic
+## Project layout
+00_ADMIN (brief, manifest, rights); 01_SCRIPT (voice,SRT); 02_PROJECT (native editor projects); 03_CHARACTERS; 04_ENVIRONMENTS; 05_MAPS; 06_PROPS; 07_ARCHIVAL_EVIDENCE; 08_ANIMATION_LOOPS; 09_MOTION_PRESETS; 10_SFX; 11_MUSIC; 12_SCENE_PRECOMPS; 13_RENDER_CACHE; 14_FINAL_EXPORT; 15_QC. Use episode-specific folders and approved shared library. Never claim native project created unless verified.
+## Composition and timeline
+Master sequence 1920x1080 25fps Rec.709 proposal; voice-first. Each Sxxx composition duration = scene end-start; add handles only where supported and trim in master. Top→bottom: adjustment/FX, editable captions/dates, camera, foreground, character front, props, character back, midground/map overlays, background. Audio: narrator, character dialogue, ambience, SFX, music. Use comps for reusable rig/expressions/maps. Preserve relative paths and versioned source. Premiere/CapCut: import rendered scene clips and assemble to timing; After Effects: import layered PSD/AI as composition with retained layer sizes if appropriate, then parent and pivot-test; exact feature availability depends on version.
+## Export
+1080p H.264 MP4, 25fps, 48kHz AAC as proposal; intermediate ProRes/DNxHR if needed. Verify actual duration, dropped frames, sync, text safe areas, sound and playback. If no editor/render tool, deliver plan only. No AEP/PRPROJ supplied by this package.

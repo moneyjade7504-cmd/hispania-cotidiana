@@ -1,0 +1,17 @@
+// Drives the installed Chrome (or Edge) over the DevTools protocol. No npm packages needed.
+import { spawn } from 'node:child_process'; import { mkdtempSync, rmSync, existsSync, readFileSync } from 'node:fs'; import { tmpdir } from 'node:os'; import { join, resolve } from 'node:path'; import { pathToFileURL } from 'node:url';
+const BIN = [process.env.CHROME, 'C:/Program Files/Google/Chrome/Application/chrome.exe', 'C:/Program Files (x86)/Google/Chrome/Application/chrome.exe', 'C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe', '/usr/bin/google-chrome', '/usr/bin/chromium'].find(p => p && existsSync(p));
+export async function open(page) {
+  if (!BIN) throw new Error('Chrome/Edge not found: set the CHROME variable');
+  const dir = mkdtempSync(join(tmpdir(), 'hmb-')), p = spawn(BIN, ['--headless=new', '--remote-debugging-port=0', `--user-data-dir=${dir}`, '--allow-file-access-from-files', '--no-first-run', '--no-default-browser-check', '--disable-extensions', '--hide-scrollbars', '--mute-audio', '--force-color-profile=srgb', 'about:blank'], { stdio: 'ignore' });
+  let port; for (let i = 0; i < 100 && !port; i++) { await new Promise(r => setTimeout(r, 100)); try { port = readFileSync(join(dir, 'DevToolsActivePort'), 'utf8').split('\n')[0]; } catch {} } if (!port) { p.kill(); throw new Error('Chrome did not start'); }
+  const tab = (await (await fetch(`http://127.0.0.1:${port}/json/list`)).json()).find(x => x.type === 'page'), ws = new WebSocket(tab.webSocketDebuggerUrl); await new Promise((r, j) => { ws.onopen = r; ws.onerror = j; });
+  let id = 0; const wait = new Map(), errors = []; let loaded; const load = new Promise(r => loaded = r);
+  ws.onmessage = e => { const m = JSON.parse(e.data); if (m.id) { const [r, j] = wait.get(m.id); wait.delete(m.id); m.error ? j(new Error(m.error.message)) : r(m.result); } else if (m.method === 'Page.loadEventFired') loaded(); else if (m.method === 'Runtime.exceptionThrown') errors.push(m.params.exceptionDetails.exception?.description || m.params.exceptionDetails.text); else if (m.method === 'Network.loadingFailed' || (m.method === 'Log.entryAdded' && m.params.entry.level === 'error')) errors.push(m.params.entry?.text || m.params.errorText); };
+  const send = (method, params = {}) => new Promise((r, j) => { wait.set(++id, [r, j]); ws.send(JSON.stringify({ id, method, params })); });
+  const ev = async x => { const r = await send('Runtime.evaluate', { expression: x, awaitPromise: true, returnByValue: true }); if (r.exceptionDetails) throw new Error(r.exceptionDetails.exception?.description || r.exceptionDetails.text); return r.result.value; };
+  const close = async () => { try { await send('Browser.close'); } catch {} await new Promise(r => { p.once('exit', r); setTimeout(() => { p.kill(); r(); }, 3000); }); for (let i = 0; i < 5; i++) try { rmSync(dir, { recursive: true, force: true }); break; } catch { await new Promise(r => setTimeout(r, 300)); } };
+  try { await send('Page.enable'); await send('Runtime.enable'); await send('Log.enable'); await send('Page.navigate', { url: pathToFileURL(resolve(page)).href }); await load; await ev('window.READY'); if (errors.length) throw new Error(errors.join('\n')); } catch (e) { await close(); throw e; }
+  const frame = async (t, type = 'image/jpeg', q = .95) => Buffer.from((await ev(`(renderAt(${t}),document.querySelector('canvas').toDataURL('${type}',${q}))`)).split(',')[1], 'base64');
+  return { ev, frame, close, errors };
+}

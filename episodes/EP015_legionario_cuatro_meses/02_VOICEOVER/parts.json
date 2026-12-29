@@ -1,0 +1,92 @@
+[
+ {
+  "id": "P0",
+  "title": "Marco",
+  "lines": [
+   1,
+   26
+  ],
+  "start": 0.0,
+  "end": 107.54
+ },
+ {
+  "id": "P1",
+  "title": "El recluta",
+  "lines": [
+   27,
+   60
+  ],
+  "start": 107.54,
+  "end": 286.57
+ },
+ {
+  "id": "P2",
+  "title": "La marca y el juramento",
+  "lines": [
+   61,
+   81
+  ],
+  "start": 286.57,
+  "end": 373.7
+ },
+ {
+  "id": "P3",
+  "title": "Marchar",
+  "lines": [
+   82,
+   108
+  ],
+  "start": 373.7,
+  "end": 500.71
+ },
+ {
+  "id": "P4",
+  "title": "El poste",
+  "lines": [
+   109,
+   133
+  ],
+  "start": 500.71,
+  "end": 598.8
+ },
+ {
+  "id": "P5",
+  "title": "De punta",
+  "lines": [
+   134,
+   150
+  ],
+  "start": 598.8,
+  "end": 677.04
+ },
+ {
+  "id": "P6",
+  "title": "La pala",
+  "lines": [
+   151,
+   167
+  ],
+  "start": 677.04,
+  "end": 761.14
+ },
+ {
+  "id": "P7",
+  "title": "Disciplina y premios",
+  "lines": [
+   168,
+   190
+  ],
+  "start": 761.14,
+  "end": 852.3
+ },
+ {
+  "id": "P8",
+  "title": "La trampa y el cierre",
+  "lines": [
+   191,
+   227
+  ],
+  "start": 852.3,
+  "end": 1008.28
+ }
+]

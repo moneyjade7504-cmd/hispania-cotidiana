@@ -1,0 +1,148 @@
+{
+  "duration": 4,
+  "background": "plaza.jpg",
+  "camera_zoom": 0,
+  "effects": [
+    {
+      "type": "birds",
+      "x": 100,
+      "y": 90
+    }
+  ],
+  "actors": [
+    {
+      "id": "C58",
+      "x": 190.0,
+      "y": 606,
+      "scale": 0.53,
+      "direction": 1,
+      "speed": 24,
+      "action": "walk",
+      "phase": 0.10444266402821589,
+      "expression": "worried"
+    },
+    {
+      "id": "C112",
+      "x": 298.8,
+      "y": 606,
+      "scale": 0.53,
+      "direction": 1,
+      "speed": 24,
+      "action": "elder_walk",
+      "phase": 0.5710915050493227,
+      "expression": "worried"
+    },
+    {
+      "id": "C130",
+      "x": 407.6,
+      "y": 606,
+      "scale": 0.53,
+      "direction": 1,
+      "speed": 24,
+      "action": "carry",
+      "phase": 0.1366751963976901,
+      "expression": "neutral"
+    },
+    {
+      "id": "C121",
+      "x": 1090.0,
+      "y": 638,
+      "scale": 0.64,
+      "direction": -1,
+      "speed": 27,
+      "action": "carry",
+      "phase": 0.5650193159881322,
+      "expression": "worried"
+    },
+    {
+      "id": "C156",
+      "x": 963.6,
+      "y": 638,
+      "scale": 0.64,
+      "direction": -1,
+      "speed": 27,
+      "action": "elder_walk",
+      "phase": 0.6184464819793066,
+      "expression": "happy"
+    },
+    {
+      "id": "C151",
+      "x": 837.2,
+      "y": 638,
+      "scale": 0.64,
+      "direction": -1,
+      "speed": 27,
+      "action": "carry",
+      "phase": 0.6977209013254835,
+      "expression": "tired"
+    },
+    {
+      "id": "C22",
+      "x": 190.0,
+      "y": 665,
+      "scale": 0.76,
+      "direction": 1,
+      "speed": 30,
+      "action": "carry",
+      "phase": 0.34935487151295863,
+      "expression": "happy"
+    },
+    {
+      "id": "C124",
+      "x": 335.6,
+      "y": 665,
+      "scale": 0.76,
+      "direction": 1,
+      "speed": 30,
+      "action": "elder_walk",
+      "phase": 0.606707070799406,
+      "expression": "tired"
+    },
+    {
+      "id": "C52",
+      "x": 481.2,
+      "y": 665,
+      "scale": 0.76,
+      "direction": 1,
+      "speed": 30,
+      "action": "walk",
+      "phase": 0.15968862853386778,
+      "expression": "worried"
+    },
+    {
+      "id": "C076",
+      "x": 1090.0,
+      "y": 704,
+      "scale": 0.93,
+      "direction": -1,
+      "speed": 33,
+      "action": "elder_walk",
+      "phase": 0.5033990047305515,
+      "expression": "neutral"
+    },
+    {
+      "id": "C14",
+      "x": 917.2,
+      "y": 704,
+      "scale": 0.93,
+      "direction": -1,
+      "speed": 33,
+      "action": "carry",
+      "phase": 0.19023560232749892,
+      "expression": "happy"
+    },
+    {
+      "id": "C38",
+      "x": 744.4,
+      "y": 704,
+      "scale": 0.93,
+      "direction": -1,
+      "speed": 33,
+      "action": "carry",
+      "phase": 0.24552792055600547,
+      "expression": "happy"
+    }
+  ],
+  "requested": 12,
+  "placed": 12
+}

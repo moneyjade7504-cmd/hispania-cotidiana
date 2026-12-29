@@ -1,0 +1,3 @@
+# MOTION_MASTER
+
+Animate the supplied approved 2D illustration; preserve identity, line work, proportions, costume, palette and location. Scene [ID], duration [SECONDS], start pose [POSE], action beats [TIME AND MOVEMENT], end pose [POSE], emotion [EMOTION], camera [STATIC/PAN/PUSH], stationary layers [LIST]. Controlled limited animation, optional eye blinks and hand gestures only as directed, natural holds, smooth movement, preserve silhouette. No morphing, costume drift, extra limbs, added objects, unwanted text, 3D conversion, random camera changes or flicker. 16:9. Return video only if tool supports it; inspect generated clip against source. Keep map/text in editable compositor rather than generating through video AI.

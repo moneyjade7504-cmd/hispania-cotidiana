@@ -1,0 +1,92 @@
+[
+ {
+  "id": "P0",
+  "title": "Mühlberg",
+  "lines": [
+   1,
+   13
+  ],
+  "start": 0.0,
+  "end": 67.54
+ },
+ {
+  "id": "P1",
+  "title": "Qué es un tercio",
+  "lines": [
+   14,
+   28
+  ],
+  "start": 67.54,
+  "end": 144.78
+ },
+ {
+  "id": "P2",
+  "title": "El reclutamiento",
+  "lines": [
+   29,
+   42
+  ],
+  "start": 144.78,
+  "end": 210.62
+ },
+ {
+  "id": "P3",
+  "title": "La pirámide",
+  "lines": [
+   43,
+   57
+  ],
+  "start": 210.62,
+  "end": 299.64
+ },
+ {
+  "id": "P4",
+  "title": "Los camaradas",
+  "lines": [
+   58,
+   66
+  ],
+  "start": 299.64,
+  "end": 353.56
+ },
+ {
+  "id": "P5",
+  "title": "Las armas y el escuadrón",
+  "lines": [
+   67,
+   86
+  ],
+  "start": 353.56,
+  "end": 464.76
+ },
+ {
+  "id": "P6",
+  "title": "La batalla",
+  "lines": [
+   87,
+   100
+  ],
+  "start": 464.76,
+  "end": 536.22
+ },
+ {
+  "id": "P7",
+  "title": "Disciplina y hospital",
+  "lines": [
+   101,
+   109
+  ],
+  "start": 536.22,
+  "end": 587.21
+ },
+ {
+  "id": "P8",
+  "title": "Batallas, Rocroi y cierre",
+  "lines": [
+   110,
+   137
+  ],
+  "start": 587.21,
+  "end": 735.27
+ }
+]

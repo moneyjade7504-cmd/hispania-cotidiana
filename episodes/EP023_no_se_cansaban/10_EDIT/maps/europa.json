@@ -1,0 +1,13 @@
+{"bbox": [-10.0, 36.0, 19.0, 54.0], "relief": 0.8, "rivers": ["Ebro","Tajo","Tejo","Duero","Rhône","Loire","Seine","Po","Rhine","Danube","Elbe"],
+ "labels": [
+  {"text": "CASTILLA", "lon": -4.2, "lat": 40.2, "size": 30, "style": "region", "spacing": 2},
+  {"text": "ARAGÓN", "lon": -0.6, "lat": 41.6, "size": 24, "style": "region"},
+  {"text": "FRANCIA", "lon": 2.4, "lat": 46.8, "size": 40, "style": "region", "spacing": 3},
+  {"text": "SACRO IMPERIO", "lon": 11.0, "lat": 50.3, "size": 34, "style": "region", "spacing": 2},
+  {"text": "PAÍSES BAJOS", "lon": 5.2, "lat": 51.9, "size": 20, "style": "region"},
+  {"text": "ITALIA", "lon": 12.8, "lat": 43.0, "size": 26, "style": "region", "angle": -38},
+  {"text": "Mar Mediterráneo", "lon": 5.0, "lat": 38.6, "size": 26, "style": "sea"},
+  {"text": "Océano Atlántico", "lon": -7.5, "lat": 46.0, "size": 24, "style": "sea"}],
+ "places": [{"name": "Madrid", "lon": -3.70, "lat": 40.42, "kind": "city"}, {"name": "París", "lon": 2.35, "lat": 48.86, "kind": "city"},
+            {"name": "Pavía", "lon": 9.16, "lat": 45.19, "kind": "battle"}],
+ "title": ["Europa", "1525"], "compass": true}

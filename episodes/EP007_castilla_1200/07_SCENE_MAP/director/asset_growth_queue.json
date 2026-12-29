@@ -1,0 +1,3422 @@
+[
+  {
+    "id": "EP007_castilla_1200-E01-S0001",
+    "kind": "environment",
+    "brief": "Quảng trường; Đền/cột, lát đá, chiều sâu; Extreme wide; palette linen_day; narration: Es el año 1200. Todavía; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-CAST-C32",
+    "kind": "character_art_rig",
+    "brief": "C32, role Người kể chuyện; full body, 8 views, period-correct outfit, stable face; validate casting; rig separate layers and pivots",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-CAST-C28",
+    "kind": "character_art_rig",
+    "brief": "C28, role Người đánh xe; full body, 8 views, period-correct outfit, stable face; validate casting; rig separate layers and pivots",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-ROLE-68c0b045",
+    "kind": "new_role",
+    "brief": "Dân thường; design and validate distinct identity",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-MOTION-stroll",
+    "kind": "motion_review",
+    "brief": "stroll; confirm exact narrated action, facing and contact; V6 prototype only; create advanced rig if needed",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-E01-S0002",
+    "kind": "environment",
+    "brief": "Quảng trường; Đền/cột, lát đá, chiều sâu; Medium; palette night; narration: es de noche en un pequeño pueblo de; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-CAST-C090",
+    "kind": "character_art_rig",
+    "brief": "C090, role Người làm ruộng; full body, 8 views, period-correct outfit, stable face; validate casting; rig separate layers and pivots",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-CAST-C160",
+    "kind": "character_art_rig",
+    "brief": "C160, role Người dạy học; full body, 8 views, period-correct outfit, stable face; validate casting; rig separate layers and pivots",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-MOTION-listen",
+    "kind": "motion_review",
+    "brief": "listen; confirm exact narrated action, facing and contact; V6 prototype only; create advanced rig if needed",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-E01-S0003",
+    "kind": "environment",
+    "brief": "Quảng trường; Đền/cột, lát đá, chiều sâu; Detail; palette night; narration: Castilla, y alguien ya está despierto.; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-CAST-C07",
+    "kind": "character_art_rig",
+    "brief": "C07, role Thợ gốm; full body, 8 views, period-correct outfit, stable face; validate casting; rig separate layers and pivots",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-CAST-C135",
+    "kind": "character_art_rig",
+    "brief": "C135, role Thợ nhuộm; full body, 8 views, period-correct outfit, stable face; validate casting; rig separate layers and pivots",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-E01-S0004",
+    "kind": "environment",
+    "brief": "Quảng trường; Đền/cột, lát đá, chiều sâu; Three-quarter; palette night; narration: No es un rey, ni un caballero, ni; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-CAST-C074",
+    "kind": "character_art_rig",
+    "brief": "C074, role Người bán sữa; full body, 8 views, period-correct outfit, stable face; validate casting; rig separate layers and pivots",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-CAST-C084",
+    "kind": "character_art_rig",
+    "brief": "C084, role Người chăm trẻ; full body, 8 views, period-correct outfit, stable face; validate casting; rig separate layers and pivots",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-E01-S0005",
+    "kind": "environment",
+    "brief": "Quảng trường; Đền/cột, lát đá, chiều sâu; Full body; palette night; narration: un santo. Es una mujer que sopla las brasas del hogar para que el fuego no se apague.; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-CAST-C119",
+    "kind": "character_art_rig",
+    "brief": "C119, role Người bán bình; full body, 8 views, period-correct outfit, stable face; validate casting; rig separate layers and pivots",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-CAST-C59",
+    "kind": "character_art_rig",
+    "brief": "C59, role Thiếu niên II; full body, 8 views, period-correct outfit, stable face; validate casting; rig separate layers and pivots",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-E01-S0006",
+    "kind": "environment",
+    "brief": "Quảng trường; Đền/cột, lát đá, chiều sâu; Over shoulder; palette night; narration: Porque, si se apaga, habrá que ir a pedírselo a la vecina.; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-CAST-C071",
+    "kind": "character_art_rig",
+    "brief": "C071, role Thợ nhuộm; full body, 8 views, period-correct outfit, stable face; validate casting; rig separate layers and pivots",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-CAST-C140",
+    "kind": "character_art_rig",
+    "brief": "C140, role Thợ làm dép; full body, 8 views, period-correct outfit, stable face; validate casting; rig separate layers and pivots",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-E01-S0007",
+    "kind": "environment",
+    "brief": "Quảng trường; Đền/cột, lát đá, chiều sâu; Medium; palette night; narration: En los libros de historia leemos sobre batallas, reyes y coronas.; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-CAST-C072",
+    "kind": "character_art_rig",
+    "brief": "C072, role Người làm vườn; full body, 8 views, period-correct outfit, stable face; validate casting; rig separate layers and pivots",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-CAST-C099",
+    "kind": "character_art_rig",
+    "brief": "C099, role Người hái ô liu; full body, 8 views, period-correct outfit, stable face; validate casting; rig separate layers and pivots",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-E01-S0008",
+    "kind": "environment",
+    "brief": "Quảng trường; Đền/cột, lát đá, chiều sâu; Detail; palette night; narration: Pero ¿qué hacía realmente la gente corriente durante todo el día?; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-CAST-C40",
+    "kind": "character_art_rig",
+    "brief": "C40, role Người nấu ăn; full body, 8 views, period-correct outfit, stable face; validate casting; rig separate layers and pivots",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-CAST-C11",
+    "kind": "character_art_rig",
+    "brief": "C11, role Người bán trái cây; full body, 8 views, period-correct outfit, stable face; validate casting; rig separate layers and pivots",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-E01-S0009",
+    "kind": "environment",
+    "brief": "Quảng trường; Đền/cột, lát đá, chiều sâu; Three-quarter; palette night; narration: ¿A qué hora se levantaba? ¿Qué comía? ¿Qué temía cuando caía la noche?; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-CAST-C159",
+    "kind": "character_art_rig",
+    "brief": "C159, role Người quét sân; full body, 8 views, period-correct outfit, stable face; validate casting; rig separate layers and pivots",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-CAST-C127",
+    "kind": "character_art_rig",
+    "brief": "C127, role Người quét sân; full body, 8 views, period-correct outfit, stable face; validate casting; rig separate layers and pivots",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-E01-S0010",
+    "kind": "environment",
+    "brief": "Quảng trường; Đền/cột, lát đá, chiều sâu; Full body; palette night; narration: Hoy vamos a pasar un día entero en un pueblo castellano de hace ochocientos; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-CAST-C15",
+    "kind": "character_art_rig",
+    "brief": "C15, role Người dệt vải; full body, 8 views, period-correct outfit, stable face; validate casting; rig separate layers and pivots",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-CAST-C144",
+    "kind": "character_art_rig",
+    "brief": "C144, role Thợ làm dây; full body, 8 views, period-correct outfit, stable face; validate casting; rig separate layers and pivots",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-E01-S0011",
+    "kind": "environment",
+    "brief": "Quảng trường; Đền/cột, lát đá, chiều sâu; Over shoulder; palette night; narration: años. Y quizá descubras que algunas de sus costumbres siguen vivas en tu propio; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-CAST-C30",
+    "kind": "character_art_rig",
+    "brief": "C30, role Người bán rượu; full body, 8 views, period-correct outfit, stable face; validate casting; rig separate layers and pivots",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-CAST-C20",
+    "kind": "character_art_rig",
+    "brief": "C20, role Người bán dầu; full body, 8 views, period-correct outfit, stable face; validate casting; rig separate layers and pivots",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-E01-S0012",
+    "kind": "environment",
+    "brief": "Quảng trường; Đền/cột, lát đá, chiều sâu; Medium; palette night; narration: pueblo. Primero, situémonos. En el año; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-CAST-C079",
+    "kind": "character_art_rig",
+    "brief": "C079, role Người bán cá; full body, 8 views, period-correct outfit, stable face; validate casting; rig separate layers and pivots",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-CAST-C151",
+    "kind": "character_art_rig",
+    "brief": "C151, role Người bán bình; full body, 8 views, period-correct outfit, stable face; validate casting; rig separate layers and pivots",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-E01-S0013",
+    "kind": "environment",
+    "brief": "Quảng trường; Đền/cột, lát đá, chiều sâu; Detail; palette night; narration: 1200 no existe España tal como la conocemos. La península; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-CAST-C48",
+    "kind": "character_art_rig",
+    "brief": "C48, role Người bán hoa II; full body, 8 views, period-correct outfit, stable face; validate casting; rig separate layers and pivots",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-CAST-C63",
+    "kind": "character_art_rig",
+    "brief": "C63, role Người khuân bao II; full body, 8 views, period-correct outfit, stable face; validate casting; rig separate layers and pivots",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-E01-S0014",
+    "kind": "environment",
+    "brief": "Quảng trường; Đền/cột, lát đá, chiều sâu; Three-quarter; palette night; narration: está dividida en varios reinos cristianos —Castilla, León,; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-CAST-C39",
+    "kind": "character_art_rig",
+    "brief": "C39, role Người khuân bao; full body, 8 views, period-correct outfit, stable face; validate casting; rig separate layers and pivots",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-CAST-C095",
+    "kind": "character_art_rig",
+    "brief": "C095, role Người quét sân; full body, 8 views, period-correct outfit, stable face; validate casting; rig separate layers and pivots",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-E01-S0015",
+    "kind": "environment",
+    "brief": "Quảng trường; Đền/cột, lát đá, chiều sâu; Full body; palette night; narration: Navarra, Aragón y Portugal— y, al sur, en Al-Ándalus,; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-CAST-C148",
+    "kind": "character_art_rig",
+    "brief": "C148, role Người chăm trẻ; full body, 8 views, period-correct outfit, stable face; validate casting; rig separate layers and pivots",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-CAST-C27",
+    "kind": "character_art_rig",
+    "brief": "C27, role Người đưa thư; full body, 8 views, period-correct outfit, stable face; validate casting; rig separate layers and pivots",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-E01-S0016",
+    "kind": "environment",
+    "brief": "Quảng trường; Đền/cột, lát đá, chiều sâu; Over shoulder; palette night; narration: gobiernan los almohades. Antes de seguir, una cosa.; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-CAST-C134",
+    "kind": "character_art_rig",
+    "brief": "C134, role Người đưa thư; full body, 8 views, period-correct outfit, stable face; validate casting; rig separate layers and pivots",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-CAST-C147",
+    "kind": "character_art_rig",
+    "brief": "C147, role Người phụ bếp; full body, 8 views, period-correct outfit, stable face; validate casting; rig separate layers and pivots",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-E01-S0017",
+    "kind": "environment",
+    "brief": "Quảng trường; Đền/cột, lát đá, chiều sâu; Medium; palette night; narration: En Hispania Cotidiana viajamos cada semana a un rincón distinto de nuestra historia.; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-CAST-C38",
+    "kind": "character_art_rig",
+    "brief": "C38, role Bà đi chợ; full body, 8 views, period-correct outfit, stable face; validate casting; rig separate layers and pivots",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-CAST-C091",
+    "kind": "character_art_rig",
+    "brief": "C091, role Người làm thuê; full body, 8 views, period-correct outfit, stable face; validate casting; rig separate layers and pivots",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-E01-S0018",
+    "kind": "environment",
+    "brief": "Quảng trường; Đền/cột, lát đá, chiều sâu; Detail; palette night; narration: Si te gusta descubrir cómo vivían nuestros antepasados,; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-CAST-C142",
+    "kind": "character_art_rig",
+    "brief": "C142, role Thợ khắc đá; full body, 8 views, period-correct outfit, stable face; validate casting; rig separate layers and pivots",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-CAST-C47",
+    "kind": "character_art_rig",
+    "brief": "C47, role Thợ xây II; full body, 8 views, period-correct outfit, stable face; validate casting; rig separate layers and pivots",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-E01-S0019",
+    "kind": "environment",
+    "brief": "Quảng trường; Đền/cột, lát đá, chiều sâu; Three-quarter; palette night; narration: suscríbete y activa la campanita, así no te perderás el próximo viaje.; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-CAST-C60",
+    "kind": "character_art_rig",
+    "brief": "C60, role Bà bán bánh II; full body, 8 views, period-correct outfit, stable face; validate casting; rig separate layers and pivots",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-CAST-C136",
+    "kind": "character_art_rig",
+    "brief": "C136, role Người làm vườn; full body, 8 views, period-correct outfit, stable face; validate casting; rig separate layers and pivots",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-E01-S0020",
+    "kind": "environment",
+    "brief": "Quảng trường; Đền/cột, lát đá, chiều sâu; Full body; palette night; narration: Y ahora sí, volvamos al año 1200.; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-CAST-C04",
+    "kind": "character_art_rig",
+    "brief": "C04, role Người chép sách; full body, 8 views, period-correct outfit, stable face; validate casting; rig separate layers and pivots",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-CAST-C12",
+    "kind": "character_art_rig",
+    "brief": "C12, role Thợ mộc; full body, 8 views, period-correct outfit, stable face; validate casting; rig separate layers and pivots",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-E01-S0021",
+    "kind": "environment",
+    "brief": "Quảng trường; Đền/cột, lát đá, chiều sâu; Over shoulder; palette night; narration: En Castilla reina Alfonso octavo. Hace apenas cinco años, en 1195,; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-CAST-C158",
+    "kind": "character_art_rig",
+    "brief": "C158, role Người kể chuyện; full body, 8 views, period-correct outfit, stable face; validate casting; rig separate layers and pivots",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-CAST-C116",
+    "kind": "character_art_rig",
+    "brief": "C116, role Người chăm trẻ; full body, 8 views, period-correct outfit, stable face; validate casting; rig separate layers and pivots",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-E01-S0022",
+    "kind": "environment",
+    "brief": "Quảng trường; Đền/cột, lát đá, chiều sâu; Medium; palette night; narration: su ejército sufrió una dura derrota en Alarcos,; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-CAST-C35",
+    "kind": "character_art_rig",
+    "brief": "C35, role Thiếu niên; full body, 8 views, period-correct outfit, stable face; validate casting; rig separate layers and pivots",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-CAST-C156",
+    "kind": "character_art_rig",
+    "brief": "C156, role Người thu hoạch; full body, 8 views, period-correct outfit, stable face; validate casting; rig separate layers and pivots",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-E01-S0023",
+    "kind": "environment",
+    "brief": "Quảng trường; Đền/cột, lát đá, chiều sâu; Detail; palette night; narration: y la frontera del sur sigue siendo un lugar peligroso.; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-CAST-C114",
+    "kind": "character_art_rig",
+    "brief": "C114, role Người đánh cá; full body, 8 views, period-correct outfit, stable face; validate casting; rig separate layers and pivots",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-CAST-C115",
+    "kind": "character_art_rig",
+    "brief": "C115, role Người phụ bếp; full body, 8 views, period-correct outfit, stable face; validate casting; rig separate layers and pivots",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-E01-S0024",
+    "kind": "environment",
+    "brief": "Quảng trường; Đền/cột, lát đá, chiều sâu; Three-quarter; palette night; narration: Todavía faltan doce años para la batalla de Las Navas de Tolosa.; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-CAST-C50",
+    "kind": "character_art_rig",
+    "brief": "C50, role Thợ làm giày II; full body, 8 views, period-correct outfit, stable face; validate casting; rig separate layers and pivots",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-CAST-C31",
+    "kind": "character_art_rig",
+    "brief": "C31, role Người làm vườn; full body, 8 views, period-correct outfit, stable face; validate casting; rig separate layers and pivots",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-E01-S0025",
+    "kind": "environment",
+    "brief": "Quảng trường; Đền/cột, lát đá, chiều sâu; Full body; palette night; narration: Nuestro pueblo está en la meseta, entre el Duero y la sierra.; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-CAST-C080",
+    "kind": "character_art_rig",
+    "brief": "C080, role Thợ làm dây; full body, 8 views, period-correct outfit, stable face; validate casting; rig separate layers and pivots",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-CAST-C087",
+    "kind": "character_art_rig",
+    "brief": "C087, role Người bán bình; full body, 8 views, period-correct outfit, stable face; validate casting; rig separate layers and pivots",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-E01-S0026",
+    "kind": "environment",
+    "brief": "Quảng trường; Đền/cột, lát đá, chiều sâu; Over shoulder; palette night; narration: Es una tierra repoblada en los siglos anteriores:; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-CAST-C082",
+    "kind": "character_art_rig",
+    "brief": "C082, role Người đánh cá; full body, 8 views, period-correct outfit, stable face; validate casting; rig separate layers and pivots",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-CAST-C51",
+    "kind": "character_art_rig",
+    "brief": "C51, role Người đưa thư II; full body, 8 views, period-correct outfit, stable face; validate casting; rig separate layers and pivots",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-E01-S0027",
+    "kind": "environment",
+    "brief": "Quảng trường; Đền/cột, lát đá, chiều sâu; Medium; palette night; narration: reyes y señores ofrecían tierras y privilegios a quien quisiera venir a vivir aquí.; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-CAST-C118",
+    "kind": "character_art_rig",
+    "brief": "C118, role Người chở củi; full body, 8 views, period-correct outfit, stable face; validate casting; rig separate layers and pivots",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-CAST-C075",
+    "kind": "character_art_rig",
+    "brief": "C075, role Người buôn vải; full body, 8 views, period-correct outfit, stable face; validate casting; rig separate layers and pivots",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-E01-S0028",
+    "kind": "environment",
+    "brief": "Quảng trường; Đền/cột, lát đá, chiều sâu; Detail; palette night; narration: Por eso muchos pueblos y villas castellanas tienen un fuero,; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-CAST-C56",
+    "kind": "character_art_rig",
+    "brief": "C56, role Người kể chuyện II; full body, 8 views, period-correct outfit, stable face; validate casting; rig separate layers and pivots",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-CAST-C131",
+    "kind": "character_art_rig",
+    "brief": "C131, role Người hái ô liu; full body, 8 views, period-correct outfit, stable face; validate casting; rig separate layers and pivots",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-E01-S0029",
+    "kind": "environment",
+    "brief": "Quảng trường; Đền/cột, lát đá, chiều sâu; Three-quarter; palette night; narration: una especie de carta de derechos y obligaciones que dice cómo se reparte la tierra, qué multas se pagan y quién manda.; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-CAST-C146",
+    "kind": "character_art_rig",
+    "brief": "C146, role Người đánh cá; full body, 8 views, period-correct outfit, stable face; validate casting; rig separate layers and pivots",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-CAST-C092",
+    "kind": "character_art_rig",
+    "brief": "C092, role Người thu hoạch; full body, 8 views, period-correct outfit, stable face; validate casting; rig separate layers and pivots",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-E01-S0030",
+    "kind": "environment",
+    "brief": "Quảng trường; Đền/cột, lát đá, chiều sâu; Full body; palette night; narration: ¿Y cómo es el pueblo? Pequeño.; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-CAST-C123",
+    "kind": "character_art_rig",
+    "brief": "C123, role Người làm thuê; full body, 8 views, period-correct outfit, stable face; validate casting; rig separate layers and pivots",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-CAST-C43",
+    "kind": "character_art_rig",
+    "brief": "C43, role Người bán cá II; full body, 8 views, period-correct outfit, stable face; validate casting; rig separate layers and pivots",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-E01-S0031",
+    "kind": "environment",
+    "brief": "Quảng trường; Đền/cột, lát đá, chiều sâu; Over shoulder; palette night; narration: Quizá unas cuantas decenas de familias.; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-CAST-C108",
+    "kind": "character_art_rig",
+    "brief": "C108, role Thợ làm dép; full body, 8 views, period-correct outfit, stable face; validate casting; rig separate layers and pivots",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-CAST-C107",
+    "kind": "character_art_rig",
+    "brief": "C107, role Người buôn vải; full body, 8 views, period-correct outfit, stable face; validate casting; rig separate layers and pivots",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-E01-S0032",
+    "kind": "environment",
+    "brief": "Quảng trường; Đền/cột, lát đá, chiều sâu; Medium; palette night; narration: En el centro, la iglesia románica de piedra, el edificio más sólido del lugar.; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-CAST-C100",
+    "kind": "character_art_rig",
+    "brief": "C100, role Thợ làm đèn; full body, 8 views, period-correct outfit, stable face; validate casting; rig separate layers and pivots",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-CAST-C103",
+    "kind": "character_art_rig",
+    "brief": "C103, role Thợ nhuộm; full body, 8 views, period-correct outfit, stable face; validate casting; rig separate layers and pivots",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-E01-S0033",
+    "kind": "environment",
+    "brief": "Quảng trường; Đền/cột, lát đá, chiều sâu; Detail; palette night; narration: Alrededor, casas bajas, corrales, huertos y eras.; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-CAST-C138",
+    "kind": "character_art_rig",
+    "brief": "C138, role Người bán sữa; full body, 8 views, period-correct outfit, stable face; validate casting; rig separate layers and pivots",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-CAST-C096",
+    "kind": "character_art_rig",
+    "brief": "C096, role Người dạy học; full body, 8 views, period-correct outfit, stable face; validate casting; rig separate layers and pivots",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-E01-S0034",
+    "kind": "environment",
+    "brief": "Quảng trường; Đền/cột, lát đá, chiều sâu; Three-quarter; palette night; narration: Más allá, los campos de cereal, las viñas, el monte y el río, con su molino.; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-CAST-C23",
+    "kind": "character_art_rig",
+    "brief": "C23, role Thợ xây; full body, 8 views, period-correct outfit, stable face; validate casting; rig separate layers and pivots",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-CAST-C104",
+    "kind": "character_art_rig",
+    "brief": "C104, role Người làm vườn; full body, 8 views, period-correct outfit, stable face; validate casting; rig separate layers and pivots",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-E01-S0035",
+    "kind": "environment",
+    "brief": "Quảng trường; Đền/cột, lát đá, chiều sâu; Full body; palette night; narration: Casi todo lo que se come, se viste y se usa sale de este paisaje.; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-CAST-C067",
+    "kind": "character_art_rig",
+    "brief": "C067, role Người hái ô liu; full body, 8 views, period-correct outfit, stable face; validate casting; rig separate layers and pivots",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-CAST-C083",
+    "kind": "character_art_rig",
+    "brief": "C083, role Người phụ bếp; full body, 8 views, period-correct outfit, stable face; validate casting; rig separate layers and pivots",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-E01-S0036",
+    "kind": "environment",
+    "brief": "Quảng trường; Đền/cột, lát đá, chiều sâu; Over shoulder; palette night; narration: La jornada no la marca un reloj. La marcan el sol, el; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-CAST-C102",
+    "kind": "character_art_rig",
+    "brief": "C102, role Người đưa thư; full body, 8 views, period-correct outfit, stable face; validate casting; rig separate layers and pivots",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-CAST-C152",
+    "kind": "character_art_rig",
+    "brief": "C152, role Người thợ học việc; full body, 8 views, period-correct outfit, stable face; validate casting; rig separate layers and pivots",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-E01-S0037",
+    "kind": "environment",
+    "brief": "Quảng trường; Đền/cột, lát đá, chiều sâu; Medium; palette night; narration: canto del gallo y las campanas de la iglesia, que tocan a las horas de; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-CAST-C36",
+    "kind": "character_art_rig",
+    "brief": "C36, role Bà bán bánh; full body, 8 views, period-correct outfit, stable face; validate casting; rig separate layers and pivots",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-CAST-C128",
+    "kind": "character_art_rig",
+    "brief": "C128, role Người dạy học; full body, 8 views, period-correct outfit, stable face; validate casting; rig separate layers and pivots",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-E01-S0038",
+    "kind": "environment",
+    "brief": "Quảng trường; Đền/cột, lát đá, chiều sâu; Detail; palette night; narration: oración: al alba, a media mañana, a mediodía, por la tarde y al anochecer.; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-CAST-C02",
+    "kind": "character_art_rig",
+    "brief": "C02, role Người bán rau; full body, 8 views, period-correct outfit, stable face; validate casting; rig separate layers and pivots",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-CAST-C068",
+    "kind": "character_art_rig",
+    "brief": "C068, role Thợ làm đèn; full body, 8 views, period-correct outfit, stable face; validate casting; rig separate layers and pivots",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-E05-S0039",
+    "kind": "environment",
+    "brief": "Nhà nghèo; Tường bong, chiếu, ghế gỗ; Establishing interior; palette poverty; narration: La casa de una familia campesina es sencilla.; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-CAST-C076",
+    "kind": "character_art_rig",
+    "brief": "C076, role Dân thường; full body, 8 views, period-correct outfit, stable face; validate casting; rig separate layers and pivots",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-PROP-bowl",
+    "kind": "prop",
+    "brief": "bowl; era-specific design, alpha, grip socket and occlusion",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-MOTION-talk",
+    "kind": "motion_review",
+    "brief": "talk; confirm exact narrated action, facing and contact; V6 prototype only; create advanced rig if needed",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-E05-S0040",
+    "kind": "environment",
+    "brief": "Nhà nghèo; Tường bong, chiếu, ghế gỗ; Three-quarter; palette poverty; narration: Muros de piedra, de adobe o de tapial, es decir, tierra apisonada.; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-CAST-C111",
+    "kind": "character_art_rig",
+    "brief": "C111, role Dân thường; full body, 8 views, period-correct outfit, stable face; validate casting; rig separate layers and pivots",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-E05-S0041",
+    "kind": "environment",
+    "brief": "Nhà nghèo; Tường bong, chiếu, ghế gỗ; Full body; palette poverty; narration: El tejado, de teja si hay recursos, o de paja y ramas si no los hay.; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-CAST-C094",
+    "kind": "character_art_rig",
+    "brief": "C094, role Dân thường; full body, 8 views, period-correct outfit, stable face; validate casting; rig separate layers and pivots",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-E05-S0042",
+    "kind": "environment",
+    "brief": "Nhà nghèo; Tường bong, chiếu, ghế gỗ; Medium; palette poverty; narration: Muchas veces hay una sola estancia principal, con el suelo de tierra y el hogar en el centro.; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-CAST-C126",
+    "kind": "character_art_rig",
+    "brief": "C126, role Dân thường; full body, 8 views, period-correct outfit, stable face; validate casting; rig separate layers and pivots",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-E05-S0043",
+    "kind": "environment",
+    "brief": "Nhà nghèo; Tường bong, chiếu, ghế gỗ; Detail; palette poverty; narration: No hay chimeneas como las de hoy: el humo busca salida por el tejado,; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-CAST-C26",
+    "kind": "character_art_rig",
+    "brief": "C26, role Dân thường; full body, 8 views, period-correct outfit, stable face; validate casting; rig separate layers and pivots",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-E05-S0044",
+    "kind": "environment",
+    "brief": "Nhà nghèo; Tường bong, chiếu, ghế gỗ; Over shoulder; palette poverty; narration: y todo —la ropa, las vigas, el pelo— huele a leña.; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-CAST-C54",
+    "kind": "character_art_rig",
+    "brief": "C54, role Dân thường; full body, 8 views, period-correct outfit, stable face; validate casting; rig separate layers and pivots",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-E05-S0045",
+    "kind": "environment",
+    "brief": "Nhà nghèo; Tường bong, chiếu, ghế gỗ; Three-quarter; palette poverty; narration: Junto a la vivienda, o incluso bajo el mismo techo, duermen los animales:; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-CAST-C122",
+    "kind": "character_art_rig",
+    "brief": "C122, role Dân thường; full body, 8 views, period-correct outfit, stable face; validate casting; rig separate layers and pivots",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-E05-S0046",
+    "kind": "environment",
+    "brief": "Nhà nghèo; Tường bong, chiếu, ghế gỗ; Establishing interior; palette poverty; narration: una mula o un par de bueyes si la familia tiene suerte, algunas gallinas,; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-CAST-C154",
+    "kind": "character_art_rig",
+    "brief": "C154, role Dân thường; full body, 8 views, period-correct outfit, stable face; validate casting; rig separate layers and pivots",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-E05-S0047",
+    "kind": "environment",
+    "brief": "Nhà nghèo; Tường bong, chiếu, ghế gỗ; Two shot; palette winter; narration: quizá un cerdo. Son lo más valioso de la casa y, además, dan calor en invierno.; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-CAST-C078",
+    "kind": "character_art_rig",
+    "brief": "C078, role Dân thường; full body, 8 views, period-correct outfit, stable face; validate casting; rig separate layers and pivots",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-E05-S0048",
+    "kind": "environment",
+    "brief": "Nhà nghèo; Tường bong, chiếu, ghế gỗ; Close-up; palette poverty; narration: La familia duerme junta, en la misma cama o sobre jergones de paja.; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-CAST-C44",
+    "kind": "character_art_rig",
+    "brief": "C44, role Dân thường; full body, 8 views, period-correct outfit, stable face; validate casting; rig separate layers and pivots",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-E05-S0049",
+    "kind": "environment",
+    "brief": "Nhà nghèo; Tường bong, chiếu, ghế gỗ; Medium; palette poverty; narration: Al levantarse no hay ducha ni cambio de ropa:; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-CAST-C24",
+    "kind": "character_art_rig",
+    "brief": "C24, role Dân thường; full body, 8 views, period-correct outfit, stable face; validate casting; rig separate layers and pivots",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-E17-S0050",
+    "kind": "environment",
+    "brief": "Giếng nước; Gầu, dây, vòng đá; Full body; palette linen_day; narration: se lavan la cara y las manos con agua del pozo o de la fuente.; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-CAST-C13",
+    "kind": "character_art_rig",
+    "brief": "C13, role Người lấy nước; full body, 8 views, period-correct outfit, stable face; validate casting; rig separate layers and pivots",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-PROP-jug",
+    "kind": "prop",
+    "brief": "jug; era-specific design, alpha, grip socket and occlusion",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-MOTION-lift",
+    "kind": "motion_review",
+    "brief": "lift; confirm exact narrated action, facing and contact; V6 prototype only; create advanced rig if needed",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-E17-S0051",
+    "kind": "environment",
+    "brief": "Giếng nước; Gầu, dây, vòng đá; Detail; palette linen_day; narration: Se visten con prendas de lana y de lino: una camisa,; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-CAST-C18",
+    "kind": "character_art_rig",
+    "brief": "C18, role Người lấy nước; full body, 8 views, period-correct outfit, stable face; validate casting; rig separate layers and pivots",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-E17-S0052",
+    "kind": "environment",
+    "brief": "Giếng nước; Gầu, dây, vòng đá; Three-quarter; palette linen_day; narration: una saya o túnica, calzas, y en los pies, abarcas de cuero.; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-CAST-C070",
+    "kind": "character_art_rig",
+    "brief": "C070, role Người lấy nước; full body, 8 views, period-correct outfit, stable face; validate casting; rig separate layers and pivots",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-E17-S0053",
+    "kind": "environment",
+    "brief": "Giếng nước; Gầu, dây, vòng đá; Over shoulder; palette winter; narration: En invierno, un manto de lana gruesa. El desayuno, si lo hay, es rápido:; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-CAST-C34",
+    "kind": "character_art_rig",
+    "brief": "C34, role Người lấy nước; full body, 8 views, period-correct outfit, stable face; validate casting; rig separate layers and pivots",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-E17-S0054",
+    "kind": "environment",
+    "brief": "Giếng nước; Gầu, dây, vòng đá; Medium; palette winter; narration: un trozo de pan y quizá un poco de vino aguado o lo que quedó de la cena.; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-E17-S0055",
+    "kind": "environment",
+    "brief": "Giếng nước; Gầu, dây, vòng đá; Full body; palette winter; narration: Hay mucho que hacer. Para la mayoría de los hombres, y también para muchas mujeres,; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-CAST-C58",
+    "kind": "character_art_rig",
+    "brief": "C58, role Người lấy nước; full body, 8 views, period-correct outfit, stable face; validate casting; rig separate layers and pivots",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-E11-S0056",
+    "kind": "environment",
+    "brief": "Nông trại; Luống, cỏ, đất; Extreme wide; palette farm; narration: el día transcurre en el campo. Y en la Castilla de; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-CAST-C08",
+    "kind": "character_art_rig",
+    "brief": "C08, role Nông dân; full body, 8 views, period-correct outfit, stable face; validate casting; rig separate layers and pivots",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-PROP-tool",
+    "kind": "prop",
+    "brief": "tool; era-specific design, alpha, grip socket and occlusion",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-MOTION-work",
+    "kind": "motion_review",
+    "brief": "work; confirm exact narrated action, facing and contact; V6 prototype only; create advanced rig if needed",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-E11-S0057",
+    "kind": "environment",
+    "brief": "Nông trại; Luống, cỏ, đất; Detail; palette farm; narration: 1200, el campo significa sobre todo cereal: trigo, cebada y centeno.; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-CAST-C120",
+    "kind": "character_art_rig",
+    "brief": "C120, role Nông dân; full body, 8 views, period-correct outfit, stable face; validate casting; rig separate layers and pivots",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-E11-S0058",
+    "kind": "environment",
+    "brief": "Nông trại; Luống, cỏ, đất; Three-quarter; palette farm; narration: Con ellos se hace el pan, la base de todo.; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-CAST-C086",
+    "kind": "character_art_rig",
+    "brief": "C086, role Nông dân; full body, 8 views, period-correct outfit, stable face; validate casting; rig separate layers and pivots",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-E11-S0059",
+    "kind": "environment",
+    "brief": "Nông trại; Luống, cỏ, đất; Medium; palette farm; narration: Se cultiva con el sistema de \"año y vez\": cada parcela se siembra; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-CAST-C088",
+    "kind": "character_art_rig",
+    "brief": "C088, role Nông dân; full body, 8 views, period-correct outfit, stable face; validate casting; rig separate layers and pivots",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-E11-S0060",
+    "kind": "environment",
+    "brief": "Nông trại; Luống, cỏ, đất; Full body; palette farm; narration: un año y descansa al siguiente, en barbecho, para que la tierra recupere fuerzas.; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-E11-S0061",
+    "kind": "environment",
+    "brief": "Nông trại; Luống, cỏ, đất; Over shoulder; palette farm; narration: No hay abonos químicos; solo el estiércol de los animales.; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-CAST-C46",
+    "kind": "character_art_rig",
+    "brief": "C46, role Nông dân; full body, 8 views, period-correct outfit, stable face; validate casting; rig separate layers and pivots",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-E11-S0062",
+    "kind": "environment",
+    "brief": "Nông trại; Luống, cỏ, đất; Detail; palette farm; narration: El trabajo cambia con las estaciones. En otoño se ara y se siembra.; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-CAST-C14",
+    "kind": "character_art_rig",
+    "brief": "C14, role Nông dân; full body, 8 views, period-correct outfit, stable face; validate casting; rig separate layers and pivots",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-E11-S0063",
+    "kind": "environment",
+    "brief": "Nông trại; Luống, cỏ, đất; Three-quarter; palette farm; narration: Se usa el arado romano, de madera, a veces con la punta de hierro,; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-CAST-C110",
+    "kind": "character_art_rig",
+    "brief": "C110, role Nông dân; full body, 8 views, period-correct outfit, stable face; validate casting; rig separate layers and pivots",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-E11-S0064",
+    "kind": "environment",
+    "brief": "Nông trại; Luống, cỏ, đất; Medium; palette farm; narration: tirado por bueyes o por mulas. No voltea la tierra en profundidad, solo la araña.; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-E11-S0065",
+    "kind": "environment",
+    "brief": "Nông trại; Luống, cỏ, đất; Full body; palette farm; narration: Por eso hay que pasar una y otra vez. En primavera se; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-CAST-C150",
+    "kind": "character_art_rig",
+    "brief": "C150, role Nông dân; full body, 8 views, period-correct outfit, stable face; validate casting; rig separate layers and pivots",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-E11-S0066",
+    "kind": "environment",
+    "brief": "Nông trại; Luống, cỏ, đất; Over shoulder; palette farm; narration: escarda, es decir, se arrancan las malas hierbas a mano, y se cuidan las viñas.; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-CAST-C19",
+    "kind": "character_art_rig",
+    "brief": "C19, role Nông dân; full body, 8 views, period-correct outfit, stable face; validate casting; rig separate layers and pivots",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-E11-S0067",
+    "kind": "environment",
+    "brief": "Nông trại; Luống, cỏ, đất; Detail; palette farm; narration: Y en verano llega el momento más duro y más importante: la siega.; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-CAST-C06",
+    "kind": "character_art_rig",
+    "brief": "C06, role Nông dân; full body, 8 views, period-correct outfit, stable face; validate casting; rig separate layers and pivots",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-E05-S0068",
+    "kind": "environment",
+    "brief": "Nhà nghèo; Tường bong, chiếu, ghế gỗ; Establishing interior; palette poverty; narration: Con la hoz, bajo un sol abrasador, toda la familia trabaja de sol a sol.; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-CAST-C112",
+    "kind": "character_art_rig",
+    "brief": "C112, role Dân thường; full body, 8 views, period-correct outfit, stable face; validate casting; rig separate layers and pivots",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-E05-S0069",
+    "kind": "environment",
+    "brief": "Nhà nghèo; Tường bong, chiếu, ghế gỗ; Medium; palette poverty; narration: Después, en la era, se trilla: los animales arrastran el trillo sobre; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-CAST-C42",
+    "kind": "character_art_rig",
+    "brief": "C42, role Dân thường; full body, 8 views, period-correct outfit, stable face; validate casting; rig separate layers and pivots",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-E05-S0070",
+    "kind": "environment",
+    "brief": "Nhà nghèo; Tường bong, chiếu, ghế gỗ; Three-quarter; palette poverty; narration: la mies para separar el grano de la paja. Luego se aventa,; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-CAST-C130",
+    "kind": "character_art_rig",
+    "brief": "C130, role Dân thường; full body, 8 views, period-correct outfit, stable face; validate casting; rig separate layers and pivots",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-E05-S0071",
+    "kind": "environment",
+    "brief": "Nhà nghèo; Tường bong, chiếu, ghế gỗ; Full body; palette poverty; narration: lanzando todo al aire para que el viento se lleve la paja y el grano caiga limpio.; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-CAST-C124",
+    "kind": "character_art_rig",
+    "brief": "C124, role Dân thường; full body, 8 views, period-correct outfit, stable face; validate casting; rig separate layers and pivots",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-E05-S0072",
+    "kind": "environment",
+    "brief": "Nhà nghèo; Tường bong, chiếu, ghế gỗ; Detail; palette poverty; narration: De esa cosecha depende el año entero. Una buena cosecha significa; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-CAST-C066",
+    "kind": "character_art_rig",
+    "brief": "C066, role Dân thường; full body, 8 views, period-correct outfit, stable face; validate casting; rig separate layers and pivots",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-E05-S0073",
+    "kind": "environment",
+    "brief": "Nhà nghèo; Tường bong, chiếu, ghế gỗ; Over shoulder; palette poverty; narration: pan hasta el verano siguiente. Una mala significa hambre.; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-CAST-C155",
+    "kind": "character_art_rig",
+    "brief": "C155, role Dân thường; full body, 8 views, period-correct outfit, stable face; validate casting; rig separate layers and pivots",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-E05-S0074",
+    "kind": "environment",
+    "brief": "Nhà nghèo; Tường bong, chiếu, ghế gỗ; Medium; palette poverty; narration: Además del cereal, casi todas las familias tienen un; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-CAST-C143",
+    "kind": "character_art_rig",
+    "brief": "C143, role Dân thường; full body, 8 views, period-correct outfit, stable face; validate casting; rig separate layers and pivots",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-E05-S0075",
+    "kind": "environment",
+    "brief": "Nhà nghèo; Tường bong, chiếu, ghế gỗ; Establishing interior; palette poverty; narration: huerto cerca de casa, con coles, ajos, cebollas, puerros y habas, y,; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-CAST-C106",
+    "kind": "character_art_rig",
+    "brief": "C106, role Dân thường; full body, 8 views, period-correct outfit, stable face; validate casting; rig separate layers and pivots",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-E05-S0076",
+    "kind": "environment",
+    "brief": "Nhà nghèo; Tường bong, chiếu, ghế gỗ; Three-quarter; palette poverty; narration: si pueden, una pequeña viña. El vino no es un; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-CAST-C62",
+    "kind": "character_art_rig",
+    "brief": "C62, role Dân thường; full body, 8 views, period-correct outfit, stable face; validate casting; rig separate layers and pivots",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-E05-S0077",
+    "kind": "environment",
+    "brief": "Nhà nghèo; Tường bong, chiếu, ghế gỗ; Detail; palette poverty; narration: lujo: es una bebida diaria, normalmente rebajada con agua. Y luego está el monte.; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-CAST-C16",
+    "kind": "character_art_rig",
+    "brief": "C16, role Dân thường; full body, 8 views, period-correct outfit, stable face; validate casting; rig separate layers and pivots",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-E05-S0078",
+    "kind": "environment",
+    "brief": "Nhà nghèo; Tường bong, chiếu, ghế gỗ; Full body; palette poverty; narration: Los bosques y pastos que rodean el pueblo suelen ser de uso común, y son vitales.; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-CAST-C10",
+    "kind": "character_art_rig",
+    "brief": "C10, role Dân thường; full body, 8 views, period-correct outfit, stable face; validate casting; rig separate layers and pivots",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-E04-S0079",
+    "kind": "environment",
+    "brief": "Bếp bình dân; Lò, nồi, đồ gốm, ánh lửa; Medium; palette hearth; narration: De allí sale la leña para cocinar y calentarse, la madera para las vigas y los aperos,; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-CAST-C64",
+    "kind": "character_art_rig",
+    "brief": "C64, role Người nội trợ; full body, 8 views, period-correct outfit, stable face; validate casting; rig separate layers and pivots",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-ROLE-9018a02a",
+    "kind": "new_role",
+    "brief": "Người nội trợ; design and validate distinct identity",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-PROP-pot",
+    "kind": "prop",
+    "brief": "pot; era-specific design, alpha, grip socket and occlusion",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-E04-S0080",
+    "kind": "environment",
+    "brief": "Bếp bình dân; Lò, nồi, đồ gốm, ánh lửa; Over shoulder; palette hearth; narration: las bellotas con las que engordan los cerdos en otoño y la hierba para las ovejas.; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-CAST-C22",
+    "kind": "character_art_rig",
+    "brief": "C22, role Người nội trợ; full body, 8 views, period-correct outfit, stable face; validate casting; rig separate layers and pivots",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-E04-S0081",
+    "kind": "environment",
+    "brief": "Bếp bình dân; Lò, nồi, đồ gốm, ánh lửa; Three-quarter; palette hearth; narration: Pero su uso está muy regulado: quién puede cortar, cuánto y cuándo.; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-CAST-C55",
+    "kind": "character_art_rig",
+    "brief": "C55, role Người nội trợ; full body, 8 views, period-correct outfit, stable face; validate casting; rig separate layers and pivots",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-E04-S0082",
+    "kind": "environment",
+    "brief": "Bếp bình dân; Lò, nồi, đồ gốm, ánh lửa; Detail; palette hearth; narration: El vecino que tala un árbol sin permiso, o que mete su ganado donde no debe,; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-CAST-C139",
+    "kind": "character_art_rig",
+    "brief": "C139, role Người nội trợ; full body, 8 views, period-correct outfit, stable face; validate casting; rig separate layers and pivots",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-E04-S0083",
+    "kind": "environment",
+    "brief": "Bếp bình dân; Lò, nồi, đồ gốm, ánh lửa; Full body; palette hearth; narration: puede acabar pagando una multa. Los fueros lo detallan con mucho cuidado.; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-CAST-C52",
+    "kind": "character_art_rig",
+    "brief": "C52, role Người nội trợ; full body, 8 views, period-correct outfit, stable face; validate casting; rig separate layers and pivots",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-E04-S0084",
+    "kind": "environment",
+    "brief": "Bếp bình dân; Lò, nồi, đồ gốm, ánh lửa; Medium; palette hearth; narration: Mientras tanto, en el pueblo nadie se queda quieto.; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-CAST-C03",
+    "kind": "character_art_rig",
+    "brief": "C03, role Người nội trợ; full body, 8 views, period-correct outfit, stable face; validate casting; rig separate layers and pivots",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-E04-S0085",
+    "kind": "environment",
+    "brief": "Bếp bình dân; Lò, nồi, đồ gốm, ánh lửa; Over shoulder; palette hearth; narration: Las mujeres sostienen buena parte de la economía familiar.; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-CAST-C098",
+    "kind": "character_art_rig",
+    "brief": "C098, role Người nội trợ; full body, 8 views, period-correct outfit, stable face; validate casting; rig separate layers and pivots",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-E04-S0086",
+    "kind": "environment",
+    "brief": "Bếp bình dân; Lò, nồi, đồ gốm, ánh lửa; Three-quarter; palette hearth; narration: Van a por agua a la fuente o al río, cuidan de los niños, del huerto,; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-CAST-C132",
+    "kind": "character_art_rig",
+    "brief": "C132, role Người nội trợ; full body, 8 views, period-correct outfit, stable face; validate casting; rig separate layers and pivots",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-E04-S0087",
+    "kind": "environment",
+    "brief": "Bếp bình dân; Lò, nồi, đồ gốm, ánh lửa; Detail; palette hearth; narration: de las gallinas y del cerdo. Ordeñan las cabras o las ovejas y hacen queso.; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-E04-S0088",
+    "kind": "environment",
+    "brief": "Bếp bình dân; Lò, nồi, đồ gốm, ánh lửa; Full body; palette hearth; narration: Y hay una tarea que nunca se acaba: hilar.; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-E04-S0089",
+    "kind": "environment",
+    "brief": "Bếp bình dân; Lò, nồi, đồ gốm, ánh lửa; Medium; palette hearth; narration: Con la rueca y el huso, en cualquier momento libre, incluso caminando,; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-E04-S0090",
+    "kind": "environment",
+    "brief": "Bếp bình dân; Lò, nồi, đồ gốm, ánh lửa; Over shoulder; palette hearth; narration: las mujeres convierten la lana y el lino en hilo. De ese hilo; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-E05-S0091",
+    "kind": "environment",
+    "brief": "Nhà nghèo; Tường bong, chiếu, ghế gỗ; Establishing interior; palette poverty; narration: saldrá la tela de toda la familia. Por eso la ropa se remienda una y otra vez, y se hereda.; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-E05-S0092",
+    "kind": "environment",
+    "brief": "Nhà nghèo; Tường bong, chiếu, ghế gỗ; Two shot; palette poverty; narration: Cada pocos días se amasa el pan. Pero cocerlo en casa no siempre es posible.; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-E05-S0093",
+    "kind": "environment",
+    "brief": "Nhà nghèo; Tường bong, chiếu, ghế gỗ; Detail; palette poverty; narration: En muchos pueblos hay un horno común, del señor o del concejo,; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-E05-S0094",
+    "kind": "environment",
+    "brief": "Nhà nghèo; Tường bong, chiếu, ghế gỗ; Medium; palette poverty; narration: y por usarlo hay que pagar, normalmente con una parte del pan.; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-E05-S0095",
+    "kind": "environment",
+    "brief": "Nhà nghèo; Tường bong, chiếu, ghế gỗ; Three-quarter; palette poverty; narration: Algo parecido ocurre con el molino: el molinero se queda con una; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-E05-S0096",
+    "kind": "environment",
+    "brief": "Nhà nghèo; Tường bong, chiếu, ghế gỗ; Full body; palette poverty; narration: porción de la harina, la maquila, como pago por moler el grano.; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-E05-S0097",
+    "kind": "environment",
+    "brief": "Nhà nghèo; Tường bong, chiếu, ghế gỗ; Over shoulder; palette poverty; narration: El molino y el horno son también lugares de encuentro.; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-E05-S0098",
+    "kind": "environment",
+    "brief": "Nhà nghèo; Tường bong, chiếu, ghế gỗ; Detail; palette poverty; narration: Allí se esperan turnos, se cuentan noticias, se habla de bodas,; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-E05-S0099",
+    "kind": "environment",
+    "brief": "Nhà nghèo; Tường bong, chiếu, ghế gỗ; Medium; palette poverty; narration: de deudas y de quién ha discutido con quién. En un mundo; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-E21-S0100",
+    "kind": "environment",
+    "brief": "Trường học; Bảng hoặc vật liệu đúng thời kỳ; Detail; palette linen_day; narration: sin periódicos, las noticias viajan de boca en boca. Los niños no van a la escuela.; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-PROP-scroll",
+    "kind": "prop",
+    "brief": "scroll; era-specific design, alpha, grip socket and occlusion",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-MOTION-read",
+    "kind": "motion_review",
+    "brief": "read; confirm exact narrated action, facing and contact; V6 prototype only; create advanced rig if needed",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-E21-S0101",
+    "kind": "environment",
+    "brief": "Trường học; Bảng hoặc vật liệu đúng thời kỳ; Three-quarter; palette linen_day; narration: Casi nadie en el pueblo sabe leer, salvo el clérigo.; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-E21-S0102",
+    "kind": "environment",
+    "brief": "Trường học; Bảng hoặc vật liệu đúng thời kỳ; Full body; palette linen_day; narration: Desde muy pequeños ayudan: cuidan del ganado,; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-E21-S0103",
+    "kind": "environment",
+    "brief": "Trường học; Bảng hoặc vật liệu đúng thời kỳ; Over shoulder; palette linen_day; narration: espantan a los pájaros de los sembrados, recogen leña.; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-E21-S0104",
+    "kind": "environment",
+    "brief": "Trường học; Bảng hoặc vật liệu đúng thời kỳ; Medium; palette linen_day; narration: Aprenden el oficio de sus padres trabajando a su lado.; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-E08-S0105",
+    "kind": "environment",
+    "brief": "Xưởng rèn; Đe, búa, lò; Detail; palette workshop; narration: En el pueblo hay también algunos oficios: el herrero,; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-CAST-C41",
+    "kind": "character_art_rig",
+    "brief": "C41, role Thợ rèn; full body, 8 views, period-correct outfit, stable face; validate casting; rig separate layers and pivots",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-PROP-hammer",
+    "kind": "prop",
+    "brief": "hammer; era-specific design, alpha, grip socket and occlusion",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-E08-S0106",
+    "kind": "environment",
+    "brief": "Xưởng rèn; Đe, búa, lò; Three-quarter; palette workshop; narration: que arregla las rejas del arado, las hoces y las herraduras; el carpintero;; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-CAST-C17",
+    "kind": "character_art_rig",
+    "brief": "C17, role Thợ rèn; full body, 8 views, period-correct outfit, stable face; validate casting; rig separate layers and pivots",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-E09-S0107",
+    "kind": "environment",
+    "brief": "Xưởng dệt; Khung dệt, sợi, vải; Insert; palette workshop; narration: quizá un tejedor. Pero casi todos ellos son también campesinos,; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-PROP-cloth",
+    "kind": "prop",
+    "brief": "cloth; era-specific design, alpha, grip socket and occlusion",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-E11-S0108",
+    "kind": "environment",
+    "brief": "Nông trại; Luống, cỏ, đất; Extreme wide; palette farm; narration: y trabajan en su oficio cuando el campo se lo permite. A mediodía,; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-E11-S0109",
+    "kind": "environment",
+    "brief": "Nông trại; Luống, cỏ, đất; Full body; palette farm; narration: el campesino come donde esté: a la sombra de un árbol, en el borde del campo.; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-E11-S0110",
+    "kind": "environment",
+    "brief": "Nông trại; Luống, cỏ, đất; Medium; palette farm; narration: Pan, un trozo de queso, una cebolla, quizá unas nueces o unos higos secos.; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-E11-S0111",
+    "kind": "environment",
+    "brief": "Nông trại; Luống, cỏ, đất; Detail; palette farm; narration: La comida principal llega al final del día, alrededor del fuego.; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-E04-S0112",
+    "kind": "environment",
+    "brief": "Bếp bình dân; Lò, nồi, đồ gốm, ánh lửa; Establishing interior; palette hearth; narration: En el centro, la olla. Dentro, lo que haya:; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-E04-S0113",
+    "kind": "environment",
+    "brief": "Bếp bình dân; Lò, nồi, đồ gốm, ánh lửa; Three-quarter; palette hearth; narration: legumbres como habas, lentejas o garbanzos, verduras del huerto,; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-E04-S0114",
+    "kind": "environment",
+    "brief": "Bếp bình dân; Lò, nồi, đồ gốm, ánh lửa; Full body; palette hearth; narration: ajos, hierbas y, cuando se puede, un trozo de tocino para dar sabor.; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-E04-S0115",
+    "kind": "environment",
+    "brief": "Bếp bình dân; Lò, nồi, đồ gốm, ánh lửa; Medium; palette hearth; narration: La carne fresca queda para los días especiales. El pan de cada; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-E04-S0116",
+    "kind": "environment",
+    "brief": "Bếp bình dân; Lò, nồi, đồ gốm, ánh lửa; Detail; palette hearth; narration: día no es el pan blanco que imaginamos. El mejor trigo se vende o se entrega como pago.; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-E05-S0117",
+    "kind": "environment",
+    "brief": "Nhà nghèo; Tường bong, chiếu, ghế gỗ; Establishing interior; palette poverty; narration: En casa se come muchas veces pan de centeno o de mezcla,; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-E05-S0118",
+    "kind": "environment",
+    "brief": "Nhà nghèo; Tường bong, chiếu, ghế gỗ; Three-quarter; palette poverty; narration: más oscuro y más denso. Y en noviembre, alrededor de San Martín, llega la matanza del cerdo.; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-E05-S0119",
+    "kind": "environment",
+    "brief": "Nhà nghèo; Tường bong, chiếu, ghế gỗ; Full body; palette poverty; narration: Es casi una fiesta: los vecinos se ayudan, se preparan morcillas y embutidos,; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-E05-S0120",
+    "kind": "environment",
+    "brief": "Nhà nghèo; Tường bong, chiếu, ghế gỗ; Medium; palette winter; narration: y el tocino se guarda en sal. Esa carne tiene que durar todo el invierno.; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-E05-S0121",
+    "kind": "environment",
+    "brief": "Nhà nghèo; Tường bong, chiếu, ghế gỗ; Detail; palette winter; narration: ¿Te suena? Es una costumbre que en muchos pueblos de España ha llegado casi intacta hasta; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-E05-S0122",
+    "kind": "environment",
+    "brief": "Nhà nghèo; Tường bong, chiếu, ghế gỗ; Over shoulder; palette winter; narration: nuestros días. Se come con cuchara de madera, con cuchillo y con las manos;; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-E05-S0123",
+    "kind": "environment",
+    "brief": "Nhà nghèo; Tường bong, chiếu, ghế gỗ; Establishing interior; palette poverty; narration: el tenedor todavía no forma parte de la mesa. Y a menudo toda la familia comparte el mismo cuenco.; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-E11-S0124",
+    "kind": "environment",
+    "brief": "Nông trại; Luống, cỏ, đất; Extreme wide; palette farm; narration: El campesino trabaja la tierra, pero casi nunca es del todo suya.; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-E11-S0125",
+    "kind": "environment",
+    "brief": "Nông trại; Luống, cỏ, đất; Medium; palette farm; narration: Según el lugar, el señor puede ser el rey, un noble, un monasterio o un obispo.; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-E11-S0126",
+    "kind": "environment",
+    "brief": "Nông trại; Luống, cỏ, đất; Detail; palette farm; narration: Y a ese señor hay que pagarle. Los pagos tienen nombres que hoy suenan extraños.; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-E11-S0127",
+    "kind": "environment",
+    "brief": "Nông trại; Luống, cỏ, đất; Three-quarter; palette farm; narration: Al señor se le pagan rentas por la tierra, muchas veces; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-E11-S0128",
+    "kind": "environment",
+    "brief": "Nông trại; Luống, cỏ, đất; Full body; palette farm; narration: en especie: trigo, cebada, gallinas o vino. Uno de los tributos; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-E11-S0129",
+    "kind": "environment",
+    "brief": "Nông trại; Luống, cỏ, đất; Over shoulder; palette farm; narration: se paga por San Martín, en noviembre, y por eso se llama \"martiniega\".; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-E11-S0130",
+    "kind": "environment",
+    "brief": "Nông trại; Luống, cỏ, đất; Medium; palette farm; narration: Y a la Iglesia se le entrega el diezmo: en teoría,; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-E11-S0131",
+    "kind": "environment",
+    "brief": "Nông trại; Luống, cỏ, đất; Detail; palette farm; narration: la décima parte de la cosecha y de las crías del ganado. Quien paga estos tributos es un pechero.; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-E11-S0132",
+    "kind": "environment",
+    "brief": "Nông trại; Luống, cỏ, đất; Three-quarter; palette farm; narration: Los nobles y el clero, en cambio, están libres de muchos de ellos.; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-E11-S0133",
+    "kind": "environment",
+    "brief": "Nông trại; Luống, cỏ, đất; Full body; palette farm; narration: Pero los vecinos no están del todo indefensos. Muchos pueblos se organizan en concejo.; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-E11-S0134",
+    "kind": "environment",
+    "brief": "Nông trại; Luống, cỏ, đất; Over shoulder; palette farm; narration: Los domingos, después de misa, los vecinos se reúnen,; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-E11-S0135",
+    "kind": "environment",
+    "brief": "Nông trại; Luống, cỏ, đất; Medium; palette farm; narration: a veces bajo el pórtico de la iglesia, para decidir los asuntos comunes:; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-E11-S0136",
+    "kind": "environment",
+    "brief": "Nông trại; Luống, cỏ, đất; Detail; palette farm; narration: el uso de los pastos y del monte, el arreglo de un camino, el turno del agua,; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-E11-S0137",
+    "kind": "environment",
+    "brief": "Nông trại; Luống, cỏ, đất; Three-quarter; palette farm; narration: las multas a quien deja entrar su ganado en un sembrado ajeno.; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-E11-S0138",
+    "kind": "environment",
+    "brief": "Nông trại; Luống, cỏ, đất; Full body; palette farm; narration: Es el concejo abierto, una forma de gobierno vecinal que todavía; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-E11-S0139",
+    "kind": "environment",
+    "brief": "Nông trại; Luống, cỏ, đất; Over shoulder; palette farm; narration: hoy existe en algunos pueblos pequeños de España. El domingo es diferente.; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-E11-S0140",
+    "kind": "environment",
+    "brief": "Nông trại; Luống, cỏ, đất; Extreme wide; palette farm; narration: No se trabaja en el campo. Se va a misa, en latín,; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-E11-S0141",
+    "kind": "environment",
+    "brief": "Nông trại; Luống, cỏ, đất; Medium; palette farm; narration: una lengua que casi nadie entiende pero que todos reconocen.; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-E11-S0142",
+    "kind": "environment",
+    "brief": "Nông trại; Luống, cỏ, đất; Detail; palette farm; narration: La iglesia no es solo un templo: es el centro del pueblo,; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-E05-S0143",
+    "kind": "environment",
+    "brief": "Nhà nghèo; Tường bong, chiếu, ghế gỗ; Establishing interior; palette poverty; narration: el lugar donde se bautiza, se casa y se entierra a los vecinos.; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-E05-S0144",
+    "kind": "environment",
+    "brief": "Nhà nghèo; Tường bong, chiếu, ghế gỗ; Three-quarter; palette poverty; narration: El cementerio está justo al lado, junto a sus muros.; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-E05-S0145",
+    "kind": "environment",
+    "brief": "Nhà nghèo; Tường bong, chiếu, ghế gỗ; Full body; palette poverty; narration: El calendario lo marcan las fiestas religiosas: la Navidad, la Cuaresma,; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-E05-S0146",
+    "kind": "environment",
+    "brief": "Nhà nghèo; Tường bong, chiếu, ghế gỗ; Medium; palette poverty; narration: la Pascua, San Juan en pleno verano, la fiesta del santo patrón.; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-E19-S0147",
+    "kind": "environment",
+    "brief": "Quán ăn; Bàn, bát, cửa; Two shot; palette hearth; narration: Son los días de comer mejor, de bailar al son de la flauta y el tambor,; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-CAST-C089",
+    "kind": "character_art_rig",
+    "brief": "C089, role Khách lữ hành; full body, 8 views, period-correct outfit, stable face; validate casting; rig separate layers and pivots",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-MOTION-eat",
+    "kind": "motion_review",
+    "brief": "eat; confirm exact narrated action, facing and contact; V6 prototype only; create advanced rig if needed",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-E19-S0148",
+    "kind": "environment",
+    "brief": "Quán ăn; Bàn, bát, cửa; Detail; palette hearth; narration: de ir en romería a una ermita cercana. En una vida tan; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-CAST-C121",
+    "kind": "character_art_rig",
+    "brief": "C121, role Khách lữ hành; full body, 8 views, period-correct outfit, stable face; validate casting; rig separate layers and pivots",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-E19-S0149",
+    "kind": "environment",
+    "brief": "Quán ăn; Bàn, bát, cửa; Three-quarter; palette hearth; narration: dura, la fiesta es un respiro necesario. Algunos días, la gente camina; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-CAST-C153",
+    "kind": "character_art_rig",
+    "brief": "C153, role Khách lữ hành; full body, 8 views, period-correct outfit, stable face; validate casting; rig separate layers and pivots",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-E02-S0150",
+    "kind": "environment",
+    "brief": "Chợ phố; Mái bạt, quầy, giỏ, ánh sáng sớm; Wide; palette market; narration: hasta la villa más cercana para ir al mercado. Allí vende lo que; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-CAST-C133",
+    "kind": "character_art_rig",
+    "brief": "C133, role Người bán sách; full body, 8 views, period-correct outfit, stable face; validate casting; rig separate layers and pivots",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-PROP-basket",
+    "kind": "prop",
+    "brief": "basket; era-specific design, alpha, grip socket and occlusion",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-MOTION-offer",
+    "kind": "motion_review",
+    "brief": "offer; confirm exact narrated action, facing and contact; V6 prototype only; create advanced rig if needed",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-E02-S0151",
+    "kind": "environment",
+    "brief": "Chợ phố; Mái bạt, quầy, giỏ, ánh sáng sớm; Medium; palette market; narration: le sobra —huevos, queso, lana, un cordero— y compra lo que; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-CAST-C141",
+    "kind": "character_art_rig",
+    "brief": "C141, role Người bán gia vị; full body, 8 views, period-correct outfit, stable face; validate casting; rig separate layers and pivots",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-E02-S0152",
+    "kind": "environment",
+    "brief": "Chợ phố; Mái bạt, quầy, giỏ, ánh sáng sớm; Full body; palette market; narration: no puede producir: sal, herramientas de hierro, alguna tela.; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-CAST-C157",
+    "kind": "character_art_rig",
+    "brief": "C157, role Người bán nước; full body, 8 views, period-correct outfit, stable face; validate casting; rig separate layers and pivots",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-E02-S0153",
+    "kind": "environment",
+    "brief": "Chợ phố; Mái bạt, quầy, giỏ, ánh sáng sớm; Detail; palette market; narration: Es también la ocasión de ver caras nuevas y de enterarse de lo que pasa en el reino.; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-CAST-C093",
+    "kind": "character_art_rig",
+    "brief": "C093, role Người bán nước; full body, 8 views, period-correct outfit, stable face; validate casting; rig separate layers and pivots",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-E02-S0154",
+    "kind": "environment",
+    "brief": "Chợ phố; Mái bạt, quầy, giỏ, ánh sáng sớm; Three-quarter; palette market; narration: Al anochecer, el pueblo se queda casi a oscuras.; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-CAST-C49",
+    "kind": "character_art_rig",
+    "brief": "C49, role Người bán vải II; full body, 8 views, period-correct outfit, stable face; validate casting; rig separate layers and pivots",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-E02-S0155",
+    "kind": "environment",
+    "brief": "Chợ phố; Mái bạt, quầy, giỏ, ánh sáng sớm; Over shoulder; palette market; narration: La luz es cara: un candil de aceite o una vela de sebo,; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-CAST-C129",
+    "kind": "character_art_rig",
+    "brief": "C129, role Người bán hoa; full body, 8 views, period-correct outfit, stable face; validate casting; rig separate layers and pivots",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-E02-S0156",
+    "kind": "environment",
+    "brief": "Chợ phố; Mái bạt, quầy, giỏ, ánh sáng sớm; Medium; palette market; narration: y poco más que el resplandor del fuego. Lo normal es acostarse pronto; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-CAST-C125",
+    "kind": "character_art_rig",
+    "brief": "C125, role Người bán nước; full body, 8 views, period-correct outfit, stable face; validate casting; rig separate layers and pivots",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-E02-S0157",
+    "kind": "environment",
+    "brief": "Chợ phố; Mái bạt, quầy, giỏ, ánh sáng sớm; Full body; palette market; narration: y levantarse con el sol. Y en la oscuridad aparecen los miedos.; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-CAST-C077",
+    "kind": "character_art_rig",
+    "brief": "C077, role Người bán gia vị; full body, 8 views, period-correct outfit, stable face; validate casting; rig separate layers and pivots",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-E02-S0158",
+    "kind": "environment",
+    "brief": "Chợ phố; Mái bạt, quầy, giỏ, ánh sáng sớm; Detail; palette market; narration: El primero, el hambre: una sequía, una helada tardía o; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-CAST-C101",
+    "kind": "character_art_rig",
+    "brief": "C101, role Người bán sách; full body, 8 views, period-correct outfit, stable face; validate casting; rig separate layers and pivots",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-E02-S0159",
+    "kind": "environment",
+    "brief": "Chợ phố; Mái bạt, quầy, giỏ, ánh sáng sớm; Three-quarter; palette market; narration: una plaga pueden arruinar la cosecha. El segundo, la enfermedad.; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-CAST-C149",
+    "kind": "character_art_rig",
+    "brief": "C149, role Người bán bánh; full body, 8 views, period-correct outfit, stable face; validate casting; rig separate layers and pivots",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-E02-S0160",
+    "kind": "environment",
+    "brief": "Chợ phố; Mái bạt, quầy, giỏ, ánh sáng sớm; Over shoulder; palette market; narration: No hay médico en el pueblo; se recurre a remedios caseros,; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-CAST-C085",
+    "kind": "character_art_rig",
+    "brief": "C085, role Người bán bánh; full body, 8 views, period-correct outfit, stable face; validate casting; rig separate layers and pivots",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-E02-S0161",
+    "kind": "environment",
+    "brief": "Chợ phố; Mái bạt, quầy, giỏ, ánh sáng sớm; Medium; palette market; narration: a hierbas y a la oración. Muchos niños no llegan a la edad adulta,; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-CAST-C25",
+    "kind": "character_art_rig",
+    "brief": "C25, role Người bán vải; full body, 8 views, period-correct outfit, stable face; validate casting; rig separate layers and pivots",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-E02-S0162",
+    "kind": "environment",
+    "brief": "Chợ phố; Mái bạt, quầy, giỏ, ánh sáng sớm; Full body; palette market; narration: y una simple infección puede ser mortal. Hay también miedos muy concretos: el fuego,; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-CAST-C109",
+    "kind": "character_art_rig",
+    "brief": "C109, role Người bán gia vị; full body, 8 views, period-correct outfit, stable face; validate casting; rig separate layers and pivots",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-E02-S0163",
+    "kind": "environment",
+    "brief": "Chợ phố; Mái bạt, quầy, giỏ, ánh sáng sớm; Detail; palette market; narration: que en casas de madera y paja se propaga en minutos; los lobos,; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-CAST-C097",
+    "kind": "character_art_rig",
+    "brief": "C097, role Người bán hoa; full body, 8 views, period-correct outfit, stable face; validate casting; rig separate layers and pivots",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-E02-S0164",
+    "kind": "environment",
+    "brief": "Chợ phố; Mái bạt, quầy, giỏ, ánh sáng sớm; Three-quarter; palette winter; narration: que atacan al ganado en invierno; y la guerra. La frontera no está tan lejos.; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-CAST-C117",
+    "kind": "character_art_rig",
+    "brief": "C117, role Người bán bánh; full body, 8 views, period-correct outfit, stable face; validate casting; rig separate layers and pivots",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-E02-S0165",
+    "kind": "environment",
+    "brief": "Chợ phố; Mái bạt, quầy, giỏ, ánh sáng sớm; Over shoulder; palette winter; narration: El rumor de una incursión, o el paso de soldados que necesitan comida,; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-CAST-C069",
+    "kind": "character_art_rig",
+    "brief": "C069, role Người bán sách; full body, 8 views, period-correct outfit, stable face; validate casting; rig separate layers and pivots",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-E02-S0166",
+    "kind": "environment",
+    "brief": "Chợ phố; Mái bạt, quầy, giỏ, ánh sáng sớm; Medium; palette winter; narration: es una amenaza real. Por eso la comunidad importa tanto.; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-CAST-C065",
+    "kind": "character_art_rig",
+    "brief": "C065, role Người bán hoa; full body, 8 views, period-correct outfit, stable face; validate casting; rig separate layers and pivots",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-E02-S0167",
+    "kind": "environment",
+    "brief": "Chợ phố; Mái bạt, quầy, giỏ, ánh sáng sớm; Full body; palette winter; narration: Los vecinos se ayudan en la siega, en la matanza, en un incendio.; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-E02-S0168",
+    "kind": "environment",
+    "brief": "Chợ phố; Mái bạt, quầy, giỏ, ánh sáng sớm; Detail; palette winter; narration: Nadie sobrevive solo. Ochocientos años después, el; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-E02-S0169",
+    "kind": "environment",
+    "brief": "Chợ phố; Mái bạt, quầy, giỏ, ánh sáng sớm; Three-quarter; palette winter; narration: mundo de aquel pueblo parece muy lejano. Pero no ha desaparecido del todo.; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-E02-S0170",
+    "kind": "environment",
+    "brief": "Chợ phố; Mái bạt, quầy, giỏ, ánh sáng sớm; Over shoulder; palette winter; narration: Siguen en pie muchas de aquellas iglesias románicas, en Soria, en Segovia,; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-E02-S0171",
+    "kind": "environment",
+    "brief": "Chợ phố; Mái bạt, quầy, giỏ, ánh sáng sớm; Medium; palette winter; narration: en Palencia o en Burgos. Siguen los campos de cereal de la meseta, la matanza en noviembre,; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-E02-S0172",
+    "kind": "environment",
+    "brief": "Chợ phố; Mái bạt, quầy, giỏ, ánh sáng sớm; Full body; palette winter; narration: las fiestas del patrón, las romerías y el concejo abierto en algunos pueblos pequeños.; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-E02-S0173",
+    "kind": "environment",
+    "brief": "Chợ phố; Mái bạt, quầy, giỏ, ánh sáng sớm; Detail; palette winter; narration: Y muchas de las palabras que usaban —era, trillo, barbecho, maquila,; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-E02-S0174",
+    "kind": "environment",
+    "brief": "Chợ phố; Mái bạt, quầy, giỏ, ánh sáng sớm; Three-quarter; palette winter; narration: pechero— siguen en nuestro idioma. La próxima vez que pases por; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-E02-S0175",
+    "kind": "environment",
+    "brief": "Chợ phố; Mái bạt, quầy, giỏ, ánh sáng sớm; Over shoulder; palette winter; narration: un pueblo de Castilla y veas su iglesia de piedra, piensa en esto: hace ochocientos años,; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-E02-S0176",
+    "kind": "environment",
+    "brief": "Chợ phố; Mái bạt, quầy, giỏ, ánh sáng sớm; Medium; palette dawn; narration: alguien se despertó allí antes del amanecer, sopló las brasas del hogar y empezó; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-E02-S0177",
+    "kind": "environment",
+    "brief": "Chợ phố; Mái bạt, quầy, giỏ, ánh sáng sớm; Full body; palette dawn; narration: un día muy parecido al que acabamos de vivir. Y ahora cuéntanos; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-E02-S0178",
+    "kind": "environment",
+    "brief": "Chợ phố; Mái bạt, quầy, giỏ, ánh sáng sớm; Detail; palette dawn; narration: tú: ¿en tu pueblo, o en el de tus abuelos, se conserva alguna de estas costumbres?; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-E02-S0179",
+    "kind": "environment",
+    "brief": "Chợ phố; Mái bạt, quầy, giỏ, ánh sáng sớm; Three-quarter; palette dawn; narration: Te leemos en los comentarios. Si te ha gustado este viaje, suscríbete a Hispania Cotidiana.; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-E02-S0180",
+    "kind": "environment",
+    "brief": "Chợ phố; Mái bạt, quầy, giỏ, ánh sáng sớm; Over shoulder; palette dawn; narration: En el próximo capítulo de La España medieval descubriremos cómo se celebraba; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "EP007_castilla_1200-E02-S0181",
+    "kind": "environment",
+    "brief": "Chợ phố; Mái bạt, quầy, giỏ, ánh sáng sớm; Medium; palette dawn; narration: la Navidad hace ochocientos años. Nos vemos allí.; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Castilla, año 1200 (plena Edad Media)",
+    "region": "Meseta castellana",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  }
+]

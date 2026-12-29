@@ -1,0 +1,312 @@
+[
+  {
+    "id": "demo02-E02-S0001",
+    "kind": "environment",
+    "brief": "Chợ phố; Mái bạt, quầy, giỏ, ánh sáng sớm; Two shot; palette dawn; narration: Al amanecer, el mercado comienza; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Roma antigua",
+    "region": "Mediterráneo",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "demo02-CAST-C138",
+    "kind": "character_art_rig",
+    "brief": "C138, role Người bán sữa; full body, 8 views, period-correct outfit, stable face; validate casting; rig separate layers and pivots",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Roma antigua",
+    "region": "Mediterráneo",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "demo02-CAST-C140",
+    "kind": "character_art_rig",
+    "brief": "C140, role Thợ làm dép; full body, 8 views, period-correct outfit, stable face; validate casting; rig separate layers and pivots",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Roma antigua",
+    "region": "Mediterráneo",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "demo02-PROP-basket",
+    "kind": "prop",
+    "brief": "basket; era-specific design, alpha, grip socket and occlusion",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Roma antigua",
+    "region": "Mediterráneo",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "demo02-MOTION-offer",
+    "kind": "motion_review",
+    "brief": "offer; confirm exact narrated action, facing and contact; V6 prototype only; create advanced rig if needed",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Roma antigua",
+    "region": "Mediterráneo",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "demo02-E02-S0002",
+    "kind": "environment",
+    "brief": "Chợ phố; Mái bạt, quầy, giỏ, ánh sáng sớm; Medium; palette dawn; narration: a llenarse de vendedores. En; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Roma antigua",
+    "region": "Mediterráneo",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "demo02-CAST-C097",
+    "kind": "character_art_rig",
+    "brief": "C097, role Người bán hoa; full body, 8 views, period-correct outfit, stable face; validate casting; rig separate layers and pivots",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Roma antigua",
+    "region": "Mediterráneo",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "demo02-CAST-C152",
+    "kind": "character_art_rig",
+    "brief": "C152, role Người thợ học việc; full body, 8 views, period-correct outfit, stable face; validate casting; rig separate layers and pivots",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Roma antigua",
+    "region": "Mediterráneo",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "demo02-MOTION-listen",
+    "kind": "motion_review",
+    "brief": "listen; confirm exact narrated action, facing and contact; V6 prototype only; create advanced rig if needed",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Roma antigua",
+    "region": "Mediterráneo",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "demo02-E10-S0003",
+    "kind": "environment",
+    "brief": "Tiệm bánh; Lò nướng, bàn bột, giỏ bánh; Detail; palette hearth; narration: la panadería, el panadero prepara la masa; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Roma antigua",
+    "region": "Mediterráneo",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "demo02-CAST-C03",
+    "kind": "character_art_rig",
+    "brief": "C03, role Thợ bánh; full body, 8 views, period-correct outfit, stable face; validate casting; rig separate layers and pivots",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Roma antigua",
+    "region": "Mediterráneo",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "demo02-PROP-bread",
+    "kind": "prop",
+    "brief": "bread; era-specific design, alpha, grip socket and occlusion",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Roma antigua",
+    "region": "Mediterráneo",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "demo02-MOTION-work",
+    "kind": "motion_review",
+    "brief": "work; confirm exact narrated action, facing and contact; V6 prototype only; create advanced rig if needed",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Roma antigua",
+    "region": "Mediterráneo",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "demo02-E10-S0004",
+    "kind": "environment",
+    "brief": "Tiệm bánh; Lò nướng, bàn bột, giỏ bánh; Three-quarter; palette hearth; narration: y enciende el horno. En el; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Roma antigua",
+    "region": "Mediterráneo",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "demo02-CAST-C126",
+    "kind": "character_art_rig",
+    "brief": "C126, role Thợ bánh; full body, 8 views, period-correct outfit, stable face; validate casting; rig separate layers and pivots",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Roma antigua",
+    "region": "Mediterráneo",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "demo02-E07-S0005",
+    "kind": "environment",
+    "brief": "Xưởng gốm; Kệ bình, bàn xoay, đất sét; Full body; palette workshop; narration: taller, el alfarero moldea la cerámica con paciencia.; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Roma antigua",
+    "region": "Mediterráneo",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "demo02-CAST-C07",
+    "kind": "character_art_rig",
+    "brief": "C07, role Thợ gốm; full body, 8 views, period-correct outfit, stable face; validate casting; rig separate layers and pivots",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Roma antigua",
+    "region": "Mediterráneo",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "demo02-PROP-pot",
+    "kind": "prop",
+    "brief": "pot; era-specific design, alpha, grip socket and occlusion",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Roma antigua",
+    "region": "Mediterráneo",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "demo02-E04-S0006",
+    "kind": "environment",
+    "brief": "Bếp bình dân; Lò, nồi, đồ gốm, ánh lửa; Establishing interior; palette hearth; narration: Una familia vuelve a casa y prepara la comida en la cocina.; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Roma antigua",
+    "region": "Mediterráneo",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "demo02-CAST-C43",
+    "kind": "character_art_rig",
+    "brief": "C43, role Người nội trợ; full body, 8 views, period-correct outfit, stable face; validate casting; rig separate layers and pivots",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Roma antigua",
+    "region": "Mediterráneo",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "demo02-ROLE-9018a02a",
+    "kind": "new_role",
+    "brief": "Người nội trợ; design and validate distinct identity",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Roma antigua",
+    "region": "Mediterráneo",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "demo02-E15-S0007",
+    "kind": "environment",
+    "brief": "Cảng; Kho, bến, kiện hàng; Extreme wide; palette harbor; narration: En el puerto, los trabajadores cargan los sacos junto al barco.; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Roma antigua",
+    "region": "Mediterráneo",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "demo02-CAST-C22",
+    "kind": "character_art_rig",
+    "brief": "C22, role Người gánh nước; full body, 8 views, period-correct outfit, stable face; validate casting; rig separate layers and pivots",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Roma antigua",
+    "region": "Mediterráneo",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "demo02-CAST-C44",
+    "kind": "character_art_rig",
+    "brief": "C44, role Người bán dầu II; full body, 8 views, period-correct outfit, stable face; validate casting; rig separate layers and pivots",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Roma antigua",
+    "region": "Mediterráneo",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "demo02-ROLE-bcff5797",
+    "kind": "new_role",
+    "brief": "Người khuân vác; design and validate distinct identity",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Roma antigua",
+    "region": "Mediterráneo",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "demo02-PROP-sack",
+    "kind": "prop",
+    "brief": "sack; era-specific design, alpha, grip socket and occlusion",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Roma antigua",
+    "region": "Mediterráneo",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "demo02-VEHICLE-15",
+    "kind": "vehicle",
+    "brief": "Period-appropriate vessel, rig hull/sail/water only if required by narration",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Roma antigua",
+    "region": "Mediterráneo",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "demo02-MOTION-heavy_carry",
+    "kind": "motion_review",
+    "brief": "heavy_carry; confirm exact narrated action, facing and contact; V6 prototype only; create advanced rig if needed",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Roma antigua",
+    "region": "Mediterráneo",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "demo02-E03-S0008",
+    "kind": "environment",
+    "brief": "Hẻm dân cư; Tường gạch, nhà nhiều tầng, bóng dài; Profile; palette night; narration: Al caer la noche, la gente camina por la calle hacia sus hogares.; clean plate, historically validate, separate foreground",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Roma antigua",
+    "region": "Mediterráneo",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "demo02-CAST-C14",
+    "kind": "character_art_rig",
+    "brief": "C14, role Khách đi đường; full body, 8 views, period-correct outfit, stable face; validate casting; rig separate layers and pivots",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Roma antigua",
+    "region": "Mediterráneo",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  },
+  {
+    "id": "demo02-MOTION-walk",
+    "kind": "motion_review",
+    "brief": "walk; confirm exact narrated action, facing and contact; V6 prototype only; create advanced rig if needed",
+    "status": "DESIGN_REQUEST_NOT_RENDERED",
+    "era": "Roma antigua",
+    "region": "Mediterráneo",
+    "style": "V6_STYLE_LOCK",
+    "approval_required": true
+  }
+]

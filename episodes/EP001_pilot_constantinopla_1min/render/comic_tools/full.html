@@ -1,0 +1,169 @@
+<!doctype html><html><head><meta charset="utf-8"><style>html,body{margin:0;background:#000;overflow:hidden}canvas{display:block}</style></head>
+<body><canvas id="c" width="1920" height="1080"></canvas>
+<script>const cv = document.getElementById('c'), g = cv.getContext('2d'); const W = 1920, H = 1080;</script>
+<script src="rig.js"></script><script src="timings.js"></script><script src="mouth_full.js"></script>
+<script>
+// EP001 full comic edit — code-drawn puppets + existing AI backgrounds/props. render(t) with t in seconds (0..64).
+const EP = 'file:///D:/claude/episodes/EP001_pilot_constantinopla_1min/';
+const SRC = { city: 'batch_01/011.jpg', wall: 'batch_01/008.jpg', tent: 'batch_01/010.jpg', hill: 'batch_01/009.jpg', fall: 'batch_02/013.jpg',
+  mapA0: 'render/maps/A0_base.png', mapB0: 'render/maps/B0_route.png', chain: 'batch_01/012.png', fusta: 'batch_01/013.png', slip: 'batch_01/014.png', oxen: 'batch_01/015.png' };
+const I = {}; let ready = false;
+Promise.all(Object.entries(SRC).map(([k, p]) => new Promise((res, rej) => { const im = new Image(); im.onload = () => { I[k] = im; res(); }; im.onerror = () => rej(p); im.src = EP + p; })))
+  .then(() => document.fonts.load('900 100px "Segoe UI Black"')).then(() => ready = true);
+
+// ---------- helpers ----------
+const cl = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x)); const P = (t, a, b) => cl((t - a) / (b - a));
+const back = x => { const c1 = 1.9, c3 = c1 + 1; return 1 + c3 * Math.pow(x - 1, 3) + c1 * Math.pow(x - 1, 2); };
+const outC = x => 1 - Math.pow(1 - x, 3); const io = x => x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2; const lerp = (a, b, k) => a + (b - a) * k;
+const rnd = s => { const x = Math.sin(s * 127.1) * 43758.5453; return x - Math.floor(x); };
+function shake(t, t0, d, amp) { const k = P(t, t0, t0 + d); if (k <= 0 || k >= 1) return [0, 0]; const a = amp * (1 - k); return [a * Math.sin(t * 97), a * Math.cos(t * 83)]; }
+function img(name, x, y, w, o = {}) { const im = I[name]; const [sx, sy, sw, sh] = o.crop || [0, 0, im.width, im.height]; const h = w * sh / sw; const [ax, ay] = o.anchor || [0.5, 1];
+  g.save(); g.globalAlpha = o.alpha ?? 1; g.translate(x, y); g.rotate(o.rot || 0); g.scale(o.flip ? -1 : 1, 1); g.drawImage(im, sx, sy, sw, sh, -ax * w, -ay * h, w, h); g.restore(); }
+function bg(name, z = 1, fx = 0.5, fy = 0.5, filter) { const im = I[name]; const s = Math.max(W / im.width, H / im.height) * z; const w = im.width * s, h = im.height * s; g.save(); if (filter) g.filter = filter; g.drawImage(im, (W - w) * fx, (H - h) * fy, w, h); g.restore(); }
+function zoomAt(z, cx, cy) { g.translate(cx, cy); g.scale(z, z); g.translate(-cx, -cy); }
+function sunburst(cx, cy, t, c1, c2, n = 18) { g.save(); g.fillStyle = c1; g.fillRect(0, 0, W, H); g.translate(cx, cy); g.rotate(t * 0.35); g.fillStyle = c2; for (let i = 0; i < n; i++) { g.beginPath(); g.moveTo(0, 0); const a = i * 2 * Math.PI / n; g.arc(0, 0, 2600, a, a + Math.PI / n); g.closePath(); g.fill(); } g.restore(); }
+function word(txt, x, y, size, t, t0, o = {}) { if (t < t0) return; const f = o.from ?? 2.4; const k = P(t, t0, t0 + 0.28); const s = f + (1 - f) * back(k);
+  g.save(); g.translate(x, y); g.rotate(o.rot ?? -0.06); g.scale(s, s); g.font = `900 ${size}px "Segoe UI Black", Impact, sans-serif`; g.textAlign = 'center'; g.textBaseline = 'middle'; g.lineJoin = 'round';
+  g.lineWidth = size * 0.2; g.strokeStyle = '#1a1414'; g.strokeText(txt, 0, 0); g.fillStyle = o.color || '#FFD23F'; g.fillText(txt, 0, 0); g.restore(); }
+function tag(txt, x, y, t, t0, size = 46) { if (t < t0) return; const s = back(P(t, t0, t0 + 0.25)); g.save(); g.translate(x, y); g.scale(s, s); g.font = `800 ${size}px "Segoe UI", sans-serif`; const w = g.measureText(txt).width + 50, h = size * 1.6;
+  g.fillStyle = '#292827'; rr(-w / 2, -h / 2, w, h, 14); g.fill(); g.strokeStyle = '#F1E5CE'; g.lineWidth = 4; g.stroke(); g.fillStyle = '#F1E5CE'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText(txt, 0, 2); g.restore(); }
+function rr(x, y, w, h, r) { g.beginPath(); g.roundRect(x, y, w, h, r); }
+function star(x, y, r, a, col = '#FFF6C8') { g.save(); g.translate(x, y); g.rotate(a); g.beginPath(); for (let i = 0; i < 10; i++) { const q = i % 2 ? r * 0.42 : r; const an = i * Math.PI / 5 - Math.PI / 2; g.lineTo(Math.cos(an) * q, Math.sin(an) * q); } g.closePath(); g.fillStyle = col; g.fill(); g.strokeStyle = '#292827'; g.lineWidth = 4; g.stroke(); g.restore(); }
+function sparkles(t, t0, cx, cy, spread, n = 8) { for (let i = 0; i < n; i++) { const k = P(t, t0 + i * 0.05, t0 + i * 0.05 + 0.6); if (k <= 0 || k >= 1) continue; const a = rnd(i + 3) * 6.28, d = spread * outC(k); star(cx + Math.cos(a) * d, cy + Math.sin(a) * d, 26 * Math.sin(Math.PI * k), k * 3); } }
+function dust(t, t0, x, y, n = 8, sz = 60) { const k = P(t, t0, t0 + 0.7); if (k <= 0 || k >= 1) return; for (let i = 0; i < n; i++) { const a = Math.PI + rnd(i) * Math.PI, d = (80 + rnd(i + 9) * 120) * outC(k); g.fillStyle = `rgba(222,200,160,${0.85 * (1 - k)})`; g.beginPath(); g.arc(x + Math.cos(a) * d, y + Math.sin(a) * d * 0.5, sz * (0.5 + k), 0, 7); g.fill(); } }
+function puff(t, t0, x, y, col = '235,235,235', sz = 50) { const k = P(t, t0, t0 + 1.1); if (k <= 0 || k >= 1) return; for (let i = 0; i < 5; i++) { g.fillStyle = `rgba(${col},${0.9 * (1 - k)})`; g.beginPath(); g.arc(x + (rnd(i) - 0.5) * 60 * (1 + k), y - 80 * k - rnd(i + 4) * 40 * k, sz * (0.6 + k) * (0.7 + rnd(i + 2) * 0.5), 0, 7); g.fill(); } }
+function speedLines(t, cx, cy, al) { g.save(); g.strokeStyle = `rgba(255,255,255,${al})`; for (let i = 0; i < 40; i++) { const a = rnd(i) * 6.28 + Math.floor(t * 12) * 0.3; const r1 = 520 + rnd(i + 1) * 200; g.lineWidth = 3 + rnd(i + 2) * 8; g.beginPath(); g.moveTo(cx + Math.cos(a) * r1, cy + Math.sin(a) * r1); g.lineTo(cx + Math.cos(a) * 1600, cy + Math.sin(a) * 1600); g.stroke(); } g.restore(); }
+function vignette(col) { const gr = g.createRadialGradient(W / 2, H / 2, 400, W / 2, H / 2, 1150); gr.addColorStop(0, 'rgba(0,0,0,0)'); gr.addColorStop(1, col); g.fillStyle = gr; g.fillRect(0, 0, W, H); }
+function sky(c1 = '#9FC6DA') { g.fillStyle = c1; g.fillRect(0, 0, W, H); }
+function water(t, y0) { g.fillStyle = '#41637A'; g.fillRect(0, y0, W, H - y0); g.strokeStyle = '#8FB4C8'; g.lineWidth = 6; for (let r = 0; r < 4; r++) { g.beginPath(); for (let x = 0; x <= W; x += 20) { const y = y0 + 40 + r * 70 + 10 * Math.sin(x / 70 + t * 4 + r); x ? g.lineTo(x, y) : g.moveTo(x, y); } g.stroke(); } }
+function boatIcon(x, y, s) { g.save(); g.translate(x, y); g.scale(s, s); g.fillStyle = '#A23D35'; g.strokeStyle = '#292827'; g.lineWidth = 4; g.beginPath(); g.moveTo(-30, -9); g.lineTo(30, -9); g.lineTo(18, 9); g.lineTo(-18, 9); g.closePath(); g.fill(); g.stroke(); g.restore(); }
+function note(x, y, t, t0) { const k = ((t - t0) % 1.2) / 1.2; if (t < t0) return; g.save(); g.globalAlpha = 1 - k; g.font = '900 70px "Segoe UI Symbol", "Segoe UI"'; g.fillStyle = '#fff'; g.strokeStyle = '#292827'; g.lineWidth = 6; g.strokeText('♪', x + 30 * Math.sin(k * 6), y - 120 * k); g.fillText('♪', x + 30 * Math.sin(k * 6), y - 120 * k); g.restore(); }
+function vwall(t, y0, pan = 0) { // vector sea wall (front view): sea behind, crenellated wall at bottom
+  sky('#A9CFE0'); g.fillStyle = '#41637A'; g.fillRect(0, y0 - 240, W, 240); g.strokeStyle = '#8FB4C8'; g.lineWidth = 5; for (let r = 0; r < 3; r++) { g.beginPath(); for (let x = 0; x <= W; x += 20) { const y = y0 - 200 + r * 60 + 7 * Math.sin(x / 60 + t * 3 + r); x ? g.lineTo(x, y) : g.moveTo(x, y); } g.stroke(); }
+  g.fillStyle = '#D9C7A3'; g.strokeStyle = '#292827'; g.lineWidth = 6; g.beginPath(); g.rect(-10, y0, W + 20, H - y0 + 10); g.fill(); g.stroke();
+  for (let x = -((pan % 160) + 160); x < W + 160; x += 160) { g.beginPath(); g.rect(x, y0 - 70, 90, 72); g.fill(); g.stroke(); }
+  g.strokeStyle = '#B9A47D'; g.lineWidth = 4; for (let r = 0; r < 4; r++) for (let x = -((pan % 120) + 120) + (r % 2) * 60; x < W + 120; x += 120) { g.strokeRect(x, y0 + 20 + r * 60, 120, 60); }
+}
+// captions
+const LINES = ['Abril de 1453.', 'Los defensores de Constantinopla miran su puerto…', '…y lo ven lleno de barcos otomanos.', '¿Cómo llegaron hasta allí?', 'Constantinopla, la capital del Imperio bizantino, llevaba más de dos semanas sitiada.', 'Una cadena enorme cerraba la entrada del Cuerno de Oro, el puerto de la ciudad.', 'La flota del joven sultán Mehmed II no podía pasar.', 'Entonces Mehmed tomó una decisión increíble:', 'si no podían cruzar por agua… cruzarían por tierra.', 'Sus hombres construyeron un camino de madera engrasada sobre la colina de Pera.', 'Bueyes y hombres arrastraron barcos ligeros desde el Bósforo.', 'Hacia el 22 de abril, unas setenta naves flotaban ya detrás de la cadena.', 'Para Constantino XI, el último emperador bizantino, fue un golpe terrible:', 'ahora debía vigilar también las murallas del puerto… con muy pocos hombres.', 'Cinco semanas después, el 29 de mayo, Constantinopla cayó.', '¿Quieres la historia completa del asedio? Suscríbete a The Unfolded Centuries.'];
+function captions(t) { const S = TM.scenes; const i = S.findIndex(s => t >= s.voStart && t < Math.min(s.voStart + s.voDur + 0.1, s.end)); if (i < 0) return;
+  g.save(); g.font = '700 46px "Segoe UI", sans-serif'; g.textAlign = 'center'; g.lineJoin = 'round'; const lines = []; let cur = '';
+  for (const w of LINES[i].split(' ')) { const tr = cur ? cur + ' ' + w : w; if (g.measureText(tr).width > 1500 && cur) { lines.push(cur); cur = w; } else cur = tr; } lines.push(cur);
+  lines.forEach((ln, k) => { const y = H - 64 - (lines.length - 1 - k) * 58; g.lineWidth = 11; g.strokeStyle = '#141010'; g.strokeText(ln, W / 2, y); g.fillStyle = '#fff'; g.fillText(ln, W / 2, y); }); g.restore(); }
+const mouthAt = T => MOUTH[Math.min(MOUTH.length - 1, Math.round(T * 25))] || 0;
+const blinkAt = (t, off = 0) => { const k = (t + off) % 2.7; return k < 0.12 ? 0.1 : 1; };
+
+// Golden Horn boat slots
+const NORTH = [[0, 290], [200, 300], [420, 330], [820, 440], [980, 470], [1140, 430]], SOUTH = [[0, 420], [260, 400], [520, 450], [760, 520], [960, 560], [1120, 600]];
+const lerpY = (pts, x) => { for (let i = 1; i < pts.length; i++) if (x <= pts[i][0]) { const [x0, y0] = pts[i - 1], [x1, y1] = pts[i]; return y0 + (y1 - y0) * (x - x0) / (x1 - x0); } return pts[pts.length - 1][1]; };
+const SLOTS = []; for (let i = 0; i < 28; i++) { const x = 50 + (i % 14) * 75 + (i >= 14 ? 37 : 0); const yt = lerpY(NORTH, x) + 26, yb = lerpY(SOUTH, x) - 16; if (yb - yt < 20) continue; const y = i < 14 ? yt + (yb - yt) * 0.3 : yt + (yb - yt) * 0.78; if (x > 450 && x < 760 && y < 430) continue; SLOTS.push([x, y]); }
+SLOTS.sort((a, b) => b[0] - a[0]);
+
+const D = n => RIG.draw.bind(null, n);
+// ---------- scenes (lt = local time, d = duration, T = global time) ----------
+const SC = {
+  S001(lt, d, T) { bg('city', 1.02 + 0.05 * lt / d, 0.5, 0.6); vignette('rgba(0,0,0,0.3)');
+    word('ABRIL DE 1453', W / 2, 330, 150, lt, 0.3, { rot: -0.04 }); },
+  S002(lt, d, T) { bg('wall', 1.08, 0.5, 0.5, 'blur(3px) brightness(0.9)');
+    RIG.draw('defender', { x: 760 + 1200 * (1 - back(P(lt, 0, 0.4))), y: H + 330, s: 1.15, t: T, pose: RIG.poseAt([[0, 'spear']], lt), st: { smile: 0.8, look: [1, 0], blink: blinkAt(T), eyeOpen: 0.75, headRot: Math.sin(T * 2) * 0.04 } });
+    note(1150, 330, lt, 0.5); note(1250, 380, lt, 0.9); tag('Defensores bizantinos', 1450, 140, lt, 0.3); },
+  S003(lt, d, T) { const sh = shake(lt, 1.35, 0.4, 16); g.translate(...sh); sky(); water(T, 600);
+    [[300, 0.15, 520], [800, 0.35, 600], [1300, 0.55, 560], [1700, 0.75, 480], [550, 0.95, 380]].forEach(([x, t0, w], i) => { if (lt < t0) return; const k = back(P(lt, t0, t0 + 0.25)); img('fusta', x, 760 + 10 * Math.sin(T * 4 + i), w * k, { crop: [0, 0, 1150, 1050], anchor: [0.5, 0.88], flip: i % 2 === 1 }); });
+    if (lt > 1.25) { const k = back(P(lt, 1.25, 1.45)); RIG.draw('defender', { x: 330, y: H + 520 + (1 - k) * 500, s: 1.25, t: T, pose: RIG.poseAt([[0, 'cheeks']], 0), st: { shock: 1, mouth: 0.5, look: [0.6, 0] } }); word('¡¿EH?!', 760, 240, 140, lt, 1.4, { color: '#FF6B4A', rot: 0.08 }); } },
+  S004(lt, d, T) { sunburst(W / 2, 600, T, '#5B4B8A', '#6E5DA0'); for (let i = 0; i < 6; i++) { const a = T * 0.8 + i * 1.05; word('?', W / 2 + Math.cos(a) * 620, 480 + Math.sin(a) * 300, 110, lt, 0.1 + i * 0.12, { color: '#fff', rot: Math.sin(a) * 0.3, from: 0.2 }); }
+    RIG.draw('defender', { x: W / 2, y: H + 380, s: 1.2, t: T, pose: RIG.poseAt([[0, 'headScratch']], 0), st: { look: [-0.4, -0.9], brow: 0.8, smile: -0.4, blink: blinkAt(T) , headRot: Math.sin(T * 5) * 0.05 } });
+    word('¿CÓMO?', W / 2, 200, 150, lt, 0.25); },
+  S005(lt, d, T) { g.save(); zoomAt(1 + 0.35 * outC(P(lt, 0, 1.5)), 460, 640); g.drawImage(I.mapA0, 0, 0, W, H);
+    const pulse = (T * 2) % 1; g.strokeStyle = `rgba(216,50,43,${1 - pulse})`; g.lineWidth = 6; g.beginPath(); g.arc(560, 600, 30 + pulse * 60, 0, 7); g.stroke(); g.fillStyle = '#D8322B'; g.beginPath(); g.arc(560, 600, 18, 0, 7); g.fill();
+    [2.2, 2.9, 3.5, 4.1, 4.7].forEach((t0, i) => { puff(lt, t0, 70 + rnd(i) * 30, 470 + i * 80, '90,80,70', 34); });
+    g.restore(); tag('Imperio bizantino', 420, 130, lt, 0.7);
+    if (lt > 2.2) { const days = Math.min(15, 1 + Math.floor(14 * P(lt, 2.4, 4.4))); const k = back(P(lt, 2.2, 2.45));
+      g.save(); g.translate(1560, 300); g.scale(k, k); g.rotate(0.05); g.fillStyle = '#F1E5CE'; g.strokeStyle = '#292827'; g.lineWidth = 8; rr(-170, -170, 340, 360, 22); g.fill(); g.stroke(); g.fillStyle = '#A23D35'; rr(-170, -170, 340, 90, 22); g.fill(); g.stroke();
+      g.fillStyle = '#F1E5CE'; g.font = '900 52px "Segoe UI Black"'; g.textAlign = 'center'; g.fillText('ASEDIO', 0, -108); g.fillStyle = '#292827'; g.font = '900 150px "Segoe UI Black"'; g.fillText((days >= 15 ? '+' : '') + Math.min(days, 14), 0, 80); g.font = '800 48px "Segoe UI"'; g.fillText('DÍAS', 0, 150); g.restore(); } },
+  S006(lt, d, T) { if (lt < 2.0) { const sh = shake(lt, 0.75, 0.4, 14); g.translate(...sh); sky(); water(T, 640); const k = outC(P(lt, 0, 0.7));
+      img('chain', 2900 - 1960 * k, 700 + Math.sin(T * 3) * 6, 2000, { crop: [0, 300, 2048, 500], anchor: [0.5, 0.5] }); word('¡ENORME!', W / 2, 300, 160, lt, 0.75, { color: '#FF6B4A' }); return; }
+    const l2 = lt - 2.0; g.save(); zoomAt(1 + 0.4 * outC(P(l2, 0, 1)), 1000, 500); g.drawImage(I.mapA0, 0, 0, W, H);
+    const k = P(l2, 0.4, 1.4); if (k > 0) { g.strokeStyle = '#A23D35'; g.lineWidth = 12; g.setLineDash([22, 10]); g.beginPath(); g.moveTo(1120, 600); g.lineTo(1120 - 10 * k, 600 - 160 * k); g.stroke(); g.setLineDash([]); }
+    g.restore(); if (l2 > 0.5) tag('Cuerno de Oro', 560, 150, l2, 0.5); if (l2 > 1.4) tag('La cadena', 1500, 150, l2, 1.4); },
+  S007(lt, d, T) { bg('tent', 1.05, 0.5, 0.5, 'blur(3px) brightness(0.75)'); const sh = lt > 1.4 ? shake(lt, 1.4, 1.2, 8) : [0, 0]; g.translate(...sh);
+    RIG.draw('mehmed', { x: W / 2 + 1300 * (1 - back(P(lt, 0, 0.4))), y: H + 200, s: 1.0, t: T, pose: RIG.poseAt([[0, 'hips'], [1.3, 'fists']], lt), st: { angry: lt > 1.3 ? 1 : 0.4, smile: -0.6, blink: blinkAt(T), look: [0.2, 0] } });
+    if (lt > 1.4) for (let i = 0; i < 3; i++) puff(lt, 1.4 + i * 0.4, W / 2 + (i - 1) * 90, 170, '245,245,245', 40);
+    tag('Mehmed II · 21 años', 360, 140, lt, 0.35); word('¡GRRR!', 1480, 300, 140, lt, 1.5, { color: '#FF6B4A' }); },
+  S008(lt, d, T) { // chin -> idea
+    if (lt < 1.92) bg('tent', 1.06, 0.5, 0.5, 'blur(3px) brightness(0.8)'); else { const sh = shake(lt, 1.92, 0.35, 12); g.translate(...sh); sunburst(W / 2, 560, T, '#E9A23B', '#F4C35A'); }
+    const idea = lt > 1.92; RIG.draw('mehmed', { x: W / 2, y: H + 210 + (idea && lt < 2.27 ? -40 * Math.sin(Math.PI * P(lt, 1.92, 2.27)) : 0), s: 1.0 * (idea ? 1.06 : 1), t: T,
+      pose: RIG.poseAt([[0, 'hips'], [0.3, 'chin'], [1.85, 'chin'], [1.95, 'idea']], lt), st: { look: idea ? [0.3, 0] : [0.5, -0.9], brow: idea ? 1.1 : 0, smug: idea ? 0 : 0.6, eyeOpen: idea ? 1.15 : 0.8, sparkle: idea, smile: idea ? 0.9 : 0.5, blink: blinkAt(T), headRot: idea ? 0 : 0.1 } });
+    if (!idea && lt > 0.7) word('?', 1300, 260, 150, lt, 0.75, { color: '#fff', rot: 0.15 });
+    if (idea) { sparkles(lt, 1.92, W / 2 + 280, 200, 260, 9); word('¡DING!', 1470, 260, 120, lt, 1.97, { rot: 0.12 }); } },
+  S009(lt, d, T) { const hit = 1.0, cut = 1.9;
+    if (lt < cut) { const sh = shake(lt, hit, 0.4, 22); g.translate(...sh); sky(); water(T, 640); let bx = lt < hit ? -500 + 1300 * Math.pow(P(lt, 0, hit), 1.6) : 800 - 260 * outC(P(lt, hit, hit + 0.6));
+      const tilt = lt > hit ? Math.sin((lt - hit) * 18) * 0.12 * (1 - P(lt, hit, hit + 1)) : Math.sin(T * 6) * 0.02;
+      img('fusta', bx, 760 + Math.sin(T * 5) * 6, 760, { crop: [0, 0, 1150, 1050], anchor: [0.5, 0.88], rot: tilt }); img('chain', 1660, 700 + Math.sin(T * 3) * 5, 900, { crop: [0, 300, 2048, 500], anchor: [0.5, 0.5] });
+      word('¡CLANK!', 1350, 360, 140, lt, hit, { color: '#FF6B4A', rot: -0.1 }); if (lt > hit + 0.4) word('?', bx + 60, 330, 150, lt, hit + 0.4, { color: '#fff', rot: 0.2 }); return; }
+    const l = lt - cut; const sh = shake(l, 0.3, 0.45, 20); g.translate(...sh); sunburst(1250, 620, T, '#B8332B', '#D9503F'); speedLines(T, 1250, 620, 0.25);
+    RIG.draw('mehmed', { x: lerp(-300, 560, back(P(l, 0, 0.3))), y: H + 370, s: 1.16, rot: 0.07 * back(P(l, 0.05, 0.3)), t: T, pose: RIG.poseAt([[0, 'shrug'], [0.12, 'point']], l),
+      st: { mouth: cl(mouthAt(T) * 0.8), smile: 1, smug: 1, sparkle: 1, brow: 0.3, look: [1, -0.2], plume: -0.25, headRot: -0.08 + 0.03 * Math.sin(T * 9) } });
+    word('¿¡POR TIERRA!?', 1290, 430, 150, l, 0.3, { rot: -0.07 }); },
+  S010(lt, d, T) { const gz = 2.05; let z = 1; if (lt > gz) z = 1 + 0.25 * outC(P(lt, gz, gz + 0.4)); g.save(); zoomAt(z, 1000, 760); bg('hill', 1.06, 0.5, 0.6);
+    const steps = [0.3, 0.8, 1.3]; const n = steps.filter(s => lt >= s).length;
+    if (n) { g.save(); g.beginPath(); g.rect(380, 0, 1300 * n / 3 + 60, H); g.clip(); img('slip', 1030, 900 - (1 - back(P(lt, steps[n - 1], steps[n - 1] + 0.2))) * 40, 1300, { anchor: [0.5, 0.75] }); g.restore(); }
+    steps.forEach((s, i) => dust(lt, s, 520 + i * 430, 900 - i * 90, 7, 45));
+    const hamPose = off => { const ph = ((lt + off) % 0.5) / 0.5; return ph < 0.6 ? 'hammerUp' : 'hammerDown'; };
+    RIG.draw('worker', { x: 300, y: 1080, s: 0.55, t: T, pose: RIG.poseAt([[0, hamPose(0)]], 0), st: { grit: 1, look: [1, 0.3], blink: blinkAt(T, 0.7) } });
+    RIG.draw('worker', { x: 1720, y: 900, s: 0.5, t: T, flip: true, phase: 1, pose: RIG.poseAt([[0, hamPose(0.25)]], 0), st: { grit: 1, look: [1, 0.3], blink: blinkAt(T, 1.4) } });
+    const k = P(lt, gz + 0.1, gz + 0.8); if (k > 0 && k < 1) { g.save(); g.globalCompositeOperation = 'lighter'; const x = 300 + 1500 * k; const gr = g.createLinearGradient(x - 120, 0, x + 120, 0); gr.addColorStop(0, 'rgba(255,240,180,0)'); gr.addColorStop(0.5, 'rgba(255,240,180,0.55)'); gr.addColorStop(1, 'rgba(255,240,180,0)'); g.fillStyle = gr; g.fillRect(x - 120, 520, 240, 420); g.restore(); }
+    sparkles(lt, gz + 0.1, 900, 720, 300, 8); g.restore();
+    tag('Colina de Pera', 330, 140, lt, 0.1); word('¡GRASA!', 1450, 300, 130, lt, gz + 0.05, { rot: 0.08 }); },
+  S011(lt, d, T) { const cu = 2.45;
+    if (lt < cu) { bg('hill', 1.18, 0.15 + 0.12 * P(lt, 0, cu), 0.65); const bob = Math.abs(Math.sin(T * 2.6 * Math.PI)) * -12; const drift = lt * 18;
+      g.strokeStyle = '#B98B4E'; g.lineWidth = 12; g.beginPath(); g.moveTo(560 - drift, 700 + bob); g.quadraticCurveTo(900, 640, 1300 - drift, 700); g.stroke();
+      img('oxen', 420 - drift, 900 + bob, 760, { crop: [0, 100, 2048, 950], anchor: [0.5, 1], rot: -0.08 });
+      img('fusta', 1480 - drift, 870 + Math.sin(T * 9) * 4, 820, { crop: [0, 0, 1150, 1050], anchor: [0.5, 0.88], flip: true, rot: -0.1 });
+      [[860, 0], [1080, 0.5]].forEach(([x, ph]) => RIG.draw('worker', { x: x - drift, y: 1050 + bob, s: 0.5, t: T, flip: true, rot: 0.18, phase: ph, pose: RIG.poseAt([[0, 'pull']], 0), st: { squeeze: 1, grit: 1, sweat: 1, legs: RIG.walkLegs(T + ph, 1.6, 60) } }));
+      word('¡TIREN!', 1250, 230, 130, lt, 0.95, { rot: -0.08 }); vignette('rgba(0,0,0,0.25)'); return; }
+    const l = lt - cu; sunburst(W / 2, 700, T, '#6E8F4E', '#7FA35B'); speedLines(T, W / 2, 700, 0.35); const sh = shake(l, 0, 1.4, 10); g.translate(sh[0], sh[1] + Math.sin(T * 40) * 3);
+    RIG.draw('worker', { x: W / 2, y: H + 760, s: 1.6 * (0.85 + 0.15 * back(P(l, 0, 0.25))), t: T, flip: true, rot: 0.1, pose: RIG.poseAt([[0, 'pull']], 0), st: { squeeze: 1, grit: 1, sweat: 1 } });
+    word('¡UFFF!', 1500, 230, 120, l, 0.15, { color: '#fff', rot: 0.1 }); },
+  S012(lt, d, T) { const rc = 3.6;
+    if (lt < rc) { g.save(); zoomAt(1 + 0.25 * outC(P(lt, 0, 1.4)), 620, 470); g.drawImage(I.mapB0, 0, 0, W, H);
+      const pulse = (T * 2) % 1; g.strokeStyle = `rgba(216,50,43,${1 - pulse})`; g.lineWidth = 6; g.beginPath(); g.arc(560, 600, 30 + pulse * 60, 0, 7); g.stroke(); g.fillStyle = '#D8322B'; g.beginPath(); g.arc(560, 600, 18, 0, 7); g.fill();
+      const t0 = 1.5, t1 = 3.2; SLOTS.forEach((s, i) => { const ti = t0 + (t1 - t0) * i / (SLOTS.length - 1); if (lt >= ti) boatIcon(s[0], s[1], 1.15 * back(P(lt, ti, ti + 0.18))); }); g.restore();
+      tag('c. 22 de abril de 1453', 360, 110, lt, 0.1);
+      if (lt >= t0) { const fin = lt >= t1; word(fin ? '¡~70 NAVES!' : String(Math.max(1, Math.round(70 * P(lt, t0, t1)))), 1500, 200, fin ? 120 : 150, lt, fin ? t1 : t0, { color: fin ? '#FFD23F' : '#fff', rot: 0.06, from: fin ? 2.2 : 1 }); } return; }
+    const l = lt - rc; const sh = shake(l, 0, 0.6, 26); g.translate(...sh); vwall(T, 760); speedLines(T, W / 2, 520, 0.4);
+    RIG.draw('defender', { x: W / 2, y: H + 620, s: 1.55 * (0.85 + 0.15 * back(P(l, 0, 0.18))), t: T, pose: RIG.poseAt([[0, 'cheeks']], 0), st: { shock: 1, mouth: 0.6, sweat: 1 } });
+    g.setTransform(1, 0, 0, 1, 0, 0); vignette('rgba(160,0,0,0.45)'); word('¡¿QUÉ?!', 1530, 250, 150, l, 0.05, { color: '#FF6B4A', rot: 0.1 }); },
+  S013(lt, d, T) { const hit = 3.55; const sh = shake(lt, hit, 0.6, 24); g.translate(...sh); vwall(T, 820, T * 10);
+    const hitK = lt > hit ? 1 : 0;
+    RIG.draw('const', { x: W / 2, y: H + 400, s: 1.18, rot: hitK ? -0.06 * Math.sin(Math.PI * P(lt, hit, hit + 0.8)) : 0, t: T, pose: RIG.poseAt([[0, 'hold'], [hit, 'cheeks']], lt),
+      st: { brow: hitK ? 0.9 : 0.2, smile: hitK ? -0.8 : -0.2, shock: hitK, mouth: hitK ? 0.5 : 0, blink: blinkAt(T), look: [0.2, 0], crownTilt: hitK ? 0.25 * back(P(lt, hit, hit + 0.3)) : 0, headRot: hitK ? 0.06 : 0 } });
+    if (hitK) { for (let i = 0; i < 3; i++) { const a = T * 4 + i * 2.1; star(W / 2 + Math.cos(a) * 200, 160 + Math.sin(a) * 50, 26, a); } word('¡PUM!', 1480, 300, 170, lt, hit, { color: '#FF6B4A', rot: -0.1 }); }
+    tag('Constantino XI', 330, 140, lt, 0.3); if (lt > 1.2) tag('último emperador bizantino', 470, 230, lt, 1.2, 36); },
+  S014(lt, d, T) { const wide = 2.4;
+    if (lt < wide) { vwall(T, 820); const look = lt < 0.8 ? [-1, 0] : lt < 1.6 ? [1, 0] : [-1, 0];
+      RIG.draw('const', { x: W / 2, y: H + 400, s: 1.18, t: T, pose: RIG.poseAt([[0, 'hold'], [1.5, 'headScratch']], lt), st: { look, brow: 0.6, smile: -0.5, blink: blinkAt(T), headRot: look[0] * 0.05 } });
+      word('¿?', 1450, 280, 130, lt, 1.6, { color: '#fff' }); return; }
+    const l = lt - wide; vwall(T, 640, l * 140); [[260, 0], [1010, 1], [1700, 2]].forEach(([x, i]) => RIG.draw('defender', { x: x - l * 140 + 200, y: 660, s: 0.32, t: T, phase: i, pose: RIG.poseAt([[0, i === 1 ? 'wave' : 'spear']], 0), st: { look: [i === 1 ? 1 : 0, 0], smile: i === 1 ? 0.9 : 0, blink: blinkAt(T, i) } }));
+    word('¡MUY POCOS!', W / 2, 260, 130, l, 0.6, { color: '#fff', rot: -0.05 }); tag('Murallas del puerto', 360, 120, l, 0.1); },
+  S015(lt, d, T) { bg('fall', 1.02 + 0.06 * lt / d, 0.5, 0.55, `saturate(${0.75 - 0.2 * lt / d})`); vignette('rgba(0,0,0,0.5)');
+    if (lt > 1.6) { g.save(); g.globalAlpha = P(lt, 1.6, 2.2); g.font = '900 120px "Segoe UI Black"'; g.textAlign = 'center'; g.lineJoin = 'round'; g.lineWidth = 22; g.strokeStyle = '#1a1414'; g.strokeText('29 DE MAYO DE 1453', W / 2, 300); g.fillStyle = '#F1E5CE'; g.fillText('29 DE MAYO DE 1453', W / 2, 300); g.restore(); } },
+  S016(lt, d, T) { sunburst(W / 2, 560, T, '#2E5E80', '#3A6E93');
+    RIG.draw('mehmed', { x: 300 - 900 * (1 - back(P(lt, 0, 0.4))), y: H + 330, s: 0.95, t: T, pose: RIG.poseAt([[0, 'point']], 0), st: { smile: 1, smug: 0.6, sparkle: 1, blink: blinkAt(T), look: [1, 0] } });
+    RIG.draw('const', { x: 1620 + 900 * (1 - back(P(lt, 0.15, 0.55))), y: H + 330, s: 0.95, flip: true, t: T, pose: RIG.poseAt([[0, 'point']], 0), st: { smile: 0.5, blink: blinkAt(T, 1), look: [1, 0] } });
+    const click = 2.6; const bk = back(P(lt, 0.5, 0.8)); const sq = lt > click && lt < click + 0.2 ? 0.9 : 1; const done = lt > click + 0.1;
+    g.save(); g.translate(W / 2, 470); g.scale(bk * sq, bk * sq); g.fillStyle = done ? '#7A7773' : '#D8322B'; g.strokeStyle = '#1a1414'; g.lineWidth = 10; rr(-330, -85, 660, 170, 40); g.fill(); g.stroke();
+    g.fillStyle = '#fff'; g.font = '900 78px "Segoe UI Black"'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText(done ? 'SUSCRITO ✓' : 'SUSCRÍBETE', 0, 4); g.restore();
+    if (lt > 1.6) { const k = io(P(lt, 1.6, click)); const cx = lerp(1400, W / 2 + 120, k), cy = lerp(900, 500, k); g.save(); g.translate(cx, cy); g.scale(0.9, 0.9); g.fillStyle = '#fff'; g.strokeStyle = '#1a1414'; g.lineWidth = 6; g.beginPath(); g.moveTo(0, 0); g.lineTo(0, 90); g.lineTo(24, 68); g.lineTo(42, 108); g.lineTo(58, 100); g.lineTo(40, 62); g.lineTo(72, 62); g.closePath(); g.fill(); g.stroke(); g.restore(); }
+    if (done) { sparkles(lt, click + 0.1, W / 2, 470, 380, 10); word('¡DING!', W / 2 + 420, 330, 90, lt, click + 0.15, { rot: 0.15 }); }
+    g.save(); g.font = '800 54px "Segoe UI"'; g.textAlign = 'center'; g.lineJoin = 'round'; g.lineWidth = 10; g.strokeStyle = '#1a1414'; g.globalAlpha = P(lt, 0.8, 1.2); g.strokeText('The Unfolded Centuries', W / 2, 640); g.fillStyle = '#F1E5CE'; g.fillText('The Unfolded Centuries', W / 2, 640); g.restore(); },
+};
+function render(T) {
+  g.setTransform(1, 0, 0, 1, 0, 0); g.clearRect(0, 0, W, H); g.fillStyle = '#000'; g.fillRect(0, 0, W, H);
+  const s = TM.scenes.find(s => T >= s.start && T < s.end) || TM.scenes[TM.scenes.length - 1]; const lt = T - s.start;
+  g.save(); SC[s.scene](lt, s.dur, T); g.restore(); g.setTransform(1, 0, 0, 1, 0, 0);
+  // dip to black between S014 -> S015 and fade at the end
+  let fade = 0; if (s.scene === 'S014') fade = P(lt, s.dur - 0.3, s.dur); if (s.scene === 'S015') fade = 1 - P(lt, 0, 0.4); if (T > TM.total - 0.6) fade = P(T, TM.total - 0.6, TM.total);
+  captions(T); if (fade > 0) { g.fillStyle = `rgba(0,0,0,${fade})`; g.fillRect(0, 0, W, H); }
+}
+window.render = render; window.isReady = () => ready;
+</script></body></html>

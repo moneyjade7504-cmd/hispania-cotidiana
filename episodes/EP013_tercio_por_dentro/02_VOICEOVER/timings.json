@@ -1,0 +1,1238 @@
+{
+ "total": 735.27,
+ "lines": [
+  {
+   "line": 1,
+   "text": "Amanecer del 24 de abril de 1547.",
+   "voStart": 0.06,
+   "voEnd": 3.39,
+   "expected": 4.26,
+   "start": 0.0,
+   "end": 3.85
+  },
+  {
+   "line": 2,
+   "text": "Orillas del río Elba, en el corazón de Alemania.",
+   "voStart": 3.97,
+   "voEnd": 6.65,
+   "expected": 3.16,
+   "start": 3.85,
+   "end": 7.43
+  },
+  {
+   "line": 3,
+   "text": "Una niebla espesa se levanta del agua.",
+   "voStart": 7.55,
+   "voEnd": 9.54,
+   "expected": 2.44,
+   "start": 7.43,
+   "end": 10.06
+  },
+  {
+   "line": 4,
+   "text": "Al otro lado, el ejército de los príncipes protestantes cree estar a salvo: el río es demasiado ancho para cruzarlo.",
+   "voStart": 10.18,
+   "voEnd": 16.7,
+   "expected": 6.59,
+   "start": 10.06,
+   "end": 17.53
+  },
+  {
+   "line": 5,
+   "text": "Pero entre la niebla, pequeños grupos de soldados veteranos, españoles e italianos, se meten en el agua helada y cruzan a nado.",
+   "voStart": 17.65,
+   "voEnd": 25.15,
+   "expected": 7.36,
+   "start": 17.53,
+   "end": 25.93
+  },
+  {
+   "line": 6,
+   "text": "Un campesino de la zona ha enseñado a los imperiales dónde está el vado.",
+   "voStart": 26.05,
+   "voEnd": 29.44,
+   "expected": 3.93,
+   "start": 25.93,
+   "end": 30.09
+  },
+  {
+   "line": 7,
+   "text": "Detrás de ellos llega el resto del ejército.",
+   "voStart": 30.21,
+   "voEnd": 32.41,
+   "expected": 2.71,
+   "start": 30.09,
+   "end": 33.3
+  },
+  {
+   "line": 8,
+   "text": "Al caer la tarde, el príncipe elector de Sajonia está herido y prisionero.",
+   "voStart": 33.42,
+   "voEnd": 37.73,
+   "expected": 4.37,
+   "start": 33.3,
+   "end": 38.32
+  },
+  {
+   "line": 9,
+   "text": "Y las bajas del ejército imperial se cuentan en unas pocas decenas.",
+   "voStart": 38.44,
+   "voEnd": 41.76,
+   "expected": 3.76,
+   "start": 38.32,
+   "end": 42.59
+  },
+  {
+   "line": 10,
+   "text": "Esto es Mühlberg.",
+   "voStart": 42.71,
+   "voEnd": 44.08,
+   "expected": 1.49,
+   "start": 42.59,
+   "end": 44.47
+  },
+  {
+   "line": 11,
+   "text": "Y los hombres que cruzaron aquel río pertenecían a la unidad militar más famosa de su tiempo: los tercios españoles.",
+   "voStart": 44.59,
+   "voEnd": 51.34,
+   "expected": 6.31,
+   "start": 44.47,
+   "end": 52.2
+  },
+  {
+   "line": 12,
+   "text": "Hoy no te voy a contar solo sus batallas.",
+   "voStart": 52.32,
+   "voEnd": 54.82,
+   "expected": 2.49,
+   "start": 52.2,
+   "end": 55.17
+  },
+  {
+   "line": 13,
+   "text": "Te voy a contar cómo funcionaba un tercio por dentro: quién mandaba, cómo se entraba en él, cómo se formaba en el campo de batalla, y por qué este sistema dominó Europa durante casi siglo y medio.",
+   "voStart": 55.29,
+   "voEnd": 66.83,
+   "expected": 10.63,
+   "start": 55.17,
+   "end": 67.54
+  },
+  {
+   "line": 14,
+   "text": "Lo primero: un tercio no era una formación de combate.",
+   "voStart": 67.66,
+   "voEnd": 71.0,
+   "expected": 3.43,
+   "start": 67.54,
+   "end": 71.34
+  },
+  {
+   "line": 15,
+   "text": "Era una unidad de organización, algo así como un regimiento de hoy.",
+   "voStart": 71.46,
+   "voEnd": 75.17,
+   "expected": 4.04,
+   "start": 71.34,
+   "end": 76.06
+  },
+  {
+   "line": 16,
+   "text": "Los tercios nacieron oficialmente con el emperador Carlos quinto.",
+   "voStart": 76.18,
+   "voEnd": 79.68,
+   "expected": 3.82,
+   "start": 76.06,
+   "end": 80.09
+  },
+  {
+   "line": 17,
+   "text": "En 1536, una ordenanza firmada en Génova organizó la infantería española de Italia en estas grandes unidades.",
+   "voStart": 80.21,
+   "voEnd": 87.49,
+   "expected": 7.53,
+   "start": 80.09,
+   "end": 87.94
+  },
+  {
+   "line": 18,
+   "text": "Pero sus raíces eran más antiguas: venían de las coronelías del Gran Capitán, que a principios del siglo dieciséis ya habían demostrado en Italia que la infantería española podía vencer a cualquiera.",
+   "voStart": 88.06,
+   "voEnd": 99.05,
+   "expected": 10.52,
+   "start": 87.94,
+   "end": 99.86
+  },
+  {
+   "line": 19,
+   "text": "¿Y por qué \"tercio\"?",
+   "voStart": 99.98,
+   "voEnd": 101.44,
+   "expected": 1.44,
+   "start": 99.86,
+   "end": 101.87
+  },
+  {
+   "line": 20,
+   "text": "Hay varias teorías.",
+   "voStart": 101.99,
+   "voEnd": 102.96,
+   "expected": 1.61,
+   "start": 101.87,
+   "end": 103.2
+  },
+  {
+   "line": 21,
+   "text": "Una de ellas la dio un maestre de campo de la época, Sancho de Londoño: según él, se llamaban así porque al principio cada uno reunía unos tres mil soldados.",
+   "voStart": 103.32,
+   "voEnd": 112.63,
+   "expected": 8.58,
+   "start": 103.2,
+   "end": 112.95
+  },
+  {
+   "line": 22,
+   "text": "Desde las primeras victorias del Gran Capitán hasta la batalla de Rocroi, en 1643, pasaron casi ciento cincuenta años.",
+   "voStart": 113.07,
+   "voEnd": 120.98,
+   "expected": 8.19,
+   "start": 112.95,
+   "end": 121.41
+  },
+  {
+   "line": 23,
+   "text": "Siglo y medio en el que la infantería española fue la referencia de toda Europa.",
+   "voStart": 121.53,
+   "voEnd": 125.87,
+   "expected": 4.32,
+   "start": 121.41,
+   "end": 126.73
+  },
+  {
+   "line": 24,
+   "text": "Antes de seguir, una cosa.",
+   "voStart": 126.85,
+   "voEnd": 128.2,
+   "expected": 2.16,
+   "start": 126.73,
+   "end": 128.5
+  },
+  {
+   "line": 25,
+   "text": "En Hispania Cotidiana contamos la historia de España de forma sencilla y siempre con fuentes reales.",
+   "voStart": 128.62,
+   "voEnd": 133.69,
+   "expected": 5.37,
+   "start": 128.5,
+   "end": 134.02
+  },
+  {
+   "line": 26,
+   "text": "Si te gustan estas historias, suscríbete al canal y activa la campanita.",
+   "voStart": 134.14,
+   "voEnd": 137.6,
+   "expected": 4.32,
+   "start": 134.02,
+   "end": 137.87
+  },
+  {
+   "line": 27,
+   "text": "Es gratis, y nos ayuda muchísimo a seguir haciendo vídeos como este.",
+   "voStart": 137.99,
+   "voEnd": 141.26,
+   "expected": 4.1,
+   "start": 137.87,
+   "end": 141.89
+  },
+  {
+   "line": 28,
+   "text": "Y ahora, vamos a entrar en un tercio.",
+   "voStart": 142.01,
+   "voEnd": 143.9,
+   "expected": 2.6,
+   "start": 141.89,
+   "end": 144.78
+  },
+  {
+   "line": 29,
+   "text": "Imagina que eres un joven de un pueblo de Castilla en el siglo dieciséis.",
+   "voStart": 144.9,
+   "voEnd": 148.65,
+   "expected": 3.99,
+   "start": 144.78,
+   "end": 149.06
+  },
+  {
+   "line": 30,
+   "text": "Un día oyes tambores y pífanos en la plaza.",
+   "voStart": 149.18,
+   "voEnd": 151.79,
+   "expected": 2.6,
+   "start": 149.06,
+   "end": 152.22
+  },
+  {
+   "line": 31,
+   "text": "Ha llegado un capitán.",
+   "voStart": 152.34,
+   "voEnd": 153.36,
+   "expected": 1.72,
+   "start": 152.22,
+   "end": 154.09
+  },
+  {
+   "line": 32,
+   "text": "Solo los capitanes podían reclutar soldados, y para hacerlo necesitaban un permiso firmado por el rey.",
+   "voStart": 154.21,
+   "voEnd": 159.82,
+   "expected": 5.76,
+   "start": 154.09,
+   "end": 160.4
+  },
+  {
+   "line": 33,
+   "text": "El capitán entraba en el pueblo con su música, su alférez desplegaba la bandera de la compañía, y enseñaba a las autoridades la orden real.",
+   "voStart": 160.52,
+   "voEnd": 167.89,
+   "expected": 7.58,
+   "start": 160.4,
+   "end": 168.32
+  },
+  {
+   "line": 34,
+   "text": "Después, los cabos y los sargentos se iban a las tabernas a contar historias de gloria, de botín y de tierras lejanas.",
+   "voStart": 168.44,
+   "voEnd": 175.47,
+   "expected": 6.59,
+   "start": 168.32,
+   "end": 175.98
+  },
+  {
+   "line": 35,
+   "text": "Los que se apuntaban debían tener más de veinte años, no ser viejos, ni estar mutilados ni gravemente enfermos.",
+   "voStart": 176.1,
+   "voEnd": 182.45,
+   "expected": 6.37,
+   "start": 175.98,
+   "end": 182.89
+  },
+  {
+   "line": 36,
+   "text": "Aunque, en la práctica, estas normas se saltaban con frecuencia.",
+   "voStart": 183.01,
+   "voEnd": 186.33,
+   "expected": 4.26,
+   "start": 182.89,
+   "end": 186.77
+  },
+  {
+   "line": 37,
+   "text": "Todos eran voluntarios.",
+   "voStart": 186.89,
+   "voEnd": 188.27,
+   "expected": 1.83,
+   "start": 186.77,
+   "end": 189.12
+  },
+  {
+   "line": 38,
+   "text": "A los recién llegados se les llamaba bisoños.",
+   "voStart": 189.24,
+   "voEnd": 191.94,
+   "expected": 2.77,
+   "start": 189.12,
+   "end": 192.37
+  },
+  {
+   "line": 39,
+   "text": "La palabra viene del italiano \"bisogno\", que significa necesidad.",
+   "voStart": 192.49,
+   "voEnd": 196.39,
+   "expected": 3.99,
+   "start": 192.37,
+   "end": 197.02
+  },
+  {
+   "line": 40,
+   "text": "Los bisoños aprendían las ordenanzas, la instrucción y el manejo de las armas.",
+   "voStart": 197.14,
+   "voEnd": 201.47,
+   "expected": 4.6,
+   "start": 197.02,
+   "end": 201.83
+  },
+  {
+   "line": 41,
+   "text": "Y los que no sabían usar el arcabuz empezaban con lo más sencillo: la pica, sin armadura.",
+   "voStart": 201.95,
+   "voEnd": 207.11,
+   "expected": 5.26,
+   "start": 201.83,
+   "end": 207.52
+  },
+  {
+   "line": 42,
+   "text": "Eran las llamadas picas secas.",
+   "voStart": 207.64,
+   "voEnd": 209.76,
+   "expected": 2.1,
+   "start": 207.52,
+   "end": 210.62
+  },
+  {
+   "line": 43,
+   "text": "Un tercio era una pirámide muy bien ordenada.",
+   "voStart": 210.74,
+   "voEnd": 213.31,
+   "expected": 2.77,
+   "start": 210.62,
+   "end": 213.73
+  },
+  {
+   "line": 44,
+   "text": "En lo más alto estaba el maestre de campo, nombrado por el rey, con una guardia personal de ocho alabarderos.",
+   "voStart": 213.85,
+   "voEnd": 220.01,
+   "expected": 6.2,
+   "start": 213.73,
+   "end": 220.39
+  },
+  {
+   "line": 45,
+   "text": "Era el jefe absoluto del tercio.",
+   "voStart": 220.51,
+   "voEnd": 222.55,
+   "expected": 2.16,
+   "start": 220.39,
+   "end": 223.26
+  },
+  {
+   "line": 46,
+   "text": "Justo debajo estaba el sargento mayor, una figura clave.",
+   "voStart": 223.38,
+   "voEnd": 226.95,
+   "expected": 3.6,
+   "start": 223.26,
+   "end": 227.29
+  },
+  {
+   "line": 47,
+   "text": "Se ocupaba de la instrucción táctica, de la seguridad y del alojamiento de las tropas, y transmitía las órdenes del maestre de campo.",
+   "voStart": 227.41,
+   "voEnd": 234.62,
+   "expected": 7.36,
+   "start": 227.29,
+   "end": 234.93
+  },
+  {
+   "line": 48,
+   "text": "Y, sobre todo, era el encargado de colocar al tercio en el orden de marcha o de combate.",
+   "voStart": 235.05,
+   "voEnd": 240.11,
+   "expected": 5.15,
+   "start": 234.93,
+   "end": 240.53
+  },
+  {
+   "line": 49,
+   "text": "El tercio se dividía en compañías.",
+   "voStart": 240.65,
+   "voEnd": 242.67,
+   "expected": 2.27,
+   "start": 240.53,
+   "end": 242.92
+  },
+  {
+   "line": 50,
+   "text": "Al principio eran unas diez; con el tiempo, lo normal era tener entre quince y veinte.",
+   "voStart": 243.04,
+   "voEnd": 248.32,
+   "expected": 5.15,
+   "start": 242.92,
+   "end": 248.74
+  },
+  {
+   "line": 51,
+   "text": "Cada compañía tenía su capitán, su alférez, su sargento, sus cabos y sus músicos.",
+   "voStart": 248.86,
+   "voEnd": 254.5,
+   "expected": 5.26,
+   "start": 248.74,
+   "end": 254.91
+  },
+  {
+   "line": 52,
+   "text": "El alférez llevaba la bandera, y aquello no era un simple honor: si la bandera caía, se consideraba que la batalla estaba perdida.",
+   "voStart": 255.03,
+   "voEnd": 262.94,
+   "expected": 7.47,
+   "start": 254.91,
+   "end": 263.34
+  },
+  {
+   "line": 53,
+   "text": "El sargento, con su alabarda como distintivo, organizaba a los soldados de la compañía.",
+   "voStart": 263.46,
+   "voEnd": 268.13,
+   "expected": 5.31,
+   "start": 263.34,
+   "end": 268.48
+  },
+  {
+   "line": 54,
+   "text": "Y el cabo mandaba una escuadra, que sobre el papel tenía veinticinco hombres, aunque en la realidad solía tener muchos menos.",
+   "voStart": 268.6,
+   "voEnd": 276.03,
+   "expected": 7.03,
+   "start": 268.48,
+   "end": 276.38
+  },
+  {
+   "line": 55,
+   "text": "Lo interesante es que se podía subir desde abajo.",
+   "voStart": 276.5,
+   "voEnd": 279.13,
+   "expected": 2.93,
+   "start": 276.38,
+   "end": 279.5
+  },
+  {
+   "line": 56,
+   "text": "Un esquema típico de carrera era: cinco años de soldado hasta llegar a cabo, uno de cabo hasta sargento, dos de sargento hasta alférez y tres de alférez hasta capitán.",
+   "voStart": 279.62,
+   "voEnd": 290.89,
+   "expected": 9.14,
+   "start": 279.5,
+   "end": 291.56
+  },
+  {
+   "line": 57,
+   "text": "Hubo soldados rasos que llegaron muy alto, como Julián Romero, que empezó como soldado común y terminó como maestre de campo.",
+   "voStart": 291.68,
+   "voEnd": 298.98,
+   "expected": 7.03,
+   "start": 291.56,
+   "end": 299.64
+  },
+  {
+   "line": 58,
+   "text": "Pero un tercio no era solo una cadena de mando.",
+   "voStart": 299.76,
+   "voEnd": 302.37,
+   "expected": 2.77,
+   "start": 299.64,
+   "end": 302.73
+  },
+  {
+   "line": 59,
+   "text": "Era, sobre todo, un grupo de hombres que vivían juntos durante años, lejos de casa.",
+   "voStart": 302.85,
+   "voEnd": 308.3,
+   "expected": 5.31,
+   "start": 302.73,
+   "end": 308.97
+  },
+  {
+   "line": 60,
+   "text": "Los soldados se juntaban en pequeños grupos llamados camaradas.",
+   "voStart": 309.09,
+   "voEnd": 312.44,
+   "expected": 3.71,
+   "start": 308.97,
+   "end": 312.81
+  },
+  {
+   "line": 61,
+   "text": "Comían juntos, se ayudaban, compartían casa cuando estaban de guarnición, y cuando no había techo, construían entre todos su propia barraca.",
+   "voStart": 312.93,
+   "voEnd": 321.15,
+   "expected": 8.42,
+   "start": 312.81,
+   "end": 321.78
+  },
+  {
+   "line": 62,
+   "text": "Con el tiempo, para muchos de ellos, aquel grupo se convertía en su verdadera familia.",
+   "voStart": 321.9,
+   "voEnd": 326.92,
+   "expected": 5.2,
+   "start": 321.78,
+   "end": 327.56
+  },
+  {
+   "line": 63,
+   "text": "Y aquí viene algo curioso: la palabra \"camarada\" significaba al principio compañero de cámara, el que dormía en la misma habitación.",
+   "voStart": 327.68,
+   "voEnd": 336.11,
+   "expected": 7.31,
+   "start": 327.56,
+   "end": 336.81
+  },
+  {
+   "line": 64,
+   "text": "Gracias a los tercios, se extendió por toda Europa.",
+   "voStart": 336.93,
+   "voEnd": 339.84,
+   "expected": 3.32,
+   "start": 336.81,
+   "end": 340.23
+  },
+  {
+   "line": 65,
+   "text": "Hoy existe en inglés, \"comrade\", en alemán, \"Kamerad\", en italiano, \"camerata\", y en muchas otras lenguas.",
+   "voStart": 340.35,
+   "voEnd": 347.96,
+   "expected": 7.03,
+   "start": 340.23,
+   "end": 348.26
+  },
+  {
+   "line": 66,
+   "text": "Una palabra nacida entre soldados españoles que acabó dando la vuelta al continente.",
+   "voStart": 348.38,
+   "voEnd": 352.63,
+   "expected": 4.65,
+   "start": 348.26,
+   "end": 353.56
+  },
+  {
+   "line": 67,
+   "text": "En el campo de batalla, cada compañía combinaba tres tipos de soldados.",
+   "voStart": 353.68,
+   "voEnd": 357.54,
+   "expected": 4.26,
+   "start": 353.56,
+   "end": 357.88
+  },
+  {
+   "line": 68,
+   "text": "Los piqueros, con sus picas de varios metros.",
+   "voStart": 358.0,
+   "voEnd": 360.35,
+   "expected": 3.05,
+   "start": 357.88,
+   "end": 360.68
+  },
+  {
+   "line": 69,
+   "text": "Los mejor equipados, con coselete y casco, eran las llamadas picas armadas, y se colocaban en las primeras filas.",
+   "voStart": 360.8,
+   "voEnd": 367.2,
+   "expected": 6.75,
+   "start": 360.68,
+   "end": 367.71
+  },
+  {
+   "line": 70,
+   "text": "Las picas secas, sin armadura, iban en el fondo.",
+   "voStart": 367.83,
+   "voEnd": 370.59,
+   "expected": 3.43,
+   "start": 367.71,
+   "end": 371.21
+  },
+  {
+   "line": 71,
+   "text": "Los arcabuceros, con un arma de fuego ligera, que disparaba a corta distancia y les permitía moverse con rapidez.",
+   "voStart": 371.33,
+   "voEnd": 377.31,
+   "expected": 6.48,
+   "start": 371.21,
+   "end": 377.8
+  },
+  {
+   "line": 72,
+   "text": "Y los mosqueteros, con un arma más pesada y potente, el mosquete, que tenía más alcance y más poder de penetración.",
+   "voStart": 377.92,
+   "voEnd": 384.84,
+   "expected": 6.75,
+   "start": 377.8,
+   "end": 385.7
+  },
+  {
+   "line": 73,
+   "text": "Fue el duque de Alba quien introdujo el mosquete como arma portátil en las compañías de los tercios.",
+   "voStart": 385.82,
+   "voEnd": 390.49,
+   "expected": 5.26,
+   "start": 385.7,
+   "end": 390.77
+  },
+  {
+   "line": 74,
+   "text": "Era tan pesado que había que apoyarlo en una horquilla para disparar.",
+   "voStart": 390.89,
+   "voEnd": 394.25,
+   "expected": 3.88,
+   "start": 390.77,
+   "end": 394.6
+  },
+  {
+   "line": 75,
+   "text": "Un detalle que dice mucho de la vida de estos hombres: la pólvora la pagaba el propio soldado de su bolsillo, salvo en los asedios.",
+   "voStart": 394.72,
+   "voEnd": 402.35,
+   "expected": 7.14,
+   "start": 394.6,
+   "end": 402.75
+  },
+  {
+   "line": 76,
+   "text": "Cuando la ponía el rey, se disparaba sin pensarlo tanto.",
+   "voStart": 402.87,
+   "voEnd": 405.65,
+   "expected": 3.54,
+   "start": 402.75,
+   "end": 406.12
+  },
+  {
+   "line": 77,
+   "text": "De ahí viene la expresión \"disparar con pólvora del rey\": gastar sin medida porque el dinero no es tuyo.",
+   "voStart": 406.24,
+   "voEnd": 412.27,
+   "expected": 5.59,
+   "start": 406.12,
+   "end": 413.19
+  },
+  {
+   "line": 78,
+   "text": "Antes de una batalla, el tercio tenía que pasar de ser un grupo de compañías a convertirse en una formación de combate: el escuadrón.",
+   "voStart": 413.31,
+   "voEnd": 420.72,
+   "expected": 7.31,
+   "start": 413.19,
+   "end": 421.27
+  },
+  {
+   "line": 79,
+   "text": "Y ese trabajo era del sargento mayor.",
+   "voStart": 421.39,
+   "voEnd": 423.53,
+   "expected": 2.38,
+   "start": 421.27,
+   "end": 423.91
+  },
+  {
+   "line": 80,
+   "text": "Tenía que decidir cómo colocar a cientos o miles de hombres según el terreno, el número de soldados y el enemigo que tenía delante.",
+   "voStart": 424.03,
+   "voEnd": 431.5,
+   "expected": 6.92,
+   "start": 423.91,
+   "end": 431.96
+  },
+  {
+   "line": 81,
+   "text": "Para eso usaba cálculos.",
+   "voStart": 432.08,
+   "voEnd": 433.7,
+   "expected": 1.83,
+   "start": 431.96,
+   "end": 434.23
+  },
+  {
+   "line": 82,
+   "text": "Los tratados militares de la época enseñaban a formar distintos tipos de escuadrones, con nombres como \"cuadro de terreno\" o \"cuadro de gente\", calculando cuántas filas y cuántas hileras hacían falta.",
+   "voStart": 434.35,
+   "voEnd": 446.1,
+   "expected": 10.41,
+   "start": 434.23,
+   "end": 446.47
+  },
+  {
+   "line": 83,
+   "text": "Ser sargento mayor exigía saber aritmética.",
+   "voStart": 446.59,
+   "voEnd": 449.15,
+   "expected": 2.77,
+   "start": 446.47,
+   "end": 449.57
+  },
+  {
+   "line": 84,
+   "text": "El resultado era una formación muy característica.",
+   "voStart": 449.69,
+   "voEnd": 452.36,
+   "expected": 3.1,
+   "start": 449.57,
+   "end": 452.79
+  },
+  {
+   "line": 85,
+   "text": "En el centro, el gran bloque de picas.",
+   "voStart": 452.91,
+   "voEnd": 455.37,
+   "expected": 2.66,
+   "start": 452.79,
+   "end": 455.63
+  },
+  {
+   "line": 86,
+   "text": "Y alrededor, en los flancos y en las esquinas, los grupos de arcabuceros y mosqueteros, que algunos contemporáneos comparaban con las torres de un castillo.",
+   "voStart": 455.75,
+   "voEnd": 464.32,
+   "expected": 8.8,
+   "start": 455.63,
+   "end": 464.76
+  },
+  {
+   "line": 87,
+   "text": "Y ahora, imagina la batalla.",
+   "voStart": 464.88,
+   "voEnd": 466.93,
+   "expected": 2.27,
+   "start": 464.76,
+   "end": 467.42
+  },
+  {
+   "line": 88,
+   "text": "Primero, antes del choque, salían del cuadro pequeños grupos de tiradores.",
+   "voStart": 467.54,
+   "voEnd": 471.83,
+   "expected": 4.76,
+   "start": 467.42,
+   "end": 472.1
+  },
+  {
+   "line": 89,
+   "text": "Exploraban el terreno, cubrían el avance, preparaban emboscadas y desgastaban al enemigo desde lejos.",
+   "voStart": 472.22,
+   "voEnd": 478.24,
+   "expected": 6.09,
+   "start": 472.1,
+   "end": 478.58
+  },
+  {
+   "line": 90,
+   "text": "Cuando el enemigo se acercaba, empezaba el fuego.",
+   "voStart": 478.7,
+   "voEnd": 481.32,
+   "expected": 3.27,
+   "start": 478.58,
+   "end": 481.6
+  },
+  {
+   "line": 91,
+   "text": "Normalmente abrían fuego los pesados mosquetes, a más de cien metros.",
+   "voStart": 481.72,
+   "voEnd": 485.59,
+   "expected": 4.21,
+   "start": 481.6,
+   "end": 485.87
+  },
+  {
+   "line": 92,
+   "text": "Después, a menor distancia, disparaban los arcabuces.",
+   "voStart": 485.99,
+   "voEnd": 489.18,
+   "expected": 3.82,
+   "start": 485.87,
+   "end": 489.52
+  },
+  {
+   "line": 93,
+   "text": "Descarga tras descarga, el humo cubría el campo.",
+   "voStart": 489.64,
+   "voEnd": 492.92,
+   "expected": 3.21,
+   "start": 489.52,
+   "end": 493.31
+  },
+  {
+   "line": 94,
+   "text": "Mientras tanto, la masa de piqueros avanzaba en cuadro, como una barrera de hierro.",
+   "voStart": 493.43,
+   "voEnd": 497.91,
+   "expected": 5.09,
+   "start": 493.31,
+   "end": 498.26
+  },
+  {
+   "line": 95,
+   "text": "Si la caballería enemiga cargaba, los tiradores se refugiaban junto a las picas.",
+   "voStart": 498.38,
+   "voEnd": 502.4,
+   "expected": 4.71,
+   "start": 498.26,
+   "end": 502.67
+  },
+  {
+   "line": 96,
+   "text": "Y los caballos se detenían ante aquel muro de puntas.",
+   "voStart": 502.79,
+   "voEnd": 505.76,
+   "expected": 3.1,
+   "start": 502.67,
+   "end": 506.14
+  },
+  {
+   "line": 97,
+   "text": "Y cuando llegaba el choque, el bloque de picas empujaba.",
+   "voStart": 506.26,
+   "voEnd": 509.45,
+   "expected": 3.54,
+   "start": 506.14,
+   "end": 509.76
+  },
+  {
+   "line": 98,
+   "text": "Las picas de varias filas a la vez sobresalían por delante, y el enemigo tenía que enfrentarse a un bosque de hierro que no se rompía.",
+   "voStart": 509.88,
+   "voEnd": 517.46,
+   "expected": 6.98,
+   "start": 509.76,
+   "end": 518.25
+  },
+  {
+   "line": 99,
+   "text": "Pero el tercio no solo sabía combatir de día y en campo abierto.",
+   "voStart": 518.37,
+   "voEnd": 521.81,
+   "expected": 3.54,
+   "start": 518.25,
+   "end": 522.21
+  },
+  {
+   "line": 100,
+   "text": "También era famoso por las encamisadas: ataques nocturnos de grupos de unos cincuenta hombres que se ponían camisas blancas por encima de la ropa para reconocerse en la oscuridad y caer por sorpresa sobre el campamento enemigo.",
+   "voStart": 522.33,
+   "voEnd": 535.48,
+   "expected": 11.52,
+   "start": 522.21,
+   "end": 536.22
+  },
+  {
+   "line": 101,
+   "text": "Nada de esto funcionaba sin disciplina.",
+   "voStart": 536.34,
+   "voEnd": 538.52,
+   "expected": 2.55,
+   "start": 536.22,
+   "end": 538.84
+  },
+  {
+   "line": 102,
+   "text": "Y la de los tercios era severísima, apoyada en el honor y la lealtad.",
+   "voStart": 538.96,
+   "voEnd": 543.49,
+   "expected": 4.04,
+   "start": 538.84,
+   "end": 544.37
+  },
+  {
+   "line": 103,
+   "text": "Un soldado que cometía una falta grave podía ser expulsado de forma humillante: lo echaban \"a cajas destempladas\", es decir, con los tambores sonando desafinados, para que todo el mundo supiera que se marchaba con deshonra.",
+   "voStart": 544.49,
+   "voEnd": 557.32,
+   "expected": 12.07,
+   "start": 544.37,
+   "end": 557.89
+  },
+  {
+   "line": 104,
+   "text": "La expresión ha llegado hasta hoy.",
+   "voStart": 558.01,
+   "voEnd": 559.57,
+   "expected": 2.27,
+   "start": 557.89,
+   "end": 560.46
+  },
+  {
+   "line": 105,
+   "text": "Pero la vida del soldado no era fácil.",
+   "voStart": 560.58,
+   "voEnd": 562.59,
+   "expected": 2.38,
+   "start": 560.46,
+   "end": 563.07
+  },
+  {
+   "line": 106,
+   "text": "La paga se retrasaba con frecuencia, y en Flandes eso provocó motines graves.",
+   "voStart": 563.19,
+   "voEnd": 567.94,
+   "expected": 4.54,
+   "start": 563.07,
+   "end": 568.26
+  },
+  {
+   "line": 107,
+   "text": "Y había heridos y enfermos que cuidar.",
+   "voStart": 568.38,
+   "voEnd": 570.54,
+   "expected": 2.44,
+   "start": 568.26,
+   "end": 571.05
+  },
+  {
+   "line": 108,
+   "text": "En 1567, el duque de Alba abrió un hospital militar en Malinas, en los Países Bajos.",
+   "voStart": 571.17,
+   "voEnd": 576.72,
+   "expected": 6.48,
+   "start": 571.05,
+   "end": 577.25
+  },
+  {
+   "line": 109,
+   "text": "Años después, tras muchas protestas de los soldados, volvió a abrirse y llegó a tener trescientas treinta camas, pagadas en parte por los propios soldados.",
+   "voStart": 577.37,
+   "voEnd": 586.42,
+   "expected": 8.75,
+   "start": 577.25,
+   "end": 587.21
+  },
+  {
+   "line": 110,
+   "text": "Volvamos a Mühlberg, la batalla del principio.",
+   "voStart": 587.33,
+   "voEnd": 589.61,
+   "expected": 3.16,
+   "start": 587.21,
+   "end": 590.15
+  },
+  {
+   "line": 111,
+   "text": "¿Qué pasó después de que los veteranos cruzaran el río?",
+   "voStart": 590.27,
+   "voEnd": 592.76,
+   "expected": 3.16,
+   "start": 590.15,
+   "end": 593.51
+  },
+  {
+   "line": 112,
+   "text": "El duque de Alba era el comandante en jefe de las tropas imperiales en Alemania, y fue suyo el plan de buscar un paso por el río.",
+   "voStart": 593.63,
+   "voEnd": 600.1,
+   "expected": 6.64,
+   "start": 593.51,
+   "end": 600.64
+  },
+  {
+   "line": 113,
+   "text": "Una vez al otro lado, un ataque de flanco de los tercios de Alba fue en gran parte responsable de la victoria decisiva del emperador.",
+   "voStart": 600.76,
+   "voEnd": 607.46,
+   "expected": 6.98,
+   "start": 600.64,
+   "end": 607.91
+  },
+  {
+   "line": 114,
+   "text": "Cuentan que Carlos quinto, parafraseando a Julio César, dijo después: \"Vine, vi y venció Dios\".",
+   "voStart": 608.03,
+   "voEnd": 614.98,
+   "expected": 6.15,
+   "start": 607.91,
+   "end": 615.75
+  },
+  {
+   "line": 115,
+   "text": "Y Mühlberg no fue la única.",
+   "voStart": 615.87,
+   "voEnd": 617.4,
+   "expected": 1.88,
+   "start": 615.75,
+   "end": 617.87
+  },
+  {
+   "line": 116,
+   "text": "Los tercios estuvieron en Pavía en 1525, donde capturaron al rey de Francia.",
+   "voStart": 617.99,
+   "voEnd": 622.78,
+   "expected": 5.92,
+   "start": 617.87,
+   "end": 623.19
+  },
+  {
+   "line": 117,
+   "text": "En San Quintín, el 10 de agosto de 1557.",
+   "voStart": 623.31,
+   "voEnd": 626.52,
+   "expected": 4.82,
+   "start": 623.19,
+   "end": 626.95
+  },
+  {
+   "line": 118,
+   "text": "En Jemmingen, en 1568.",
+   "voStart": 627.07,
+   "voEnd": 629.44,
+   "expected": 3.43,
+   "start": 626.95,
+   "end": 629.79
+  },
+  {
+   "line": 119,
+   "text": "Batalla tras batalla, el sistema funcionaba: organización, armas combinadas y hombres con años de experiencia.",
+   "voStart": 629.91,
+   "voEnd": 637.14,
+   "expected": 6.81,
+   "start": 629.79,
+   "end": 637.55
+  },
+  {
+   "line": 120,
+   "text": "Pero ningún sistema dura para siempre.",
+   "voStart": 637.67,
+   "voEnd": 639.66,
+   "expected": 2.49,
+   "start": 637.55,
+   "end": 640.1
+  },
+  {
+   "line": 121,
+   "text": "El 19 de mayo de 1643, en Rocroi, un ejército francés derrotó al ejército español de Flandes.",
+   "voStart": 640.22,
+   "voEnd": 647.19,
+   "expected": 7.58,
+   "start": 640.1,
+   "end": 647.61
+  },
+  {
+   "line": 122,
+   "text": "Los tercios veteranos aguantaron en el campo, pero la derrota rompió el mito de su invencibilidad.",
+   "voStart": 647.73,
+   "voEnd": 653.21,
+   "expected": 5.54,
+   "start": 647.61,
+   "end": 653.75
+  },
+  {
+   "line": 123,
+   "text": "Los ejércitos cambiaban.",
+   "voStart": 653.87,
+   "voEnd": 655.15,
+   "expected": 1.88,
+   "start": 653.75,
+   "end": 655.51
+  },
+  {
+   "line": 124,
+   "text": "Las armas de fuego eran cada vez más importantes, y a finales del siglo diecisiete la bayoneta empezó a sustituir a la pica.",
+   "voStart": 655.63,
+   "voEnd": 662.75,
+   "expected": 6.59,
+   "start": 655.51,
+   "end": 663.15
+  },
+  {
+   "line": 125,
+   "text": "A comienzos del siglo dieciocho, los tercios fueron sustituidos por regimientos.",
+   "voStart": 663.27,
+   "voEnd": 667.36,
+   "expected": 4.82,
+   "start": 663.15,
+   "end": 667.78
+  },
+  {
+   "line": 126,
+   "text": "Pero dejaron una huella enorme.",
+   "voStart": 667.9,
+   "voEnd": 669.84,
+   "expected": 2.16,
+   "start": 667.78,
+   "end": 670.22
+  },
+  {
+   "line": 127,
+   "text": "Muchas unidades del ejército español actual se consideran herederas de aquellos tercios.",
+   "voStart": 670.34,
+   "voEnd": 674.94,
+   "expected": 4.93,
+   "start": 670.22,
+   "end": 675.25
+  },
+  {
+   "line": 128,
+   "text": "Por ejemplo, el Regimiento Acorazado Córdoba número diez, en la provincia de Córdoba, celebró en 2016 los cuatrocientos cincuenta años de su creación como Tercio de Figueroa.",
+   "voStart": 675.37,
+   "voEnd": 685.56,
+   "expected": 11.13,
+   "start": 675.25,
+   "end": 685.89
+  },
+  {
+   "line": 129,
+   "text": "Así que la próxima vez que oigas hablar de los tercios, recuerda que su fuerza no estaba en un arma milagrosa.",
+   "voStart": 686.01,
+   "voEnd": 691.88,
+   "expected": 5.92,
+   "start": 685.89,
+   "end": 692.29
+  },
+  {
+   "line": 130,
+   "text": "Estaba en un sistema: un capitán que reclutaba en la plaza del pueblo, un sargento mayor que sabía calcular, unos camaradas que compartían el pan, unos tiradores protegidos por un bosque de picas.",
+   "voStart": 692.41,
+   "voEnd": 704.1,
+   "expected": 10.85,
+   "start": 692.29,
+   "end": 704.57
+  },
+  {
+   "line": 131,
+   "text": "Y una disciplina que convertía a miles de hombres en un solo cuerpo.",
+   "voStart": 704.69,
+   "voEnd": 708.96,
+   "expected": 3.76,
+   "start": 704.57,
+   "end": 709.64
+  },
+  {
+   "line": 132,
+   "text": "Y ahora te pregunto: ¿sabías que palabras como \"camarada\" o expresiones como \"disparar con pólvora del rey\" o \"a cajas destempladas\" venían de los tercios?",
+   "voStart": 709.76,
+   "voEnd": 719.53,
+   "expected": 7.81,
+   "start": 709.64,
+   "end": 720.0
+  },
+  {
+   "line": 133,
+   "text": "¿Conoces alguna otra?",
+   "voStart": 720.12,
+   "voEnd": 721.04,
+   "expected": 1.66,
+   "start": 720.0,
+   "end": 721.5
+  },
+  {
+   "line": 134,
+   "text": "Te leo en los comentarios.",
+   "voStart": 721.62,
+   "voEnd": 722.73,
+   "expected": 1.88,
+   "start": 721.5,
+   "end": 723.12
+  },
+  {
+   "line": 135,
+   "text": "Si te ha gustado, dale a me gusta y compártelo con alguien a quien le guste la historia.",
+   "voStart": 723.24,
+   "voEnd": 727.38,
+   "expected": 4.87,
+   "start": 723.12,
+   "end": 727.71
+  },
+  {
+   "line": 136,
+   "text": "Y si quieres saber por qué la pica española era tan temida, aquí tienes el vídeo.",
+   "voStart": 727.83,
+   "voEnd": 732.08,
+   "expected": 4.6,
+   "start": 727.71,
+   "end": 732.42
+  },
+  {
+   "line": 137,
+   "text": "Nos vemos en el próximo capítulo de Los Tercios.",
+   "voStart": 732.54,
+   "voEnd": 735.17,
+   "expected": 2.88,
+   "start": 732.42,
+   "end": 735.27
+  }
+ ]
+}

@@ -1,0 +1,10 @@
+Animate the approved 2D ink animatic scene for [duration] seconds.
+Do not redesign any character, costume, prop or environment.
+Action: [Action]
+Expression: [Expression]
+Mouth: [Speaking/listening/rest]
+Arm/hand: [Gesture]
+Body: [Subtle motion]
+Background: [Environmental motion]
+Camera: [Static/pan/push-in/parallax]
+Maintain stable linework, proportions and spatial continuity. Use restrained limited animation. No morphing, flicker, extra limbs, changing clothes, unexpected props or unnecessary camera shake.

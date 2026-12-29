@@ -1,0 +1,67 @@
+{
+ "bbox": [
+  2.8,
+  44.2,
+  10.4,
+  51.75
+ ],
+ "relief": 0.9,
+ "rivers": [
+  "Rhône",
+  "Rhine",
+  "Rhein",
+  "Saône",
+  "Po",
+  "Moselle",
+  "Meuse",
+  "Maas",
+  "Danube",
+  "Loire",
+  "Seine",
+  "Ebro",
+  "Tajo",
+  "Tejo",
+  "Duero",
+  "Inn",
+  "Adda",
+  "Scheldt",
+  "Escaut"
+ ],
+ "labels": [
+  {
+   "text": "FRANCIA",
+   "lon": 3.6,
+   "lat": 47.6,
+   "size": 38,
+   "style": "region"
+  },
+  {
+   "text": "SACRO IMPERIO",
+   "lon": 9.2,
+   "lat": 49.6,
+   "size": 30,
+   "style": "region"
+  },
+  {
+   "text": "SUIZA",
+   "lon": 8.2,
+   "lat": 46.9,
+   "size": 26,
+   "style": "region"
+  },
+  {
+   "text": "ALPES",
+   "lon": 7.6,
+   "lat": 45.9,
+   "size": 30,
+   "style": "range",
+   "angle": -20
+  }
+ ],
+ "places": [],
+ "title": [
+  "El Camino Español",
+  "1567"
+ ],
+ "note": "Costa y ríos actuales · fronteras aproximadas"
+}

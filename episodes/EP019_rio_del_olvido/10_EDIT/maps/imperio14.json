@@ -1,0 +1,3 @@
+{"bbox": [-11.0, 34.0, 33.0, 55.5], "relief": 0.8, "rivers": ["Rhine","Danube","Ebro","Rhône"],
+ "labels": [{"text": "HISPANIA", "lon": -4.0, "lat": 39.8, "size": 34, "style": "region", "spacing": 3}, {"text": "GALIA", "lon": 2.4, "lat": 46.8, "size": 34, "style": "region", "spacing": 3}, {"text": "GERMANIA", "lon": 10.6, "lat": 51.2, "size": 30, "style": "region", "spacing": 2}, {"text": "ITALIA", "lon": 13.6, "lat": 42.4, "size": 24, "style": "region", "spacing": 2}, {"text": "DACIA", "lon": 25.0, "lat": 46.0, "size": 28, "style": "region", "spacing": 2}],
+ "places": [{"name": "Roma", "lon": 12.49, "lat": 41.89, "kind": "city"}], "title": ["Roma y sus enemigos", "siglos II a. C. – II d. C."], "compass": true}

@@ -1,0 +1,48 @@
+{
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "language": "es",
+  "audio": "voice.wav",
+  "subtitles": "demo.srt",
+  "scenes": [
+    {
+      "start": 0,
+      "end": 3.655,
+      "background": "../assets/council_room.png",
+      "actors": [
+        {
+          "rig": "../assets/hero/rig.json",
+          "speaker": true,
+          "x": 0.64,
+          "height": 0.86,
+          "ground": 0.93,
+          "gesture": 1,
+          "emotion": "serious"
+        }
+      ],
+      "zoom": 1.05,
+      "label": "UNA DECISI\u00d3N"
+    },
+    {
+      "start": 3.655,
+      "end": 9.136689342403628,
+      "background": "../assets/terrace.png",
+      "actors": [
+        {
+          "rig": "../assets/hero/rig.json",
+          "speaker": true,
+          "x": 0.34,
+          "height": 0.86,
+          "ground": 0.93,
+          "gesture": 1,
+          "emotion": "surprised",
+          "flip": true,
+          "move_x": 0.03
+        }
+      ],
+      "zoom": 1.08,
+      "label": "UN NUEVO CAMINO"
+    }
+  ]
+}

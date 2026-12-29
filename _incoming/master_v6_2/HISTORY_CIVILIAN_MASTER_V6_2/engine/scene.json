@@ -1,0 +1,112 @@
+{
+  "duration": 6,
+  "background": "plaza.jpg",
+  "camera_zoom": 0.025,
+  "camera_anchor_y": 1,
+  "effects": [
+    {
+      "type": "birds",
+      "x": 110,
+      "y": 100
+    },
+    {
+      "type": "dust",
+      "x": 350,
+      "y": 650
+    }
+  ],
+  "vehicles": [
+    {
+      "x": 240,
+      "y": 635,
+      "speed": 30,
+      "scale": 0.7,
+      "kind": "produce"
+    }
+  ],
+  "actors": [
+    {
+      "id": "C19",
+      "x": 210,
+      "y": 700,
+      "scale": 0.9,
+      "speed": 43,
+      "action": "carry",
+      "phase": 0.0
+    },
+    {
+      "id": "C24",
+      "x": 405,
+      "y": 698,
+      "scale": 0.96,
+      "speed": 30,
+      "action": "stroll",
+      "phase": 0.4
+    },
+    {
+      "id": "C37",
+      "x": 650,
+      "y": 700,
+      "scale": 0.9,
+      "speed": 22,
+      "action": "stroll",
+      "phase": 0.65
+    },
+    {
+      "id": "C33",
+      "x": 185,
+      "y": 660,
+      "scale": 0.78,
+      "speed": 76,
+      "action": "run",
+      "phase": 0.28,
+      "expression": "happy"
+    },
+    {
+      "id": "C29",
+      "x": 865,
+      "y": 655,
+      "scale": 0.7,
+      "speed": 45,
+      "direction": -1,
+      "action": "walk",
+      "phase": 0.1
+    },
+    {
+      "id": "C22",
+      "x": 875,
+      "y": 699,
+      "scale": 0.9,
+      "action": "wave",
+      "direction": -1,
+      "expression": "happy"
+    },
+    {
+      "id": "C32",
+      "x": 725,
+      "y": 620,
+      "scale": 0.6,
+      "speed": 28,
+      "direction": -1,
+      "action": "carry",
+      "phase": 0.78
+    },
+    {
+      "id": "C04",
+      "x": 470,
+      "y": 615,
+      "scale": 0.59,
+      "action": "read",
+      "phase": 0.56
+    },
+    {
+      "id": "C28",
+      "x": 320,
+      "y": 635,
+      "scale": 0.65,
+      "speed": 30,
+      "action": "walk",
+      "phase": 0.2
+    }
+  ]
+}

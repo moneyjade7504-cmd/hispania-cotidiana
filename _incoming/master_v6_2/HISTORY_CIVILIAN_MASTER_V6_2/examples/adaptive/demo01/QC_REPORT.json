@@ -1,0 +1,14 @@
+{
+  "structural_status": "PASS",
+  "visual_status": "NOT_TESTED",
+  "scenes": 8,
+  "duration_ms": 27037,
+  "unique_camera_types": 8,
+  "distinct_cast": 11,
+  "asset_requests": 31,
+  "warnings": [
+    "Shot content, period, role match, props and motion must be reviewed; no asset generated.",
+    "Timing inside a subtitle cue is estimated, not word-aligned.",
+    "No main identity locked; review recurring roles and assign main ID if story follows a person."
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "width": 1920,
+  "height": 1080,
+  "fps": 25,
+  "language": "es",
+  "audio": "mix_v3.wav",
+  "subtitles": "../subtitles_es.srt",
+  "scenes": [
+    {"id": "S001", "start": 0, "end": 2.56, "background": "../batch_02/001.jpg",
+     "zoom_start": 1.0, "zoom": 1.06, "label": "ABRIL DE 1453"},
+    {"id": "S002", "start": 2.56, "end": 5.72, "background": "../batch_02/002.jpg",
+     "zoom": 1.05, "focus_x": 0.45},
+    {"id": "S003", "start": 5.72, "end": 8.16, "background": "../batch_01/008.jpg",
+     "zoom": 1.04,
+     "layers": [
+       {"image": "../batch_01/013.png", "crop": [0, 0, 0.5, 1], "x": 0.50, "ground": 0.53, "height": 0.12, "appear": 0.25, "pop": true},
+       {"image": "../batch_01/013.png", "crop": [0, 0, 0.5, 1], "x": 0.60, "ground": 0.48, "height": 0.09, "appear": 0.5, "pop": true, "flip": true},
+       {"image": "../batch_01/013.png", "crop": [0, 0, 0.5, 1], "x": 0.46, "ground": 0.44, "height": 0.07, "appear": 0.75, "pop": true},
+       {"image": "../cutout_v1/CHR_DEFENDER_SHOCK.png", "x": 0.26, "ground": 1.06, "height": 0.92, "appear": 0.1, "pop": true, "bob": 0.006, "bob_speed": 18, "wobble": 1.5}
+     ]},
+    {"id": "S004", "start": 8.16, "end": 10.12, "background": "../batch_02/004.jpg",
+     "zoom": 1.05, "focus_x": 0.7},
+    {"id": "S005", "start": 10.12, "end": 15.68, "background": "../batch_02/005.jpg",
+     "zoom_start": 1.08, "zoom": 1.08, "focus_x": 0.0, "focus_x_end": 1.0},
+    {"id": "S006", "start": 15.68, "end": 20.52, "background": "../render/maps/A0_base.png",
+     "zoom": 1.2, "focus_x": 0.55, "focus_y": 0.45,
+     "layers": [
+       {"image": "../render/maps/A1_chain.png", "full": true, "appear": 1.6, "fade": 0.5}
+     ]},
+    {"id": "S007", "start": 20.52, "end": 24.28, "background": "../batch_02/006.jpg",
+     "zoom": 1.05, "label": "MEHMED II"},
+    {"id": "S008", "start": 24.28, "end": 27.6, "background": "../batch_01/010.jpg",
+     "zoom": 1.06,
+     "layers": [
+       {"image": "../cutout_v1/CHR_MEHMED2_IDEA.png", "x": 0.5, "ground": 1.08, "height": 1.0, "appear": 0.15, "pop": true, "bob": 0.004, "bob_speed": 4}
+     ]},
+    {"id": "S009", "start": 27.6, "end": 31.24, "background": "../batch_01/009.jpg",
+     "zoom": 1.04,
+     "layers": [
+       {"image": "../cutout_v1/CHR_MEHMED2_POINT.png", "x": 0.24, "ground": 1.02, "height": 0.92, "pop": true, "bob": 0.004, "bob_speed": 4},
+       {"image": "../batch_01/013.png", "crop": [0, 0, 0.5, 1], "x": 0.66, "ground": 0.55, "height": 0.34, "appear": 2.5, "pop": true, "wobble": 2, "bob_speed": 5}
+     ]},
+    {"id": "S010", "start": 31.24, "end": 35.6, "background": "../batch_02/009.jpg",
+     "zoom": 1.06, "focus_x": 0.3},
+    {"id": "S011", "start": 35.6, "end": 39.32, "background": "../batch_01/009.jpg",
+     "zoom": 1.04,
+     "layers": [
+       {"image": "../batch_01/015.png", "x": 0.36, "ground": 0.93, "height": 0.30, "move_x": -0.10, "move_ease": "linear", "bob": 0.006, "bob_speed": 10},
+       {"image": "../cutout_v1/CHR_OTT_WORKER_HEAVE.png", "x": 0.62, "ground": 0.97, "height": 0.46, "move_x": -0.10, "move_ease": "linear", "bob": 0.008, "bob_speed": 10, "squash": 0.015},
+       {"image": "../batch_01/013.png", "crop": [0, 0, 0.5, 1], "x": 0.88, "ground": 0.95, "height": 0.40, "move_x": -0.10, "move_ease": "linear", "bob": 0.004, "bob_speed": 10, "wobble": 1}
+     ]},
+    {"id": "S012", "start": 39.32, "end": 44.08, "background": "../render/maps/B0_route.png",
+     "zoom": 1.05, "label": "C. 22 DE ABRIL",
+     "layers": [
+       {"image": "../render/maps/B1_inside.png", "full": true, "appear": 2.0, "fade": 0.6}
+     ]},
+    {"id": "S013", "start": 44.08, "end": 49.28, "background": "../batch_02/011.jpg",
+     "zoom": 1.06, "focus_x": 0.3, "label": "CONSTANTINO XI"},
+    {"id": "S014", "start": 49.28, "end": 54.28, "background": "../batch_02/012.jpg",
+     "zoom_start": 1.08, "zoom": 1.08, "focus_x": 0.0, "focus_x_end": 1.0},
+    {"id": "S015", "start": 54.28, "end": 59.32, "background": "../batch_02/013.jpg",
+     "zoom": 1.04, "label": "29 DE MAYO DE 1453"},
+    {"id": "S016", "start": 59.32, "end": 64.0, "background": "../batch_02/014.jpg",
+     "zoom": 1.03}
+  ]
+}

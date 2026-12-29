@@ -1,0 +1,1868 @@
+{
+ "width": 1920,
+ "height": 1080,
+ "fps": 25,
+ "language": "es",
+ "audio": "mix_v3.wav",
+ "subtitles": "../subtitles_es.srt",
+ "scenes": [
+  {
+   "id": "S001",
+   "start": 0,
+   "end": 2.56,
+   "background": "../batch_02/001.jpg",
+   "zoom_start": 1.0,
+   "zoom": 1.06,
+   "label": "ABRIL DE 1453",
+   "fx": [
+    {
+     "type": "water",
+     "box": [
+      0,
+      0.74,
+      1,
+      1
+     ],
+     "amp": 0.0025,
+     "wavelength": 0.02,
+     "speed": 1.6
+    },
+    {
+     "type": "birds",
+     "count": 3,
+     "y": [
+      0.08,
+      0.25
+     ],
+     "speed": 0.05,
+     "size": 0.011,
+     "color": "#5a4636",
+     "seed": 2
+    }
+   ]
+  },
+  {
+   "id": "S002",
+   "start": 2.56,
+   "end": 5.72,
+   "background": "../batch_02/002.jpg",
+   "zoom": 1.05,
+   "focus_x": 0.45,
+   "fx": [
+    {
+     "type": "water",
+     "box": [
+      0,
+      0.28,
+      1,
+      0.62
+     ],
+     "mask": "blue",
+     "amp": 0.002,
+     "wavelength": 0.015,
+     "speed": 1.5
+    },
+    {
+     "type": "birds",
+     "count": 2,
+     "y": [
+      0.05,
+      0.18
+     ],
+     "speed": 0.05,
+     "size": 0.011,
+     "color": "#3a3a3a",
+     "seed": 3
+    },
+    {
+     "type": "breathe",
+     "box": [
+      0.24,
+      0.12,
+      0.48,
+      0.62
+     ],
+     "amp": 0.003,
+     "speed": 0.3,
+     "phase": 0,
+     "anchor": "bottom"
+    },
+    {
+     "type": "nod",
+     "box": [
+      0.28,
+      0.06,
+      0.43,
+      0.28
+     ],
+     "x": 0.35,
+     "y": 0.245,
+     "angle": 2.2,
+     "speed": 0.35,
+     "phase": 0,
+     "feather": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S003",
+   "start": 5.72,
+   "end": 8.16,
+   "background": "../batch_01/008.jpg",
+   "zoom": 1.04,
+   "layers": [
+    {
+     "image": "../batch_01/013.png",
+     "crop": [
+      0,
+      0,
+      0.5,
+      1
+     ],
+     "x": 0.5,
+     "ground": 0.53,
+     "height": 0.12,
+     "appear": 0.25,
+     "pop": true,
+     "bob": 0.003,
+     "bob_speed": 2.5,
+     "wobble": 1.2
+    },
+    {
+     "image": "../batch_01/013.png",
+     "crop": [
+      0,
+      0,
+      0.5,
+      1
+     ],
+     "x": 0.6,
+     "ground": 0.48,
+     "height": 0.09,
+     "appear": 0.5,
+     "pop": true,
+     "flip": true,
+     "bob": 0.003,
+     "bob_speed": 2.5,
+     "wobble": 1.2
+    },
+    {
+     "image": "../batch_01/013.png",
+     "crop": [
+      0,
+      0,
+      0.5,
+      1
+     ],
+     "x": 0.46,
+     "ground": 0.44,
+     "height": 0.07,
+     "appear": 0.75,
+     "pop": true,
+     "bob": 0.003,
+     "bob_speed": 2.5,
+     "wobble": 1.2
+    },
+    {
+     "image": "../cutout_v1/CHR_DEFENDER_SHOCK.png",
+     "x": 0.26,
+     "ground": 1.06,
+     "height": 0.92,
+     "appear": 0.1,
+     "pop": true,
+     "bob": 0.006,
+     "bob_speed": 18,
+     "wobble": 1.5,
+     "warps": [
+      {
+       "type": "shake",
+       "box": [
+        0,
+        0,
+        1,
+        1
+       ],
+       "amp": 0.006,
+       "feather": 0.05
+      }
+     ]
+    }
+   ],
+   "fx": [
+    {
+     "type": "water",
+     "box": [
+      0,
+      0.27,
+      0.86,
+      0.62
+     ],
+     "mask": "blue",
+     "amp": 0.002,
+     "wavelength": 0.015,
+     "speed": 1.6
+    }
+   ]
+  },
+  {
+   "id": "S004",
+   "start": 8.16,
+   "end": 10.12,
+   "background": "../batch_02/004.jpg",
+   "zoom": 1.05,
+   "focus_x": 0.7,
+   "fx": [
+    {
+     "type": "glow",
+     "x": 0.13,
+     "y": 0.68,
+     "r": 0.32,
+     "color": "#ffa040",
+     "strength": 0.38,
+     "front": true
+    },
+    {
+     "type": "motes",
+     "box": [
+      0.02,
+      0.3,
+      0.6,
+      0.9
+     ],
+     "count": 14,
+     "size": 0.003,
+     "color": "#ffd58a",
+     "alpha": 0.6,
+     "front": true
+    },
+    {
+     "type": "breathe",
+     "box": [
+      0.7,
+      0.08,
+      0.92,
+      0.65
+     ],
+     "amp": 0.0035,
+     "speed": 0.25,
+     "phase": 0,
+     "anchor": "bottom"
+    }
+   ]
+  },
+  {
+   "id": "S005",
+   "start": 10.12,
+   "end": 15.68,
+   "background": "../batch_02/005.jpg",
+   "zoom_start": 1.08,
+   "zoom": 1.08,
+   "focus_x": 0.0,
+   "focus_x_end": 1.0,
+   "fx": [
+    {
+     "type": "birds",
+     "count": 4,
+     "y": [
+      0.05,
+      0.2
+     ],
+     "speed": 0.05,
+     "size": 0.011,
+     "color": "#3a2e28",
+     "seed": 4
+    },
+    {
+     "type": "smoke",
+     "points": [
+      [
+       0.12,
+       0.585,
+       0.8
+      ],
+      [
+       0.22,
+       0.575,
+       1
+      ],
+      [
+       0.335,
+       0.58,
+       0.8
+      ],
+      [
+       0.38,
+       0.585,
+       0.9
+      ],
+      [
+       0.47,
+       0.585,
+       1.1
+      ],
+      [
+       0.66,
+       0.585,
+       0.9
+      ],
+      [
+       0.735,
+       0.58,
+       1
+      ],
+      [
+       0.82,
+       0.59,
+       0.8
+      ],
+      [
+       0.915,
+       0.575,
+       1.1
+      ],
+      [
+       0.955,
+       0.565,
+       1
+      ]
+     ],
+     "rate": 9,
+     "life": 5,
+     "size": 0.03,
+     "rise": 0.06,
+     "drift": 0.02,
+     "alpha": 0.85,
+     "color": "#5e5853",
+     "color_top": "#cfc9c1"
+    }
+   ],
+   "layers": [
+    {
+     "puppet": {
+      "vector": "defender",
+      "palette": {
+       "headgear": "bork",
+       "tunic": "#2f4a78",
+       "quilt": "#24395d",
+       "trousers": "#7a2a22",
+       "belt": "#c9a65a",
+       "boot": "#8a2a1f"
+      }
+     },
+     "anim": {
+      "type": "walk",
+      "steps": 2.2,
+      "hip": 20,
+      "knee": 30,
+      "arm": 18,
+      "arm_f": 0.3,
+      "bob": 0.012
+     },
+     "height": 0.095,
+     "path": [
+      [
+       0.02,
+       0.795
+      ],
+      [
+       0.32,
+       0.795
+      ]
+     ],
+     "move_ease": "linear"
+    },
+    {
+     "puppet": {
+      "vector": "defender",
+      "palette": {
+       "headgear": "bork",
+       "tunic": "#8e2a22",
+       "quilt": "#6e1f19",
+       "trousers": "#2f3f5a",
+       "belt": "#e3d3b0",
+       "boot": "#4a3322"
+      }
+     },
+     "anim": {
+      "type": "walk",
+      "steps": 2.2,
+      "hip": 20,
+      "knee": 30,
+      "arm": 18,
+      "arm_f": 0.3,
+      "bob": 0.012
+     },
+     "height": 0.095,
+     "path": [
+      [
+       0.065,
+       0.795
+      ],
+      [
+       0.365,
+       0.795
+      ]
+     ],
+     "move_ease": "linear"
+    },
+    {
+     "puppet": {
+      "vector": "defender",
+      "palette": {
+       "headgear": "bork",
+       "tunic": "#2f4a78",
+       "quilt": "#24395d",
+       "trousers": "#7a2a22",
+       "belt": "#c9a65a",
+       "boot": "#8a2a1f"
+      }
+     },
+     "anim": {
+      "type": "walk",
+      "steps": 2.2,
+      "hip": 20,
+      "knee": 30,
+      "arm": 18,
+      "arm_f": 0.3,
+      "bob": 0.012
+     },
+     "height": 0.095,
+     "path": [
+      [
+       0.11,
+       0.795
+      ],
+      [
+       0.41,
+       0.795
+      ]
+     ],
+     "move_ease": "linear"
+    },
+    {
+     "puppet": {
+      "vector": "defender",
+      "palette": {
+       "headgear": "bork",
+       "tunic": "#8e2a22",
+       "quilt": "#6e1f19",
+       "trousers": "#2f3f5a",
+       "belt": "#e3d3b0",
+       "boot": "#4a3322"
+      }
+     },
+     "anim": {
+      "type": "walk",
+      "steps": 2.2,
+      "hip": 20,
+      "knee": 30,
+      "arm": 18,
+      "arm_f": 0.3,
+      "bob": 0.012
+     },
+     "height": 0.095,
+     "path": [
+      [
+       0.155,
+       0.795
+      ],
+      [
+       0.45499999999999996,
+       0.795
+      ]
+     ],
+     "move_ease": "linear"
+    },
+    {
+     "puppet": {
+      "vector": "defender",
+      "palette": {
+       "headgear": "bork",
+       "tunic": "#2f4a78",
+       "quilt": "#24395d",
+       "trousers": "#7a2a22",
+       "belt": "#c9a65a",
+       "boot": "#8a2a1f"
+      }
+     },
+     "anim": {
+      "type": "walk",
+      "steps": 2.2,
+      "hip": 20,
+      "knee": 30,
+      "arm": 18,
+      "arm_f": 0.3,
+      "bob": 0.012
+     },
+     "height": 0.095,
+     "path": [
+      [
+       0.19999999999999998,
+       0.795
+      ],
+      [
+       0.5,
+       0.795
+      ]
+     ],
+     "move_ease": "linear"
+    }
+   ]
+  },
+  {
+   "id": "S006",
+   "start": 15.68,
+   "end": 20.52,
+   "background": "../render/maps_v2/base.png",
+   "zoom": 1.22,
+   "focus_x": 0.62,
+   "focus_y": 0.5,
+   "layers": [
+    {
+     "image": "../render/maps_v2/fleet_bosphorus.png",
+     "full": true
+    },
+    {
+     "image": "../render/maps_v2/chain.png",
+     "full": true,
+     "appear": 1.4,
+     "wipe": "down",
+     "wipe_time": 1.0
+    }
+   ],
+   "zoom_start": 1.0,
+   "fx": [
+    {
+     "type": "water",
+     "box": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "mask": "blue",
+     "amp": 0.0015,
+     "wavelength": 0.02,
+     "speed": 1.2
+    }
+   ]
+  },
+  {
+   "id": "S007",
+   "start": 20.52,
+   "end": 24.28,
+   "background": "../batch_02/006.jpg",
+   "zoom": 1.05,
+   "label": "MEHMED II",
+   "fx": [
+    {
+     "type": "glow",
+     "x": 0.045,
+     "y": 0.75,
+     "r": 0.35,
+     "color": "#ffa040",
+     "strength": 0.33,
+     "front": true
+    },
+    {
+     "type": "breathe",
+     "box": [
+      0.22,
+      0.05,
+      0.63,
+      0.78
+     ],
+     "amp": 0.004,
+     "speed": 0.32,
+     "phase": 0,
+     "anchor": "bottom"
+    },
+    {
+     "type": "nod",
+     "box": [
+      0.4,
+      0.0,
+      0.58,
+      0.4
+     ],
+     "x": 0.49,
+     "y": 0.36,
+     "angle": 1.6,
+     "speed": 0.7,
+     "phase": 0,
+     "feather": 0.35
+    }
+   ],
+   "faces": [
+    {
+     "mouth": [
+      0.491,
+      0.292,
+      0.036
+     ],
+     "eyes": [
+      [
+       0.475,
+       0.215,
+       0.024,
+       0.018
+      ],
+      [
+       0.535,
+       0.215,
+       0.02,
+       0.017
+      ]
+     ],
+     "mood": -0.4,
+     "speak": true,
+     "seed": 1,
+     "inner": true,
+     "open": 0.28
+    }
+   ]
+  },
+  {
+   "id": "S008",
+   "start": 24.28,
+   "end": 27.6,
+   "background": "../batch_01/010.jpg",
+   "zoom": 1.06,
+   "layers": [
+    {
+     "x": 0.5,
+     "ground": 1.08,
+     "height": 1.0,
+     "appear": 0.15,
+     "pop": true,
+     "puppet": "rigs/mehmed_idea.json"
+    }
+   ],
+   "fx": [
+    {
+     "type": "glow",
+     "x": 0.158,
+     "y": 0.5,
+     "r": 0.3,
+     "color": "#ffa040",
+     "strength": 0.33
+    },
+    {
+     "type": "motes",
+     "box": [
+      0.05,
+      0.1,
+      0.95,
+      0.9
+     ],
+     "count": 16,
+     "size": 0.003,
+     "color": "#ffe39a",
+     "alpha": 0.55,
+     "front": true
+    }
+   ]
+  },
+  {
+   "id": "S009",
+   "start": 27.6,
+   "end": 31.24,
+   "background": "../batch_01/009.jpg",
+   "zoom": 1.04,
+   "layers": [
+    {
+     "x": 0.24,
+     "ground": 1.02,
+     "height": 0.92,
+     "pop": true,
+     "puppet": "rigs/mehmed_point.json"
+    },
+    {
+     "image": "../batch_01/013.png",
+     "crop": [
+      0,
+      0,
+      0.5,
+      1
+     ],
+     "x": 0.66,
+     "ground": 0.55,
+     "height": 0.34,
+     "appear": 2.5,
+     "pop": true,
+     "wobble": 2,
+     "bob_speed": 5
+    }
+   ],
+   "fx": [
+    {
+     "type": "sway",
+     "box": [
+      0,
+      0,
+      1,
+      0.72
+     ],
+     "mask": "green",
+     "amp": 0.004,
+     "speed": 1.8
+    },
+    {
+     "type": "water",
+     "box": [
+      0.45,
+      0.72,
+      1,
+      1
+     ],
+     "mask": "blue",
+     "amp": 0.002,
+     "wavelength": 0.015,
+     "speed": 1.6
+    },
+    {
+     "type": "birds",
+     "count": 3,
+     "y": [
+      0.05,
+      0.2
+     ],
+     "speed": 0.05,
+     "size": 0.011,
+     "color": "#2e2a28",
+     "seed": 5
+    }
+   ]
+  },
+  {
+   "id": "S010",
+   "start": 31.24,
+   "end": 33.4,
+   "background": "../batch_02/009.jpg",
+   "zoom": 1.06,
+   "focus_x": 0.3,
+   "fx": [
+    {
+     "type": "sway",
+     "box": [
+      0,
+      0,
+      1,
+      0.55
+     ],
+     "mask": "green",
+     "amp": 0.004,
+     "speed": 1.8
+    },
+    {
+     "type": "birds",
+     "count": 3,
+     "y": [
+      0.04,
+      0.15
+     ],
+     "speed": 0.05,
+     "size": 0.011,
+     "color": "#2e2a28",
+     "seed": 6
+    },
+    {
+     "type": "bob",
+     "box": [
+      0.04,
+      0.36,
+      0.33,
+      0.86
+     ],
+     "amp": 0.004,
+     "speed": 0.9,
+     "phase": 0,
+     "feather": 0.3
+    },
+    {
+     "type": "bob",
+     "box": [
+      0.21,
+      0.22,
+      0.31,
+      0.4
+     ],
+     "amp": 0.003,
+     "speed": 1.1,
+     "phase": 0.3,
+     "feather": 0.3
+    },
+    {
+     "type": "bob",
+     "box": [
+      0.3,
+      0.25,
+      0.4,
+      0.46
+     ],
+     "amp": 0.003,
+     "speed": 1.0,
+     "phase": 0.6,
+     "feather": 0.3
+    },
+    {
+     "type": "bob",
+     "box": [
+      0.4,
+      0.13,
+      0.58,
+      0.58
+     ],
+     "amp": 0.005,
+     "speed": 1.25,
+     "phase": 0.2,
+     "feather": 0.3
+    },
+    {
+     "type": "bob",
+     "box": [
+      0.58,
+      0.18,
+      0.72,
+      0.58
+     ],
+     "amp": 0.003,
+     "speed": 0.8,
+     "phase": 0.5,
+     "feather": 0.3
+    },
+    {
+     "type": "bob",
+     "box": [
+      0.11,
+      0.1,
+      0.16,
+      0.27
+     ],
+     "amp": 0.003,
+     "speed": 1.3,
+     "phase": 0.1,
+     "feather": 0.3
+    },
+    {
+     "type": "nod",
+     "box": [
+      0.68,
+      0.6,
+      0.86,
+      0.86
+     ],
+     "x": 0.8,
+     "y": 0.62,
+     "angle": 3.5,
+     "speed": 1.4,
+     "phase": 0,
+     "feather": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S010b",
+   "start": 33.4,
+   "end": 35.6,
+   "background": "../batch_01/009.jpg",
+   "zoom": 1.05,
+   "focus_x": 0.55,
+   "fx": [
+    {
+     "type": "sway",
+     "box": [
+      0,
+      0,
+      1,
+      0.72
+     ],
+     "mask": "green",
+     "amp": 0.004,
+     "speed": 1.8
+    },
+    {
+     "type": "water",
+     "box": [
+      0.45,
+      0.72,
+      1,
+      1
+     ],
+     "mask": "blue",
+     "amp": 0.002,
+     "wavelength": 0.015,
+     "speed": 1.6
+    }
+   ],
+   "layers": [
+    {
+     "image": "../batch_01/014.png",
+     "flip": true,
+     "x": 0.8,
+     "ground": 0.7930000000000001,
+     "height": 0.2,
+     "appear": 0.0,
+     "pop": true
+    },
+    {
+     "image": "../batch_01/014.png",
+     "flip": true,
+     "x": 0.62,
+     "ground": 0.7012000000000002,
+     "height": 0.18,
+     "appear": 0.5,
+     "pop": true
+    },
+    {
+     "image": "../batch_01/014.png",
+     "flip": true,
+     "x": 0.45,
+     "ground": 0.6145000000000002,
+     "height": 0.16,
+     "appear": 1.0,
+     "pop": true
+    },
+    {
+     "image": "../batch_01/007.jpg",
+     "key": "auto",
+     "frames": [
+      [
+       0.0,
+       0.2,
+       0.19,
+       0.8
+      ],
+      [
+       0.19,
+       0.2,
+       0.363,
+       0.8
+      ],
+      [
+       0.363,
+       0.2,
+       0.5225,
+       0.8
+      ],
+      [
+       0.5225,
+       0.2,
+       0.688,
+       0.8
+      ],
+      [
+       0.688,
+       0.2,
+       0.857,
+       0.8
+      ],
+      [
+       0.857,
+       0.2,
+       1.0,
+       0.8
+      ]
+     ],
+     "fps": 9,
+     "phase": 0,
+     "height": 0.24,
+     "scale_end": 0.88,
+     "path": [
+      [
+       0.97,
+       0.8297000000000001
+      ],
+      [
+       0.72,
+       0.7022
+      ]
+     ],
+     "move_ease": "linear",
+     "bob": 0.003,
+     "bob_speed": 14
+    },
+    {
+     "image": "../batch_01/007.jpg",
+     "key": "auto",
+     "frames": [
+      [
+       0.0,
+       0.2,
+       0.19,
+       0.8
+      ],
+      [
+       0.19,
+       0.2,
+       0.363,
+       0.8
+      ],
+      [
+       0.363,
+       0.2,
+       0.5225,
+       0.8
+      ],
+      [
+       0.5225,
+       0.2,
+       0.688,
+       0.8
+      ],
+      [
+       0.688,
+       0.2,
+       0.857,
+       0.8
+      ],
+      [
+       0.857,
+       0.2,
+       1.0,
+       0.8
+      ]
+     ],
+     "fps": 9,
+     "phase": 3,
+     "height": 0.25,
+     "scale_end": 0.88,
+     "path": [
+      [
+       1.08,
+       0.8858000000000001
+      ],
+      [
+       0.83,
+       0.7583000000000001
+      ]
+     ],
+     "move_ease": "linear",
+     "bob": 0.003,
+     "bob_speed": 14
+    }
+   ]
+  },
+  {
+   "id": "S011",
+   "start": 35.6,
+   "end": 39.32,
+   "background": "../batch_01/009.jpg",
+   "zoom": 1.04,
+   "layers": [
+    {
+     "image": "../batch_01/015.png",
+     "height": 0.21,
+     "scale_end": 0.88,
+     "path": [
+      [
+       0.5,
+       0.5900000000000001
+      ],
+      [
+       0.33,
+       0.5033000000000001
+      ]
+     ],
+     "move_ease": "linear",
+     "bob": 0.004,
+     "bob_speed": 10,
+     "warps": [
+      {
+       "type": "legs",
+       "box": [
+        0.03,
+        0.57,
+        0.84,
+        0.93
+       ],
+       "amp": 0.035,
+       "speed": 1.3,
+       "spacing": 0.11,
+       "feather": 0.12
+      },
+      {
+       "type": "nod",
+       "box": [
+        0,
+        0.05,
+        0.55,
+        0.55
+       ],
+       "x": 0.25,
+       "y": 0.45,
+       "angle": 3,
+       "speed": 1.3,
+       "feather": 0.25
+      }
+     ]
+    },
+    {
+     "image": "../batch_01/007.jpg",
+     "key": "auto",
+     "frames": [
+      [
+       0.0,
+       0.2,
+       0.19,
+       0.8
+      ],
+      [
+       0.19,
+       0.2,
+       0.363,
+       0.8
+      ],
+      [
+       0.363,
+       0.2,
+       0.5225,
+       0.8
+      ],
+      [
+       0.5225,
+       0.2,
+       0.688,
+       0.8
+      ],
+      [
+       0.688,
+       0.2,
+       0.857,
+       0.8
+      ],
+      [
+       0.857,
+       0.2,
+       1.0,
+       0.8
+      ]
+     ],
+     "fps": 9,
+     "phase": 0,
+     "height": 0.23,
+     "scale_end": 0.88,
+     "path": [
+      [
+       0.64,
+       0.6614000000000001
+      ],
+      [
+       0.47,
+       0.5747000000000001
+      ]
+     ],
+     "move_ease": "linear",
+     "bob": 0.003,
+     "bob_speed": 14
+    },
+    {
+     "image": "../batch_01/007.jpg",
+     "key": "auto",
+     "frames": [
+      [
+       0.0,
+       0.2,
+       0.19,
+       0.8
+      ],
+      [
+       0.19,
+       0.2,
+       0.363,
+       0.8
+      ],
+      [
+       0.363,
+       0.2,
+       0.5225,
+       0.8
+      ],
+      [
+       0.5225,
+       0.2,
+       0.688,
+       0.8
+      ],
+      [
+       0.688,
+       0.2,
+       0.857,
+       0.8
+      ],
+      [
+       0.857,
+       0.2,
+       1.0,
+       0.8
+      ]
+     ],
+     "fps": 9,
+     "phase": 2,
+     "height": 0.235,
+     "scale_end": 0.88,
+     "path": [
+      [
+       0.72,
+       0.7022
+      ],
+      [
+       0.55,
+       0.6155000000000002
+      ]
+     ],
+     "move_ease": "linear",
+     "bob": 0.003,
+     "bob_speed": 14
+    },
+    {
+     "image": "../batch_01/007.jpg",
+     "key": "auto",
+     "frames": [
+      [
+       0.0,
+       0.2,
+       0.19,
+       0.8
+      ],
+      [
+       0.19,
+       0.2,
+       0.363,
+       0.8
+      ],
+      [
+       0.363,
+       0.2,
+       0.5225,
+       0.8
+      ],
+      [
+       0.5225,
+       0.2,
+       0.688,
+       0.8
+      ],
+      [
+       0.688,
+       0.2,
+       0.857,
+       0.8
+      ],
+      [
+       0.857,
+       0.2,
+       1.0,
+       0.8
+      ]
+     ],
+     "fps": 9,
+     "phase": 4,
+     "height": 0.24,
+     "scale_end": 0.88,
+     "path": [
+      [
+       0.8,
+       0.7430000000000001
+      ],
+      [
+       0.63,
+       0.6563000000000001
+      ]
+     ],
+     "move_ease": "linear",
+     "bob": 0.003,
+     "bob_speed": 14
+    },
+    {
+     "image": "../batch_01/013.png",
+     "crop": [
+      0,
+      0,
+      0.5,
+      1
+     ],
+     "height": 0.3,
+     "scale_end": 0.9,
+     "path": [
+      [
+       0.95,
+       0.8295000000000001
+      ],
+      [
+       0.78,
+       0.7428000000000001
+      ]
+     ],
+     "move_ease": "linear",
+     "bob": 0.002,
+     "bob_speed": 7,
+     "wobble": 0.8
+    }
+   ],
+   "fx": [
+    {
+     "type": "sway",
+     "box": [
+      0,
+      0,
+      1,
+      0.72
+     ],
+     "mask": "green",
+     "amp": 0.004,
+     "speed": 1.8
+    },
+    {
+     "type": "water",
+     "box": [
+      0.45,
+      0.72,
+      1,
+      1
+     ],
+     "mask": "blue",
+     "amp": 0.002,
+     "wavelength": 0.015,
+     "speed": 1.6
+    }
+   ],
+   "focus_x": 0.6
+  },
+  {
+   "id": "S012",
+   "start": 39.32,
+   "end": 44.08,
+   "background": "../render/maps_v2/base.png",
+   "zoom": 1.0,
+   "label": "C. 22 DE ABRIL",
+   "layers": [
+    {
+     "image": "../render/maps_v2/chain.png",
+     "full": true
+    },
+    {
+     "image": "../render/maps_v2/fleet_bosphorus.png",
+     "full": true,
+     "disappear": 2.4,
+     "fade": 0
+    },
+    {
+     "line": [
+      [
+       0.657,
+       0.278
+      ],
+      [
+       0.6,
+       0.228
+      ],
+      [
+       0.52,
+       0.218
+      ],
+      [
+       0.465,
+       0.268
+      ],
+      [
+       0.437,
+       0.335
+      ],
+      [
+       0.417,
+       0.418
+      ]
+     ],
+     "color": "#e0b24e",
+     "outline": "#2b201a",
+     "width": 0.007,
+     "dash": [
+      0.022,
+      0.012
+     ],
+     "draw": 1.8
+    },
+    {
+     "image": "../batch_01/013.png",
+     "crop": [
+      0,
+      0,
+      0.5,
+      1
+     ],
+     "height": 0.05,
+     "path": [
+      [
+       0.657,
+       0.278
+      ],
+      [
+       0.6,
+       0.228
+      ],
+      [
+       0.52,
+       0.218
+      ],
+      [
+       0.465,
+       0.268
+      ],
+      [
+       0.437,
+       0.335
+      ],
+      [
+       0.417,
+       0.418
+      ]
+     ],
+     "appear": 0,
+     "disappear": 1.9,
+     "fade": 0.15,
+     "move_ease": "linear",
+     "bob": 0.002,
+     "bob_speed": 8
+    },
+    {
+     "image": "../batch_01/013.png",
+     "crop": [
+      0,
+      0,
+      0.5,
+      1
+     ],
+     "height": 0.05,
+     "path": [
+      [
+       0.657,
+       0.278
+      ],
+      [
+       0.6,
+       0.228
+      ],
+      [
+       0.52,
+       0.218
+      ],
+      [
+       0.465,
+       0.268
+      ],
+      [
+       0.437,
+       0.335
+      ],
+      [
+       0.417,
+       0.418
+      ]
+     ],
+     "appear": 0.3,
+     "disappear": 2.1999999999999997,
+     "fade": 0.15,
+     "move_ease": "linear",
+     "bob": 0.002,
+     "bob_speed": 8
+    },
+    {
+     "image": "../batch_01/013.png",
+     "crop": [
+      0,
+      0,
+      0.5,
+      1
+     ],
+     "height": 0.05,
+     "path": [
+      [
+       0.657,
+       0.278
+      ],
+      [
+       0.6,
+       0.228
+      ],
+      [
+       0.52,
+       0.218
+      ],
+      [
+       0.465,
+       0.268
+      ],
+      [
+       0.437,
+       0.335
+      ],
+      [
+       0.417,
+       0.418
+      ]
+     ],
+     "appear": 0.6,
+     "disappear": 2.5,
+     "fade": 0.15,
+     "move_ease": "linear",
+     "bob": 0.002,
+     "bob_speed": 8
+    },
+    {
+     "image": "../render/maps_v2/fleet_horn.png",
+     "full": true,
+     "appear": 2.2,
+     "fade": 0.5
+    },
+    {
+     "image": "../render/maps_v2/note_70.png",
+     "full": true,
+     "appear": 2.9,
+     "fade": 0.3
+    }
+   ],
+   "zoom_start": 1.12,
+   "focus_x": 0.6,
+   "focus_y": 0.35,
+   "fx": [
+    {
+     "type": "water",
+     "box": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "mask": "blue",
+     "amp": 0.0015,
+     "wavelength": 0.02,
+     "speed": 1.2
+    }
+   ]
+  },
+  {
+   "id": "S013",
+   "start": 44.08,
+   "end": 49.28,
+   "background": "../batch_02/011.jpg",
+   "zoom": 1.06,
+   "focus_x": 0.3,
+   "label": "CONSTANTINO XI",
+   "fx": [
+    {
+     "type": "water",
+     "box": [
+      0.5,
+      0.3,
+      1,
+      0.75
+     ],
+     "mask": "blue",
+     "amp": 0.002,
+     "wavelength": 0.015,
+     "speed": 1.5
+    },
+    {
+     "type": "birds",
+     "count": 2,
+     "y": [
+      0.05,
+      0.15
+     ],
+     "speed": 0.05,
+     "size": 0.011,
+     "color": "#3a3a3a",
+     "seed": 7
+    },
+    {
+     "type": "breathe",
+     "box": [
+      0,
+      0.0,
+      0.55,
+      0.92
+     ],
+     "amp": 0.003,
+     "speed": 0.3,
+     "phase": 0,
+     "anchor": "bottom"
+    },
+    {
+     "type": "nod",
+     "box": [
+      0.22,
+      0.0,
+      0.48,
+      0.48
+     ],
+     "x": 0.33,
+     "y": 0.44,
+     "angle": 1.3,
+     "speed": 0.5,
+     "phase": 0,
+     "feather": 0.35
+    }
+   ],
+   "faces": [
+    {
+     "mouth": [
+      0.364,
+      0.318,
+      0.045
+     ],
+     "eyes": [
+      [
+       0.349,
+       0.255,
+       0.026,
+       0.022
+      ],
+      [
+       0.392,
+       0.258,
+       0.018,
+       0.02
+      ]
+     ],
+     "mood": -0.5,
+     "speak": true,
+     "seed": 4
+    }
+   ]
+  },
+  {
+   "id": "S014",
+   "start": 49.28,
+   "end": 54.28,
+   "background": "../batch_02/012.jpg",
+   "zoom_start": 1.08,
+   "zoom": 1.08,
+   "focus_x": 0.0,
+   "focus_x_end": 1.0,
+   "fx": [
+    {
+     "type": "water",
+     "box": [
+      0,
+      0.68,
+      1,
+      1
+     ],
+     "mask": "blue",
+     "amp": 0.0025,
+     "wavelength": 0.02,
+     "speed": 1.2
+    },
+    {
+     "type": "birds",
+     "count": 3,
+     "y": [
+      0.08,
+      0.3
+     ],
+     "speed": 0.05,
+     "size": 0.011,
+     "color": "#ffffff",
+     "seed": 8
+    }
+   ],
+   "layers": [
+    {
+     "puppet": "rigs/defender_ai_side.json",
+     "anim": {
+      "steps": 2.6,
+      "hip": 18,
+      "knee": 30
+     },
+     "height": 0.13,
+     "path": [
+      [
+       0.36,
+       0.535
+      ],
+      [
+       0.6,
+       0.535
+      ]
+     ],
+     "move_ease": "linear"
+    }
+   ]
+  },
+  {
+   "id": "S015",
+   "start": 54.28,
+   "end": 59.32,
+   "background": "../batch_02/013.jpg",
+   "zoom": 1.04,
+   "label": "29 DE MAYO DE 1453",
+   "fx": [
+    {
+     "type": "water",
+     "box": [
+      0,
+      0.72,
+      1,
+      1
+     ],
+     "amp": 0.0025,
+     "wavelength": 0.02,
+     "speed": 1.2
+    },
+    {
+     "type": "smoke",
+     "points": [
+      [
+       0.2,
+       0.45,
+       1.2
+      ],
+      [
+       0.43,
+       0.42,
+       1.4
+      ],
+      [
+       0.82,
+       0.38,
+       1.2
+      ],
+      [
+       0.9,
+       0.38,
+       1
+      ]
+     ],
+     "rate": 5,
+     "life": 5,
+     "size": 0.02,
+     "rise": 0.045,
+     "drift": 0.014,
+     "alpha": 0.65,
+     "color": "#5a5552",
+     "color_top": "#a9a39c"
+    }
+   ]
+  },
+  {
+   "id": "S016",
+   "start": 59.32,
+   "end": 64.0,
+   "background": "../batch_02/014.jpg",
+   "zoom": 1.03,
+   "faces": [
+    {
+     "mouth": [
+      0.207,
+      0.363,
+      0.022
+     ],
+     "eyes": [
+      [
+       0.18,
+       0.268,
+       0.028,
+       0.02
+      ]
+     ],
+     "mood": 0.1,
+     "speak": [
+      [
+       0,
+       2.0
+      ]
+     ],
+     "seed": 5,
+     "inner": true,
+     "open": 0.5
+    },
+    {
+     "mouth": [
+      0.795,
+      0.352,
+      0.022
+     ],
+     "eyes": [
+      [
+       0.811,
+       0.247,
+       0.026,
+       0.02
+      ]
+     ],
+     "mood": 0.1,
+     "speak": [
+      [
+       2.0,
+       4.68
+      ]
+     ],
+     "seed": 6,
+     "inner": true,
+     "open": 0.5
+    }
+   ],
+   "fx": [
+    {
+     "type": "breathe",
+     "box": [
+      0,
+      0,
+      0.3,
+      1
+     ],
+     "amp": 0.003,
+     "speed": 0.3,
+     "phase": 0,
+     "anchor": "bottom"
+    },
+    {
+     "type": "nod",
+     "box": [
+      0.05,
+      0.05,
+      0.28,
+      0.5
+     ],
+     "x": 0.18,
+     "y": 0.48,
+     "angle": 1.5,
+     "speed": 0.5,
+     "phase": 0,
+     "feather": 0.35
+    },
+    {
+     "type": "breathe",
+     "box": [
+      0.72,
+      0,
+      1,
+      1
+     ],
+     "amp": 0.003,
+     "speed": 0.3,
+     "phase": 1.1,
+     "anchor": "bottom"
+    },
+    {
+     "type": "nod",
+     "box": [
+      0.72,
+      0.05,
+      0.95,
+      0.5
+     ],
+     "x": 0.8,
+     "y": 0.48,
+     "angle": 1.4,
+     "speed": 0.45,
+     "phase": 0.8,
+     "feather": 0.35
+    }
+   ]
+  }
+ ],
+ "lip": "rhubarb",
+ "lip_audio": "../audio/vo_paced.wav"
+}

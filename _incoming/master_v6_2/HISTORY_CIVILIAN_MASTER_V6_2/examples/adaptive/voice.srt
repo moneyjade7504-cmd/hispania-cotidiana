@@ -1,0 +1,23 @@
+1
+00:00:00,000 --> 00:00:04,529
+Al amanecer, el mercado comienza a llenarse de vendedores.
+
+2
+00:00:04,529 --> 00:00:09,037
+En la panadería, el panadero prepara la masa y enciende el horno.
+
+3
+00:00:09,037 --> 00:00:13,458
+En el taller, el alfarero moldea la cerámica con paciencia.
+
+4
+00:00:13,458 --> 00:00:17,640
+Una familia vuelve a casa y prepara la comida en la cocina.
+
+5
+00:00:17,640 --> 00:00:22,430
+En el puerto, los trabajadores cargan los sacos junto al barco.
+
+6
+00:00:22,430 --> 00:00:27,037
+Al caer la noche, la gente camina por la calle hacia sus hogares.

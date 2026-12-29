@@ -1,0 +1,149 @@
+{
+ "total": 64.0,
+ "lines": [
+  {
+   "line": 1,
+   "text": "Abril de 1453.",
+   "voStart": 0.06,
+   "voEnd": 2.34,
+   "expected": 2.64,
+   "start": 0.0,
+   "end": 2.53
+  },
+  {
+   "line": 2,
+   "text": "Los defensores de Constantinopla miran su puerto…",
+   "voStart": 2.65,
+   "voEnd": 5.4,
+   "expected": 2.91,
+   "start": 2.53,
+   "end": 5.7
+  },
+  {
+   "line": 3,
+   "text": "…y lo ven lleno de barcos otomanos.",
+   "voStart": 5.82,
+   "voEnd": 7.85,
+   "expected": 2.59,
+   "start": 5.7,
+   "end": 8.15
+  },
+  {
+   "line": 4,
+   "text": "¿Cómo llegaron hasta allí?",
+   "voStart": 8.27,
+   "voEnd": 9.52,
+   "expected": 1.8,
+   "start": 8.15,
+   "end": 10.09
+  },
+  {
+   "line": 5,
+   "text": "Constantinopla, la capital del Imperio bizantino, llevaba más de dos semanas sitiada.",
+   "voStart": 10.21,
+   "voEnd": 15.36,
+   "expected": 5.07,
+   "start": 10.09,
+   "end": 15.63
+  },
+  {
+   "line": 6,
+   "text": "Una cadena enorme cerraba la entrada del Cuerno de Oro, el puerto de la ciudad.",
+   "voStart": 15.75,
+   "voEnd": 20.11,
+   "expected": 4.33,
+   "start": 15.63,
+   "end": 20.47
+  },
+  {
+   "line": 7,
+   "text": "La flota del joven sultán Mehmed II no podía pasar.",
+   "voStart": 20.59,
+   "voEnd": 24.0,
+   "expected": 2.85,
+   "start": 20.47,
+   "end": 24.23
+  },
+  {
+   "line": 8,
+   "text": "Entonces Mehmed tomó una decisión increíble:",
+   "voStart": 24.35,
+   "voEnd": 27.3,
+   "expected": 2.54,
+   "start": 24.23,
+   "end": 27.52
+  },
+  {
+   "line": 9,
+   "text": "si no podían cruzar por agua… cruzarían por tierra.",
+   "voStart": 27.64,
+   "voEnd": 30.81,
+   "expected": 3.33,
+   "start": 27.52,
+   "end": 31.19
+  },
+  {
+   "line": 10,
+   "text": "Sus hombres construyeron un camino de madera engrasada sobre la colina de Pera.",
+   "voStart": 31.31,
+   "voEnd": 35.22,
+   "expected": 4.18,
+   "start": 31.19,
+   "end": 35.53
+  },
+  {
+   "line": 11,
+   "text": "Bueyes y hombres arrastraron barcos ligeros desde el Bósforo.",
+   "voStart": 35.65,
+   "voEnd": 38.97,
+   "expected": 3.44,
+   "start": 35.53,
+   "end": 39.25
+  },
+  {
+   "line": 12,
+   "text": "Hacia el 22 de abril, unas setenta naves flotaban ya detrás de la cadena.",
+   "voStart": 39.37,
+   "voEnd": 43.62,
+   "expected": 4.7,
+   "start": 39.25,
+   "end": 44.02
+  },
+  {
+   "line": 13,
+   "text": "Para Constantino XI, el último emperador bizantino, fue un golpe terrible:",
+   "voStart": 44.14,
+   "voEnd": 48.97,
+   "expected": 4.39,
+   "start": 44.02,
+   "end": 49.26
+  },
+  {
+   "line": 14,
+   "text": "ahora debía vigilar también las murallas del puerto… con muy pocos hombres.",
+   "voStart": 49.38,
+   "voEnd": 53.82,
+   "expected": 4.44,
+   "start": 49.26,
+   "end": 54.2
+  },
+  {
+   "line": 15,
+   "text": "Cinco semanas después, el 29 de mayo, Constantinopla cayó.",
+   "voStart": 54.32,
+   "voEnd": 58.42,
+   "expected": 4.44,
+   "start": 54.2,
+   "end": 59.28
+  },
+  {
+   "line": 16,
+   "text": "¿Quieres la historia completa del asedio? Suscríbete a The Unfolded Centuries.",
+   "voStart": 59.4,
+   "voEnd": 63.69,
+   "expected": 4.6,
+   "start": 59.28,
+   "end": 64.0
+  }
+ ]
+}

@@ -1,0 +1,92 @@
+[
+ {
+  "id": "P0",
+  "title": "Gancho: el cuadro de Rocroi",
+  "lines": [
+   1,
+   29
+  ],
+  "start": 0.0,
+  "end": 138.6
+ },
+ {
+  "id": "P1",
+  "title": "Capítulo uno. Un imperio en apuros",
+  "lines": [
+   30,
+   49
+  ],
+  "start": 138.6,
+  "end": 248.68
+ },
+ {
+  "id": "P2",
+  "title": "Capítulo dos. Un general de veintiún años",
+  "lines": [
+   50,
+   72
+  ],
+  "start": 248.68,
+  "end": 358.76
+ },
+ {
+  "id": "P3",
+  "title": "Capítulo tres. Amanecer en Rocroi",
+  "lines": [
+   73,
+   93
+  ],
+  "start": 358.76,
+  "end": 458.03
+ },
+ {
+  "id": "P4",
+  "title": "Capítulo cuatro. El cuadro",
+  "lines": [
+   94,
+   121
+  ],
+  "start": 458.03,
+  "end": 589.92
+ },
+ {
+  "id": "P5",
+  "title": "Capítulo cinco. La rendición",
+  "lines": [
+   122,
+   139
+  ],
+  "start": 589.92,
+  "end": 669.83
+ },
+ {
+  "id": "P6",
+  "title": "Capítulo seis. Las cifras",
+  "lines": [
+   140,
+   153
+  ],
+  "start": 669.83,
+  "end": 735.54
+ },
+ {
+  "id": "P7",
+  "title": "Capítulo siete. ¿El fin de una leyenda?",
+  "lines": [
+   154,
+   180
+  ],
+  "start": 735.54,
+  "end": 877.11
+ },
+ {
+  "id": "P8",
+  "title": "Rocroi fue una derrota dura, y un aviso de que el mundo estaba cambiando.",
+  "lines": [
+   181,
+   191
+  ],
+  "start": 877.11,
+  "end": 927.42
+ }
+]

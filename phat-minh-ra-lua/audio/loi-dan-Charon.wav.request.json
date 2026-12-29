@@ -1,0 +1,9 @@
+{
+  "kind": "speech",
+  "model": "gemini-3.8-flash-tts",
+  "requested_at": "2026-11-26T07:04:24.646Z",
+  "request_id": "08c86581-311c-4d44-84bc-9b950f876c40",
+  "status": "failed_or_unknown",
+  "warning": "One request only; inspect provider history before retrying",
+  "error": "Expected PCM audio and .wav destination"
+}

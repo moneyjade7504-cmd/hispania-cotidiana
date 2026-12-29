@@ -1,0 +1,6331 @@
+[
+ {
+  "id": "A001",
+  "start": 0.0,
+  "end": 2.42,
+  "text": "Roma había vencido a Cartago.",
+  "bg": "llanura@morning",
+  "key": "morning",
+  "actors": [
+   {
+    "who": "guerrero_c_02",
+    "x": 760,
+    "g": 950,
+    "h": 420,
+    "d": 1,
+    "act": "talk",
+    "view": "front34"
+   },
+   {
+    "who": "mujer_02",
+    "x": 1160,
+    "g": 950,
+    "h": 410,
+    "d": -1,
+    "act": "listen",
+    "view": "front34"
+   }
+  ],
+  "camera": {
+   "size": "medium",
+   "move": "pull",
+   "angle": null,
+   "focus": [
+    0.5,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A002",
+  "start": 2.42,
+  "end": 9.47,
+  "text": "Dominaba el Mediterráneo, tenía las legiones más temidas del mundo y generales que habían derrotado a reyes.",
+  "bg": "numancia@morning",
+  "key": "morning",
+  "actors": [
+   {
+    "who": "hastatus_05",
+    "x": 531,
+    "g": 930,
+    "h": 370,
+    "d": 1,
+    "act": "hoe",
+    "view": "front"
+   },
+   {
+    "who": "hastatus_06",
+    "x": 803,
+    "g": 990,
+    "h": 370,
+    "d": -1,
+    "act": "idle",
+    "view": "front34"
+   }
+  ],
+  "camera": {
+   "size": "extreme_wide",
+   "move": "pan_l",
+   "angle": null,
+   "focus": [
+    0.5,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A003",
+  "start": 9.47,
+  "end": 18.09,
+  "text": "Y, sin embargo, durante veinte años no pudo con una pequeña ciudad en lo alto de un cerro, en lo que hoy es la provincia de Soria.",
+  "bg": "land_sierra_2@morning",
+  "key": "morning",
+  "actors": [
+   {
+    "who": "guerrero_c_03",
+    "x": 491,
+    "g": 930,
+    "h": 370,
+    "d": 1,
+    "act": "look_far",
+    "view": "front34"
+   }
+  ],
+  "camera": {
+   "size": "medium",
+   "move": "push",
+   "angle": null,
+   "focus": [
+    0.2557291666666667,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A004",
+  "start": 18.09,
+  "end": 22.51,
+  "text": "Sus habitantes no tenían grandes ejércitos ni enormes murallas de piedra.",
+  "bg": "circun@morning",
+  "key": "morning",
+  "actors": [
+   {
+    "who": "guerrero_c_04",
+    "x": 494,
+    "g": 960,
+    "h": 370,
+    "d": 1,
+    "act": "pray",
+    "view": "front"
+   },
+   {
+    "who": "mujer_03",
+    "x": 833,
+    "g": 990,
+    "h": 370,
+    "d": -1,
+    "act": "pray",
+    "view": "side"
+   },
+   {
+    "who": "campesino_11",
+    "x": 1128,
+    "g": 960,
+    "h": 370,
+    "d": 1,
+    "act": "pray",
+    "view": "front34"
+   }
+  ],
+  "camera": {
+   "size": "close",
+   "move": "pan_l",
+   "angle": null,
+   "focus": [
+    0.4262152777777778,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A005",
+  "start": 22.51,
+  "end": 30.45,
+  "text": "Pero derrotaron a cónsul tras cónsul, humillaron a Roma ante el mundo y obligaron al Senado a enviar a su mejor general.",
+  "bg": "calle_n@morning",
+  "key": "morning",
+  "actors": [
+   {
+    "who": "hastatus_07",
+    "x": 760,
+    "g": 950,
+    "h": 420,
+    "d": 1,
+    "act": "argue",
+    "view": "side"
+   },
+   {
+    "who": "hastatus_08",
+    "x": 1160,
+    "g": 950,
+    "h": 410,
+    "d": -1,
+    "act": "argue",
+    "view": "front34"
+   }
+  ],
+  "camera": {
+   "size": "full",
+   "move": "pull",
+   "angle": null,
+   "focus": [
+    0.5,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A006",
+  "start": 30.45,
+  "end": 33.19,
+  "text": "Esa ciudad se llamaba Numancia.",
+  "bg": "muralla@morning",
+  "key": "morning",
+  "actors": [],
+  "camera": {
+   "size": "extreme_wide",
+   "move": "pan_r",
+   "angle": null,
+   "focus": [
+    0.5,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A007",
+  "start": 33.19,
+  "end": 42.32,
+  "text": "Y hoy vamos a contar por qué Roma tardó veinte años en vencerla, y por qué su nombre todavía significa resistir hasta el final.",
+  "bg": "campamento@morning",
+  "key": "morning",
+  "actors": [
+   {
+    "who": "guerrero_c_05",
+    "x": 260,
+    "g": 900,
+    "h": 330,
+    "d": 1,
+    "act": "block"
+   },
+   {
+    "who": "guerrero_c_06",
+    "x": 430,
+    "g": 970,
+    "h": 360,
+    "d": 1,
+    "act": "strike"
+   },
+   {
+    "who": "mujer_04",
+    "x": 1660,
+    "g": 900,
+    "h": 330,
+    "d": -1,
+    "act": "strike"
+   },
+   {
+    "who": "mujer_05",
+    "x": 1490,
+    "g": 970,
+    "h": 360,
+    "d": -1,
+    "act": "thrust"
+   }
+  ],
+  "camera": {
+   "size": "medium",
+   "move": "handheld",
+   "angle": null,
+   "focus": [
+    0.5,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A008",
+  "start": 42.32,
+  "end": 45.36,
+  "text": "Para entender esta historia, primero hay que situarse.",
+  "bg": "land_castro_1@day",
+  "key": "day",
+  "actors": [
+   {
+    "who": "guerrero_c_07",
+    "x": 534,
+    "g": 930,
+    "h": 370,
+    "d": 1,
+    "act": "look_far",
+    "view": "side"
+   }
+  ],
+  "camera": {
+   "size": "full",
+   "move": "pan_r",
+   "angle": null,
+   "focus": [
+    0.5,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A009",
+  "start": 45.36,
+  "end": 48.19,
+  "text": "Estamos en el siglo segundo antes de Cristo.",
+  "bg": "calle_n@day",
+  "key": "day",
+  "actors": [
+   {
+    "who": "guerrero_c_08",
+    "x": 760,
+    "g": 950,
+    "h": 420,
+    "d": 1,
+    "act": "talk",
+    "view": "front34"
+   },
+   {
+    "who": "mujer_06",
+    "x": 1160,
+    "g": 950,
+    "h": 410,
+    "d": -1,
+    "act": "listen",
+    "view": "front34"
+   }
+  ],
+  "camera": {
+   "size": "medium_close",
+   "move": null,
+   "angle": null,
+   "focus": [
+    0.5,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A010",
+  "start": 48.19,
+  "end": 57.56,
+  "text": "Roma ya controla la costa mediterránea de la península y gran parte del sur, pero el interior, la meseta, sigue siendo un territorio de pueblos libres.",
+  "bg": "land_meseta_2@day",
+  "key": "day",
+  "actors": [
+   {
+    "who": "guerrero_c_09",
+    "x": 499,
+    "g": 930,
+    "h": 370,
+    "d": 1,
+    "act": "look_far",
+    "view": "front34"
+   }
+  ],
+  "camera": {
+   "size": "full",
+   "move": "pan_r",
+   "angle": null,
+   "focus": [
+    0.5,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A011",
+  "start": 57.56,
+  "end": 59.95,
+  "text": "Uno de ellos son los celtíberos.",
+  "bg": "muralla@day",
+  "key": "day",
+  "actors": [
+   {
+    "who": "guerrero_c_10",
+    "x": 524,
+    "g": 960,
+    "h": 370,
+    "d": 1,
+    "act": "look_far",
+    "view": "side"
+   }
+  ],
+  "camera": {
+   "size": "wide",
+   "move": "drift",
+   "angle": null,
+   "focus": [
+    0.5,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A012",
+  "start": 59.95,
+  "end": 68.36,
+  "text": "Y una de sus ciudades más fuertes es Numancia, levantada sobre el cerro de la Muela, junto al actual pueblo de Garray, a pocos kilómetros de Soria.",
+  "bg": "land_meseta_1@day",
+  "key": "day",
+  "actors": [
+   {
+    "who": "guerrero_c_11",
+    "x": 512,
+    "g": 930,
+    "h": 370,
+    "d": 1,
+    "act": "pray",
+    "view": "front34"
+   },
+   {
+    "who": "mujer_07",
+    "x": 838,
+    "g": 990,
+    "h": 370,
+    "d": -1,
+    "act": "pray",
+    "view": "front"
+   },
+   {
+    "who": "campesino_12",
+    "x": 1173,
+    "g": 930,
+    "h": 370,
+    "d": 1,
+    "act": "pray",
+    "view": "side"
+   }
+  ],
+  "camera": {
+   "size": "extreme_wide",
+   "move": "push",
+   "angle": null,
+   "focus": [
+    0.5,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A013",
+  "start": 68.36,
+  "end": 71.15,
+  "text": "Allí se juntan el río Duero y el Merdancho.",
+  "bg": "land_valle_1@day",
+  "key": "day",
+  "actors": [
+   {
+    "who": "guerrero_c_12",
+    "x": 120,
+    "g": 888.0,
+    "h": 320,
+    "d": 1,
+    "act": "go",
+    "route": [
+     [
+      120,
+      888.0
+     ],
+     [
+      2240,
+      888.0
+     ]
+    ],
+    "horizon": 560,
+    "run": false,
+    "t0": 0.0
+   },
+   {
+    "who": "mujer_08",
+    "x": 270,
+    "g": 972.0,
+    "h": 320,
+    "d": 1,
+    "act": "go",
+    "route": [
+     [
+      270,
+      972.0
+     ],
+     [
+      2240,
+      972.0
+     ]
+    ],
+    "horizon": 560,
+    "run": false,
+    "t0": 0.15
+   },
+   {
+    "who": "campesino_13",
+    "x": 420,
+    "g": 888.0,
+    "h": 320,
+    "d": 1,
+    "act": "go",
+    "route": [
+     [
+      420,
+      888.0
+     ],
+     [
+      2240,
+      888.0
+     ]
+    ],
+    "horizon": 560,
+    "run": false,
+    "t0": 0.3
+   }
+  ],
+  "camera": {
+   "size": "full",
+   "move": "push",
+   "angle": null,
+   "focus": [
+    0.5,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A014",
+  "start": 71.15,
+  "end": 74.2,
+  "text": "Desde lo alto se domina toda la llanura.",
+  "bg": "land_meseta_2@day",
+  "key": "day",
+  "actors": [],
+  "camera": {
+   "size": "extreme_wide",
+   "move": "pan_r",
+   "angle": null,
+   "focus": [
+    0.5,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A015",
+  "start": 74.2,
+  "end": 77.5,
+  "text": "No era la primera vez que Roma y los celtíberos se enfrentaban.",
+  "bg": "land_meseta_1@day",
+  "key": "day",
+  "actors": [
+   {
+    "who": "guerrero_c_13",
+    "x": 260,
+    "g": 900,
+    "h": 330,
+    "d": 1,
+    "act": "strike"
+   },
+   {
+    "who": "guerrero_c_14",
+    "x": 430,
+    "g": 970,
+    "h": 360,
+    "d": 1,
+    "act": "strike"
+   },
+   {
+    "who": "hastatus_09",
+    "x": 1660,
+    "g": 900,
+    "h": 330,
+    "d": -1,
+    "act": "thrust"
+   },
+   {
+    "who": "hastatus_10",
+    "x": 1490,
+    "g": 970,
+    "h": 360,
+    "d": -1,
+    "act": "strike"
+   },
+   {
+    "who": "hastatus_11",
+    "x": 1320,
+    "g": 900,
+    "h": 330,
+    "d": -1,
+    "act": "strike"
+   }
+  ],
+  "camera": {
+   "size": "medium",
+   "move": "handheld",
+   "angle": "low",
+   "focus": [
+    0.5375,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A016",
+  "start": 77.5,
+  "end": 88.13,
+  "text": "Unos veinticinco años antes, hacia el año 179 antes de Cristo, un gobernador romano llamado Tiberio Sempronio Graco había firmado con ellos una serie de tratados.",
+  "bg": "calle_n@day",
+  "key": "day",
+  "actors": [
+   {
+    "who": "hastatus_12",
+    "x": 490,
+    "g": 930,
+    "h": 370,
+    "d": 1,
+    "act": "carry_stone",
+    "view": "front"
+   },
+   {
+    "who": "hastatus_13",
+    "x": 813,
+    "g": 990,
+    "h": 370,
+    "d": -1,
+    "act": "idle",
+    "view": "front"
+   }
+  ],
+  "camera": {
+   "size": "close",
+   "move": "drift",
+   "angle": null,
+   "focus": [
+    0.33932291666666664,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A017",
+  "start": 88.13,
+  "end": 93.88,
+  "text": "Los celtíberos aceptaban pagar tributos y enviar soldados, y a cambio Roma los dejaba en paz.",
+  "bg": "llanura@day",
+  "key": "day",
+  "actors": [
+   {
+    "who": "guerrero_c_15",
+    "x": 760,
+    "g": 950,
+    "h": 420,
+    "d": 1,
+    "act": "talk",
+    "view": "front34"
+   },
+   {
+    "who": "guerrero_c_16",
+    "x": 1160,
+    "g": 950,
+    "h": 410,
+    "d": -1,
+    "act": "listen",
+    "view": "front34"
+   }
+  ],
+  "camera": {
+   "size": "medium",
+   "move": "pan_r",
+   "angle": null,
+   "focus": [
+    0.5,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A018",
+  "start": 93.88,
+  "end": 101.26,
+  "text": "Uno de esos acuerdos tenía una condición muy concreta: las ciudades celtíberas no podían construir nuevas murallas.",
+  "bg": "muralla@day",
+  "key": "day",
+  "actors": [
+   {
+    "who": "guerrero_c_17",
+    "x": 523,
+    "g": 960,
+    "h": 370,
+    "d": 1,
+    "act": "lift_stone",
+    "view": "front34"
+   },
+   {
+    "who": "guerrero_c_18",
+    "x": 873,
+    "g": 990,
+    "h": 370,
+    "d": -1,
+    "act": "lift_stone",
+    "view": "side"
+   }
+  ],
+  "camera": {
+   "size": "medium_close",
+   "move": "drift",
+   "angle": null,
+   "focus": [
+    0.36354166666666665,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A019",
+  "start": 101.26,
+  "end": 103.86,
+  "text": "Durante una generación, la paz aguantó.",
+  "bg": "land_valle_1@day",
+  "key": "day",
+  "actors": [
+   {
+    "who": "guerrero_c_19",
+    "x": 506,
+    "g": 930,
+    "h": 370,
+    "d": 1,
+    "act": "look_far",
+    "view": "side"
+   }
+  ],
+  "camera": {
+   "size": "wide",
+   "move": "pan_r",
+   "angle": null,
+   "focus": [
+    0.5,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A020",
+  "start": 103.86,
+  "end": 110.54,
+  "text": "Pero esa pequeña cláusula iba a desencadenar una de las guerras más largas de la historia de Roma.",
+  "bg": "llanura@day",
+  "key": "day",
+  "actors": [
+   {
+    "who": "guerrero_c_20",
+    "x": 495,
+    "g": 930,
+    "h": 370,
+    "d": 1,
+    "act": "pray",
+    "view": "side"
+   },
+   {
+    "who": "mujer_09",
+    "x": 825,
+    "g": 990,
+    "h": 370,
+    "d": -1,
+    "act": "pray",
+    "view": "front"
+   },
+   {
+    "who": "campesino_14",
+    "x": 1148,
+    "g": 930,
+    "h": 370,
+    "d": 1,
+    "act": "pray",
+    "view": "front34"
+   }
+  ],
+  "camera": {
+   "size": "extreme_wide",
+   "move": "pull",
+   "angle": null,
+   "focus": [
+    0.5,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A021",
+  "start": 110.54,
+  "end": 112.36,
+  "text": "Antes de seguir, una cosa.",
+  "bg": "land_sierra_2@day",
+  "key": "day",
+  "actors": [
+   {
+    "who": "guerrero_c_21",
+    "x": 760.0,
+    "g": 1040,
+    "h": 320,
+    "d": 1,
+    "act": "go",
+    "route": [
+     [
+      760.0,
+      1040
+     ],
+     [
+      840.0,
+      780
+     ]
+    ],
+    "horizon": 560,
+    "run": false,
+    "t0": 0.0
+   },
+   {
+    "who": "mujer_10",
+    "x": 900.0,
+    "g": 1040,
+    "h": 320,
+    "d": 1,
+    "act": "go",
+    "route": [
+     [
+      900.0,
+      1040
+     ],
+     [
+      940.0,
+      780
+     ]
+    ],
+    "horizon": 560,
+    "run": false,
+    "t0": 0.15
+   }
+  ],
+  "camera": {
+   "size": "medium",
+   "move": null,
+   "angle": null,
+   "focus": [
+    0.4322916666666667,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A022",
+  "start": 112.36,
+  "end": 115.98,
+  "text": "Este vídeo forma parte de nuestra serie sobre la Hispania romana.",
+  "bg": "land_castro_1@day",
+  "key": "day",
+  "actors": [],
+  "camera": {
+   "size": "wide",
+   "move": "pan_r",
+   "angle": null,
+   "focus": [
+    0.5,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A023",
+  "start": 115.98,
+  "end": 125.4,
+  "text": "Si te gusta descubrir cómo se vivió de verdad nuestra historia, suscríbete a Hispania Cotidiana y activa la campanita, así no te perderás el próximo capítulo.",
+  "bg": "land_meseta_1@day",
+  "key": "day",
+  "actors": [
+   {
+    "who": "guerrero_c_22",
+    "x": 486,
+    "g": 930,
+    "h": 370,
+    "d": 1,
+    "act": "surrender",
+    "view": "side"
+   },
+   {
+    "who": "mujer_11",
+    "x": 806,
+    "g": 990,
+    "h": 370,
+    "d": -1,
+    "act": "idle",
+    "view": "front34"
+   }
+  ],
+  "camera": {
+   "size": "medium",
+   "move": "push",
+   "angle": "high",
+   "focus": [
+    0.33645833333333336,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A024",
+  "start": 125.4,
+  "end": 128.95,
+  "text": "Y ahora sí, subamos al cerro de Numancia.",
+  "bg": "numancia@day",
+  "key": "day",
+  "actors": [
+   {
+    "who": "guerrero_c_23",
+    "x": 535,
+    "g": 930,
+    "h": 370,
+    "d": 1,
+    "act": "look_far",
+    "view": "front"
+   }
+  ],
+  "camera": {
+   "size": "wide",
+   "move": null,
+   "angle": null,
+   "focus": [
+    0.5,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A025",
+  "start": 128.95,
+  "end": 131.39,
+  "text": "¿Y quiénes eran los numantinos?",
+  "bg": "segeda@golden",
+  "key": "golden",
+  "actors": [
+   {
+    "who": "guerrero_c_24",
+    "x": 760,
+    "g": 950,
+    "h": 420,
+    "d": 1,
+    "act": "talk",
+    "view": "side"
+   },
+   {
+    "who": "guerrero_c_25",
+    "x": 1160,
+    "g": 950,
+    "h": 410,
+    "d": -1,
+    "act": "listen",
+    "view": "front34"
+   }
+  ],
+  "camera": {
+   "size": "close",
+   "move": "pull",
+   "angle": null,
+   "focus": [
+    0.5,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A026",
+  "start": 131.39,
+  "end": 140.01,
+  "text": "Los romanos los llamaban celtíberos: una mezcla de pueblos de origen celta y de influencia íbera que vivían en el interior de la península.",
+  "bg": "land_meseta_1@golden",
+  "key": "golden",
+  "actors": [
+   {
+    "who": "hastatus_14",
+    "x": 480,
+    "g": 930,
+    "h": 370,
+    "d": 1,
+    "act": "look_far",
+    "view": "front34"
+   }
+  ],
+  "camera": {
+   "size": "full",
+   "move": "push",
+   "angle": null,
+   "focus": [
+    0.5,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A027",
+  "start": 140.01,
+  "end": 146.07,
+  "text": "Los numantinos pertenecían a la tribu de los arévacos, una de las más poderosas de la meseta.",
+  "bg": "llanura@golden",
+  "key": "golden",
+  "actors": [
+   {
+    "who": "guerrero_c_26",
+    "x": 490,
+    "g": 930,
+    "h": 370,
+    "d": 1,
+    "act": "look_far",
+    "view": "front"
+   }
+  ],
+  "camera": {
+   "size": "extreme_wide",
+   "move": null,
+   "angle": null,
+   "focus": [
+    0.5,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A028",
+  "start": 146.07,
+  "end": 148.04,
+  "text": "Numancia no era una aldea.",
+  "bg": "land_valle_1@golden",
+  "key": "golden",
+  "actors": [
+   {
+    "who": "guerrero_c_27",
+    "x": 517,
+    "g": 930,
+    "h": 370,
+    "d": 1,
+    "act": "pray",
+    "view": "front"
+   },
+   {
+    "who": "mujer_12",
+    "x": 813,
+    "g": 990,
+    "h": 370,
+    "d": -1,
+    "act": "pray",
+    "view": "side"
+   },
+   {
+    "who": "campesino_15",
+    "x": 1182,
+    "g": 930,
+    "h": 370,
+    "d": 1,
+    "act": "pray",
+    "view": "front34"
+   }
+  ],
+  "camera": {
+   "size": "medium_close",
+   "move": "pan_r",
+   "angle": null,
+   "focus": [
+    0.4361111111111111,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A029",
+  "start": 148.04,
+  "end": 154.5,
+  "text": "Tenía calles organizadas, casas rectangulares construidas en hilera y una muralla que rodeaba el cerro.",
+  "bg": "circun@golden",
+  "key": "golden",
+  "actors": [
+   {
+    "who": "guerrero_c_28",
+    "x": 558,
+    "g": 960,
+    "h": 370,
+    "d": 1,
+    "act": "lift_stone",
+    "view": "front34"
+   },
+   {
+    "who": "mujer_13",
+    "x": 867,
+    "g": 990,
+    "h": 370,
+    "d": -1,
+    "act": "lift_stone",
+    "view": "front"
+   },
+   {
+    "who": "campesino_16",
+    "x": 1165,
+    "g": 960,
+    "h": 370,
+    "d": 1,
+    "act": "lift_stone",
+    "view": "front"
+   }
+  ],
+  "camera": {
+   "size": "full",
+   "move": null,
+   "angle": null,
+   "focus": [
+    0.5,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A030",
+  "start": 154.5,
+  "end": 158.83,
+  "text": "Su gente vivía del ganado, del cereal y del trabajo del hierro.",
+  "bg": "land_sierra_2@golden",
+  "key": "golden",
+  "actors": [
+   {
+    "who": "pastor_09",
+    "x": 514,
+    "g": 930,
+    "h": 370,
+    "d": 1,
+    "act": "hammer",
+    "view": "side"
+   },
+   {
+    "who": "pastor_10",
+    "x": 808,
+    "g": 990,
+    "h": 370,
+    "d": -1,
+    "act": "idle",
+    "view": "front34"
+   }
+  ],
+  "camera": {
+   "size": "medium_close",
+   "move": "pan_l",
+   "angle": null,
+   "focus": [
+    0.34427083333333336,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A031",
+  "start": 158.83,
+  "end": 166.53,
+  "text": "Los herreros celtíberos tenían fama: sus espadas eran tan buenas que los propios romanos acabarían copiando su modelo.",
+  "bg": "calle_n@golden",
+  "key": "golden",
+  "actors": [
+   {
+    "who": "herrero_12",
+    "x": 515,
+    "g": 930,
+    "h": 370,
+    "d": 1,
+    "act": "hammer",
+    "view": "front"
+   },
+   {
+    "who": "guerrero_c_29",
+    "x": 834,
+    "g": 990,
+    "h": 370,
+    "d": -1,
+    "act": "idle",
+    "view": "front34"
+   },
+   {
+    "who": "hastatus_15",
+    "x": 1200,
+    "g": 930,
+    "h": 370,
+    "d": 1,
+    "act": "idle",
+    "view": "front34"
+   }
+  ],
+  "camera": {
+   "size": "medium",
+   "move": "drift",
+   "angle": null,
+   "focus": [
+    0.4425347222222222,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A032",
+  "start": 166.53,
+  "end": 173.35,
+  "text": "Su sociedad estaba organizada en clanes y familias, con un consejo de ancianos que tomaba las decisiones importantes.",
+  "bg": "campamento@golden",
+  "key": "golden",
+  "actors": [
+   {
+    "who": "anciano_15",
+    "x": 511,
+    "g": 930,
+    "h": 370,
+    "d": 1,
+    "act": "lift_stone",
+    "view": "side"
+   },
+   {
+    "who": "anciano_16",
+    "x": 876,
+    "g": 990,
+    "h": 370,
+    "d": -1,
+    "act": "lift_stone",
+    "view": "front"
+   },
+   {
+    "who": "anciano_17",
+    "x": 1145,
+    "g": 930,
+    "h": 370,
+    "d": 1,
+    "act": "lift_stone",
+    "view": "front34"
+   }
+  ],
+  "camera": {
+   "size": "extreme_wide",
+   "move": "push",
+   "angle": null,
+   "focus": [
+    0.5,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A033",
+  "start": 173.35,
+  "end": 185.79,
+  "text": "Entre ciudades y familias se firmaban pactos de hospitalidad: se grababan en pequeñas piezas de bronce, a veces con forma de animal o de manos entrelazadas, que garantizaban acogida y protección.",
+  "bg": "muralla@golden",
+  "key": "golden",
+  "actors": [
+   {
+    "who": "guerrero_c_30",
+    "x": 760,
+    "g": 960,
+    "h": 420,
+    "d": 1,
+    "act": "talk",
+    "view": "side"
+   },
+   {
+    "who": "mujer_14",
+    "x": 1160,
+    "g": 960,
+    "h": 410,
+    "d": -1,
+    "act": "listen",
+    "view": "front34"
+   }
+  ],
+  "camera": {
+   "size": "medium",
+   "move": "pan_r",
+   "angle": null,
+   "focus": [
+    0.5,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A034",
+  "start": 185.79,
+  "end": 193.9,
+  "text": "Para los celtíberos, la palabra dada y la lealtad eran sagradas, y eso explica muchas cosas de lo que vendrá después.",
+  "bg": "land_sierra_2@golden",
+  "key": "golden",
+  "actors": [
+   {
+    "who": "guerrero_c_31",
+    "x": 760,
+    "g": 950,
+    "h": 420,
+    "d": 1,
+    "act": "talk",
+    "view": "side"
+   },
+   {
+    "who": "guerrero_c_32",
+    "x": 1160,
+    "g": 950,
+    "h": 410,
+    "d": -1,
+    "act": "listen",
+    "view": "front34"
+   }
+  ],
+  "camera": {
+   "size": "full",
+   "move": "push",
+   "angle": null,
+   "focus": [
+    0.5,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A035",
+  "start": 193.9,
+  "end": 196.78,
+  "text": "También eran grandes artesanos de la cerámica.",
+  "bg": "campamento@golden",
+  "key": "golden",
+  "actors": [
+   {
+    "who": "guerrero_c_33",
+    "x": 538,
+    "g": 930,
+    "h": 370,
+    "d": 1,
+    "act": "look_far",
+    "view": "front"
+   }
+  ],
+  "camera": {
+   "size": "medium_close",
+   "move": "pan_r",
+   "angle": null,
+   "focus": [
+    0.28020833333333334,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A036",
+  "start": 196.78,
+  "end": 209.67,
+  "text": "En las excavaciones han aparecido vasos pintados con caballos, guerreros y figuras simbólicas, e incluso trompas de barro que, según se cree, se usaban en la guerra para dar señales y asustar al enemigo.",
+  "bg": "calle_n@golden",
+  "key": "golden",
+  "actors": [
+   {
+    "who": "guerrero_c_34",
+    "x": 488,
+    "g": 930,
+    "h": 370,
+    "d": 1,
+    "act": "hoe",
+    "view": "front34"
+   },
+   {
+    "who": "guerrero_c_35",
+    "x": 804,
+    "g": 990,
+    "h": 370,
+    "d": -1,
+    "act": "idle",
+    "view": "side"
+   },
+   {
+    "who": "guerrero_c_36",
+    "x": 1137,
+    "g": 930,
+    "h": 370,
+    "d": 1,
+    "act": "idle",
+    "view": "front"
+   }
+  ],
+  "camera": {
+   "size": "full",
+   "move": "push",
+   "angle": null,
+   "focus": [
+    0.5,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A037",
+  "start": 209.67,
+  "end": 214.01,
+  "text": "Y había algo más importante que todo eso: el clima.",
+  "bg": "circun@golden",
+  "key": "golden",
+  "actors": [
+   {
+    "who": "guerrero_c_37",
+    "x": 120,
+    "g": 978.0,
+    "h": 320,
+    "d": 1,
+    "act": "go",
+    "route": [
+     [
+      120,
+      978.0
+     ],
+     [
+      2240,
+      978.0
+     ]
+    ],
+    "horizon": 560,
+    "run": false,
+    "t0": 0.0
+   },
+   {
+    "who": "mujer_15",
+    "x": 270,
+    "g": 1032.0,
+    "h": 320,
+    "d": 1,
+    "act": "go",
+    "route": [
+     [
+      270,
+      1032.0
+     ],
+     [
+      2240,
+      1032.0
+     ]
+    ],
+    "horizon": 560,
+    "run": false,
+    "t0": 0.15
+   },
+   {
+    "who": "campesino_17",
+    "x": 420,
+    "g": 978.0,
+    "h": 320,
+    "d": 1,
+    "act": "go",
+    "route": [
+     [
+      420,
+      978.0
+     ],
+     [
+      2240,
+      978.0
+     ]
+    ],
+    "horizon": 560,
+    "run": false,
+    "t0": 0.3
+   },
+   {
+    "who": "guerrero_c_38",
+    "x": 570,
+    "g": 1032.0,
+    "h": 320,
+    "d": 1,
+    "act": "go",
+    "route": [
+     [
+      570,
+      1032.0
+     ],
+     [
+      2240,
+      1032.0
+     ]
+    ],
+    "horizon": 560,
+    "run": false,
+    "t0": 0.44999999999999996
+   }
+  ],
+  "camera": {
+   "size": "medium",
+   "move": null,
+   "angle": null,
+   "focus": [
+    0.2,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A038",
+  "start": 214.01,
+  "end": 217.82,
+  "text": "En la meseta soriana, el invierno es largo y muy frío.",
+  "bg": "calle_n_snow@overcast",
+  "key": "overcast",
+  "actors": [],
+  "camera": {
+   "size": "extreme_wide",
+   "move": null,
+   "angle": null,
+   "focus": [
+    0.5,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A039",
+  "start": 217.82,
+  "end": 220.05,
+  "text": "Los numantinos estaban acostumbrados.",
+  "bg": "segeda@golden",
+  "key": "golden",
+  "actors": [
+   {
+    "who": "guerrero_c_39",
+    "x": 760,
+    "g": 950,
+    "h": 420,
+    "d": 1,
+    "act": "talk",
+    "view": "front34"
+   },
+   {
+    "who": "guerrero_c_40",
+    "x": 1160,
+    "g": 950,
+    "h": 410,
+    "d": -1,
+    "act": "listen",
+    "view": "front34"
+   }
+  ],
+  "camera": {
+   "size": "medium",
+   "move": "pull",
+   "angle": null,
+   "focus": [
+    0.5,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A040",
+  "start": 220.05,
+  "end": 223.89,
+  "text": "Los soldados romanos, venidos de Italia, no.",
+  "bg": "campamento@golden",
+  "key": "golden",
+  "actors": [
+   {
+    "who": "hastatus_16",
+    "x": 492,
+    "g": 930,
+    "h": 370,
+    "d": 1,
+    "act": "hoe",
+    "view": "front"
+   },
+   {
+    "who": "hastatus_17",
+    "x": 828,
+    "g": 990,
+    "h": 370,
+    "d": -1,
+    "act": "idle",
+    "view": "side"
+   }
+  ],
+  "camera": {
+   "size": "medium_close",
+   "move": "pull",
+   "angle": null,
+   "focus": [
+    0.34375,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A041",
+  "start": 223.89,
+  "end": 228.47,
+  "text": "Todo empezó, en realidad, en otra ciudad celtíbera: Segeda.",
+  "bg": "land_meseta_1@day",
+  "key": "day",
+  "actors": [
+   {
+    "who": "guerrero_c_01",
+    "x": 760,
+    "g": 950,
+    "h": 420,
+    "d": 1,
+    "act": "talk",
+    "view": "side"
+   },
+   {
+    "who": "guerrero_c_02",
+    "x": 1160,
+    "g": 950,
+    "h": 410,
+    "d": -1,
+    "act": "listen",
+    "view": "front34"
+   }
+  ],
+  "camera": {
+   "size": "wide",
+   "move": "push",
+   "angle": null,
+   "focus": [
+    0.5,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A042",
+  "start": 228.47,
+  "end": 234.39,
+  "text": "Hacia el año 154 antes de Cristo, sus habitantes decidieron ampliar sus murallas.",
+  "bg": "segeda@day",
+  "key": "day",
+  "actors": [
+   {
+    "who": "guerrero_c_03",
+    "x": 551,
+    "g": 930,
+    "h": 370,
+    "d": 1,
+    "act": "lift_stone",
+    "view": "front"
+   },
+   {
+    "who": "mujer_16",
+    "x": 841,
+    "g": 990,
+    "h": 370,
+    "d": -1,
+    "act": "lift_stone",
+    "view": "front34"
+   }
+  ],
+  "camera": {
+   "size": "full",
+   "move": null,
+   "angle": null,
+   "focus": [
+    0.5,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A043",
+  "start": 234.39,
+  "end": 240.11,
+  "text": "Roma lo consideró una violación de los tratados firmados años atrás y exigió que pararan.",
+  "bg": "land_castro_1@day",
+  "key": "day",
+  "actors": [
+   {
+    "who": "guerrero_c_04",
+    "x": 497,
+    "g": 930,
+    "h": 370,
+    "d": 1,
+    "act": "shout",
+    "view": "front"
+   },
+   {
+    "who": "mujer_17",
+    "x": 816,
+    "g": 990,
+    "h": 370,
+    "d": -1,
+    "act": "idle",
+    "view": "side"
+   }
+  ],
+  "camera": {
+   "size": "medium_close",
+   "move": "crash_zoom",
+   "angle": "low",
+   "focus": [
+    0.3419270833333333,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A044",
+  "start": 240.11,
+  "end": 241.81,
+  "text": "Segeda se negó.",
+  "bg": "muralla@day",
+  "key": "day",
+  "actors": [
+   {
+    "who": "guerrero_c_05",
+    "x": 537,
+    "g": 960,
+    "h": 370,
+    "d": 1,
+    "act": "pray",
+    "view": "front"
+   },
+   {
+    "who": "mujer_18",
+    "x": 878,
+    "g": 990,
+    "h": 370,
+    "d": -1,
+    "act": "pray",
+    "view": "front34"
+   }
+  ],
+  "camera": {
+   "size": "extreme_wide",
+   "move": "pan_l",
+   "angle": null,
+   "focus": [
+    0.5,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A045",
+  "start": 241.81,
+  "end": 244.27,
+  "text": "Para Roma, aquello era un desafío.",
+  "bg": "land_meseta_1@day",
+  "key": "day",
+  "actors": [
+   {
+    "who": "guerrero_c_06",
+    "x": 760.0,
+    "g": 780,
+    "h": 320,
+    "d": 1,
+    "act": "go",
+    "route": [
+     [
+      760.0,
+      780
+     ],
+     [
+      780.0,
+      1040
+     ]
+    ],
+    "horizon": 560,
+    "run": false,
+    "t0": 0.0
+   },
+   {
+    "who": "mujer_19",
+    "x": 900.0,
+    "g": 780,
+    "h": 320,
+    "d": 1,
+    "act": "go",
+    "route": [
+     [
+      900.0,
+      780
+     ],
+     [
+      940.0,
+      1040
+     ]
+    ],
+    "horizon": 560,
+    "run": false,
+    "t0": 0.15
+   },
+   {
+    "who": "campesino_18",
+    "x": 1040.0,
+    "g": 780,
+    "h": 320,
+    "d": 1,
+    "act": "go",
+    "route": [
+     [
+      1040.0,
+      780
+     ],
+     [
+      1100.0,
+      1040
+     ]
+    ],
+    "horizon": 560,
+    "run": false,
+    "t0": 0.3
+   },
+   {
+    "who": "guerrero_c_07",
+    "x": 1180.0,
+    "g": 780,
+    "h": 320,
+    "d": 1,
+    "act": "go",
+    "route": [
+     [
+      1180.0,
+      780
+     ],
+     [
+      1260.0,
+      1040
+     ]
+    ],
+    "horizon": 560,
+    "run": false,
+    "t0": 0.44999999999999996
+   },
+   {
+    "who": "mujer_20",
+    "x": 1320.0,
+    "g": 780,
+    "h": 320,
+    "d": 1,
+    "act": "go",
+    "route": [
+     [
+      1320.0,
+      780
+     ],
+     [
+      1420.0,
+      1040
+     ]
+    ],
+    "horizon": 560,
+    "run": false,
+    "t0": 0.6
+   }
+  ],
+  "camera": {
+   "size": "medium",
+   "move": "pull",
+   "angle": null,
+   "focus": [
+    0.5416666666666666,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A046",
+  "start": 244.27,
+  "end": 248.95,
+  "text": "Y la respuesta fue tan urgente que ocurrió algo que todavía nos afecta hoy.",
+  "bg": "circun@day",
+  "key": "day",
+  "actors": [],
+  "camera": {
+   "size": "extreme_wide",
+   "move": "drift",
+   "angle": null,
+   "focus": [
+    0.5,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A047",
+  "start": 248.95,
+  "end": 253.04,
+  "text": "Hasta entonces, los cónsules romanos empezaban su mandato en primavera.",
+  "bg": "land_castro_1@day",
+  "key": "day",
+  "actors": [
+   {
+    "who": "hastatus_18",
+    "x": 507,
+    "g": 930,
+    "h": 370,
+    "d": 1,
+    "act": "shout",
+    "view": "front"
+   },
+   {
+    "who": "hastatus_19",
+    "x": 867,
+    "g": 990,
+    "h": 370,
+    "d": -1,
+    "act": "idle",
+    "view": "front34"
+   },
+   {
+    "who": "hastatus_20",
+    "x": 1137,
+    "g": 930,
+    "h": 370,
+    "d": 1,
+    "act": "idle",
+    "view": "front34"
+   }
+  ],
+  "camera": {
+   "size": "medium_close",
+   "move": "crash_zoom",
+   "angle": "low",
+   "focus": [
+    0.4359375,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A048",
+  "start": 253.04,
+  "end": 262.79,
+  "text": "Pero en el año 153 antes de Cristo, para poder enviar un ejército a Hispania cuanto antes, el inicio del año oficial se adelantó al uno de enero.",
+  "bg": "land_valle_1@day",
+  "key": "day",
+  "actors": [
+   {
+    "who": "guerrero_c_08",
+    "x": 524,
+    "g": 930,
+    "h": 370,
+    "d": 1,
+    "act": "hoe",
+    "view": "front34"
+   },
+   {
+    "who": "mujer_21",
+    "x": 803,
+    "g": 990,
+    "h": 370,
+    "d": -1,
+    "act": "idle",
+    "view": "front"
+   },
+   {
+    "who": "campesino_19",
+    "x": 1138,
+    "g": 930,
+    "h": 370,
+    "d": 1,
+    "act": "idle",
+    "view": "front"
+   }
+  ],
+  "camera": {
+   "size": "wide",
+   "move": "push",
+   "angle": null,
+   "focus": [
+    0.5,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A049",
+  "start": 262.79,
+  "end": 266.57,
+  "text": "Muchos historiadores relacionan ese cambio con la guerra en Celtiberia.",
+  "bg": "muralla@day",
+  "key": "day",
+  "actors": [
+   {
+    "who": "guerrero_c_09",
+    "x": 760,
+    "g": 960,
+    "h": 420,
+    "d": 1,
+    "act": "talk",
+    "view": "side"
+   },
+   {
+    "who": "guerrero_c_10",
+    "x": 1160,
+    "g": 960,
+    "h": 410,
+    "d": -1,
+    "act": "listen",
+    "view": "front34"
+   }
+  ],
+  "camera": {
+   "size": "extreme_wide",
+   "move": "pan_r",
+   "angle": null,
+   "focus": [
+    0.5,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A050",
+  "start": 266.57,
+  "end": 274.0,
+  "text": "Así que, de algún modo, cada vez que celebramos el Año Nuevo el uno de enero, hay un pequeño eco de esta historia.",
+  "bg": "calle_n@day",
+  "key": "day",
+  "actors": [
+   {
+    "who": "guerrero_c_11",
+    "x": 556,
+    "g": 930,
+    "h": 370,
+    "d": 1,
+    "act": "cheer",
+    "view": "front"
+   },
+   {
+    "who": "mujer_22",
+    "x": 847,
+    "g": 990,
+    "h": 370,
+    "d": -1,
+    "act": "cheer",
+    "view": "front34"
+   },
+   {
+    "who": "campesino_20",
+    "x": 1133,
+    "g": 930,
+    "h": 370,
+    "d": 1,
+    "act": "cheer",
+    "view": "front34"
+   },
+   {
+    "who": "guerrero_c_12",
+    "x": 1453,
+    "g": 990,
+    "h": 370,
+    "d": -1,
+    "act": "cheer",
+    "view": "front34"
+   },
+   {
+    "who": "mujer_23",
+    "x": 1781,
+    "g": 930,
+    "h": 370,
+    "d": 1,
+    "act": "cheer",
+    "view": "front"
+   }
+  ],
+  "camera": {
+   "size": "medium",
+   "move": "pan_l",
+   "angle": "low",
+   "focus": [
+    0.6010416666666667,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A051",
+  "start": 274.0,
+  "end": 278.62,
+  "text": "Los habitantes de Segeda huyeron y se refugiaron en Numancia, que los acogió.",
+  "bg": "land_valle_1@day",
+  "key": "day",
+  "actors": [
+   {
+    "who": "guerrero_c_13",
+    "x": 760.0,
+    "g": 1040,
+    "h": 320,
+    "d": 1,
+    "act": "go",
+    "route": [
+     [
+      760.0,
+      1040
+     ],
+     [
+      840.0,
+      780
+     ]
+    ],
+    "horizon": 560,
+    "run": true,
+    "t0": 0.0
+   },
+   {
+    "who": "mujer_24",
+    "x": 900.0,
+    "g": 1040,
+    "h": 320,
+    "d": 1,
+    "act": "go",
+    "route": [
+     [
+      900.0,
+      1040
+     ],
+     [
+      940.0,
+      780
+     ]
+    ],
+    "horizon": 560,
+    "run": true,
+    "t0": 0.15
+   },
+   {
+    "who": "campesino_21",
+    "x": 1040.0,
+    "g": 1040,
+    "h": 320,
+    "d": 1,
+    "act": "go",
+    "route": [
+     [
+      1040.0,
+      1040
+     ],
+     [
+      1040.0,
+      780
+     ]
+    ],
+    "horizon": 560,
+    "run": true,
+    "t0": 0.3
+   },
+   {
+    "who": "guerrero_c_14",
+    "x": 1180.0,
+    "g": 1040,
+    "h": 320,
+    "d": 1,
+    "act": "go",
+    "route": [
+     [
+      1180.0,
+      1040
+     ],
+     [
+      1140.0,
+      780
+     ]
+    ],
+    "horizon": 560,
+    "run": true,
+    "t0": 0.44999999999999996
+   }
+  ],
+  "camera": {
+   "size": "medium",
+   "move": null,
+   "angle": null,
+   "focus": [
+    0.5052083333333334,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A052",
+  "start": 278.62,
+  "end": 287.32,
+  "text": "El cónsul Quinto Fulvio Nobilior marchó contra la ciudad con un gran ejército e incluso con elefantes de guerra enviados por un rey africano aliado.",
+  "bg": "land_costa_1@day",
+  "key": "day",
+  "actors": [
+   {
+    "who": "hastatus_21",
+    "x": 1290.0,
+    "g": 680,
+    "h": 320,
+    "d": 1,
+    "act": "go",
+    "route": [
+     [
+      1290.0,
+      680
+     ],
+     [
+      1310.0,
+      1040
+     ]
+    ],
+    "horizon": 560,
+    "run": false,
+    "t0": 0.0
+   },
+   {
+    "who": "hastatus_22",
+    "x": 1430.0,
+    "g": 680,
+    "h": 320,
+    "d": 1,
+    "act": "go",
+    "route": [
+     [
+      1430.0,
+      680
+     ],
+     [
+      1470.0,
+      1040
+     ]
+    ],
+    "horizon": 560,
+    "run": false,
+    "t0": 0.15
+   },
+   {
+    "who": "hastatus_23",
+    "x": 1570.0,
+    "g": 680,
+    "h": 320,
+    "d": 1,
+    "act": "go",
+    "route": [
+     [
+      1570.0,
+      680
+     ],
+     [
+      1630.0,
+      1040
+     ]
+    ],
+    "horizon": 560,
+    "run": false,
+    "t0": 0.3
+   }
+  ],
+  "camera": {
+   "size": "wide",
+   "move": "push",
+   "angle": null,
+   "focus": [
+    0.5,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A053",
+  "start": 287.32,
+  "end": 294.43,
+  "text": "Pero frente a las murallas, uno de los elefantes fue herido, se asustó y se volvió contra las propias filas romanas.",
+  "bg": "llanura@day",
+  "key": "day",
+  "actors": [
+   {
+    "who": "guerrero_c_15",
+    "x": 526,
+    "g": 930,
+    "h": 370,
+    "d": 1,
+    "act": "collapse",
+    "view": "front34"
+   },
+   {
+    "who": "mujer_25",
+    "x": 871,
+    "g": 990,
+    "h": 370,
+    "d": -1,
+    "act": "idle",
+    "view": "side"
+   },
+   {
+    "who": "campesino_22",
+    "x": 1158,
+    "g": 930,
+    "h": 370,
+    "d": 1,
+    "act": "idle",
+    "view": "side"
+   }
+  ],
+  "camera": {
+   "size": "medium_close",
+   "move": "crash_zoom",
+   "angle": null,
+   "focus": [
+    0.4435763888888889,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A054",
+  "start": 294.43,
+  "end": 298.97,
+  "text": "El pánico se extendió y los numantinos aprovecharon para lanzarse al ataque.",
+  "bg": "land_sierra_2@day",
+  "key": "day",
+  "actors": [
+   {
+    "who": "guerrero_c_16",
+    "x": 260,
+    "g": 900,
+    "h": 330,
+    "d": 1,
+    "act": "throw"
+   },
+   {
+    "who": "guerrero_c_17",
+    "x": 430,
+    "g": 970,
+    "h": 360,
+    "d": 1,
+    "act": "strike"
+   },
+   {
+    "who": "guerrero_c_18",
+    "x": 600,
+    "g": 900,
+    "h": 330,
+    "d": 1,
+    "act": "strike"
+   },
+   {
+    "who": "hastatus_24",
+    "x": 1660,
+    "g": 900,
+    "h": 330,
+    "d": -1,
+    "act": "strike"
+   },
+   {
+    "who": "hastatus_25",
+    "x": 1490,
+    "g": 970,
+    "h": 360,
+    "d": -1,
+    "act": "strike"
+   },
+   {
+    "who": "hastatus_26",
+    "x": 1320,
+    "g": 900,
+    "h": 330,
+    "d": -1,
+    "act": "strike"
+   }
+  ],
+  "camera": {
+   "size": "extreme_wide",
+   "move": "handheld",
+   "angle": "dutch",
+   "focus": [
+    0.5,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A055",
+  "start": 298.97,
+  "end": 301.48,
+  "text": "Fue una derrota terrible para Roma.",
+  "bg": "land_castro_1@day",
+  "key": "day",
+  "actors": [
+   {
+    "who": "guerrero_c_19",
+    "x": 760,
+    "g": 950,
+    "h": 420,
+    "d": 1,
+    "act": "talk",
+    "view": "front34"
+   },
+   {
+    "who": "mujer_26",
+    "x": 1160,
+    "g": 950,
+    "h": 410,
+    "d": -1,
+    "act": "listen",
+    "view": "front34"
+   }
+  ],
+  "camera": {
+   "size": "medium_close",
+   "move": "drift",
+   "angle": null,
+   "focus": [
+    0.5,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A056",
+  "start": 301.48,
+  "end": 303.33,
+  "text": "Y era solo el principio.",
+  "bg": "muralla@day",
+  "key": "day",
+  "actors": [
+   {
+    "who": "guerrero_c_20",
+    "x": 556,
+    "g": 960,
+    "h": 370,
+    "d": 1,
+    "act": "look_far",
+    "view": "front"
+   }
+  ],
+  "camera": {
+   "size": "extreme_wide",
+   "move": "drift",
+   "angle": null,
+   "focus": [
+    0.5,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A057",
+  "start": 303.33,
+  "end": 309.29,
+  "text": "Al año siguiente, otro cónsul, Marco Claudio Marcelo, prefirió hablar antes que luchar.",
+  "bg": "land_costa_2@overcast",
+  "key": "overcast",
+  "actors": [
+   {
+    "who": "hastatus_27",
+    "x": 1366.6666666666667,
+    "g": 950,
+    "h": 420,
+    "d": 1,
+    "act": "talk",
+    "view": "front34"
+   },
+   {
+    "who": "hastatus_28",
+    "x": 1564.0,
+    "g": 950,
+    "h": 410,
+    "d": -1,
+    "act": "listen",
+    "view": "front34"
+   }
+  ],
+  "camera": {
+   "size": "medium",
+   "move": "pan_r",
+   "angle": null,
+   "focus": [
+    0.7631944444444445,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A058",
+  "start": 309.29,
+  "end": 313.7,
+  "text": "Negoció con los celtíberos y consiguió una paz que duró casi diez años.",
+  "bg": "land_castro_1@overcast",
+  "key": "overcast",
+  "actors": [
+   {
+    "who": "guerrero_c_21",
+    "x": 760,
+    "g": 950,
+    "h": 420,
+    "d": 1,
+    "act": "argue",
+    "view": "side"
+   },
+   {
+    "who": "guerrero_c_22",
+    "x": 1160,
+    "g": 950,
+    "h": 410,
+    "d": -1,
+    "act": "argue",
+    "view": "front34"
+   }
+  ],
+  "camera": {
+   "size": "full",
+   "move": "pan_r",
+   "angle": null,
+   "focus": [
+    0.5,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A059",
+  "start": 313.7,
+  "end": 324.43,
+  "text": "Pero en Roma muchos senadores la veían como una debilidad, y cuando la guerra volvió a estallar, hacia el año 143 antes de Cristo, ya nadie quiso oír hablar de acuerdos.",
+  "bg": "numancia@overcast",
+  "key": "overcast",
+  "actors": [
+   {
+    "who": "guerrero_c_23",
+    "x": 760,
+    "g": 950,
+    "h": 420,
+    "d": 1,
+    "act": "argue",
+    "view": "side"
+   },
+   {
+    "who": "mujer_27",
+    "x": 1160,
+    "g": 950,
+    "h": 410,
+    "d": -1,
+    "act": "argue",
+    "view": "front34"
+   }
+  ],
+  "camera": {
+   "size": "close",
+   "move": null,
+   "angle": null,
+   "focus": [
+    0.5,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A060",
+  "start": 324.43,
+  "end": 328.83,
+  "text": "Durante los años siguientes, Roma envió a Hispania a un general tras otro.",
+  "bg": "circun@overcast",
+  "key": "overcast",
+  "actors": [
+   {
+    "who": "hastatus_29",
+    "x": 512,
+    "g": 960,
+    "h": 370,
+    "d": 1,
+    "act": "pray",
+    "view": "side"
+   },
+   {
+    "who": "hastatus_30",
+    "x": 814,
+    "g": 990,
+    "h": 370,
+    "d": -1,
+    "act": "pray",
+    "view": "side"
+   },
+   {
+    "who": "hastatus_31",
+    "x": 1124,
+    "g": 960,
+    "h": 370,
+    "d": 1,
+    "act": "pray",
+    "view": "front34"
+   }
+  ],
+  "camera": {
+   "size": "medium",
+   "move": "drift",
+   "angle": null,
+   "focus": [
+    0.4253472222222222,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A061",
+  "start": 328.83,
+  "end": 333.86,
+  "text": "Algunos firmaron treguas; otros intentaron asaltar la ciudad o rendirla por hambre.",
+  "bg": "land_valle_1@overcast",
+  "key": "overcast",
+  "actors": [
+   {
+    "who": "guerrero_c_24",
+    "x": 260,
+    "g": 900,
+    "h": 330,
+    "d": 1,
+    "act": "charge"
+   },
+   {
+    "who": "guerrero_c_25",
+    "x": 430,
+    "g": 970,
+    "h": 360,
+    "d": 1,
+    "act": "charge"
+   },
+   {
+    "who": "mujer_28",
+    "x": 1660,
+    "g": 900,
+    "h": 330,
+    "d": -1,
+    "act": "block"
+   },
+   {
+    "who": "mujer_29",
+    "x": 1490,
+    "g": 970,
+    "h": 360,
+    "d": -1,
+    "act": "block"
+   }
+  ],
+  "camera": {
+   "size": "full",
+   "move": "handheld",
+   "angle": "low",
+   "focus": [
+    0.5,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A062",
+  "start": 333.86,
+  "end": 335.75,
+  "text": "Ninguno lo consiguió.",
+  "bg": "campamento@overcast",
+  "key": "overcast",
+  "actors": [],
+  "camera": {
+   "size": "extreme_wide",
+   "move": "drift",
+   "angle": null,
+   "focus": [
+    0.5,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A063",
+  "start": 335.75,
+  "end": 340.64,
+  "text": "Los numantinos conocían cada barranco, cada camino y cada vado del río.",
+  "bg": "land_valle_3@overcast",
+  "key": "overcast",
+  "actors": [
+   {
+    "who": "guerrero_c_26",
+    "x": 760.0,
+    "g": 1040,
+    "h": 320,
+    "d": 1,
+    "act": "go",
+    "route": [
+     [
+      760.0,
+      1040
+     ],
+     [
+      840.0,
+      780
+     ]
+    ],
+    "horizon": 560,
+    "run": false,
+    "t0": 0.0
+   },
+   {
+    "who": "guerrero_c_27",
+    "x": 900.0,
+    "g": 1040,
+    "h": 320,
+    "d": 1,
+    "act": "go",
+    "route": [
+     [
+      900.0,
+      1040
+     ],
+     [
+      940.0,
+      780
+     ]
+    ],
+    "horizon": 560,
+    "run": false,
+    "t0": 0.15
+   }
+  ],
+  "camera": {
+   "size": "medium",
+   "move": "push",
+   "angle": null,
+   "focus": [
+    0.4322916666666667,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A064",
+  "start": 340.64,
+  "end": 343.3,
+  "text": "Atacaban por sorpresa y desaparecían.",
+  "bg": "calle_n@overcast",
+  "key": "overcast",
+  "actors": [
+   {
+    "who": "guerrero_c_28",
+    "x": 260,
+    "g": 900,
+    "h": 330,
+    "d": 1,
+    "act": "charge"
+   },
+   {
+    "who": "guerrero_c_29",
+    "x": 430,
+    "g": 970,
+    "h": 360,
+    "d": 1,
+    "act": "block"
+   },
+   {
+    "who": "mujer_30",
+    "x": 1660,
+    "g": 900,
+    "h": 330,
+    "d": -1,
+    "act": "block"
+   },
+   {
+    "who": "mujer_31",
+    "x": 1490,
+    "g": 970,
+    "h": 360,
+    "d": -1,
+    "act": "block"
+   },
+   {
+    "who": "mujer_32",
+    "x": 1320,
+    "g": 900,
+    "h": 330,
+    "d": -1,
+    "act": "block"
+   }
+  ],
+  "camera": {
+   "size": "wide",
+   "move": "handheld",
+   "angle": "low",
+   "focus": [
+    0.5,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A065",
+  "start": 343.3,
+  "end": 351.43,
+  "text": "Uno de esos generales, Quinto Pompeyo, intentó incluso desviar el curso de un río para dejar a la ciudad sin agua y sin víveres.",
+  "bg": "land_valle_1@overcast",
+  "key": "overcast",
+  "actors": [
+   {
+    "who": "hastatus_32",
+    "x": 760,
+    "g": 950,
+    "h": 420,
+    "d": 1,
+    "act": "talk",
+    "view": "side"
+   },
+   {
+    "who": "hastatus_33",
+    "x": 1160,
+    "g": 950,
+    "h": 410,
+    "d": -1,
+    "act": "listen",
+    "view": "front34"
+   }
+  ],
+  "camera": {
+   "size": "medium_close",
+   "move": "pan_r",
+   "angle": null,
+   "focus": [
+    0.5,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A066",
+  "start": 351.43,
+  "end": 357.75,
+  "text": "Sus soldados trabajaban mientras los numantinos los atacaban sin descanso, y el plan fracasó.",
+  "bg": "land_sierra_2@overcast",
+  "key": "overcast",
+  "actors": [
+   {
+    "who": "guerrero_c_30",
+    "x": 532,
+    "g": 930,
+    "h": 370,
+    "d": 1,
+    "act": "hammer",
+    "view": "front"
+   },
+   {
+    "who": "guerrero_c_31",
+    "x": 825,
+    "g": 990,
+    "h": 370,
+    "d": -1,
+    "act": "idle",
+    "view": "side"
+   },
+   {
+    "who": "guerrero_c_32",
+    "x": 1156,
+    "g": 930,
+    "h": 370,
+    "d": 1,
+    "act": "idle",
+    "view": "side"
+   }
+  ],
+  "camera": {
+   "size": "extreme_wide",
+   "move": "drift",
+   "angle": null,
+   "focus": [
+    0.5,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A067",
+  "start": 357.75,
+  "end": 366.0,
+  "text": "Al final, Pompeyo negoció en secreto una paz con los numantinos... y luego, ante el Senado, negó haberla firmado.",
+  "bg": "muralla@overcast",
+  "key": "overcast",
+  "actors": [
+   {
+    "who": "guerrero_c_33",
+    "x": 760,
+    "g": 960,
+    "h": 420,
+    "d": 1,
+    "act": "argue",
+    "view": "side"
+   },
+   {
+    "who": "guerrero_c_34",
+    "x": 1160,
+    "g": 960,
+    "h": 410,
+    "d": -1,
+    "act": "argue",
+    "view": "front34"
+   }
+  ],
+  "camera": {
+   "size": "wide",
+   "move": "pan_l",
+   "angle": null,
+   "focus": [
+    0.5,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A068",
+  "start": 366.0,
+  "end": 376.1,
+  "text": "Mientras tanto, Roma luchaba también en el oeste de la península contra los lusitanos de Viriato, un antiguo pastor que se había convertido en una pesadilla para las legiones.",
+  "bg": "circun@overcast",
+  "key": "overcast",
+  "actors": [
+   {
+    "who": "pastor_11",
+    "x": 260,
+    "g": 960,
+    "h": 330,
+    "d": 1,
+    "act": "strike"
+   },
+   {
+    "who": "pastor_12",
+    "x": 430,
+    "g": 970,
+    "h": 360,
+    "d": 1,
+    "act": "block"
+   },
+   {
+    "who": "pastor_13",
+    "x": 600,
+    "g": 960,
+    "h": 330,
+    "d": 1,
+    "act": "strike"
+   },
+   {
+    "who": "hastatus_34",
+    "x": 1660,
+    "g": 960,
+    "h": 330,
+    "d": -1,
+    "act": "thrust"
+   },
+   {
+    "who": "hastatus_35",
+    "x": 1490,
+    "g": 970,
+    "h": 360,
+    "d": -1,
+    "act": "block"
+   },
+   {
+    "who": "hastatus_36",
+    "x": 1320,
+    "g": 960,
+    "h": 330,
+    "d": -1,
+    "act": "strike"
+   }
+  ],
+  "camera": {
+   "size": "full",
+   "move": "handheld",
+   "angle": null,
+   "focus": [
+    0.5,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A069",
+  "start": 376.1,
+  "end": 381.29,
+  "text": "Hispania se había convertido en un agujero sin fondo de dinero y de soldados.",
+  "bg": "campamento@overcast",
+  "key": "overcast",
+  "actors": [
+   {
+    "who": "guerrero_c_35",
+    "x": 120,
+    "g": 888.0,
+    "h": 320,
+    "d": 1,
+    "act": "go",
+    "route": [
+     [
+      120,
+      888.0
+     ],
+     [
+      2240,
+      888.0
+     ]
+    ],
+    "horizon": 560,
+    "run": false,
+    "t0": 0.0
+   },
+   {
+    "who": "mujer_33",
+    "x": 270,
+    "g": 972.0,
+    "h": 320,
+    "d": 1,
+    "act": "go",
+    "route": [
+     [
+      270,
+      972.0
+     ],
+     [
+      2240,
+      972.0
+     ]
+    ],
+    "horizon": 560,
+    "run": false,
+    "t0": 0.15
+   },
+   {
+    "who": "campesino_23",
+    "x": 420,
+    "g": 888.0,
+    "h": 320,
+    "d": 1,
+    "act": "go",
+    "route": [
+     [
+      420,
+      888.0
+     ],
+     [
+      2240,
+      888.0
+     ]
+    ],
+    "horizon": 560,
+    "run": false,
+    "t0": 0.3
+   },
+   {
+    "who": "guerrero_c_36",
+    "x": 570,
+    "g": 972.0,
+    "h": 320,
+    "d": 1,
+    "act": "go",
+    "route": [
+     [
+      570,
+      972.0
+     ],
+     [
+      2240,
+      972.0
+     ]
+    ],
+    "horizon": 560,
+    "run": false,
+    "t0": 0.44999999999999996
+   },
+   {
+    "who": "mujer_34",
+    "x": 720,
+    "g": 888.0,
+    "h": 320,
+    "d": 1,
+    "act": "go",
+    "route": [
+     [
+      720,
+      888.0
+     ],
+     [
+      2240,
+      888.0
+     ]
+    ],
+    "horizon": 560,
+    "run": false,
+    "t0": 0.6
+   }
+  ],
+  "camera": {
+   "size": "medium",
+   "move": "pull",
+   "angle": null,
+   "focus": [
+    0.21875,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A070",
+  "start": 381.29,
+  "end": 385.31,
+  "text": "En Roma, servir en Hispania empezó a tener muy mala fama.",
+  "bg": "calle_n@overcast",
+  "key": "overcast",
+  "actors": [],
+  "camera": {
+   "size": "wide",
+   "move": "pan_l",
+   "angle": null,
+   "focus": [
+    0.5,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A071",
+  "start": 385.31,
+  "end": 393.61,
+  "text": "Muchos jóvenes intentaban librarse de ser enviados a esta guerra lejana, fría y sin botín, contra un enemigo que no se rendía.",
+  "bg": "land_valle_1@overcast",
+  "key": "overcast",
+  "actors": [
+   {
+    "who": "guerrero_c_37",
+    "x": 540,
+    "g": 930,
+    "h": 370,
+    "d": 1,
+    "act": "surrender",
+    "view": "side"
+   },
+   {
+    "who": "mujer_35",
+    "x": 828,
+    "g": 990,
+    "h": 370,
+    "d": -1,
+    "act": "idle",
+    "view": "front"
+   }
+  ],
+  "camera": {
+   "size": "medium_close",
+   "move": "pan_r",
+   "angle": null,
+   "focus": [
+    0.35625,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A072",
+  "start": 393.61,
+  "end": 397.95,
+  "text": "El peor momento llegó en el año 137 antes de Cristo.",
+  "bg": "segeda@overcast",
+  "key": "overcast",
+  "actors": [
+   {
+    "who": "guerrero_c_38",
+    "x": 120,
+    "g": 888.0,
+    "h": 320,
+    "d": 1,
+    "act": "go",
+    "route": [
+     [
+      120,
+      888.0
+     ],
+     [
+      2240,
+      888.0
+     ]
+    ],
+    "horizon": 560,
+    "run": false,
+    "t0": 0.0
+   },
+   {
+    "who": "mujer_36",
+    "x": 270,
+    "g": 972.0,
+    "h": 320,
+    "d": 1,
+    "act": "go",
+    "route": [
+     [
+      270,
+      972.0
+     ],
+     [
+      2240,
+      972.0
+     ]
+    ],
+    "horizon": 560,
+    "run": false,
+    "t0": 0.15
+   },
+   {
+    "who": "campesino_24",
+    "x": 420,
+    "g": 888.0,
+    "h": 320,
+    "d": 1,
+    "act": "go",
+    "route": [
+     [
+      420,
+      888.0
+     ],
+     [
+      2240,
+      888.0
+     ]
+    ],
+    "horizon": 560,
+    "run": false,
+    "t0": 0.3
+   }
+  ],
+  "camera": {
+   "size": "extreme_wide",
+   "move": null,
+   "angle": null,
+   "focus": [
+    0.5,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A073",
+  "start": 397.95,
+  "end": 404.26,
+  "text": "El cónsul Cayo Hostilio Mancino quedó atrapado con todo su ejército, unos veinte mil hombres.",
+  "bg": "llanura@overcast",
+  "key": "overcast",
+  "actors": [
+   {
+    "who": "hastatus_37",
+    "x": 552,
+    "g": 930,
+    "h": 370,
+    "d": 1,
+    "act": "collapse",
+    "view": "front34"
+   },
+   {
+    "who": "hastatus_38",
+    "x": 809,
+    "g": 990,
+    "h": 370,
+    "d": -1,
+    "act": "idle",
+    "view": "front34"
+   }
+  ],
+  "camera": {
+   "size": "full",
+   "move": "crash_zoom",
+   "angle": null,
+   "focus": [
+    0.5,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A074",
+  "start": 404.26,
+  "end": 407.55,
+  "text": "Para salvarlos, tuvo que firmar la paz con Numancia.",
+  "bg": "muralla@overcast",
+  "key": "overcast",
+  "actors": [
+   {
+    "who": "guerrero_c_39",
+    "x": 482,
+    "g": 960,
+    "h": 370,
+    "d": 1,
+    "act": "lift_stone",
+    "view": "front34"
+   },
+   {
+    "who": "mujer_37",
+    "x": 851,
+    "g": 990,
+    "h": 370,
+    "d": -1,
+    "act": "lift_stone",
+    "view": "front34"
+   },
+   {
+    "who": "campesino_25",
+    "x": 1159,
+    "g": 960,
+    "h": 370,
+    "d": 1,
+    "act": "lift_stone",
+    "view": "side"
+   }
+  ],
+  "camera": {
+   "size": "wide",
+   "move": "pan_l",
+   "angle": null,
+   "focus": [
+    0.5,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A075",
+  "start": 407.55,
+  "end": 415.95,
+  "text": "Quien negoció el acuerdo fue un joven oficial llamado Tiberio Graco, que años después sería uno de los políticos más famosos de Roma.",
+  "bg": "land_castro_1@overcast",
+  "key": "overcast",
+  "actors": [
+   {
+    "who": "guerrero_c_40",
+    "x": 760,
+    "g": 950,
+    "h": 420,
+    "d": 1,
+    "act": "argue",
+    "view": "front34"
+   },
+   {
+    "who": "mujer_38",
+    "x": 1160,
+    "g": 950,
+    "h": 410,
+    "d": -1,
+    "act": "argue",
+    "view": "front34"
+   }
+  ],
+  "camera": {
+   "size": "close",
+   "move": "push",
+   "angle": null,
+   "focus": [
+    0.5,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A076",
+  "start": 415.95,
+  "end": 418.37,
+  "text": "Pero el Senado no aceptó aquella paz.",
+  "bg": "land_sierra_2@overcast",
+  "key": "overcast",
+  "actors": [
+   {
+    "who": "guerrero_c_01",
+    "x": 760,
+    "g": 950,
+    "h": 420,
+    "d": 1,
+    "act": "argue",
+    "view": "front34"
+   },
+   {
+    "who": "mujer_39",
+    "x": 1160,
+    "g": 950,
+    "h": 410,
+    "d": -1,
+    "act": "argue",
+    "view": "front34"
+   }
+  ],
+  "camera": {
+   "size": "medium",
+   "move": "push",
+   "angle": null,
+   "focus": [
+    0.5,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A077",
+  "start": 418.37,
+  "end": 420.42,
+  "text": "Le parecía una humillación.",
+  "bg": "numancia@overcast",
+  "key": "overcast",
+  "actors": [
+   {
+    "who": "guerrero_c_02",
+    "x": 760.0,
+    "g": 820,
+    "h": 320,
+    "d": 1,
+    "act": "go",
+    "route": [
+     [
+      760.0,
+      820
+     ],
+     [
+      780.0,
+      1080
+     ]
+    ],
+    "horizon": 560,
+    "run": false,
+    "t0": 0.0
+   },
+   {
+    "who": "mujer_40",
+    "x": 900.0,
+    "g": 820,
+    "h": 320,
+    "d": 1,
+    "act": "go",
+    "route": [
+     [
+      900.0,
+      820
+     ],
+     [
+      940.0,
+      1080
+     ]
+    ],
+    "horizon": 560,
+    "run": false,
+    "t0": 0.15
+   },
+   {
+    "who": "campesino_26",
+    "x": 1040.0,
+    "g": 820,
+    "h": 320,
+    "d": 1,
+    "act": "go",
+    "route": [
+     [
+      1040.0,
+      820
+     ],
+     [
+      1100.0,
+      1080
+     ]
+    ],
+    "horizon": 560,
+    "run": false,
+    "t0": 0.3
+   },
+   {
+    "who": "guerrero_c_03",
+    "x": 1180.0,
+    "g": 820,
+    "h": 320,
+    "d": 1,
+    "act": "go",
+    "route": [
+     [
+      1180.0,
+      820
+     ],
+     [
+      1260.0,
+      1080
+     ]
+    ],
+    "horizon": 560,
+    "run": false,
+    "t0": 0.44999999999999996
+   }
+  ],
+  "camera": {
+   "size": "extreme_wide",
+   "move": "pan_r",
+   "angle": null,
+   "focus": [
+    0.5,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A078",
+  "start": 420.42,
+  "end": 429.55,
+  "text": "Así que decidió algo muy simbólico: entregar a Mancino a los numantinos, desarmado y atado, para que hicieran con él lo que quisieran.",
+  "bg": "muralla@overcast",
+  "key": "overcast",
+  "actors": [
+   {
+    "who": "guerrero_c_04",
+    "x": 486,
+    "g": 960,
+    "h": 370,
+    "d": 1,
+    "act": "surrender",
+    "view": "front34"
+   },
+   {
+    "who": "guerrero_c_05",
+    "x": 835,
+    "g": 990,
+    "h": 370,
+    "d": -1,
+    "act": "idle",
+    "view": "side"
+   }
+  ],
+  "camera": {
+   "size": "close",
+   "move": "push",
+   "angle": "high",
+   "focus": [
+    0.34401041666666665,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A079",
+  "start": 429.55,
+  "end": 432.43,
+  "text": "Y los numantinos... lo rechazaron.",
+  "bg": "llanura@overcast",
+  "key": "overcast",
+  "actors": [
+   {
+    "who": "guerrero_c_06",
+    "x": 760,
+    "g": 950,
+    "h": 420,
+    "d": 1,
+    "act": "talk",
+    "view": "front34"
+   },
+   {
+    "who": "guerrero_c_07",
+    "x": 1160,
+    "g": 950,
+    "h": 410,
+    "d": -1,
+    "act": "listen",
+    "view": "front34"
+   }
+  ],
+  "camera": {
+   "size": "full",
+   "move": "pan_l",
+   "angle": null,
+   "focus": [
+    0.5,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A080",
+  "start": 432.43,
+  "end": 436.71,
+  "text": "No querían al general: querían que Roma cumpliera su palabra.",
+  "bg": "land_valle_1@overcast",
+  "key": "overcast",
+  "actors": [
+   {
+    "who": "hastatus_39",
+    "x": 515,
+    "g": 930,
+    "h": 370,
+    "d": 1,
+    "act": "hoe",
+    "view": "front"
+   },
+   {
+    "who": "hastatus_40",
+    "x": 807,
+    "g": 990,
+    "h": 370,
+    "d": -1,
+    "act": "idle",
+    "view": "front34"
+   },
+   {
+    "who": "hastatus_01",
+    "x": 1179,
+    "g": 930,
+    "h": 370,
+    "d": 1,
+    "act": "idle",
+    "view": "front"
+   }
+  ],
+  "camera": {
+   "size": "medium",
+   "move": "pan_r",
+   "angle": null,
+   "focus": [
+    0.4342013888888889,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A081",
+  "start": 436.71,
+  "end": 440.97,
+  "text": "Mancino tuvo que volver a Roma, y la guerra continuó.",
+  "bg": "numancia@overcast",
+  "key": "overcast",
+  "actors": [
+   {
+    "who": "guerrero_c_08",
+    "x": 760,
+    "g": 950,
+    "h": 420,
+    "d": 1,
+    "act": "talk",
+    "view": "front34"
+   },
+   {
+    "who": "mujer_01",
+    "x": 1160,
+    "g": 950,
+    "h": 410,
+    "d": -1,
+    "act": "listen",
+    "view": "front34"
+   }
+  ],
+  "camera": {
+   "size": "extreme_wide",
+   "move": "pan_r",
+   "angle": null,
+   "focus": [
+    0.5,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A082",
+  "start": 440.97,
+  "end": 445.45,
+  "text": "Después de casi veinte años, Roma decidió que ya era suficiente.",
+  "bg": "land_castro_1@sunset",
+  "key": "sunset",
+  "actors": [
+   {
+    "who": "guerrero_c_09",
+    "x": 522,
+    "g": 930,
+    "h": 370,
+    "d": 1,
+    "act": "lift_stone",
+    "view": "front"
+   },
+   {
+    "who": "mujer_02",
+    "x": 837,
+    "g": 990,
+    "h": 370,
+    "d": -1,
+    "act": "lift_stone",
+    "view": "front"
+   }
+  ],
+  "camera": {
+   "size": "close",
+   "move": "pan_l",
+   "angle": null,
+   "focus": [
+    0.35390625,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A083",
+  "start": 445.45,
+  "end": 457.42,
+  "text": "En el año 134 antes de Cristo eligió cónsul a su general más prestigioso: Publio Cornelio Escipión Emiliano, el hombre que doce años antes había destruido Cartago.",
+  "bg": "muralla@sunset",
+  "key": "sunset",
+  "actors": [
+   {
+    "who": "hastatus_02",
+    "x": 500,
+    "g": 960,
+    "h": 370,
+    "d": 1,
+    "act": "look_far",
+    "view": "front"
+   }
+  ],
+  "camera": {
+   "size": "full",
+   "move": "drift",
+   "angle": null,
+   "focus": [
+    0.5,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A084",
+  "start": 457.42,
+  "end": 464.58,
+  "text": "Era nieto adoptivo de Escipión el Africano, el vencedor de Aníbal, y uno de los romanos más cultos de su época.",
+  "bg": "segeda@sunset",
+  "key": "sunset",
+  "actors": [
+   {
+    "who": "hastatus_03",
+    "x": 489,
+    "g": 930,
+    "h": 370,
+    "d": 1,
+    "act": "pray",
+    "view": "side"
+   },
+   {
+    "who": "hastatus_04",
+    "x": 870,
+    "g": 990,
+    "h": 370,
+    "d": -1,
+    "act": "pray",
+    "view": "front"
+   },
+   {
+    "who": "hastatus_05",
+    "x": 1180,
+    "g": 930,
+    "h": 370,
+    "d": 1,
+    "act": "pray",
+    "view": "front34"
+   }
+  ],
+  "camera": {
+   "size": "medium_close",
+   "move": null,
+   "angle": null,
+   "focus": [
+    0.4407986111111111,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A085",
+  "start": 464.58,
+  "end": 483.33,
+  "text": "Le acompañaban amigos y oficiales que harían historia: entre ellos estaba el historiador griego Polibio, y también dos jóvenes que entonces nadie conocía: Cayo Mario, que años después sería siete veces cónsul de Roma, y Yugurta, un príncipe africano que acabaría convertido en enemigo de Roma.",
+  "bg": "land_costa_1@sunset",
+  "key": "sunset",
+  "actors": [
+   {
+    "who": "hastatus_06",
+    "x": 1232.48,
+    "g": 930,
+    "h": 370,
+    "d": 1,
+    "act": "collapse",
+    "view": "front"
+   },
+   {
+    "who": "hastatus_07",
+    "x": 1404.6533333333332,
+    "g": 990,
+    "h": 370,
+    "d": -1,
+    "act": "idle",
+    "view": "side"
+   }
+  ],
+  "camera": {
+   "size": "medium",
+   "move": "crash_zoom",
+   "angle": "high",
+   "focus": [
+    0.6867534722222222,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A086",
+  "start": 483.33,
+  "end": 488.21,
+  "text": "Cuando Escipión llegó a Hispania, encontró un ejército desmoralizado y sin disciplina.",
+  "bg": "land_sierra_2@sunset",
+  "key": "sunset",
+  "actors": [
+   {
+    "who": "hastatus_08",
+    "x": 120,
+    "g": 888.0,
+    "h": 320,
+    "d": 1,
+    "act": "go",
+    "route": [
+     [
+      120,
+      888.0
+     ],
+     [
+      2240,
+      888.0
+     ]
+    ],
+    "horizon": 560,
+    "run": false,
+    "t0": 0.0
+   },
+   {
+    "who": "hastatus_09",
+    "x": 270,
+    "g": 972.0,
+    "h": 320,
+    "d": 1,
+    "act": "go",
+    "route": [
+     [
+      270,
+      972.0
+     ],
+     [
+      2240,
+      972.0
+     ]
+    ],
+    "horizon": 560,
+    "run": false,
+    "t0": 0.15
+   }
+  ],
+  "camera": {
+   "size": "full",
+   "move": null,
+   "angle": null,
+   "focus": [
+    0.5,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A087",
+  "start": 488.21,
+  "end": 494.38,
+  "text": "Los campamentos estaban llenos de comerciantes, adivinos y gente que vivía a costa de los soldados.",
+  "bg": "land_costa_2@sunset",
+  "key": "sunset",
+  "actors": [
+   {
+    "who": "mercader_20",
+    "x": 1240.3733333333332,
+    "g": 930,
+    "h": 370,
+    "d": 1,
+    "act": "eat",
+    "view": "front34"
+   },
+   {
+    "who": "mercader_21",
+    "x": 1401.6933333333334,
+    "g": 990,
+    "h": 370,
+    "d": -1,
+    "act": "idle",
+    "view": "front34"
+   }
+  ],
+  "camera": {
+   "size": "wide",
+   "move": "pan_r",
+   "angle": null,
+   "focus": [
+    0.5,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A088",
+  "start": 494.38,
+  "end": 497.19,
+  "text": "Lo primero que hizo fue echarlos a todos.",
+  "bg": "circun@sunset",
+  "key": "sunset",
+  "actors": [
+   {
+    "who": "guerrero_c_10",
+    "x": 553,
+    "g": 960,
+    "h": 370,
+    "d": 1,
+    "act": "carry_stone",
+    "view": "side"
+   },
+   {
+    "who": "mujer_03",
+    "x": 874,
+    "g": 990,
+    "h": 370,
+    "d": -1,
+    "act": "idle",
+    "view": "side"
+   },
+   {
+    "who": "campesino_27",
+    "x": 1176,
+    "g": 960,
+    "h": 370,
+    "d": 1,
+    "act": "idle",
+    "view": "front"
+   }
+  ],
+  "camera": {
+   "size": "medium_close",
+   "move": "drift",
+   "angle": null,
+   "focus": [
+    0.4519097222222222,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A089",
+  "start": 497.19,
+  "end": 504.51,
+  "text": "Después puso a sus hombres a marchar, cavar y construir día tras día, hasta convertirlos de nuevo en un ejército.",
+  "bg": "land_costa_1@sunset",
+  "key": "sunset",
+  "actors": [
+   {
+    "who": "guerrero_c_11",
+    "x": 1160,
+    "g": 808.0,
+    "h": 320,
+    "d": 1,
+    "act": "go",
+    "route": [
+     [
+      1160,
+      808.0
+     ],
+     [
+      2260,
+      808.0
+     ]
+    ],
+    "horizon": 560,
+    "run": false,
+    "t0": 0.0
+   },
+   {
+    "who": "mujer_04",
+    "x": 1310,
+    "g": 952.0,
+    "h": 320,
+    "d": 1,
+    "act": "go",
+    "route": [
+     [
+      1310,
+      952.0
+     ],
+     [
+      2260,
+      952.0
+     ]
+    ],
+    "horizon": 560,
+    "run": false,
+    "t0": 0.15
+   }
+  ],
+  "camera": {
+   "size": "medium",
+   "move": "pan_l",
+   "angle": null,
+   "focus": [
+    0.6432291666666666,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A090",
+  "start": 504.51,
+  "end": 508.98,
+  "text": "Y tomó una decisión clave: no iba a atacar Numancia de frente.",
+  "bg": "land_valle_1@sunset",
+  "key": "sunset",
+  "actors": [
+   {
+    "who": "guerrero_c_12",
+    "x": 260,
+    "g": 900,
+    "h": 330,
+    "d": 1,
+    "act": "thrust"
+   },
+   {
+    "who": "guerrero_c_13",
+    "x": 430,
+    "g": 970,
+    "h": 360,
+    "d": 1,
+    "act": "thrust"
+   },
+   {
+    "who": "guerrero_c_14",
+    "x": 600,
+    "g": 900,
+    "h": 330,
+    "d": 1,
+    "act": "charge"
+   },
+   {
+    "who": "mujer_05",
+    "x": 1660,
+    "g": 900,
+    "h": 330,
+    "d": -1,
+    "act": "strike"
+   },
+   {
+    "who": "mujer_06",
+    "x": 1490,
+    "g": 970,
+    "h": 360,
+    "d": -1,
+    "act": "block"
+   }
+  ],
+  "camera": {
+   "size": "extreme_wide",
+   "move": "handheld",
+   "angle": "dutch",
+   "focus": [
+    0.5,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A091",
+  "start": 508.98,
+  "end": 511.35,
+  "text": "Había visto demasiadas derrotas.",
+  "bg": "circun@sunset",
+  "key": "sunset",
+  "actors": [
+   {
+    "who": "guerrero_c_15",
+    "x": 528,
+    "g": 960,
+    "h": 370,
+    "d": 1,
+    "act": "look_far",
+    "view": "front34"
+   }
+  ],
+  "camera": {
+   "size": "medium_close",
+   "move": "pull",
+   "angle": null,
+   "focus": [
+    0.275,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A092",
+  "start": 511.35,
+  "end": 517.56,
+  "text": "Iba a hacer algo más lento, pero más seguro: rodearla por completo y esperar.",
+  "bg": "calle_n@sunset",
+  "key": "sunset",
+  "actors": [
+   {
+    "who": "guerrero_c_16",
+    "x": 536,
+    "g": 930,
+    "h": 370,
+    "d": 1,
+    "act": "guard",
+    "view": "side"
+   },
+   {
+    "who": "mujer_07",
+    "x": 835,
+    "g": 990,
+    "h": 370,
+    "d": -1,
+    "act": "idle",
+    "view": "front"
+   }
+  ],
+  "camera": {
+   "size": "medium",
+   "move": "pull",
+   "angle": null,
+   "focus": [
+    0.35703125,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A093",
+  "start": 517.56,
+  "end": 524.0,
+  "text": "Escipión reunió un ejército enorme, que según las fuentes antiguas rondaba los sesenta mil hombres.",
+  "bg": "segeda@bluehour",
+  "key": "bluehour",
+  "actors": [
+   {
+    "who": "hastatus_10",
+    "x": 760.0,
+    "g": 780,
+    "h": 320,
+    "d": 1,
+    "act": "go",
+    "route": [
+     [
+      760.0,
+      780
+     ],
+     [
+      780.0,
+      1040
+     ]
+    ],
+    "horizon": 560,
+    "run": false,
+    "t0": 0.0
+   },
+   {
+    "who": "hastatus_11",
+    "x": 900.0,
+    "g": 780,
+    "h": 320,
+    "d": 1,
+    "act": "go",
+    "route": [
+     [
+      900.0,
+      780
+     ],
+     [
+      940.0,
+      1040
+     ]
+    ],
+    "horizon": 560,
+    "run": false,
+    "t0": 0.15
+   },
+   {
+    "who": "hastatus_12",
+    "x": 1040.0,
+    "g": 780,
+    "h": 320,
+    "d": 1,
+    "act": "go",
+    "route": [
+     [
+      1040.0,
+      780
+     ],
+     [
+      1100.0,
+      1040
+     ]
+    ],
+    "horizon": 560,
+    "run": false,
+    "t0": 0.3
+   },
+   {
+    "who": "hastatus_13",
+    "x": 1180.0,
+    "g": 780,
+    "h": 320,
+    "d": 1,
+    "act": "go",
+    "route": [
+     [
+      1180.0,
+      780
+     ],
+     [
+      1260.0,
+      1040
+     ]
+    ],
+    "horizon": 560,
+    "run": false,
+    "t0": 0.44999999999999996
+   }
+  ],
+  "camera": {
+   "size": "wide",
+   "move": "pull",
+   "angle": null,
+   "focus": [
+    0.5,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A094",
+  "start": 524.0,
+  "end": 527.89,
+  "text": "Dentro de Numancia, los defensores eran apenas unos pocos miles.",
+  "bg": "land_castro_1@bluehour",
+  "key": "bluehour",
+  "actors": [],
+  "camera": {
+   "size": "wide",
+   "move": null,
+   "angle": null,
+   "focus": [
+    0.5,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A095",
+  "start": 527.89,
+  "end": 534.92,
+  "text": "Alrededor de la ciudad, los romanos levantaron un muro de unos nueve kilómetros, con torres y siete campamentos.",
+  "bg": "campamento@bluehour",
+  "key": "bluehour",
+  "actors": [
+   {
+    "who": "hastatus_14",
+    "x": 481,
+    "g": 930,
+    "h": 370,
+    "d": 1,
+    "act": "lift_stone",
+    "view": "front"
+   },
+   {
+    "who": "hastatus_15",
+    "x": 813,
+    "g": 990,
+    "h": 370,
+    "d": -1,
+    "act": "lift_stone",
+    "view": "side"
+   },
+   {
+    "who": "hastatus_16",
+    "x": 1148,
+    "g": 930,
+    "h": 370,
+    "d": 1,
+    "act": "lift_stone",
+    "view": "side"
+   }
+  ],
+  "camera": {
+   "size": "full",
+   "move": null,
+   "angle": null,
+   "focus": [
+    0.5,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A096",
+  "start": 534.92,
+  "end": 537.0,
+  "text": "Delante cavaron fosos.",
+  "bg": "muralla@bluehour",
+  "key": "bluehour",
+  "actors": [
+   {
+    "who": "guerrero_c_17",
+    "x": 491,
+    "g": 960,
+    "h": 370,
+    "d": 1,
+    "act": "hoe",
+    "view": "front34"
+   },
+   {
+    "who": "mujer_08",
+    "x": 836,
+    "g": 990,
+    "h": 370,
+    "d": -1,
+    "act": "idle",
+    "view": "side"
+   },
+   {
+    "who": "campesino_28",
+    "x": 1169,
+    "g": 960,
+    "h": 370,
+    "d": 1,
+    "act": "idle",
+    "view": "front34"
+   }
+  ],
+  "camera": {
+   "size": "extreme_wide",
+   "move": "pan_l",
+   "angle": null,
+   "focus": [
+    0.5,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A097",
+  "start": 537.0,
+  "end": 548.47,
+  "text": "Y como los numantinos usaban el río para recibir víveres, Escipión cerró también el Duero con grandes vigas llenas de puntas y cuchillas, para que nadie pudiera pasar ni nadando ni en barca.",
+  "bg": "land_valle_2@bluehour",
+  "key": "bluehour",
+  "actors": [
+   {
+    "who": "guerrero_c_18",
+    "x": 760,
+    "g": 950,
+    "h": 420,
+    "d": 1,
+    "act": "talk",
+    "view": "side"
+   },
+   {
+    "who": "hastatus_17",
+    "x": 1160,
+    "g": 950,
+    "h": 410,
+    "d": -1,
+    "act": "listen",
+    "view": "front34"
+   }
+  ],
+  "camera": {
+   "size": "full",
+   "move": "push",
+   "angle": null,
+   "focus": [
+    0.5,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A098",
+  "start": 548.47,
+  "end": 551.63,
+  "text": "Numancia quedó completamente aislada.",
+  "bg": "segeda@bluehour",
+  "key": "bluehour",
+  "actors": [
+   {
+    "who": "guerrero_c_19",
+    "x": 534,
+    "g": 930,
+    "h": 370,
+    "d": 1,
+    "act": "hoe",
+    "view": "side"
+   },
+   {
+    "who": "mujer_09",
+    "x": 833,
+    "g": 990,
+    "h": 370,
+    "d": -1,
+    "act": "idle",
+    "view": "front"
+   },
+   {
+    "who": "campesino_29",
+    "x": 1167,
+    "g": 930,
+    "h": 370,
+    "d": 1,
+    "act": "idle",
+    "view": "side"
+   }
+  ],
+  "camera": {
+   "size": "medium",
+   "move": "pan_r",
+   "angle": null,
+   "focus": [
+    0.43993055555555555,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A099",
+  "start": 551.63,
+  "end": 553.25,
+  "text": "Ya no había batallas.",
+  "bg": "calle_n@bluehour",
+  "key": "bluehour",
+  "actors": [
+   {
+    "who": "guerrero_c_20",
+    "x": 260,
+    "g": 900,
+    "h": 330,
+    "d": 1,
+    "act": "strike"
+   },
+   {
+    "who": "guerrero_c_21",
+    "x": 430,
+    "g": 970,
+    "h": 360,
+    "d": 1,
+    "act": "strike"
+   },
+   {
+    "who": "guerrero_c_22",
+    "x": 600,
+    "g": 900,
+    "h": 330,
+    "d": 1,
+    "act": "strike"
+   },
+   {
+    "who": "mujer_10",
+    "x": 1660,
+    "g": 900,
+    "h": 330,
+    "d": -1,
+    "act": "block"
+   },
+   {
+    "who": "mujer_11",
+    "x": 1490,
+    "g": 970,
+    "h": 360,
+    "d": -1,
+    "act": "thrust"
+   }
+  ],
+  "camera": {
+   "size": "wide",
+   "move": "handheld",
+   "angle": "low",
+   "focus": [
+    0.5,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A100",
+  "start": 553.25,
+  "end": 556.75,
+  "text": "Solo una espera larga y silenciosa.",
+  "bg": "campamento@bluehour",
+  "key": "bluehour",
+  "actors": [
+   {
+    "who": "guerrero_c_23",
+    "x": 490,
+    "g": 930,
+    "h": 370,
+    "d": 1,
+    "act": "guard",
+    "view": "side"
+   },
+   {
+    "who": "mujer_12",
+    "x": 824,
+    "g": 990,
+    "h": 370,
+    "d": -1,
+    "act": "idle",
+    "view": "front"
+   },
+   {
+    "who": "campesino_30",
+    "x": 1150,
+    "g": 930,
+    "h": 370,
+    "d": 1,
+    "act": "idle",
+    "view": "front34"
+   }
+  ],
+  "camera": {
+   "size": "medium",
+   "move": null,
+   "angle": null,
+   "focus": [
+    0.4277777777777778,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A101",
+  "start": 556.75,
+  "end": 559.17,
+  "text": "El cerco funcionaba como un reloj.",
+  "bg": "land_sierra_2@bluehour",
+  "key": "bluehour",
+  "actors": [
+   {
+    "who": "guerrero_c_24",
+    "x": 120,
+    "g": 888.0,
+    "h": 320,
+    "d": 1,
+    "act": "go",
+    "route": [
+     [
+      120,
+      888.0
+     ],
+     [
+      2240,
+      888.0
+     ]
+    ],
+    "horizon": 560,
+    "run": false,
+    "t0": 0.0
+   },
+   {
+    "who": "mujer_13",
+    "x": 270,
+    "g": 972.0,
+    "h": 320,
+    "d": 1,
+    "act": "go",
+    "route": [
+     [
+      270,
+      972.0
+     ],
+     [
+      2240,
+      972.0
+     ]
+    ],
+    "horizon": 560,
+    "run": false,
+    "t0": 0.15
+   },
+   {
+    "who": "campesino_31",
+    "x": 420,
+    "g": 888.0,
+    "h": 320,
+    "d": 1,
+    "act": "go",
+    "route": [
+     [
+      420,
+      888.0
+     ],
+     [
+      2240,
+      888.0
+     ]
+    ],
+    "horizon": 560,
+    "run": false,
+    "t0": 0.3
+   }
+  ],
+  "camera": {
+   "size": "wide",
+   "move": "pan_l",
+   "angle": null,
+   "focus": [
+    0.5,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A102",
+  "start": 559.17,
+  "end": 564.52,
+  "text": "De día, los centinelas se comunicaban con banderas rojas; de noche, con fuego.",
+  "bg": "numancia_burnt",
+  "key": "night",
+  "actors": [
+   {
+    "who": "guerrero_c_25",
+    "x": 508,
+    "g": 930,
+    "h": 370,
+    "d": 1,
+    "act": "guard",
+    "view": "side"
+   },
+   {
+    "who": "mujer_14",
+    "x": 841,
+    "g": 990,
+    "h": 370,
+    "d": -1,
+    "act": "idle",
+    "view": "front34"
+   },
+   {
+    "who": "campesino_32",
+    "x": 1185,
+    "g": 930,
+    "h": 370,
+    "d": 1,
+    "act": "idle",
+    "view": "front34"
+   }
+  ],
+  "camera": {
+   "size": "close",
+   "move": "pull",
+   "angle": null,
+   "focus": [
+    0.43993055555555555,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A103",
+  "start": 564.52,
+  "end": 570.76,
+  "text": "Si los numantinos atacaban un punto del muro, en pocos minutos llegaban refuerzos desde los campamentos vecinos.",
+  "bg": "segeda@bluehour",
+  "key": "bluehour",
+  "actors": [
+   {
+    "who": "guerrero_c_26",
+    "x": 260,
+    "g": 900,
+    "h": 330,
+    "d": 1,
+    "act": "charge"
+   },
+   {
+    "who": "guerrero_c_27",
+    "x": 430,
+    "g": 970,
+    "h": 360,
+    "d": 1,
+    "act": "block"
+   },
+   {
+    "who": "guerrero_c_28",
+    "x": 600,
+    "g": 900,
+    "h": 330,
+    "d": 1,
+    "act": "go"
+   },
+   {
+    "who": "hastatus_18",
+    "x": 1660,
+    "g": 900,
+    "h": 330,
+    "d": -1,
+    "act": "block"
+   },
+   {
+    "who": "hastatus_19",
+    "x": 1490,
+    "g": 970,
+    "h": 360,
+    "d": -1,
+    "act": "block"
+   }
+  ],
+  "camera": {
+   "size": "full",
+   "move": "handheld",
+   "angle": null,
+   "focus": [
+    0.5,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A104",
+  "start": 570.76,
+  "end": 577.78,
+  "text": "Los defensores salían una y otra vez a probar suerte, siempre por sorpresa, siempre por un lugar distinto.",
+  "bg": "land_sierra_2@bluehour",
+  "key": "bluehour",
+  "actors": [
+   {
+    "who": "guerrero_c_29",
+    "x": 550,
+    "g": 930,
+    "h": 370,
+    "d": 1,
+    "act": "hoe",
+    "view": "side"
+   },
+   {
+    "who": "guerrero_c_30",
+    "x": 838,
+    "g": 990,
+    "h": 370,
+    "d": -1,
+    "act": "idle",
+    "view": "front"
+   },
+   {
+    "who": "guerrero_c_31",
+    "x": 1196,
+    "g": 930,
+    "h": 370,
+    "d": 1,
+    "act": "idle",
+    "view": "side"
+   }
+  ],
+  "camera": {
+   "size": "wide",
+   "move": "pull",
+   "angle": null,
+   "focus": [
+    0.5,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A105",
+  "start": 577.78,
+  "end": 581.38,
+  "text": "Y una y otra vez tenían que volver atrás.",
+  "bg": "numancia@bluehour",
+  "key": "bluehour",
+  "actors": [
+   {
+    "who": "guerrero_c_32",
+    "x": 760,
+    "g": 950,
+    "h": 420,
+    "d": 1,
+    "act": "talk",
+    "view": "side"
+   },
+   {
+    "who": "mujer_15",
+    "x": 1160,
+    "g": 950,
+    "h": 410,
+    "d": -1,
+    "act": "listen",
+    "view": "front34"
+   }
+  ],
+  "camera": {
+   "size": "medium_close",
+   "move": "drift",
+   "angle": null,
+   "focus": [
+    0.5,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A106",
+  "start": 581.38,
+  "end": 591.05,
+  "text": "Mientras tanto, los soldados romanos pasaban el invierno en la meseta, con frío, viento y nieve, vigilando un muro que parecía no terminar nunca.",
+  "bg": "llanura@bluehour",
+  "key": "bluehour",
+  "actors": [
+   {
+    "who": "hastatus_20",
+    "x": 524,
+    "g": 930,
+    "h": 370,
+    "d": 1,
+    "act": "guard",
+    "view": "front"
+   },
+   {
+    "who": "hastatus_21",
+    "x": 838,
+    "g": 990,
+    "h": 370,
+    "d": -1,
+    "act": "idle",
+    "view": "front"
+   },
+   {
+    "who": "hastatus_22",
+    "x": 1137,
+    "g": 930,
+    "h": 370,
+    "d": 1,
+    "act": "idle",
+    "view": "front34"
+   }
+  ],
+  "camera": {
+   "size": "extreme_wide",
+   "move": "pan_l",
+   "angle": null,
+   "focus": [
+    0.5,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A107",
+  "start": 591.05,
+  "end": 597.18,
+  "text": "Para muchos de ellos, Numancia fue la guerra más dura de su vida, aunque apenas hubo batallas.",
+  "bg": "circun@bluehour",
+  "key": "bluehour",
+  "actors": [
+   {
+    "who": "guerrero_c_33",
+    "x": 260,
+    "g": 960,
+    "h": 330,
+    "d": 1,
+    "act": "strike"
+   },
+   {
+    "who": "guerrero_c_34",
+    "x": 430,
+    "g": 970,
+    "h": 360,
+    "d": 1,
+    "act": "strike"
+   },
+   {
+    "who": "guerrero_c_35",
+    "x": 600,
+    "g": 960,
+    "h": 330,
+    "d": 1,
+    "act": "strike"
+   },
+   {
+    "who": "mujer_16",
+    "x": 1660,
+    "g": 960,
+    "h": 330,
+    "d": -1,
+    "act": "thrust"
+   },
+   {
+    "who": "mujer_17",
+    "x": 1490,
+    "g": 970,
+    "h": 360,
+    "d": -1,
+    "act": "thrust"
+   },
+   {
+    "who": "mujer_18",
+    "x": 1320,
+    "g": 960,
+    "h": 330,
+    "d": -1,
+    "act": "block"
+   }
+  ],
+  "camera": {
+   "size": "full",
+   "move": "handheld",
+   "angle": "low",
+   "focus": [
+    0.5,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A108",
+  "start": 597.18,
+  "end": 599.79,
+  "text": "Los numantinos intentaron romper el cerco.",
+  "bg": "segeda@bluehour",
+  "key": "bluehour",
+  "actors": [
+   {
+    "who": "guerrero_c_36",
+    "x": 554,
+    "g": 930,
+    "h": 370,
+    "d": 1,
+    "act": "pray",
+    "view": "front34"
+   },
+   {
+    "who": "guerrero_c_37",
+    "x": 851,
+    "g": 990,
+    "h": 370,
+    "d": -1,
+    "act": "pray",
+    "view": "front"
+   }
+  ],
+  "camera": {
+   "size": "close",
+   "move": "pan_r",
+   "angle": null,
+   "focus": [
+    0.3658854166666667,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A109",
+  "start": 599.79,
+  "end": 608.42,
+  "text": "Una noche, un guerrero llamado Retógenes logró cruzar las líneas romanas con unos pocos compañeros y recorrió las ciudades vecinas pidiendo ayuda.",
+  "bg": "llanura@night",
+  "key": "night",
+  "actors": [
+   {
+    "who": "guerrero_c_38",
+    "x": 120,
+    "g": 888.0,
+    "h": 320,
+    "d": 1,
+    "act": "go",
+    "route": [
+     [
+      120,
+      888.0
+     ],
+     [
+      2240,
+      888.0
+     ]
+    ],
+    "horizon": 560,
+    "run": false,
+    "t0": 0.0
+   },
+   {
+    "who": "guerrero_c_39",
+    "x": 270,
+    "g": 972.0,
+    "h": 320,
+    "d": 1,
+    "act": "go",
+    "route": [
+     [
+      270,
+      972.0
+     ],
+     [
+      2240,
+      972.0
+     ]
+    ],
+    "horizon": 560,
+    "run": false,
+    "t0": 0.15
+   }
+  ],
+  "camera": {
+   "size": "medium",
+   "move": null,
+   "angle": null,
+   "focus": [
+    0.2,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A110",
+  "start": 608.42,
+  "end": 613.82,
+  "text": "Pero el miedo a Roma era ya demasiado grande, y la ayuda nunca llegó.",
+  "bg": "land_castro_1@bluehour",
+  "key": "bluehour",
+  "actors": [
+   {
+    "who": "guerrero_c_40",
+    "x": 760.0,
+    "g": 780,
+    "h": 320,
+    "d": 1,
+    "act": "go",
+    "route": [
+     [
+      760.0,
+      780
+     ],
+     [
+      780.0,
+      1040
+     ]
+    ],
+    "horizon": 560,
+    "run": false,
+    "t0": 0.0
+   },
+   {
+    "who": "mujer_19",
+    "x": 900.0,
+    "g": 780,
+    "h": 320,
+    "d": 1,
+    "act": "go",
+    "route": [
+     [
+      900.0,
+      780
+     ],
+     [
+      940.0,
+      1040
+     ]
+    ],
+    "horizon": 560,
+    "run": false,
+    "t0": 0.15
+   }
+  ],
+  "camera": {
+   "size": "medium_close",
+   "move": "pan_r",
+   "angle": null,
+   "focus": [
+    0.4322916666666667,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A111",
+  "start": 613.82,
+  "end": 617.72,
+  "text": "Dentro de la ciudad, los meses pasaban y la comida se acababa.",
+  "bg": "campamento@bluehour",
+  "key": "bluehour",
+  "actors": [
+   {
+    "who": "guerrero_c_01",
+    "x": 760,
+    "g": 950,
+    "h": 420,
+    "d": 1,
+    "act": "talk",
+    "view": "side"
+   },
+   {
+    "who": "mujer_20",
+    "x": 1160,
+    "g": 950,
+    "h": 410,
+    "d": -1,
+    "act": "listen",
+    "view": "front34"
+   }
+  ],
+  "camera": {
+   "size": "extreme_wide",
+   "move": "pan_l",
+   "angle": null,
+   "focus": [
+    0.5,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A112",
+  "start": 617.72,
+  "end": 621.69,
+  "text": "Los numantinos enviaron mensajeros para negociar una rendición digna.",
+  "bg": "circun@bluehour",
+  "key": "bluehour",
+  "actors": [
+   {
+    "who": "guerrero_c_02",
+    "x": 760,
+    "g": 960,
+    "h": 420,
+    "d": 1,
+    "act": "argue",
+    "view": "front34"
+   },
+   {
+    "who": "guerrero_c_03",
+    "x": 1160,
+    "g": 960,
+    "h": 410,
+    "d": -1,
+    "act": "argue",
+    "view": "front34"
+   }
+  ],
+  "camera": {
+   "size": "close",
+   "move": "pan_r",
+   "angle": null,
+   "focus": [
+    0.5,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A113",
+  "start": 621.69,
+  "end": 625.8,
+  "text": "Escipión solo aceptaba una cosa: la rendición total.",
+  "bg": "land_sierra_2@bluehour",
+  "key": "bluehour",
+  "actors": [
+   {
+    "who": "hastatus_23",
+    "x": 529,
+    "g": 930,
+    "h": 370,
+    "d": 1,
+    "act": "surrender",
+    "view": "front"
+   },
+   {
+    "who": "hastatus_24",
+    "x": 841,
+    "g": 990,
+    "h": 370,
+    "d": -1,
+    "act": "idle",
+    "view": "front34"
+   }
+  ],
+  "camera": {
+   "size": "extreme_wide",
+   "move": "pan_r",
+   "angle": "high",
+   "focus": [
+    0.5,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A114",
+  "start": 625.8,
+  "end": 634.14,
+  "text": "Después de unos trece meses de cerco, en el verano del año 133 antes de Cristo, Numancia ya no podía más.",
+  "bg": "numancia@night",
+  "key": "night",
+  "actors": [
+   {
+    "who": "guerrero_c_04",
+    "x": 551,
+    "g": 930,
+    "h": 370,
+    "d": 1,
+    "act": "look_far",
+    "view": "side"
+   }
+  ],
+  "camera": {
+   "size": "medium_close",
+   "move": "pan_l",
+   "angle": null,
+   "focus": [
+    0.2869791666666667,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A115",
+  "start": 634.14,
+  "end": 643.47,
+  "text": "Según los historiadores antiguos, muchos de sus habitantes prefirieron morir antes que entregarse, y la ciudad fue incendiada por sus propios defensores.",
+  "bg": "numancia_burnt",
+  "key": "night",
+  "actors": [
+   {
+    "who": "guerrero_c_05",
+    "x": 544,
+    "g": 930,
+    "h": 370,
+    "d": 1,
+    "act": "surrender",
+    "view": "side"
+   },
+   {
+    "who": "guerrero_c_06",
+    "x": 838,
+    "g": 990,
+    "h": 370,
+    "d": -1,
+    "act": "idle",
+    "view": "side"
+   },
+   {
+    "who": "guerrero_c_07",
+    "x": 1173,
+    "g": 930,
+    "h": 370,
+    "d": 1,
+    "act": "idle",
+    "view": "front34"
+   }
+  ],
+  "camera": {
+   "size": "full",
+   "move": "pan_l",
+   "angle": "high",
+   "focus": [
+    0.5,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A116",
+  "start": 643.47,
+  "end": 646.98,
+  "text": "Los pocos supervivientes salieron por fin de la ciudad.",
+  "bg": "land_sierra_2@night",
+  "key": "night",
+  "actors": [
+   {
+    "who": "guerrero_c_08",
+    "x": 120,
+    "g": 888.0,
+    "h": 320,
+    "d": 1,
+    "act": "go",
+    "route": [
+     [
+      120,
+      888.0
+     ],
+     [
+      2240,
+      888.0
+     ]
+    ],
+    "horizon": 560,
+    "run": false,
+    "t0": 0.0
+   },
+   {
+    "who": "mujer_21",
+    "x": 270,
+    "g": 972.0,
+    "h": 320,
+    "d": 1,
+    "act": "go",
+    "route": [
+     [
+      270,
+      972.0
+     ],
+     [
+      2240,
+      972.0
+     ]
+    ],
+    "horizon": 560,
+    "run": false,
+    "t0": 0.15
+   },
+   {
+    "who": "campesino_33",
+    "x": 420,
+    "g": 888.0,
+    "h": 320,
+    "d": 1,
+    "act": "go",
+    "route": [
+     [
+      420,
+      888.0
+     ],
+     [
+      2240,
+      888.0
+     ]
+    ],
+    "horizon": 560,
+    "run": false,
+    "t0": 0.3
+   }
+  ],
+  "camera": {
+   "size": "medium_close",
+   "move": "pull",
+   "angle": null,
+   "focus": [
+    0.2,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A117",
+  "start": 646.98,
+  "end": 652.72,
+  "text": "Escipión eligió a cincuenta de ellos para llevarlos a Roma y exhibirlos en su desfile triunfal.",
+  "bg": "muralla@night",
+  "key": "night",
+  "actors": [
+   {
+    "who": "hastatus_25",
+    "x": 528,
+    "g": 960,
+    "h": 370,
+    "d": 1,
+    "act": "cheer",
+    "view": "front"
+   },
+   {
+    "who": "hastatus_26",
+    "x": 866,
+    "g": 990,
+    "h": 370,
+    "d": -1,
+    "act": "cheer",
+    "view": "side"
+   },
+   {
+    "who": "hastatus_27",
+    "x": 1192,
+    "g": 960,
+    "h": 370,
+    "d": 1,
+    "act": "cheer",
+    "view": "side"
+   }
+  ],
+  "camera": {
+   "size": "medium",
+   "move": null,
+   "angle": "low",
+   "focus": [
+    0.44895833333333335,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A118",
+  "start": 652.72,
+  "end": 655.69,
+  "text": "Los demás fueron vendidos como esclavos.",
+  "bg": "numancia@night",
+  "key": "night",
+  "actors": [],
+  "camera": {
+   "size": "extreme_wide",
+   "move": "drift",
+   "angle": null,
+   "focus": [
+    0.5,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A119",
+  "start": 655.69,
+  "end": 658.5,
+  "text": "Numancia fue arrasada.",
+  "bg": "llanura@night",
+  "key": "night",
+  "actors": [
+   {
+    "who": "guerrero_c_09",
+    "x": 760,
+    "g": 950,
+    "h": 420,
+    "d": 1,
+    "act": "talk",
+    "view": "front34"
+   },
+   {
+    "who": "mujer_22",
+    "x": 1160,
+    "g": 950,
+    "h": 410,
+    "d": -1,
+    "act": "listen",
+    "view": "front34"
+   }
+  ],
+  "camera": {
+   "size": "wide",
+   "move": null,
+   "angle": null,
+   "focus": [
+    0.5,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A120",
+  "start": 658.5,
+  "end": 668.62,
+  "text": "Conviene recordar que casi todo lo que sabemos de este final lo contaron autores romanos y griegos, como Apiano, escribiendo mucho después y desde el lado del vencedor.",
+  "bg": "campamento@night",
+  "key": "night",
+  "actors": [
+   {
+    "who": "hastatus_28",
+    "x": 494,
+    "g": 930,
+    "h": 370,
+    "d": 1,
+    "act": "write",
+    "view": "front34"
+   }
+  ],
+  "camera": {
+   "size": "medium_close",
+   "move": "drift",
+   "angle": null,
+   "focus": [
+    0.25729166666666664,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A121",
+  "start": 668.62,
+  "end": 671.62,
+  "text": "Los numantinos no dejaron su propia versión.",
+  "bg": "land_meseta_1@night",
+  "key": "night",
+  "actors": [
+   {
+    "who": "guerrero_c_10",
+    "x": 760,
+    "g": 950,
+    "h": 420,
+    "d": 1,
+    "act": "talk",
+    "view": "side"
+   },
+   {
+    "who": "guerrero_c_11",
+    "x": 1160,
+    "g": 950,
+    "h": 410,
+    "d": -1,
+    "act": "listen",
+    "view": "front34"
+   }
+  ],
+  "camera": {
+   "size": "medium",
+   "move": "pan_l",
+   "angle": null,
+   "focus": [
+    0.5,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A122",
+  "start": 671.62,
+  "end": 675.51,
+  "text": "Pero incluso los romanos reconocieron el valor de aquella ciudad.",
+  "bg": "numancia@night",
+  "key": "night",
+  "actors": [
+   {
+    "who": "hastatus_29",
+    "x": 531,
+    "g": 930,
+    "h": 370,
+    "d": 1,
+    "act": "hoe",
+    "view": "side"
+   },
+   {
+    "who": "hastatus_30",
+    "x": 807,
+    "g": 990,
+    "h": 370,
+    "d": -1,
+    "act": "idle",
+    "view": "front34"
+   },
+   {
+    "who": "hastatus_31",
+    "x": 1195,
+    "g": 930,
+    "h": 370,
+    "d": 1,
+    "act": "idle",
+    "view": "front"
+   }
+  ],
+  "camera": {
+   "size": "extreme_wide",
+   "move": "drift",
+   "angle": null,
+   "focus": [
+    0.5,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A123",
+  "start": 675.51,
+  "end": 677.52,
+  "text": "Roma había ganado.",
+  "bg": "circun@night",
+  "key": "night",
+  "actors": [
+   {
+    "who": "pastor_14",
+    "x": 534,
+    "g": 960,
+    "h": 370,
+    "d": 1,
+    "act": "look_far",
+    "view": "side"
+   }
+  ],
+  "camera": {
+   "size": "wide",
+   "move": "pull",
+   "angle": null,
+   "focus": [
+    0.5,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A124",
+  "start": 677.52,
+  "end": 681.77,
+  "text": "Escipión recibió un nuevo sobrenombre: el Numantino.",
+  "bg": "land_valle_1@night",
+  "key": "night",
+  "actors": [
+   {
+    "who": "hastatus_32",
+    "x": 487,
+    "g": 930,
+    "h": 370,
+    "d": 1,
+    "act": "pray",
+    "view": "front34"
+   },
+   {
+    "who": "guerrero_c_12",
+    "x": 837,
+    "g": 990,
+    "h": 370,
+    "d": -1,
+    "act": "pray",
+    "view": "side"
+   },
+   {
+    "who": "hastatus_33",
+    "x": 1159,
+    "g": 930,
+    "h": 370,
+    "d": 1,
+    "act": "pray",
+    "view": "front34"
+   }
+  ],
+  "camera": {
+   "size": "medium_close",
+   "move": "pan_l",
+   "angle": null,
+   "focus": [
+    0.4310763888888889,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A125",
+  "start": 681.77,
+  "end": 688.36,
+  "text": "Pero la victoria había costado veinte años, miles de vidas y una enorme humillación.",
+  "bg": "land_costa_1@night",
+  "key": "night",
+  "actors": [
+   {
+    "who": "guerrero_c_13",
+    "x": 1230.5066666666667,
+    "g": 930,
+    "h": 370,
+    "d": 1,
+    "act": "cheer",
+    "view": "front"
+   },
+   {
+    "who": "mujer_23",
+    "x": 1398.24,
+    "g": 990,
+    "h": 370,
+    "d": -1,
+    "act": "cheer",
+    "view": "side"
+   },
+   {
+    "who": "campesino_34",
+    "x": 1578.3066666666666,
+    "g": 930,
+    "h": 370,
+    "d": 1,
+    "act": "cheer",
+    "view": "side"
+   }
+  ],
+  "camera": {
+   "size": "wide",
+   "move": "pan_l",
+   "angle": null,
+   "focus": [
+    0.5,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A126",
+  "start": 688.36,
+  "end": 691.98,
+  "text": "Y el nombre de aquella pequeña ciudad nunca se olvidó.",
+  "bg": "segeda@night",
+  "key": "night",
+  "actors": [],
+  "camera": {
+   "size": "wide",
+   "move": "pan_l",
+   "angle": null,
+   "focus": [
+    0.5,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A127",
+  "start": 691.98,
+  "end": 696.64,
+  "text": "Siglos después, los romanos construyeron una nueva ciudad sobre las ruinas.",
+  "bg": "calle_n@dawn",
+  "key": "dawn",
+  "actors": [
+   {
+    "who": "hastatus_34",
+    "x": 516,
+    "g": 930,
+    "h": 370,
+    "d": 1,
+    "act": "lift_stone",
+    "view": "side"
+   },
+   {
+    "who": "hastatus_35",
+    "x": 870,
+    "g": 990,
+    "h": 370,
+    "d": -1,
+    "act": "lift_stone",
+    "view": "front34"
+   },
+   {
+    "who": "hastatus_36",
+    "x": 1130,
+    "g": 930,
+    "h": 370,
+    "d": 1,
+    "act": "lift_stone",
+    "view": "front34"
+   }
+  ],
+  "camera": {
+   "size": "medium_close",
+   "move": "pan_r",
+   "angle": null,
+   "focus": [
+    0.43680555555555556,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A128",
+  "start": 696.64,
+  "end": 707.36,
+  "text": "Y hoy, en el cerro de la Muela, junto a Garray, se puede visitar el yacimiento arqueológico, con calles, casas reconstruidas y restos de los campamentos de Escipión.",
+  "bg": "circun@dawn",
+  "key": "dawn",
+  "actors": [
+   {
+    "who": "hastatus_37",
+    "x": 487,
+    "g": 960,
+    "h": 370,
+    "d": 1,
+    "act": "hoe",
+    "view": "side"
+   },
+   {
+    "who": "hastatus_38",
+    "x": 829,
+    "g": 990,
+    "h": 370,
+    "d": -1,
+    "act": "idle",
+    "view": "front34"
+   }
+  ],
+  "camera": {
+   "size": "full",
+   "move": "push",
+   "angle": null,
+   "focus": [
+    0.5,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A129",
+  "start": 707.36,
+  "end": 712.46,
+  "text": "Muchos de los objetos encontrados se conservan en el Museo Numantino de Soria.",
+  "bg": "muralla@dawn",
+  "key": "dawn",
+  "actors": [
+   {
+    "who": "guerrero_c_14",
+    "x": 760,
+    "g": 960,
+    "h": 420,
+    "d": 1,
+    "act": "talk",
+    "view": "front34"
+   },
+   {
+    "who": "guerrero_c_15",
+    "x": 1160,
+    "g": 960,
+    "h": 410,
+    "d": -1,
+    "act": "listen",
+    "view": "front34"
+   }
+  ],
+  "camera": {
+   "size": "extreme_wide",
+   "move": null,
+   "angle": null,
+   "focus": [
+    0.5,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A130",
+  "start": 712.46,
+  "end": 722.47,
+  "text": "Fue a principios del siglo veinte cuando un arqueólogo alemán, Adolf Schulten, excavó la zona y encontró los restos de los campamentos romanos que rodeaban la ciudad.",
+  "bg": "calle_n@dawn",
+  "key": "dawn",
+  "actors": [
+   {
+    "who": "hastatus_39",
+    "x": 533,
+    "g": 930,
+    "h": 370,
+    "d": 1,
+    "act": "hoe",
+    "view": "front"
+   },
+   {
+    "who": "hastatus_40",
+    "x": 844,
+    "g": 990,
+    "h": 370,
+    "d": -1,
+    "act": "idle",
+    "view": "front34"
+   },
+   {
+    "who": "hastatus_01",
+    "x": 1168,
+    "g": 930,
+    "h": 370,
+    "d": 1,
+    "act": "idle",
+    "view": "front34"
+   }
+  ],
+  "camera": {
+   "size": "medium_close",
+   "move": "pan_r",
+   "angle": null,
+   "focus": [
+    0.4418402777777778,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A131",
+  "start": 722.47,
+  "end": 729.05,
+  "text": "Gracias a esas excavaciones sabemos hoy, con bastante detalle, cómo fue el cerco de Escipión.",
+  "bg": "llanura@dawn",
+  "key": "dawn",
+  "actors": [
+   {
+    "who": "hastatus_02",
+    "x": 521,
+    "g": 930,
+    "h": 370,
+    "d": 1,
+    "act": "hoe",
+    "view": "front34"
+   },
+   {
+    "who": "hastatus_03",
+    "x": 839,
+    "g": 990,
+    "h": 370,
+    "d": -1,
+    "act": "idle",
+    "view": "front34"
+   },
+   {
+    "who": "hastatus_04",
+    "x": 1180,
+    "g": 930,
+    "h": 370,
+    "d": 1,
+    "act": "idle",
+    "view": "front34"
+   }
+  ],
+  "camera": {
+   "size": "wide",
+   "move": null,
+   "angle": null,
+   "focus": [
+    0.5,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A132",
+  "start": 729.05,
+  "end": 733.92,
+  "text": "Es uno de los conjuntos de campamentos romanos mejor estudiados de Europa.",
+  "bg": "circun@dawn",
+  "key": "dawn",
+  "actors": [
+   {
+    "who": "hastatus_05",
+    "x": 497,
+    "g": 960,
+    "h": 370,
+    "d": 1,
+    "act": "pray",
+    "view": "side"
+   },
+   {
+    "who": "hastatus_06",
+    "x": 801,
+    "g": 990,
+    "h": 370,
+    "d": -1,
+    "act": "pray",
+    "view": "side"
+   }
+  ],
+  "camera": {
+   "size": "close",
+   "move": "pull",
+   "angle": null,
+   "focus": [
+    0.3380208333333333,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A133",
+  "start": 733.92,
+  "end": 736.67,
+  "text": "Numancia también entró en la literatura.",
+  "bg": "segeda@dawn",
+  "key": "dawn",
+  "actors": [
+   {
+    "who": "guerrero_c_16",
+    "x": 760.0,
+    "g": 1040,
+    "h": 320,
+    "d": 1,
+    "act": "go",
+    "route": [
+     [
+      760.0,
+      1040
+     ],
+     [
+      840.0,
+      780
+     ]
+    ],
+    "horizon": 560,
+    "run": false,
+    "t0": 0.0
+   },
+   {
+    "who": "mujer_24",
+    "x": 900.0,
+    "g": 1040,
+    "h": 320,
+    "d": 1,
+    "act": "go",
+    "route": [
+     [
+      900.0,
+      1040
+     ],
+     [
+      940.0,
+      780
+     ]
+    ],
+    "horizon": 560,
+    "run": false,
+    "t0": 0.15
+   },
+   {
+    "who": "campesino_35",
+    "x": 1040.0,
+    "g": 1040,
+    "h": 320,
+    "d": 1,
+    "act": "go",
+    "route": [
+     [
+      1040.0,
+      1040
+     ],
+     [
+      1040.0,
+      780
+     ]
+    ],
+    "horizon": 560,
+    "run": false,
+    "t0": 0.3
+   },
+   {
+    "who": "guerrero_c_17",
+    "x": 1180.0,
+    "g": 1040,
+    "h": 320,
+    "d": 1,
+    "act": "go",
+    "route": [
+     [
+      1180.0,
+      1040
+     ],
+     [
+      1140.0,
+      780
+     ]
+    ],
+    "horizon": 560,
+    "run": false,
+    "t0": 0.44999999999999996
+   },
+   {
+    "who": "mujer_25",
+    "x": 1320.0,
+    "g": 1040,
+    "h": 320,
+    "d": 1,
+    "act": "go",
+    "route": [
+     [
+      1320.0,
+      1040
+     ],
+     [
+      1240.0,
+      780
+     ]
+    ],
+    "horizon": 560,
+    "run": false,
+    "t0": 0.6
+   }
+  ],
+  "camera": {
+   "size": "full",
+   "move": "pull",
+   "angle": null,
+   "focus": [
+    0.5,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A134",
+  "start": 736.67,
+  "end": 743.67,
+  "text": "Miguel de Cervantes, el autor del Quijote, escribió una obra de teatro sobre el cerco: «El cerco de Numancia».",
+  "bg": "calle_n@dawn",
+  "key": "dawn",
+  "actors": [
+   {
+    "who": "guerrero_c_18",
+    "x": 518,
+    "g": 930,
+    "h": 370,
+    "d": 1,
+    "act": "write",
+    "view": "front34"
+   }
+  ],
+  "camera": {
+   "size": "medium",
+   "move": "pan_r",
+   "angle": null,
+   "focus": [
+    0.26979166666666665,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A135",
+  "start": 743.67,
+  "end": 752.74,
+  "text": "Y en nuestro idioma la ciudad dejó una expresión: cuando alguien resiste sin rendirse, decimos que mantiene una «resistencia numantina».",
+  "bg": "land_sierra_2@dawn",
+  "key": "dawn",
+  "actors": [
+   {
+    "who": "guerrero_c_19",
+    "x": 503,
+    "g": 930,
+    "h": 370,
+    "d": 1,
+    "act": "surrender",
+    "view": "front34"
+   },
+   {
+    "who": "guerrero_c_20",
+    "x": 838,
+    "g": 990,
+    "h": 370,
+    "d": -1,
+    "act": "idle",
+    "view": "side"
+   },
+   {
+    "who": "guerrero_c_21",
+    "x": 1135,
+    "g": 930,
+    "h": 370,
+    "d": 1,
+    "act": "idle",
+    "view": "side"
+   }
+  ],
+  "camera": {
+   "size": "full",
+   "move": null,
+   "angle": "high",
+   "focus": [
+    0.5,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A136",
+  "start": 752.74,
+  "end": 767.58,
+  "text": "La próxima vez que pases por Soria y veas ese cerro sobre el Duero, piensa en esto: allí, hace más de dos mil años, unos pocos miles de personas hicieron esperar al imperio más poderoso de su tiempo durante veinte años.",
+  "bg": "land_valle_1@dawn",
+  "key": "dawn",
+  "actors": [
+   {
+    "who": "guerrero_c_22",
+    "x": 558,
+    "g": 930,
+    "h": 370,
+    "d": 1,
+    "act": "guard",
+    "view": "side"
+   },
+   {
+    "who": "mujer_26",
+    "x": 822,
+    "g": 990,
+    "h": 370,
+    "d": -1,
+    "act": "idle",
+    "view": "front34"
+   }
+  ],
+  "camera": {
+   "size": "extreme_wide",
+   "move": "pan_l",
+   "angle": null,
+   "focus": [
+    0.5,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A137",
+  "start": 767.58,
+  "end": 770.63,
+  "text": "Y ahora cuéntanos tú: ¿has visitado Numancia?",
+  "bg": "muralla@dawn",
+  "key": "dawn",
+  "actors": [
+   {
+    "who": "guerrero_c_23",
+    "x": 760,
+    "g": 960,
+    "h": 420,
+    "d": 1,
+    "act": "talk",
+    "view": "side"
+   },
+   {
+    "who": "mujer_27",
+    "x": 1160,
+    "g": 960,
+    "h": 410,
+    "d": -1,
+    "act": "listen",
+    "view": "front34"
+   }
+  ],
+  "camera": {
+   "size": "medium_close",
+   "move": "drift",
+   "angle": null,
+   "focus": [
+    0.5,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A138",
+  "start": 770.63,
+  "end": 772.71,
+  "text": "¿Conocías la historia de su cerco?",
+  "bg": "land_sierra_2@dawn",
+  "key": "dawn",
+  "actors": [
+   {
+    "who": "guerrero_c_24",
+    "x": 500,
+    "g": 930,
+    "h": 370,
+    "d": 1,
+    "act": "look_far",
+    "view": "front"
+   }
+  ],
+  "camera": {
+   "size": "wide",
+   "move": null,
+   "angle": null,
+   "focus": [
+    0.5,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A139",
+  "start": 772.71,
+  "end": 775.0,
+  "text": "Te leemos en los comentarios.",
+  "bg": "land_castro_1@dawn",
+  "key": "dawn",
+  "actors": [
+   {
+    "who": "guerrero_c_25",
+    "x": 495,
+    "g": 930,
+    "h": 370,
+    "d": 1,
+    "act": "look_far",
+    "view": "front34"
+   }
+  ],
+  "camera": {
+   "size": "medium_close",
+   "move": "push",
+   "angle": null,
+   "focus": [
+    0.2578125,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A140",
+  "start": 775.0,
+  "end": 777.81,
+  "text": "Si te ha gustado, suscríbete a Hispania Cotidiana.",
+  "bg": "numancia@dawn",
+  "key": "dawn",
+  "actors": [
+   {
+    "who": "guerrero_c_26",
+    "x": 532,
+    "g": 930,
+    "h": 370,
+    "d": 1,
+    "act": "pray",
+    "view": "front34"
+   },
+   {
+    "who": "mujer_28",
+    "x": 807,
+    "g": 990,
+    "h": 370,
+    "d": -1,
+    "act": "pray",
+    "view": "front34"
+   }
+  ],
+  "camera": {
+   "size": "full",
+   "move": "push",
+   "angle": null,
+   "focus": [
+    0.5,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A141",
+  "start": 777.81,
+  "end": 785.86,
+  "text": "En el próximo capítulo de nuestra serie sobre la Hispania romana conoceremos a Trajano, el hispano que llevó a Roma a su máxima grandeza.",
+  "bg": "segeda@dawn",
+  "key": "dawn",
+  "actors": [
+   {
+    "who": "guerrero_c_27",
+    "x": 540,
+    "g": 930,
+    "h": 370,
+    "d": 1,
+    "act": "surrender",
+    "view": "front"
+   },
+   {
+    "who": "mujer_29",
+    "x": 816,
+    "g": 990,
+    "h": 370,
+    "d": -1,
+    "act": "idle",
+    "view": "front"
+   }
+  ],
+  "camera": {
+   "size": "extreme_wide",
+   "move": "pull",
+   "angle": "high",
+   "focus": [
+    0.5,
+    0.62
+   ]
+  }
+ },
+ {
+  "id": "A142",
+  "start": 785.86,
+  "end": 786.8,
+  "text": "Nos vemos allí.",
+  "bg": "land_castro_1@dawn",
+  "key": "dawn",
+  "actors": [],
+  "camera": {
+   "size": "wide",
+   "move": "drift",
+   "angle": null,
+   "focus": [
+    0.5,
+    0.62
+   ]
+  }
+ }
+]

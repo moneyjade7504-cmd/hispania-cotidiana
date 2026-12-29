@@ -1,0 +1,6 @@
+# UNFOLDED HISTORY — Animated Historical Universe v2.1
+Original 2D historical cartoon + animated maps + archive collage + selective documentary composition. Hand-drawn/vector look, clean charcoal outlines, expressive simplified characters, flat harmonious colors, 0–2 shadow tones, clear silhouettes. Human proportions stylized 3–4 heads; avoid grotesque stereotypes. Strong readability and historical specificity. 16:9, 1920x1080; no logo/watermark, no unnecessary text. Maps and labels composited in post. Full-frame backgrounds allowed. Camera and color adapt to emotion; avoid generic muddy vintage palette. No photorealism for cartoon scenes; archival evidence is separate and accurately labeled.
+## Scene taxonomy and starting mix (not measured from reference)
+V01 dialogue 30%; V02 map 25%; V04 historical action 15%; V03 reaction 10%; V05 evidence 8%; V08 establishing 5%; V06 metaphor 5%; V07 timeline 2%. Adjust to story; not quotas.
+## Continuity
+Lock era, location, identity, costume, palette and screen direction per episode. Change visual mode when it clarifies meaning. Hooks use 4 distinct visuals in 10s; no needless transitions or misleading drama. Keep historical evidence distinct from illustration. Refer to CHARACTER_DNA, ENVIRONMENT_DNA, MAP_DNA, COLOR_DNA, MOTION_DNA, TYPOGRAPHY_DNA, SOUND_DNA.

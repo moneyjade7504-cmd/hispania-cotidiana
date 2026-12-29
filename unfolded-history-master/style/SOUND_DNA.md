@@ -1,0 +1,2 @@
+# Sound DNA
+Narration energetic, conversational, precise. Character voices differentiated but respectful. Music shifts across curiosity, explanation, tension and resolution. SFX sparse, timed to accents; avoid comedic sounds in tragic contexts. Voice foremost; 48kHz audio, typical final target around -14 to -16 LUFS integrated and true peak <= -1 dBTP as starting QC targets, not platform mandates. Verify measured loudness if tool available. Licensed audio only; record sources. No imitation of creator voice.

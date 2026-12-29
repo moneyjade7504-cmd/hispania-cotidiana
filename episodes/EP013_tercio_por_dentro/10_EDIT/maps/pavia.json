@@ -1,0 +1,6 @@
+{"bbox": [8.75, 44.98, 9.55, 45.62], "relief": 0.6, "rivers": ["Ticino","Po"],
+ "river_labels": {"Ticino": [8.98, 45.30, -55], "Po": [9.30, 45.08, 8]},
+ "labels": [{"text": "Lombardía", "lon": 9.40, "lat": 45.55, "size": 30, "style": "region"}],
+ "places": [{"name": "Milán", "lon": 9.19, "lat": 45.46, "kind": "city"}, {"name": "Pavía", "lon": 9.16, "lat": 45.185, "kind": "city", "dy": 1},
+            {"name": "Parque de Mirabello", "lon": 9.15, "lat": 45.225, "kind": "camp", "dx": 1}],
+ "title": ["Pavía", "otoño de 1524"], "note": "~30 km entre Milán y Pavía", "compass": true}

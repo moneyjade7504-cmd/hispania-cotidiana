@@ -1,0 +1,8 @@
+Nhạc nền:
+"Teller of the Tales" Kevin MacLeod (incompetech.com)
+Licensed under Creative Commons: By Attribution 4.0 License
+http://creativecommons.org/licenses/by/4.0/
+Thay đổi: cắt 0-23 giây, giảm âm lượng, thêm fade vào/ra.
+
+Tiếng động: Kenney, artisticdude và mẫu tiếng lửa trong thư viện của skill; gió, cọ que, lửa bùng tự tổng hợp.
+Hình ảnh: vẽ bằng code (thư mục ban-code), không dùng AI tạo video.

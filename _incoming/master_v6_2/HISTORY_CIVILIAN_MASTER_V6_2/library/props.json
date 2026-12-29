@@ -1,0 +1,122 @@
+[
+  {
+    "id": "none",
+    "status": "PROCEDURAL",
+    "attachment": "none"
+  },
+  {
+    "id": "sack",
+    "status": "PROCEDURAL",
+    "attachment": "shoulder"
+  },
+  {
+    "id": "greens",
+    "status": "PROCEDURAL",
+    "attachment": "hand"
+  },
+  {
+    "id": "bread",
+    "status": "PROCEDURAL",
+    "attachment": "hand"
+  },
+  {
+    "id": "fruit",
+    "status": "PROCEDURAL",
+    "attachment": "hand"
+  },
+  {
+    "id": "jug",
+    "status": "PROCEDURAL",
+    "attachment": "hand"
+  },
+  {
+    "id": "scroll",
+    "status": "PROCEDURAL",
+    "attachment": "hand"
+  },
+  {
+    "id": "cane",
+    "status": "PROCEDURAL",
+    "attachment": "hand"
+  },
+  {
+    "id": "basket",
+    "status": "PROCEDURAL",
+    "attachment": "hand"
+  },
+  {
+    "id": "cloth",
+    "status": "PROCEDURAL",
+    "attachment": "hand"
+  },
+  {
+    "id": "hammer",
+    "status": "PROCEDURAL",
+    "attachment": "hand"
+  },
+  {
+    "id": "staff",
+    "status": "PROCEDURAL",
+    "attachment": "hand"
+  },
+  {
+    "id": "book",
+    "status": "PROCEDURAL",
+    "attachment": "hand"
+  },
+  {
+    "id": "cup",
+    "status": "PROCEDURAL",
+    "attachment": "hand"
+  },
+  {
+    "id": "bowl",
+    "status": "PROCEDURAL",
+    "attachment": "hand"
+  },
+  {
+    "id": "rope",
+    "status": "PROCEDURAL",
+    "attachment": "hand"
+  },
+  {
+    "id": "crate",
+    "status": "PROCEDURAL",
+    "attachment": "hand"
+  },
+  {
+    "id": "lantern",
+    "status": "PROCEDURAL",
+    "attachment": "hand"
+  },
+  {
+    "id": "flower",
+    "status": "PROCEDURAL",
+    "attachment": "hand"
+  },
+  {
+    "id": "coin",
+    "status": "PROCEDURAL",
+    "attachment": "hand"
+  },
+  {
+    "id": "toolbag",
+    "status": "PROCEDURAL",
+    "attachment": "shoulder"
+  },
+  {
+    "id": "wood",
+    "status": "PROCEDURAL",
+    "attachment": "hand"
+  },
+  {
+    "id": "fish",
+    "status": "PROCEDURAL",
+    "attachment": "hand"
+  },
+  {
+    "id": "tablet",
+    "status": "PROCEDURAL",
+    "attachment": "hand"
+  }
+]

@@ -1,0 +1,10 @@
+import sys; sys.path.insert(0, '.')
+from ink import *
+bg = parchment()
+pen = Pen()
+draw_char(pen, "narrator", default_pose(), 260, 1000, 640)
+draw_char(pen, "narrator", default_pose(armR=(150, -40, "open"), brows=1, brow_shape="skeptical", tilt=7, mouth="D", turn=0.6, gaze=(1,0)), 640, 1000, 640)
+draw_char(pen, "sailor_a", default_pose(armR=(150, -30, "open"), mouth="grin", eyes="open"), 1000, 1000, 560)
+draw_char(pen, "sailor_b", default_pose(lean=14, armL={"target": (1560, 640), "hand": "fist"}, armR={"target": (1600, 660), "hand": "fist"}, eyes="half", mouth="sad", sweat=True, pale=0.3, knees=0.5), 1400, 1000, 480)
+ship(pen, 1700, 300, 220)
+out = composite(bg, pen.result()); out.save('rigtest.png'); print('ok')

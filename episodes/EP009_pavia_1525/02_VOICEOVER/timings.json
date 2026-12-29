@@ -1,0 +1,1040 @@
+{
+ "total": 690.94,
+ "lines": [
+  {
+   "line": 1,
+   "text": "Amanece el 24 de febrero de 1525, en el norte de Italia.",
+   "voStart": 0.05,
+   "voEnd": 4.83,
+   "expected": 5.6,
+   "start": 0.0,
+   "end": 5.37
+  },
+  {
+   "line": 2,
+   "text": "Entre la niebla, un caballo blanco cae al suelo.",
+   "voStart": 5.49,
+   "voEnd": 8.35,
+   "expected": 3.19,
+   "start": 5.37,
+   "end": 8.83
+  },
+  {
+   "line": 3,
+   "text": "Su jinete lleva una armadura dorada y una capa con lirios de oro.",
+   "voStart": 8.95,
+   "voEnd": 12.43,
+   "expected": 3.64,
+   "start": 8.83,
+   "end": 13.07
+  },
+  {
+   "line": 4,
+   "text": "A su alrededor, varios soldados españoles levantan sus armas.",
+   "voStart": 13.19,
+   "voEnd": 16.73,
+   "expected": 3.92,
+   "start": 13.07,
+   "end": 17.26
+  },
+  {
+   "line": 5,
+   "text": "No saben todavía a quién acaban de derribar.",
+   "voStart": 17.38,
+   "voEnd": 19.82,
+   "expected": 2.74,
+   "start": 17.26,
+   "end": 20.64
+  },
+  {
+   "line": 6,
+   "text": "Ese hombre es Francisco primero, rey de Francia, uno de los monarcas más poderosos de Europa.",
+   "voStart": 20.76,
+   "voEnd": 27.08,
+   "expected": 5.6,
+   "start": 20.64,
+   "end": 27.62
+  },
+  {
+   "line": 7,
+   "text": "Y en unos minutos se convertirá en prisionero de unos simples soldados españoles.",
+   "voStart": 27.74,
+   "voEnd": 32.31,
+   "expected": 4.53,
+   "start": 27.62,
+   "end": 33.1
+  },
+  {
+   "line": 8,
+   "text": "Hoy vamos a contar cómo ocurrió la batalla de Pavía, el día en que los españoles capturaron al rey de Francia, y por qué aquella mañana nació la leyenda de la infantería española.",
+   "voStart": 33.22,
+   "voEnd": 43.67,
+   "expected": 9.46,
+   "start": 33.1,
+   "end": 44.48
+  },
+  {
+   "line": 9,
+   "text": "Dos reyes jóvenes y un solo premio: Italia",
+   "voStart": 44.6,
+   "voEnd": 46.93,
+   "expected": 2.46,
+   "start": 44.48,
+   "end": 47.34
+  },
+  {
+   "line": 10,
+   "text": "Para entender esta historia, hay que conocer a sus dos protagonistas.",
+   "voStart": 47.46,
+   "voEnd": 52.19,
+   "expected": 4.25,
+   "start": 47.34,
+   "end": 52.63
+  },
+  {
+   "line": 11,
+   "text": "De un lado, Carlos primero de España y quinto de Alemania: rey de Castilla y de Aragón, señor de los Países Bajos y emperador del Sacro Imperio.",
+   "voStart": 52.75,
+   "voEnd": 62.12,
+   "expected": 8.11,
+   "start": 52.63,
+   "end": 62.52
+  },
+  {
+   "line": 12,
+   "text": "Del otro, Francisco primero de Francia: elegante, valiente, amante del arte y de la guerra.",
+   "voStart": 62.64,
+   "voEnd": 69.35,
+   "expected": 6.1,
+   "start": 62.52,
+   "end": 69.85
+  },
+  {
+   "line": 13,
+   "text": "Diez años antes, en 1515, Francisco había ganado en Marignano una gran batalla en Italia, y desde entonces se veía a sí mismo como un rey guerrero, un caballero invencible.",
+   "voStart": 69.97,
+   "voEnd": 81.32,
+   "expected": 11.25,
+   "start": 69.85,
+   "end": 82.11
+  },
+  {
+   "line": 14,
+   "text": "Los dos eran jóvenes y ambiciosos, y los dos querían lo mismo: Italia.",
+   "voStart": 82.23,
+   "voEnd": 87.41,
+   "expected": 4.48,
+   "start": 82.11,
+   "end": 88.34
+  },
+  {
+   "line": 15,
+   "text": "En aquella época, Italia estaba dividida en pequeños estados ricos, con ciudades como Milán, Génova o Nápoles.",
+   "voStart": 88.46,
+   "voEnd": 95.44,
+   "expected": 6.77,
+   "start": 88.34,
+   "end": 95.95
+  },
+  {
+   "line": 16,
+   "text": "Quien dominara Italia dominaría el comercio y el prestigio de Europa.",
+   "voStart": 96.07,
+   "voEnd": 99.88,
+   "expected": 3.97,
+   "start": 95.95,
+   "end": 100.48
+  },
+  {
+   "line": 17,
+   "text": "Durante años, franceses y españoles se disputaron aquellas tierras en las llamadas Guerras de Italia.",
+   "voStart": 100.6,
+   "voEnd": 106.12,
+   "expected": 5.82,
+   "start": 100.48,
+   "end": 107.03
+  },
+  {
+   "line": 18,
+   "text": "En el otoño de 1524, Francisco decidió dar el golpe definitivo.",
+   "voStart": 107.15,
+   "voEnd": 111.64,
+   "expected": 5.37,
+   "start": 107.03,
+   "end": 112.09
+  },
+  {
+   "line": 19,
+   "text": "Cruzó los Alpes con un gran ejército, entró en Milán casi sin resistencia y puso sus ojos en la siguiente ciudad: Pavía.",
+   "voStart": 112.21,
+   "voEnd": 120.17,
+   "expected": 6.77,
+   "start": 112.09,
+   "end": 121.13
+  },
+  {
+   "line": 20,
+   "text": "Antes de seguir, una cosa. Este vídeo forma parte de nuestra serie sobre los Tercios, la infantería que dominó Europa.",
+   "voStart": 121.25,
+   "voEnd": 128.33,
+   "expected": 7.22,
+   "start": 121.13,
+   "end": 128.85
+  },
+  {
+   "line": 21,
+   "text": "Si te gusta descubrir cómo se vivió de verdad nuestra historia, suscríbete a Hispania Cotidiana y activa la campanita, así no te perderás el próximo capítulo.",
+   "voStart": 128.97,
+   "voEnd": 137.2,
+   "expected": 8.67,
+   "start": 128.85,
+   "end": 137.55
+  },
+  {
+   "line": 22,
+   "text": "Y ahora sí, vamos a Pavía.",
+   "voStart": 137.67,
+   "voEnd": 139.32,
+   "expected": 2.13,
+   "start": 137.55,
+   "end": 139.7
+  },
+  {
+   "line": 23,
+   "text": "Una ciudad que no se rinde",
+   "voStart": 139.82,
+   "voEnd": 141.67,
+   "expected": 1.4,
+   "start": 139.7,
+   "end": 142.52
+  },
+  {
+   "line": 24,
+   "text": "Pavía era una ciudad amurallada, junto al río Tesino, a unos treinta kilómetros de Milán.",
+   "voStart": 142.64,
+   "voEnd": 147.48,
+   "expected": 5.43,
+   "start": 142.52,
+   "end": 148.04
+  },
+  {
+   "line": 25,
+   "text": "Dentro había una pequeña guarnición de soldados españoles y alemanes, unos seis mil hombres.",
+   "voStart": 148.16,
+   "voEnd": 153.46,
+   "expected": 5.37,
+   "start": 148.04,
+   "end": 153.96
+  },
+  {
+   "line": 26,
+   "text": "Su jefe era un veterano de las guerras de Italia llamado Antonio de Leyva.",
+   "voStart": 154.08,
+   "voEnd": 158.02,
+   "expected": 4.08,
+   "start": 153.96,
+   "end": 158.62
+  },
+  {
+   "line": 27,
+   "text": "Leyva tenía un problema serio: el dinero.",
+   "voStart": 158.74,
+   "voEnd": 161.42,
+   "expected": 2.91,
+   "start": 158.62,
+   "end": 161.92
+  },
+  {
+   "line": 28,
+   "text": "Sus soldados eran, en gran parte, mercenarios alemanes, y un mercenario sin paga deja de luchar.",
+   "voStart": 162.04,
+   "voEnd": 168.1,
+   "expected": 6.04,
+   "start": 161.92,
+   "end": 168.73
+  },
+  {
+   "line": 29,
+   "text": "Para mantenerlos, Leyva llegó a fundir objetos de plata de las iglesias y de su propia casa, y convertirlos en monedas.",
+   "voStart": 168.85,
+   "voEnd": 175.3,
+   "expected": 6.77,
+   "start": 168.73,
+   "end": 175.82
+  },
+  {
+   "line": 30,
+   "text": "Además, estaba enfermo de gota y a veces tenía que dar órdenes desde una silla.",
+   "voStart": 175.94,
+   "voEnd": 180.25,
+   "expected": 4.59,
+   "start": 175.82,
+   "end": 180.62
+  },
+  {
+   "line": 31,
+   "text": "Aun así, resistió. Durante el otoño y el invierno, los franceses bombardearon las murallas, intentaron asaltos y hasta trataron de desviar el río para dejar la ciudad sin defensa.",
+   "voStart": 180.74,
+   "voEnd": 191.85,
+   "expected": 10.41,
+   "start": 180.62,
+   "end": 192.23
+  },
+  {
+   "line": 32,
+   "text": "Nada funcionó. Pavía aguantaba, mes tras mes.",
+   "voStart": 192.35,
+   "voEnd": 196.76,
+   "expected": 3.58,
+   "start": 192.23,
+   "end": 197.51
+  },
+  {
+   "line": 33,
+   "text": "El rey Francisco decidió entonces esperar a que el hambre hiciera el trabajo.",
+   "voStart": 197.63,
+   "voEnd": 201.39,
+   "expected": 4.31,
+   "start": 197.51,
+   "end": 201.83
+  },
+  {
+   "line": 34,
+   "text": "Instaló a su ejército alrededor de la ciudad y, sobre todo, en un lugar muy especial: el parque de Mirabello, un enorme coto de caza rodeado por un muro de varios kilómetros, al norte de Pavía.",
+   "voStart": 201.95,
+   "voEnd": 213.47,
+   "expected": 10.91,
+   "start": 201.83,
+   "end": 213.93
+  },
+  {
+   "line": 35,
+   "text": "Allí, protegido por las paredes, el rey francés se sentía seguro.",
+   "voStart": 214.05,
+   "voEnd": 217.99,
+   "expected": 4.31,
+   "start": 213.93,
+   "end": 218.59
+  },
+  {
+   "line": 36,
+   "text": "Llega el ejército de socorro",
+   "voStart": 218.71,
+   "voEnd": 220.49,
+   "expected": 1.57,
+   "start": 218.59,
+   "end": 221.17
+  },
+  {
+   "line": 37,
+   "text": "Mientras tanto, el emperador Carlos estaba en España, lejos del frente.",
+   "voStart": 221.29,
+   "voEnd": 225.09,
+   "expected": 4.64,
+   "start": 221.17,
+   "end": 225.45
+  },
+  {
+   "line": 38,
+   "text": "Pero sus generales en Italia reunieron un ejército para salvar Pavía.",
+   "voStart": 225.57,
+   "voEnd": 229.21,
+   "expected": 3.97,
+   "start": 225.45,
+   "end": 229.57
+  },
+  {
+   "line": 39,
+   "text": "Al mando estaban el virrey de Nápoles, Carlos de Lannoy; un noble francés que había traicionado a su rey y se había pasado al bando imperial, el duque de Borbón; y, sobre todo, un brillante militar nacido en Nápoles, de familia española: Fernando de Ávalos, marqués de Pescara.",
+   "voStart": 229.69,
+   "voEnd": 246.45,
+   "expected": 16.06,
+   "start": 229.57,
+   "end": 247.1
+  },
+  {
+   "line": 40,
+   "text": "Con ellos marchaban miles de lansquenetes alemanes, piqueros famosos por su disciplina, al mando de Georg von Frundsberg, un veterano al que sus hombres llamaban «el padre de los lansquenetes», y la infantería española, con un arma que iba a cambiar la guerra: el arcabuz, un arma de fuego pesada pero capaz de atravesar armaduras a corta distancia.",
+   "voStart": 247.22,
+   "voEnd": 267.87,
+   "expected": 18.86,
+   "start": 247.1,
+   "end": 268.8
+  },
+  {
+   "line": 41,
+   "text": "A finales de enero de 1525, el ejército imperial llegó frente a Pavía.",
+   "voStart": 268.92,
+   "voEnd": 273.55,
+   "expected": 5.65,
+   "start": 268.8,
+   "end": 274.13
+  },
+  {
+   "line": 42,
+   "text": "Pero los franceses estaban bien atrincherados, y durante semanas los dos ejércitos se observaron sin atreverse a atacar.",
+   "voStart": 274.25,
+   "voEnd": 280.83,
+   "expected": 6.71,
+   "start": 274.13,
+   "end": 281.52
+  },
+  {
+   "line": 43,
+   "text": "Cada día que pasaba, el dinero de los imperiales se acababa.",
+   "voStart": 281.64,
+   "voEnd": 284.8,
+   "expected": 3.75,
+   "start": 281.52,
+   "end": 285.21
+  },
+  {
+   "line": 44,
+   "text": "Pronto no podrían pagar a sus soldados, y el ejército se desharía solo.",
+   "voStart": 285.33,
+   "voEnd": 289.33,
+   "expected": 4.25,
+   "start": 285.21,
+   "end": 289.77
+  },
+  {
+   "line": 45,
+   "text": "Había que hacer algo. Y había que hacerlo ya.",
+   "voStart": 289.89,
+   "voEnd": 292.63,
+   "expected": 3.19,
+   "start": 289.77,
+   "end": 293.39
+  },
+  {
+   "line": 46,
+   "text": "La noche del 23 al 24 de febrero",
+   "voStart": 293.51,
+   "voEnd": 295.96,
+   "expected": 2.97,
+   "start": 293.39,
+   "end": 296.056
+  },
+  {
+   "line": 47,
+   "text": "Los generales imperiales tomaron una decisión arriesgada: atacar de noche, entrando por donde nadie lo esperaba, a través del muro del parque de Mirabello.",
+   "voStart": 296.12,
+   "voEnd": 305.23,
+   "expected": 8.9,
+   "start": 296.056,
+   "end": 306.06
+  },
+  {
+   "line": 48,
+   "text": "En la oscuridad del 23 de febrero, grupos de zapadores se acercaron al muro con picos y arietes.",
+   "voStart": 306.18,
+   "voEnd": 311.71,
+   "expected": 6.04,
+   "start": 306.06,
+   "end": 312.12
+  },
+  {
+   "line": 49,
+   "text": "Trabajaron en silencio durante horas, abriendo varias brechas en la pared.",
+   "voStart": 312.24,
+   "voEnd": 316.12,
+   "expected": 4.53,
+   "start": 312.12,
+   "end": 316.69
+  },
+  {
+   "line": 50,
+   "text": "Para engañar a los franceses, otras tropas hacían ruido y disparaban en otra parte, como si prepararan un ataque distinto.",
+   "voStart": 316.81,
+   "voEnd": 323.16,
+   "expected": 6.99,
+   "start": 316.69,
+   "end": 323.89
+  },
+  {
+   "line": 51,
+   "text": "Y había un detalle curioso en la fecha.",
+   "voStart": 324.01,
+   "voEnd": 325.94,
+   "expected": 2.46,
+   "start": 323.89,
+   "end": 326.36
+  },
+  {
+   "line": 52,
+   "text": "El 24 de febrero era el cumpleaños del emperador Carlos.",
+   "voStart": 326.48,
+   "voEnd": 330.06,
+   "expected": 3.97,
+   "start": 326.36,
+   "end": 330.33
+  },
+  {
+   "line": 53,
+   "text": "Ese día cumplía veinticinco años.",
+   "voStart": 330.45,
+   "voEnd": 332.5,
+   "expected": 2.29,
+   "start": 330.33,
+   "end": 332.86
+  },
+  {
+   "line": 54,
+   "text": "Él no lo sabía, pero estaba a punto de recibir el regalo más increíble de su vida.",
+   "voStart": 332.98,
+   "voEnd": 337.69,
+   "expected": 4.64,
+   "start": 332.86,
+   "end": 338.03
+  },
+  {
+   "line": 55,
+   "text": "Antes del amanecer, miles de soldados imperiales empezaron a entrar por las brechas, en medio de una niebla espesa.",
+   "voStart": 338.15,
+   "voEnd": 344.69,
+   "expected": 6.66,
+   "start": 338.03,
+   "end": 345.3
+  },
+  {
+   "line": 56,
+   "text": "Los franceses tardaron en darse cuenta de lo que estaba ocurriendo dentro de su propio campamento.",
+   "voStart": 345.42,
+   "voEnd": 349.92,
+   "expected": 5.32,
+   "start": 345.3,
+   "end": 350.7
+  },
+  {
+   "line": 57,
+   "text": "La batalla: la carga del rey y los arcabuces",
+   "voStart": 350.82,
+   "voEnd": 353.93,
+   "expected": 2.52,
+   "start": 350.7,
+   "end": 354.56
+  },
+  {
+   "line": 58,
+   "text": "Cuando la niebla empezó a levantarse, la artillería francesa abrió fuego y causó muchas bajas entre los imperiales.",
+   "voStart": 354.68,
+   "voEnd": 360.93,
+   "expected": 6.43,
+   "start": 354.56,
+   "end": 361.43
+  },
+  {
+   "line": 59,
+   "text": "Por un momento, parecía que la batalla iba a ser una victoria francesa.",
+   "voStart": 361.55,
+   "voEnd": 364.91,
+   "expected": 4.25,
+   "start": 361.43,
+   "end": 365.43
+  },
+  {
+   "line": 60,
+   "text": "Entonces el rey Francisco hizo lo que se esperaba de un rey caballero: se puso al frente de su caballería pesada, los famosos gendarmes, jinetes cubiertos de acero de pies a cabeza, y cargó contra el enemigo.",
+   "voStart": 365.55,
+   "voEnd": 377.91,
+   "expected": 11.41,
+   "start": 365.43,
+   "end": 378.44
+  },
+  {
+   "line": 61,
+   "text": "La carga fue espectacular y rompió las primeras líneas imperiales.",
+   "voStart": 378.56,
+   "voEnd": 382.72,
+   "expected": 3.86,
+   "start": 378.44,
+   "end": 383.14
+  },
+  {
+   "line": 62,
+   "text": "Pero tuvo un efecto inesperado: al avanzar, los jinetes franceses se pusieron delante de sus propios cañones, que tuvieron que dejar de disparar.",
+   "voStart": 383.26,
+   "voEnd": 391.51,
+   "expected": 8.39,
+   "start": 383.14,
+   "end": 391.79
+  },
+  {
+   "line": 63,
+   "text": "Y en ese momento entraron en acción los arcabuceros españoles.",
+   "voStart": 391.91,
+   "voEnd": 395.39,
+   "expected": 3.64,
+   "start": 391.79,
+   "end": 395.83
+  },
+  {
+   "line": 64,
+   "text": "El marqués de Pescara los había dispuesto en pequeños grupos, entre los árboles y los setos del parque.",
+   "voStart": 395.95,
+   "voEnd": 400.84,
+   "expected": 5.76,
+   "start": 395.83,
+   "end": 401.22
+  },
+  {
+   "line": 65,
+   "text": "Desde allí disparaban, se retiraban, recargaban y volvían a disparar.",
+   "voStart": 401.34,
+   "voEnd": 405.98,
+   "expected": 4.59,
+   "start": 401.22,
+   "end": 406.54
+  },
+  {
+   "line": 66,
+   "text": "Los caballeros franceses, hundidos en el barro y atrapados entre la vegetación, no podían alcanzarlos.",
+   "voStart": 406.66,
+   "voEnd": 412.47,
+   "expected": 6.15,
+   "start": 406.54,
+   "end": 412.93
+  },
+  {
+   "line": 67,
+   "text": "Uno tras otro, caballos y jinetes caían.",
+   "voStart": 413.05,
+   "voEnd": 415.67,
+   "expected": 2.85,
+   "start": 412.93,
+   "end": 416.25
+  },
+  {
+   "line": 68,
+   "text": "El terreno, empapado por las lluvias del invierno, se convirtió en una trampa: un caballero caído, con más de veinte kilos de armadura, apenas podía levantarse.",
+   "voStart": 416.37,
+   "voEnd": 425.7,
+   "expected": 9.62,
+   "start": 416.25,
+   "end": 426.55
+  },
+  {
+   "line": 69,
+   "text": "Al mismo tiempo, los lansquenetes imperiales derrotaban a la infantería mercenaria del rey francés, y la guarnición de Antonio de Leyva salía por fin de Pavía para atacar por la espalda.",
+   "voStart": 426.67,
+   "voEnd": 436.67,
+   "expected": 9.96,
+   "start": 426.55,
+   "end": 437.26
+  },
+  {
+   "line": 70,
+   "text": "En unas cuatro horas, el gran ejército de Francia se había hundido.",
+   "voStart": 437.38,
+   "voEnd": 441.21,
+   "expected": 4.08,
+   "start": 437.26,
+   "end": 441.51
+  },
+  {
+   "line": 71,
+   "text": "La captura del rey",
+   "voStart": 441.63,
+   "voEnd": 442.73,
+   "expected": 1.06,
+   "start": 441.51,
+   "end": 443.69
+  },
+  {
+   "line": 72,
+   "text": "En medio del caos, el rey Francisco seguía luchando, rodeado de los pocos nobles que quedaban a su lado.",
+   "voStart": 443.81,
+   "voEnd": 449.78,
+   "expected": 6.04,
+   "start": 443.69,
+   "end": 450.45
+  },
+  {
+   "line": 73,
+   "text": "Muchos de los grandes señores de Francia ya habían muerto en el combate.",
+   "voStart": 450.57,
+   "voEnd": 453.91,
+   "expected": 4.03,
+   "start": 450.45,
+   "end": 454.5
+  },
+  {
+   "line": 74,
+   "text": "Su caballo cayó herido y el rey quedó en el suelo, con su pesada armadura.",
+   "voStart": 454.62,
+   "voEnd": 458.81,
+   "expected": 4.31,
+   "start": 454.5,
+   "end": 459.48
+  },
+  {
+   "line": 75,
+   "text": "Varios soldados se lanzaron sobre él.",
+   "voStart": 459.6,
+   "voEnd": 461.33,
+   "expected": 2.46,
+   "start": 459.48,
+   "end": 461.9
+  },
+  {
+   "line": 76,
+   "text": "La tradición recuerda los nombres de algunos de ellos: un vasco de Hernani llamado Juan de Urbieta, un granadino llamado Diego Dávila y un gallego, Alonso Pita da Veiga.",
+   "voStart": 462.02,
+   "voEnd": 472.4,
+   "expected": 9.4,
+   "start": 461.9,
+   "end": 473.01
+  },
+  {
+   "line": 77,
+   "text": "Hombres de armas sin título de nobleza, frente al rey de Francia.",
+   "voStart": 473.13,
+   "voEnd": 476.67,
+   "expected": 3.97,
+   "start": 473.01,
+   "end": 477.48
+  },
+  {
+   "line": 78,
+   "text": "Según se cuenta, al principio no sabían quién era.",
+   "voStart": 477.6,
+   "voEnd": 480.22,
+   "expected": 3.3,
+   "start": 477.48,
+   "end": 480.7
+  },
+  {
+   "line": 79,
+   "text": "Pero la armadura, las joyas y la capa con lirios lo delataban.",
+   "voStart": 480.82,
+   "voEnd": 484.44,
+   "expected": 3.8,
+   "start": 480.7,
+   "end": 485.25
+  },
+  {
+   "line": 80,
+   "text": "Según las crónicas, Diego Dávila le quitó la manopla y el estoque.",
+   "voStart": 485.37,
+   "voEnd": 489.0,
+   "expected": 4.03,
+   "start": 485.25,
+   "end": 489.5
+  },
+  {
+   "line": 81,
+   "text": "Después, el rey se rindió formalmente ante el virrey Carlos de Lannoy.",
+   "voStart": 489.62,
+   "voEnd": 493.7,
+   "expected": 4.25,
+   "start": 489.5,
+   "end": 494.57
+  },
+  {
+   "line": 82,
+   "text": "Esa misma noche, ya prisionero, el rey escribió una carta a su madre.",
+   "voStart": 494.69,
+   "voEnd": 498.73,
+   "expected": 4.42,
+   "start": 494.57,
+   "end": 499.11
+  },
+  {
+   "line": 83,
+   "text": "De ella viene una frase que se haría famosa, aunque la versión popular es más corta que la original: «Todo se ha perdido, menos el honor».",
+   "voStart": 499.23,
+   "voEnd": 507.63,
+   "expected": 7.72,
+   "start": 499.11,
+   "end": 508.56
+  },
+  {
+   "line": 84,
+   "text": "Prisionero en Madrid",
+   "voStart": 508.68,
+   "voEnd": 509.85,
+   "expected": 1.23,
+   "start": 508.56,
+   "end": 510.7
+  },
+  {
+   "line": 85,
+   "text": "La noticia tardó días en llegar a España.",
+   "voStart": 510.82,
+   "voEnd": 513.06,
+   "expected": 2.57,
+   "start": 510.7,
+   "end": 513.54
+  },
+  {
+   "line": 86,
+   "text": "Cuando el emperador Carlos se enteró, en Madrid, la tradición dice que no celebró la victoria con grandes fiestas.",
+   "voStart": 513.66,
+   "voEnd": 519.87,
+   "expected": 6.6,
+   "start": 513.54,
+   "end": 520.3
+  },
+  {
+   "line": 87,
+   "text": "Se retiró a rezar y pidió moderación, porque se había vencido a otro rey cristiano.",
+   "voStart": 520.42,
+   "voEnd": 525.62,
+   "expected": 4.81,
+   "start": 520.3,
+   "end": 526.46
+  },
+  {
+   "line": 88,
+   "text": "Francisco fue llevado a España por mar y llegó a Madrid en agosto de 1525.",
+   "voStart": 526.58,
+   "voEnd": 531.77,
+   "expected": 5.48,
+   "start": 526.46,
+   "end": 532.31
+  },
+  {
+   "line": 89,
+   "text": "La tradición popular dice que estuvo preso en la torre de los Lujanes, en la actual plaza de la Villa, aunque muchos historiadores creen que en realidad se alojó en el antiguo alcázar de la ciudad.",
+   "voStart": 532.43,
+   "voEnd": 542.68,
+   "expected": 10.3,
+   "start": 532.31,
+   "end": 543.42
+  },
+  {
+   "line": 90,
+   "text": "En total, su cautiverio duró más de un año.",
+   "voStart": 543.54,
+   "voEnd": 546.35,
+   "expected": 2.91,
+   "start": 543.42,
+   "end": 546.8
+  },
+  {
+   "line": 91,
+   "text": "Allí enfermó gravemente, y su hermana Margarita viajó desde Francia para visitarlo y negociar su libertad.",
+   "voStart": 546.92,
+   "voEnd": 553.06,
+   "expected": 6.04,
+   "start": 546.8,
+   "end": 553.78
+  },
+  {
+   "line": 92,
+   "text": "En enero de 1526 firmó el Tratado de Madrid.",
+   "voStart": 553.9,
+   "voEnd": 557.4,
+   "expected": 4.14,
+   "start": 553.78,
+   "end": 557.91
+  },
+  {
+   "line": 93,
+   "text": "Francisco renunciaba a Italia y entregaba a Carlos el ducado de Borgoña.",
+   "voStart": 558.03,
+   "voEnd": 561.99,
+   "expected": 4.08,
+   "start": 557.91,
+   "end": 562.42
+  },
+  {
+   "line": 94,
+   "text": "Para garantizar el acuerdo, sus dos hijos pequeños tuvieron que venir a España como rehenes.",
+   "voStart": 562.54,
+   "voEnd": 567.26,
+   "expected": 5.32,
+   "start": 562.42,
+   "end": 567.76
+  },
+  {
+   "line": 95,
+   "text": "El intercambio se hizo en medio del río Bidasoa, en la frontera: el rey cruzó hacia Francia y sus hijos hacia España.",
+   "voStart": 567.88,
+   "voEnd": 574.78,
+   "expected": 6.6,
+   "start": 567.76,
+   "end": 575.21
+  },
+  {
+   "line": 96,
+   "text": "Pero en cuanto pisó su tierra, Francisco declaró que había firmado obligado y que no pensaba cumplir el tratado.",
+   "voStart": 575.33,
+   "voEnd": 581.31,
+   "expected": 6.21,
+   "start": 575.21,
+   "end": 581.78
+  },
+  {
+   "line": 97,
+   "text": "La guerra entre los dos reyes continuaría durante muchos años más.",
+   "voStart": 581.9,
+   "voEnd": 585.49,
+   "expected": 3.8,
+   "start": 581.78,
+   "end": 586.08
+  },
+  {
+   "line": 98,
+   "text": "Quienes más pagaron aquella promesa rota fueron sus hijos.",
+   "voStart": 586.2,
+   "voEnd": 589.25,
+   "expected": 3.47,
+   "start": 586.08,
+   "end": 589.68
+  },
+  {
+   "line": 99,
+   "text": "Los dos príncipes, de ocho y siete años, pasaron cerca de cuatro años en España, lejos de su familia, hasta que un nuevo acuerdo de paz, firmado en 1529, permitió por fin su regreso a Francia a cambio de un enorme rescate.",
+   "voStart": 589.8,
+   "voEnd": 604.43,
+   "expected": 13.93,
+   "start": 589.68,
+   "end": 605.28
+  },
+  {
+   "line": 100,
+   "text": "El nacimiento de una leyenda",
+   "voStart": 605.4,
+   "voEnd": 607.22,
+   "expected": 1.57,
+   "start": 605.28,
+   "end": 607.98
+  },
+  {
+   "line": 101,
+   "text": "¿Por qué es tan importante Pavía?",
+   "voStart": 608.1,
+   "voEnd": 609.97,
+   "expected": 2.18,
+   "start": 607.98,
+   "end": 610.37
+  },
+  {
+   "line": 102,
+   "text": "Porque fue mucho más que la captura de un rey.",
+   "voStart": 610.49,
+   "voEnd": 612.77,
+   "expected": 2.74,
+   "start": 610.37,
+   "end": 613.19
+  },
+  {
+   "line": 103,
+   "text": "Aquella mañana se vio algo nuevo en los campos de batalla de Europa: la caballería pesada, que había dominado la guerra durante siglos, había sido derrotada por soldados de a pie con armas de fuego.",
+   "voStart": 613.31,
+   "voEnd": 624.75,
+   "expected": 10.69,
+   "start": 613.19,
+   "end": 625.39
+  },
+  {
+   "line": 104,
+   "text": "La combinación de picas y arcabuces, bien organizada y disciplinada, se convirtió en la base de la infantería española.",
+   "voStart": 625.51,
+   "voEnd": 632.0,
+   "expected": 6.88,
+   "start": 625.39,
+   "end": 632.77
+  },
+  {
+   "line": 105,
+   "text": "En Pavía, los soldados españoles todavía se organizaban en unidades llamadas coronelías.",
+   "voStart": 632.89,
+   "voEnd": 638.14,
+   "expected": 5.26,
+   "start": 632.77,
+   "end": 638.69
+  },
+  {
+   "line": 106,
+   "text": "Pero pocos años después, en la década de 1530, esas unidades se reorganizaron y recibieron un nombre que haría temblar a Europa durante más de un siglo: los Tercios.",
+   "voStart": 638.81,
+   "voEnd": 649.44,
+   "expected": 10.63,
+   "start": 638.69,
+   "end": 650.16
+  },
+  {
+   "line": 107,
+   "text": "Pavía fue, en cierto modo, su bautismo de fuego.",
+   "voStart": 650.28,
+   "voEnd": 653.41,
+   "expected": 3.47,
+   "start": 650.16,
+   "end": 654.33
+  },
+  {
+   "line": 108,
+   "text": "Hoy, en las afueras de Pavía, todavía se puede pasear por lo que queda del parque de Mirabello y ver restos de sus muros.",
+   "voStart": 654.45,
+   "voEnd": 660.96,
+   "expected": 6.71,
+   "start": 654.33,
+   "end": 661.43
+  },
+  {
+   "line": 109,
+   "text": "Y en Madrid sigue en pie la torre de los Lujanes, que la leyenda asocia con el rey prisionero.",
+   "voStart": 661.55,
+   "voEnd": 666.54,
+   "expected": 5.2,
+   "start": 661.43,
+   "end": 667.49
+  },
+  {
+   "line": 110,
+   "text": "Y ahora cuéntanos tú: ¿conocías la historia de la batalla de Pavía?",
+   "voStart": 667.61,
+   "voEnd": 671.42,
+   "expected": 4.03,
+   "start": 667.49,
+   "end": 671.82
+  },
+  {
+   "line": 111,
+   "text": "¿Habías oído hablar de los soldados que capturaron al rey?",
+   "voStart": 671.94,
+   "voEnd": 674.56,
+   "expected": 3.36,
+   "start": 671.82,
+   "end": 675.0
+  },
+  {
+   "line": 112,
+   "text": "Te leemos en los comentarios.",
+   "voStart": 675.12,
+   "voEnd": 676.44,
+   "expected": 2.07,
+   "start": 675.0,
+   "end": 676.88
+  },
+  {
+   "line": 113,
+   "text": "Si te ha gustado, suscríbete a Hispania Cotidiana.",
+   "voStart": 677.0,
+   "voEnd": 679.54,
+   "expected": 3.36,
+   "start": 676.88,
+   "end": 679.86
+  },
+  {
+   "line": 114,
+   "text": "En el próximo capítulo de nuestra serie sobre los Tercios viajaremos a Rocroi, en 1643, la batalla que, según se dice, puso fin a su leyenda.",
+   "voStart": 679.98,
+   "voEnd": 689.71,
+   "expected": 9.74,
+   "start": 679.86,
+   "end": 690.02
+  },
+  {
+   "line": 115,
+   "text": "Nos vemos allí.",
+   "voStart": 690.14,
+   "voEnd": 690.82,
+   "expected": 1.4,
+   "start": 690.02,
+   "end": 690.94
+  }
+ ]
+}

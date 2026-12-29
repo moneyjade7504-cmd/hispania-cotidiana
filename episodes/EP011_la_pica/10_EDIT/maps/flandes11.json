@@ -1,0 +1,7 @@
+{"bbox": [1.4, 48.6, 7.4, 51.6], "relief": 0.7, "rivers": ["Meuse","Scheldt","Sambre","Moselle","Oise","Rhine"],
+ "labels": [{"text": "PAÍSES BAJOS ESPAÑOLES", "lon": 4.4, "lat": 51.1, "size": 26, "style": "region", "spacing": 2}, {"text": "FRANCIA", "lon": 3.0, "lat": 49.2, "size": 34, "style": "region", "spacing": 3},
+  {"text": "Las Ardenas", "lon": 5.4, "lat": 50.05, "size": 24, "style": "range", "spacing": 2}],
+ "places": [{"name": "Bruselas", "lon": 4.35, "lat": 50.85, "kind": "city"}, {"name": "Rocroi", "lon": 4.52, "lat": 49.93, "kind": "battle"},
+            {"name": "Honnecourt", "lon": 3.20, "lat": 50.04, "kind": "battle"}, {"name": "Valenciennes", "lon": 3.52, "lat": 50.36, "kind": "city"},
+            {"name": "Dunquerque", "lon": 2.38, "lat": 51.03, "kind": "port"}, {"name": "Thionville", "lon": 6.17, "lat": 49.36, "kind": "city"}],
+ "title": ["Flandes", "1568–1648"], "compass": true}

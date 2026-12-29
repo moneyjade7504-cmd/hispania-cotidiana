@@ -1,0 +1,1283 @@
+{
+ "total": 786.8,
+ "lines": [
+  {
+   "line": 1,
+   "text": "Roma había vencido a Cartago.",
+   "voStart": 0.06,
+   "voEnd": 2.09,
+   "expected": 2.09,
+   "start": 0.0,
+   "end": 2.42
+  },
+  {
+   "line": 2,
+   "text": "Dominaba el Mediterráneo, tenía las legiones más temidas del mundo y generales que habían derrotado a reyes.",
+   "voStart": 2.54,
+   "voEnd": 8.92,
+   "expected": 6.15,
+   "start": 2.42,
+   "end": 9.47
+  },
+  {
+   "line": 3,
+   "text": "Y, sin embargo, durante veinte años no pudo con una pequeña ciudad en lo alto de un cerro, en lo que hoy es la provincia de Soria.",
+   "voStart": 9.59,
+   "voEnd": 17.41,
+   "expected": 7.4,
+   "start": 9.47,
+   "end": 18.09
+  },
+  {
+   "line": 4,
+   "text": "Sus habitantes no tenían grandes ejércitos ni enormes murallas de piedra.",
+   "voStart": 18.21,
+   "voEnd": 22.0,
+   "expected": 4.23,
+   "start": 18.09,
+   "end": 22.51
+  },
+  {
+   "line": 5,
+   "text": "Pero derrotaron a cónsul tras cónsul, humillaron a Roma ante el mundo y obligaron al Senado a enviar a su mejor general.",
+   "voStart": 22.63,
+   "voEnd": 29.68,
+   "expected": 6.55,
+   "start": 22.51,
+   "end": 30.45
+  },
+  {
+   "line": 6,
+   "text": "Esa ciudad se llamaba Numancia.",
+   "voStart": 30.57,
+   "voEnd": 32.68,
+   "expected": 2.2,
+   "start": 30.45,
+   "end": 33.19
+  },
+  {
+   "line": 7,
+   "text": "Y hoy vamos a contar por qué Roma tardó veinte años en vencerla, y por qué su nombre todavía significa resistir hasta el final.",
+   "voStart": 33.31,
+   "voEnd": 41.38,
+   "expected": 6.83,
+   "start": 33.19,
+   "end": 42.32
+  },
+  {
+   "line": 8,
+   "text": "Para entender esta historia, primero hay que situarse.",
+   "voStart": 42.44,
+   "voEnd": 44.73,
+   "expected": 3.61,
+   "start": 42.32,
+   "end": 45.36
+  },
+  {
+   "line": 9,
+   "text": "Estamos en el siglo segundo antes de Cristo.",
+   "voStart": 45.48,
+   "voEnd": 47.84,
+   "expected": 2.77,
+   "start": 45.36,
+   "end": 48.19
+  },
+  {
+   "line": 10,
+   "text": "Roma ya controla la costa mediterránea de la península y gran parte del sur, pero el interior, la meseta, sigue siendo un territorio de pueblos libres.",
+   "voStart": 48.31,
+   "voEnd": 57.1,
+   "expected": 8.64,
+   "start": 48.19,
+   "end": 57.56
+  },
+  {
+   "line": 11,
+   "text": "Uno de ellos son los celtíberos.",
+   "voStart": 57.68,
+   "voEnd": 59.66,
+   "expected": 2.2,
+   "start": 57.56,
+   "end": 59.95
+  },
+  {
+   "line": 12,
+   "text": "Y una de sus ciudades más fuertes es Numancia, levantada sobre el cerro de la Muela, junto al actual pueblo de Garray, a pocos kilómetros de Soria.",
+   "voStart": 60.07,
+   "voEnd": 67.87,
+   "expected": 8.36,
+   "start": 59.95,
+   "end": 68.36
+  },
+  {
+   "line": 13,
+   "text": "Allí se juntan el río Duero y el Merdancho.",
+   "voStart": 68.48,
+   "voEnd": 70.78,
+   "expected": 2.65,
+   "start": 68.36,
+   "end": 71.15
+  },
+  {
+   "line": 14,
+   "text": "Desde lo alto se domina toda la llanura.",
+   "voStart": 71.27,
+   "voEnd": 73.52,
+   "expected": 2.54,
+   "start": 71.15,
+   "end": 74.2
+  },
+  {
+   "line": 15,
+   "text": "No era la primera vez que Roma y los celtíberos se enfrentaban.",
+   "voStart": 74.32,
+   "voEnd": 77.17,
+   "expected": 3.61,
+   "start": 74.2,
+   "end": 77.5
+  },
+  {
+   "line": 16,
+   "text": "Unos veinticinco años antes, hacia el año 179 antes de Cristo, un gobernador romano llamado Tiberio Sempronio Graco había firmado con ellos una serie de tratados.",
+   "voStart": 77.62,
+   "voEnd": 87.76,
+   "expected": 9.99,
+   "start": 77.5,
+   "end": 88.13
+  },
+  {
+   "line": 17,
+   "text": "Los celtíberos aceptaban pagar tributos y enviar soldados, y a cambio Roma los dejaba en paz.",
+   "voStart": 88.25,
+   "voEnd": 93.35,
+   "expected": 5.36,
+   "start": 88.13,
+   "end": 93.88
+  },
+  {
+   "line": 18,
+   "text": "Uno de esos acuerdos tenía una condición muy concreta: las ciudades celtíberas no podían construir nuevas murallas.",
+   "voStart": 94.0,
+   "voEnd": 100.76,
+   "expected": 6.55,
+   "start": 93.88,
+   "end": 101.26
+  },
+  {
+   "line": 19,
+   "text": "Durante una generación, la paz aguantó.",
+   "voStart": 101.38,
+   "voEnd": 103.45,
+   "expected": 2.88,
+   "start": 101.26,
+   "end": 103.86
+  },
+  {
+   "line": 20,
+   "text": "Pero esa pequeña cláusula iba a desencadenar una de las guerras más largas de la historia de Roma.",
+   "voStart": 103.98,
+   "voEnd": 109.73,
+   "expected": 5.25,
+   "start": 103.86,
+   "end": 110.54
+  },
+  {
+   "line": 21,
+   "text": "Antes de seguir, una cosa.",
+   "voStart": 110.66,
+   "voEnd": 112.04,
+   "expected": 2.2,
+   "start": 110.54,
+   "end": 112.36
+  },
+  {
+   "line": 22,
+   "text": "Este vídeo forma parte de nuestra serie sobre la Hispania romana.",
+   "voStart": 112.48,
+   "voEnd": 115.68,
+   "expected": 3.78,
+   "start": 112.36,
+   "end": 115.98
+  },
+  {
+   "line": 23,
+   "text": "Si te gusta descubrir cómo se vivió de verdad nuestra historia, suscríbete a Hispania Cotidiana y activa la campanita, así no te perderás el próximo capítulo.",
+   "voStart": 116.1,
+   "voEnd": 125.06,
+   "expected": 8.75,
+   "start": 115.98,
+   "end": 125.4
+  },
+  {
+   "line": 24,
+   "text": "Y ahora sí, subamos al cerro de Numancia.",
+   "voStart": 125.52,
+   "voEnd": 128.0,
+   "expected": 2.88,
+   "start": 125.4,
+   "end": 128.95
+  },
+  {
+   "line": 25,
+   "text": "¿Y quiénes eran los numantinos?",
+   "voStart": 129.07,
+   "voEnd": 130.86,
+   "expected": 2.15,
+   "start": 128.95,
+   "end": 131.39
+  },
+  {
+   "line": 26,
+   "text": "Los romanos los llamaban celtíberos: una mezcla de pueblos de origen celta y de influencia íbera que vivían en el interior de la península.",
+   "voStart": 131.51,
+   "voEnd": 139.48,
+   "expected": 7.51,
+   "start": 131.39,
+   "end": 140.01
+  },
+  {
+   "line": 27,
+   "text": "Los numantinos pertenecían a la tribu de los arévacos, una de las más poderosas de la meseta.",
+   "voStart": 140.13,
+   "voEnd": 145.26,
+   "expected": 5.31,
+   "start": 140.01,
+   "end": 146.07
+  },
+  {
+   "line": 28,
+   "text": "Numancia no era una aldea.",
+   "voStart": 146.19,
+   "voEnd": 147.79,
+   "expected": 1.92,
+   "start": 146.07,
+   "end": 148.04
+  },
+  {
+   "line": 29,
+   "text": "Tenía calles organizadas, casas rectangulares construidas en hilera y una muralla que rodeaba el cerro.",
+   "voStart": 148.16,
+   "voEnd": 153.96,
+   "expected": 5.98,
+   "start": 148.04,
+   "end": 154.5
+  },
+  {
+   "line": 30,
+   "text": "Su gente vivía del ganado, del cereal y del trabajo del hierro.",
+   "voStart": 154.62,
+   "voEnd": 158.26,
+   "expected": 3.9,
+   "start": 154.5,
+   "end": 158.83
+  },
+  {
+   "line": 31,
+   "text": "Los herreros celtíberos tenían fama: sus espadas eran tan buenas que los propios romanos acabarían copiando su modelo.",
+   "voStart": 158.95,
+   "voEnd": 165.68,
+   "expected": 6.66,
+   "start": 158.83,
+   "end": 166.53
+  },
+  {
+   "line": 32,
+   "text": "Su sociedad estaba organizada en clanes y familias, con un consejo de ancianos que tomaba las decisiones importantes.",
+   "voStart": 166.65,
+   "voEnd": 173.05,
+   "expected": 6.61,
+   "start": 166.53,
+   "end": 173.35
+  },
+  {
+   "line": 33,
+   "text": "Entre ciudades y familias se firmaban pactos de hospitalidad: se grababan en pequeñas piezas de bronce, a veces con forma de animal o de manos entrelazadas, que garantizaban acogida y protección.",
+   "voStart": 173.47,
+   "voEnd": 185.19,
+   "expected": 10.84,
+   "start": 173.35,
+   "end": 185.79
+  },
+  {
+   "line": 34,
+   "text": "Para los celtíberos, la palabra dada y la lealtad eran sagradas, y eso explica muchas cosas de lo que vendrá después.",
+   "voStart": 185.91,
+   "voEnd": 193.15,
+   "expected": 6.72,
+   "start": 185.79,
+   "end": 193.9
+  },
+  {
+   "line": 35,
+   "text": "También eran grandes artesanos de la cerámica.",
+   "voStart": 194.02,
+   "voEnd": 196.41,
+   "expected": 2.94,
+   "start": 193.9,
+   "end": 196.78
+  },
+  {
+   "line": 36,
+   "text": "En las excavaciones han aparecido vasos pintados con caballos, guerreros y figuras simbólicas, e incluso trompas de barro que, según se cree, se usaban en la guerra para dar señales y asustar al enemigo.",
+   "voStart": 196.9,
+   "voEnd": 208.88,
+   "expected": 11.4,
+   "start": 196.78,
+   "end": 209.67
+  },
+  {
+   "line": 37,
+   "text": "Y había algo más importante que todo eso: el clima.",
+   "voStart": 209.79,
+   "voEnd": 213.5,
+   "expected": 3.33,
+   "start": 209.67,
+   "end": 214.01
+  },
+  {
+   "line": 38,
+   "text": "En la meseta soriana, el invierno es largo y muy frío.",
+   "voStart": 214.13,
+   "voEnd": 217.47,
+   "expected": 3.44,
+   "start": 214.01,
+   "end": 217.82
+  },
+  {
+   "line": 39,
+   "text": "Los numantinos estaban acostumbrados.",
+   "voStart": 217.94,
+   "voEnd": 219.69,
+   "expected": 2.6,
+   "start": 217.82,
+   "end": 220.05
+  },
+  {
+   "line": 40,
+   "text": "Los soldados romanos, venidos de Italia, no.",
+   "voStart": 220.17,
+   "voEnd": 223.08,
+   "expected": 3.39,
+   "start": 220.05,
+   "end": 223.89
+  },
+  {
+   "line": 41,
+   "text": "Todo empezó, en realidad, en otra ciudad celtíbera: Segeda.",
+   "voStart": 224.01,
+   "voEnd": 228.04,
+   "expected": 4.4,
+   "start": 223.89,
+   "end": 228.47
+  },
+  {
+   "line": 42,
+   "text": "Hacia el año 154 antes de Cristo, sus habitantes decidieron ampliar sus murallas.",
+   "voStart": 228.59,
+   "voEnd": 234.11,
+   "expected": 5.87,
+   "start": 228.47,
+   "end": 234.39
+  },
+  {
+   "line": 43,
+   "text": "Roma lo consideró una violación de los tratados firmados años atrás y exigió que pararan.",
+   "voStart": 234.51,
+   "voEnd": 239.69,
+   "expected": 4.91,
+   "start": 234.39,
+   "end": 240.11
+  },
+  {
+   "line": 44,
+   "text": "Segeda se negó.",
+   "voStart": 240.23,
+   "voEnd": 241.35,
+   "expected": 1.41,
+   "start": 240.11,
+   "end": 241.81
+  },
+  {
+   "line": 45,
+   "text": "Para Roma, aquello era un desafío.",
+   "voStart": 241.93,
+   "voEnd": 243.98,
+   "expected": 2.6,
+   "start": 241.81,
+   "end": 244.27
+  },
+  {
+   "line": 46,
+   "text": "Y la respuesta fue tan urgente que ocurrió algo que todavía nos afecta hoy.",
+   "voStart": 244.39,
+   "voEnd": 248.41,
+   "expected": 4.18,
+   "start": 244.27,
+   "end": 248.95
+  },
+  {
+   "line": 47,
+   "text": "Hasta entonces, los cónsules romanos empezaban su mandato en primavera.",
+   "voStart": 249.07,
+   "voEnd": 252.68,
+   "expected": 4.46,
+   "start": 248.95,
+   "end": 253.04
+  },
+  {
+   "line": 48,
+   "text": "Pero en el año 153 antes de Cristo, para poder enviar un ejército a Hispania cuanto antes, el inicio del año oficial se adelantó al uno de enero.",
+   "voStart": 253.16,
+   "voEnd": 262.29,
+   "expected": 8.92,
+   "start": 253.04,
+   "end": 262.79
+  },
+  {
+   "line": 49,
+   "text": "Muchos historiadores relacionan ese cambio con la guerra en Celtiberia.",
+   "voStart": 262.91,
+   "voEnd": 266.25,
+   "expected": 4.18,
+   "start": 262.79,
+   "end": 266.57
+  },
+  {
+   "line": 50,
+   "text": "Así que, de algún modo, cada vez que celebramos el Año Nuevo el uno de enero, hay un pequeño eco de esta historia.",
+   "voStart": 266.69,
+   "voEnd": 273.23,
+   "expected": 6.72,
+   "start": 266.57,
+   "end": 274.0
+  },
+  {
+   "line": 51,
+   "text": "Los habitantes de Segeda huyeron y se refugiaron en Numancia, que los acogió.",
+   "voStart": 274.12,
+   "voEnd": 278.15,
+   "expected": 4.63,
+   "start": 274.0,
+   "end": 278.62
+  },
+  {
+   "line": 52,
+   "text": "El cónsul Quinto Fulvio Nobilior marchó contra la ciudad con un gran ejército e incluso con elefantes de guerra enviados por un rey africano aliado.",
+   "voStart": 278.74,
+   "voEnd": 286.92,
+   "expected": 7.68,
+   "start": 278.62,
+   "end": 287.32
+  },
+  {
+   "line": 53,
+   "text": "Pero frente a las murallas, uno de los elefantes fue herido, se asustó y se volvió contra las propias filas romanas.",
+   "voStart": 287.44,
+   "voEnd": 293.93,
+   "expected": 6.66,
+   "start": 287.32,
+   "end": 294.43
+  },
+  {
+   "line": 54,
+   "text": "El pánico se extendió y los numantinos aprovecharon para lanzarse al ataque.",
+   "voStart": 294.55,
+   "voEnd": 298.41,
+   "expected": 4.35,
+   "start": 294.43,
+   "end": 298.97
+  },
+  {
+   "line": 55,
+   "text": "Fue una derrota terrible para Roma.",
+   "voStart": 299.09,
+   "voEnd": 301.06,
+   "expected": 2.37,
+   "start": 298.97,
+   "end": 301.48
+  },
+  {
+   "line": 56,
+   "text": "Y era solo el principio.",
+   "voStart": 301.6,
+   "voEnd": 302.83,
+   "expected": 1.81,
+   "start": 301.48,
+   "end": 303.33
+  },
+  {
+   "line": 57,
+   "text": "Al año siguiente, otro cónsul, Marco Claudio Marcelo, prefirió hablar antes que luchar.",
+   "voStart": 303.45,
+   "voEnd": 308.76,
+   "expected": 5.76,
+   "start": 303.33,
+   "end": 309.29
+  },
+  {
+   "line": 58,
+   "text": "Negoció con los celtíberos y consiguió una paz que duró casi diez años.",
+   "voStart": 309.41,
+   "voEnd": 313.21,
+   "expected": 4.01,
+   "start": 309.29,
+   "end": 313.7
+  },
+  {
+   "line": 59,
+   "text": "Pero en Roma muchos senadores la veían como una debilidad, y cuando la guerra volvió a estallar, hacia el año 143 antes de Cristo, ya nadie quiso oír hablar de acuerdos.",
+   "voStart": 313.82,
+   "voEnd": 323.69,
+   "expected": 10.39,
+   "start": 313.7,
+   "end": 324.43
+  },
+  {
+   "line": 60,
+   "text": "Durante los años siguientes, Roma envió a Hispania a un general tras otro.",
+   "voStart": 324.55,
+   "voEnd": 328.4,
+   "expected": 4.46,
+   "start": 324.43,
+   "end": 328.83
+  },
+  {
+   "line": 61,
+   "text": "Algunos firmaron treguas; otros intentaron asaltar la ciudad o rendirla por hambre.",
+   "voStart": 328.95,
+   "voEnd": 333.44,
+   "expected": 5.02,
+   "start": 328.83,
+   "end": 333.86
+  },
+  {
+   "line": 62,
+   "text": "Ninguno lo consiguió.",
+   "voStart": 333.98,
+   "voEnd": 335.16,
+   "expected": 1.75,
+   "start": 333.86,
+   "end": 335.75
+  },
+  {
+   "line": 63,
+   "text": "Los numantinos conocían cada barranco, cada camino y cada vado del río.",
+   "voStart": 335.87,
+   "voEnd": 340.27,
+   "expected": 4.35,
+   "start": 335.75,
+   "end": 340.64
+  },
+  {
+   "line": 64,
+   "text": "Atacaban por sorpresa y desaparecían.",
+   "voStart": 340.76,
+   "voEnd": 342.92,
+   "expected": 2.54,
+   "start": 340.64,
+   "end": 343.3
+  },
+  {
+   "line": 65,
+   "text": "Uno de esos generales, Quinto Pompeyo, intentó incluso desviar el curso de un río para dejar a la ciudad sin agua y sin víveres.",
+   "voStart": 343.42,
+   "voEnd": 350.9,
+   "expected": 7.17,
+   "start": 343.3,
+   "end": 351.43
+  },
+  {
+   "line": 66,
+   "text": "Sus soldados trabajaban mientras los numantinos los atacaban sin descanso, y el plan fracasó.",
+   "voStart": 351.55,
+   "voEnd": 357.09,
+   "expected": 5.48,
+   "start": 351.43,
+   "end": 357.75
+  },
+  {
+   "line": 67,
+   "text": "Al final, Pompeyo negoció en secreto una paz con los numantinos... y luego, ante el Senado, negó haberla firmado.",
+   "voStart": 357.87,
+   "voEnd": 365.09,
+   "expected": 8.24,
+   "start": 357.75,
+   "end": 366.0
+  },
+  {
+   "line": 68,
+   "text": "Mientras tanto, Roma luchaba también en el oeste de la península contra los lusitanos de Viriato, un antiguo pastor que se había convertido en una pesadilla para las legiones.",
+   "voStart": 366.12,
+   "voEnd": 375.5,
+   "expected": 9.54,
+   "start": 366.0,
+   "end": 376.1
+  },
+  {
+   "line": 69,
+   "text": "Hispania se había convertido en un agujero sin fondo de dinero y de soldados.",
+   "voStart": 376.22,
+   "voEnd": 380.48,
+   "expected": 4.29,
+   "start": 376.1,
+   "end": 381.29
+  },
+  {
+   "line": 70,
+   "text": "En Roma, servir en Hispania empezó a tener muy mala fama.",
+   "voStart": 381.41,
+   "voEnd": 384.81,
+   "expected": 3.61,
+   "start": 381.29,
+   "end": 385.31
+  },
+  {
+   "line": 71,
+   "text": "Muchos jóvenes intentaban librarse de ser enviados a esta guerra lejana, fría y sin botín, contra un enemigo que no se rendía.",
+   "voStart": 385.43,
+   "voEnd": 392.82,
+   "expected": 7.17,
+   "start": 385.31,
+   "end": 393.61
+  },
+  {
+   "line": 72,
+   "text": "El peor momento llegó en el año 137 antes de Cristo.",
+   "voStart": 393.73,
+   "voEnd": 397.58,
+   "expected": 4.07,
+   "start": 393.61,
+   "end": 397.95
+  },
+  {
+   "line": 73,
+   "text": "El cónsul Cayo Hostilio Mancino quedó atrapado con todo su ejército, unos veinte mil hombres.",
+   "voStart": 398.07,
+   "voEnd": 403.71,
+   "expected": 5.42,
+   "start": 397.95,
+   "end": 404.26
+  },
+  {
+   "line": 74,
+   "text": "Para salvarlos, tuvo que firmar la paz con Numancia.",
+   "voStart": 404.38,
+   "voEnd": 406.91,
+   "expected": 3.44,
+   "start": 404.26,
+   "end": 407.55
+  },
+  {
+   "line": 75,
+   "text": "Quien negoció el acuerdo fue un joven oficial llamado Tiberio Graco, que años después sería uno de los políticos más famosos de Roma.",
+   "voStart": 407.67,
+   "voEnd": 415.08,
+   "expected": 7.23,
+   "start": 407.55,
+   "end": 415.95
+  },
+  {
+   "line": 76,
+   "text": "Pero el Senado no aceptó aquella paz.",
+   "voStart": 416.07,
+   "voEnd": 418.13,
+   "expected": 2.43,
+   "start": 415.95,
+   "end": 418.37
+  },
+  {
+   "line": 77,
+   "text": "Le parecía una humillación.",
+   "voStart": 418.49,
+   "voEnd": 419.83,
+   "expected": 2.03,
+   "start": 418.37,
+   "end": 420.42
+  },
+  {
+   "line": 78,
+   "text": "Así que decidió algo muy simbólico: entregar a Mancino a los numantinos, desarmado y atado, para que hicieran con él lo que quisieran.",
+   "voStart": 420.54,
+   "voEnd": 428.79,
+   "expected": 7.85,
+   "start": 420.42,
+   "end": 429.55
+  },
+  {
+   "line": 79,
+   "text": "Y los numantinos... lo rechazaron.",
+   "voStart": 429.67,
+   "voEnd": 431.97,
+   "expected": 3.73,
+   "start": 429.55,
+   "end": 432.43
+  },
+  {
+   "line": 80,
+   "text": "No querían al general: querían que Roma cumpliera su palabra.",
+   "voStart": 432.55,
+   "voEnd": 436.04,
+   "expected": 3.9,
+   "start": 432.43,
+   "end": 436.71
+  },
+  {
+   "line": 81,
+   "text": "Mancino tuvo que volver a Roma, y la guerra continuó.",
+   "voStart": 436.83,
+   "voEnd": 440.13,
+   "expected": 3.44,
+   "start": 436.71,
+   "end": 440.97
+  },
+  {
+   "line": 82,
+   "text": "Después de casi veinte años, Roma decidió que ya era suficiente.",
+   "voStart": 441.09,
+   "voEnd": 444.91,
+   "expected": 4.01,
+   "start": 440.97,
+   "end": 445.45
+  },
+  {
+   "line": 83,
+   "text": "En el año 134 antes de Cristo eligió cónsul a su general más prestigioso: Publio Cornelio Escipión Emiliano, el hombre que doce años antes había destruido Cartago.",
+   "voStart": 445.57,
+   "voEnd": 457.07,
+   "expected": 9.99,
+   "start": 445.45,
+   "end": 457.42
+  },
+  {
+   "line": 84,
+   "text": "Era nieto adoptivo de Escipión el Africano, el vencedor de Aníbal, y uno de los romanos más cultos de su época.",
+   "voStart": 457.54,
+   "voEnd": 464.03,
+   "expected": 6.38,
+   "start": 457.42,
+   "end": 464.58
+  },
+  {
+   "line": 85,
+   "text": "Le acompañaban amigos y oficiales que harían historia: entre ellos estaba el historiador griego Polibio, y también dos jóvenes que entonces nadie conocía: Cayo Mario, que años después sería siete veces cónsul de Roma, y Yugurta, un príncipe africano que acabaría convertido en enemigo de Roma.",
+   "voStart": 464.7,
+   "voEnd": 482.63,
+   "expected": 16.37,
+   "start": 464.58,
+   "end": 483.33
+  },
+  {
+   "line": 86,
+   "text": "Cuando Escipión llegó a Hispania, encontró un ejército desmoralizado y sin disciplina.",
+   "voStart": 483.45,
+   "voEnd": 487.75,
+   "expected": 5.19,
+   "start": 483.33,
+   "end": 488.21
+  },
+  {
+   "line": 87,
+   "text": "Los campamentos estaban llenos de comerciantes, adivinos y gente que vivía a costa de los soldados.",
+   "voStart": 488.33,
+   "voEnd": 493.8,
+   "expected": 5.7,
+   "start": 488.21,
+   "end": 494.38
+  },
+  {
+   "line": 88,
+   "text": "Lo primero que hizo fue echarlos a todos.",
+   "voStart": 494.5,
+   "voEnd": 496.69,
+   "expected": 2.6,
+   "start": 494.38,
+   "end": 497.19
+  },
+  {
+   "line": 89,
+   "text": "Después puso a sus hombres a marchar, cavar y construir día tras día, hasta convertirlos de nuevo en un ejército.",
+   "voStart": 497.31,
+   "voEnd": 503.97,
+   "expected": 6.55,
+   "start": 497.19,
+   "end": 504.51
+  },
+  {
+   "line": 90,
+   "text": "Y tomó una decisión clave: no iba a atacar Numancia de frente.",
+   "voStart": 504.63,
+   "voEnd": 508.56,
+   "expected": 3.84,
+   "start": 504.51,
+   "end": 508.98
+  },
+  {
+   "line": 91,
+   "text": "Había visto demasiadas derrotas.",
+   "voStart": 509.1,
+   "voEnd": 511.01,
+   "expected": 2.31,
+   "start": 508.98,
+   "end": 511.35
+  },
+  {
+   "line": 92,
+   "text": "Iba a hacer algo más lento, pero más seguro: rodearla por completo y esperar.",
+   "voStart": 511.47,
+   "voEnd": 516.78,
+   "expected": 4.86,
+   "start": 511.35,
+   "end": 517.56
+  },
+  {
+   "line": 93,
+   "text": "Escipión reunió un ejército enorme, que según las fuentes antiguas rondaba los sesenta mil hombres.",
+   "voStart": 517.68,
+   "voEnd": 523.46,
+   "expected": 5.76,
+   "start": 517.56,
+   "end": 524.0
+  },
+  {
+   "line": 94,
+   "text": "Dentro de Numancia, los defensores eran apenas unos pocos miles.",
+   "voStart": 524.12,
+   "voEnd": 527.38,
+   "expected": 4.07,
+   "start": 524.0,
+   "end": 527.89
+  },
+  {
+   "line": 95,
+   "text": "Alrededor de la ciudad, los romanos levantaron un muro de unos nueve kilómetros, con torres y siete campamentos.",
+   "voStart": 528.01,
+   "voEnd": 534.5,
+   "expected": 6.61,
+   "start": 527.89,
+   "end": 534.92
+  },
+  {
+   "line": 96,
+   "text": "Delante cavaron fosos.",
+   "voStart": 535.04,
+   "voEnd": 536.56,
+   "expected": 1.81,
+   "start": 534.92,
+   "end": 537.0
+  },
+  {
+   "line": 97,
+   "text": "Y como los numantinos usaban el río para recibir víveres, Escipión cerró también el Duero con grandes vigas llenas de puntas y cuchillas, para que nadie pudiera pasar ni nadando ni en barca.",
+   "voStart": 537.12,
+   "voEnd": 547.81,
+   "expected": 10.16,
+   "start": 537.0,
+   "end": 548.47
+  },
+  {
+   "line": 98,
+   "text": "Numancia quedó completamente aislada.",
+   "voStart": 548.59,
+   "voEnd": 550.9,
+   "expected": 2.6,
+   "start": 548.47,
+   "end": 551.63
+  },
+  {
+   "line": 99,
+   "text": "Ya no había batallas.",
+   "voStart": 551.75,
+   "voEnd": 552.82,
+   "expected": 1.69,
+   "start": 551.63,
+   "end": 553.25
+  },
+  {
+   "line": 100,
+   "text": "Solo una espera larga y silenciosa.",
+   "voStart": 553.37,
+   "voEnd": 555.73,
+   "expected": 2.37,
+   "start": 553.25,
+   "end": 556.75
+  },
+  {
+   "line": 101,
+   "text": "El cerco funcionaba como un reloj.",
+   "voStart": 556.87,
+   "voEnd": 558.72,
+   "expected": 2.31,
+   "start": 556.75,
+   "end": 559.17
+  },
+  {
+   "line": 102,
+   "text": "De día, los centinelas se comunicaban con banderas rojas; de noche, con fuego.",
+   "voStart": 559.29,
+   "voEnd": 563.92,
+   "expected": 5.25,
+   "start": 559.17,
+   "end": 564.52
+  },
+  {
+   "line": 103,
+   "text": "Si los numantinos atacaban un punto del muro, en pocos minutos llegaban refuerzos desde los campamentos vecinos.",
+   "voStart": 564.64,
+   "voEnd": 570.39,
+   "expected": 6.38,
+   "start": 564.52,
+   "end": 570.76
+  },
+  {
+   "line": 104,
+   "text": "Los defensores salían una y otra vez a probar suerte, siempre por sorpresa, siempre por un lugar distinto.",
+   "voStart": 570.88,
+   "voEnd": 577.3,
+   "expected": 6.27,
+   "start": 570.76,
+   "end": 577.78
+  },
+  {
+   "line": 105,
+   "text": "Y una y otra vez tenían que volver atrás.",
+   "voStart": 577.9,
+   "voEnd": 580.54,
+   "expected": 2.54,
+   "start": 577.78,
+   "end": 581.38
+  },
+  {
+   "line": 106,
+   "text": "Mientras tanto, los soldados romanos pasaban el invierno en la meseta, con frío, viento y nieve, vigilando un muro que parecía no terminar nunca.",
+   "voStart": 581.5,
+   "voEnd": 590.46,
+   "expected": 8.69,
+   "start": 581.38,
+   "end": 591.05
+  },
+  {
+   "line": 107,
+   "text": "Para muchos de ellos, Numancia fue la guerra más dura de su vida, aunque apenas hubo batallas.",
+   "voStart": 591.17,
+   "voEnd": 596.39,
+   "expected": 5.65,
+   "start": 591.05,
+   "end": 597.18
+  },
+  {
+   "line": 108,
+   "text": "Los numantinos intentaron romper el cerco.",
+   "voStart": 597.3,
+   "voEnd": 599.36,
+   "expected": 2.77,
+   "start": 597.18,
+   "end": 599.79
+  },
+  {
+   "line": 109,
+   "text": "Una noche, un guerrero llamado Retógenes logró cruzar las líneas romanas con unos pocos compañeros y recorrió las ciudades vecinas pidiendo ayuda.",
+   "voStart": 599.91,
+   "voEnd": 607.86,
+   "expected": 8.02,
+   "start": 599.79,
+   "end": 608.42
+  },
+  {
+   "line": 110,
+   "text": "Pero el miedo a Roma era ya demasiado grande, y la ayuda nunca llegó.",
+   "voStart": 608.54,
+   "voEnd": 613.01,
+   "expected": 4.12,
+   "start": 608.42,
+   "end": 613.82
+  },
+  {
+   "line": 111,
+   "text": "Dentro de la ciudad, los meses pasaban y la comida se acababa.",
+   "voStart": 613.94,
+   "voEnd": 617.27,
+   "expected": 3.84,
+   "start": 613.82,
+   "end": 617.72
+  },
+  {
+   "line": 112,
+   "text": "Los numantinos enviaron mensajeros para negociar una rendición digna.",
+   "voStart": 617.84,
+   "voEnd": 621.23,
+   "expected": 4.12,
+   "start": 617.72,
+   "end": 621.69
+  },
+  {
+   "line": 113,
+   "text": "Escipión solo aceptaba una cosa: la rendición total.",
+   "voStart": 621.81,
+   "voEnd": 625.39,
+   "expected": 3.5,
+   "start": 621.69,
+   "end": 625.8
+  },
+  {
+   "line": 114,
+   "text": "Después de unos trece meses de cerco, en el verano del año 133 antes de Cristo, Numancia ya no podía más.",
+   "voStart": 625.92,
+   "voEnd": 633.67,
+   "expected": 7.06,
+   "start": 625.8,
+   "end": 634.14
+  },
+  {
+   "line": 115,
+   "text": "Según los historiadores antiguos, muchos de sus habitantes prefirieron morir antes que entregarse, y la ciudad fue incendiada por sus propios defensores.",
+   "voStart": 634.26,
+   "voEnd": 642.9,
+   "expected": 8.69,
+   "start": 634.14,
+   "end": 643.47
+  },
+  {
+   "line": 116,
+   "text": "Los pocos supervivientes salieron por fin de la ciudad.",
+   "voStart": 643.59,
+   "voEnd": 646.38,
+   "expected": 3.33,
+   "start": 643.47,
+   "end": 646.98
+  },
+  {
+   "line": 117,
+   "text": "Escipión eligió a cincuenta de ellos para llevarlos a Roma y exhibirlos en su desfile triunfal.",
+   "voStart": 647.1,
+   "voEnd": 652.21,
+   "expected": 5.19,
+   "start": 646.98,
+   "end": 652.72
+  },
+  {
+   "line": 118,
+   "text": "Los demás fueron vendidos como esclavos.",
+   "voStart": 652.84,
+   "voEnd": 655.15,
+   "expected": 2.65,
+   "start": 652.72,
+   "end": 655.69
+  },
+  {
+   "line": 119,
+   "text": "Numancia fue arrasada.",
+   "voStart": 655.81,
+   "voEnd": 657.74,
+   "expected": 1.81,
+   "start": 655.69,
+   "end": 658.5
+  },
+  {
+   "line": 120,
+   "text": "Conviene recordar que casi todo lo que sabemos de este final lo contaron autores romanos y griegos, como Apiano, escribiendo mucho después y desde el lado del vencedor.",
+   "voStart": 658.62,
+   "voEnd": 668.21,
+   "expected": 9.2,
+   "start": 658.5,
+   "end": 668.62
+  },
+  {
+   "line": 121,
+   "text": "Los numantinos no dejaron su propia versión.",
+   "voStart": 668.74,
+   "voEnd": 671.03,
+   "expected": 2.82,
+   "start": 668.62,
+   "end": 671.62
+  },
+  {
+   "line": 122,
+   "text": "Pero incluso los romanos reconocieron el valor de aquella ciudad.",
+   "voStart": 671.74,
+   "voEnd": 675.0,
+   "expected": 3.84,
+   "start": 671.62,
+   "end": 675.51
+  },
+  {
+   "line": 123,
+   "text": "Roma había ganado.",
+   "voStart": 675.63,
+   "voEnd": 677.03,
+   "expected": 1.58,
+   "start": 675.51,
+   "end": 677.52
+  },
+  {
+   "line": 124,
+   "text": "Escipión recibió un nuevo sobrenombre: el Numantino.",
+   "voStart": 677.64,
+   "voEnd": 681.31,
+   "expected": 3.56,
+   "start": 677.52,
+   "end": 681.77
+  },
+  {
+   "line": 125,
+   "text": "Pero la victoria había costado veinte años, miles de vidas y una enorme humillación.",
+   "voStart": 681.89,
+   "voEnd": 687.93,
+   "expected": 4.97,
+   "start": 681.77,
+   "end": 688.36
+  },
+  {
+   "line": 126,
+   "text": "Y el nombre de aquella pequeña ciudad nunca se olvidó.",
+   "voStart": 688.48,
+   "voEnd": 691.37,
+   "expected": 3.22,
+   "start": 688.36,
+   "end": 691.98
+  },
+  {
+   "line": 127,
+   "text": "Siglos después, los romanos construyeron una nueva ciudad sobre las ruinas.",
+   "voStart": 692.1,
+   "voEnd": 696.38,
+   "expected": 4.63,
+   "start": 691.98,
+   "end": 696.64
+  },
+  {
+   "line": 128,
+   "text": "Y hoy, en el cerro de la Muela, junto a Garray, se puede visitar el yacimiento arqueológico, con calles, casas reconstruidas y restos de los campamentos de Escipión.",
+   "voStart": 696.76,
+   "voEnd": 706.7,
+   "expected": 9.88,
+   "start": 696.64,
+   "end": 707.36
+  },
+  {
+   "line": 129,
+   "text": "Muchos de los objetos encontrados se conservan en el Museo Numantino de Soria.",
+   "voStart": 707.48,
+   "voEnd": 711.61,
+   "expected": 4.4,
+   "start": 707.36,
+   "end": 712.46
+  },
+  {
+   "line": 130,
+   "text": "Fue a principios del siglo veinte cuando un arqueólogo alemán, Adolf Schulten, excavó la zona y encontró los restos de los campamentos romanos que rodeaban la ciudad.",
+   "voStart": 712.58,
+   "voEnd": 721.78,
+   "expected": 9.15,
+   "start": 712.46,
+   "end": 722.47
+  },
+  {
+   "line": 131,
+   "text": "Gracias a esas excavaciones sabemos hoy, con bastante detalle, cómo fue el cerco de Escipión.",
+   "voStart": 722.59,
+   "voEnd": 728.45,
+   "expected": 5.7,
+   "start": 722.47,
+   "end": 729.05
+  },
+  {
+   "line": 132,
+   "text": "Es uno de los conjuntos de campamentos romanos mejor estudiados de Europa.",
+   "voStart": 729.17,
+   "voEnd": 733.04,
+   "expected": 4.23,
+   "start": 729.05,
+   "end": 733.92
+  },
+  {
+   "line": 133,
+   "text": "Numancia también entró en la literatura.",
+   "voStart": 734.04,
+   "voEnd": 736.1,
+   "expected": 2.65,
+   "start": 733.92,
+   "end": 736.67
+  },
+  {
+   "line": 134,
+   "text": "Miguel de Cervantes, el autor del Quijote, escribió una obra de teatro sobre el cerco: «El cerco de Numancia».",
+   "voStart": 736.79,
+   "voEnd": 743.32,
+   "expected": 6.61,
+   "start": 736.67,
+   "end": 743.67
+  },
+  {
+   "line": 135,
+   "text": "Y en nuestro idioma la ciudad dejó una expresión: cuando alguien resiste sin rendirse, decimos que mantiene una «resistencia numantina».",
+   "voStart": 743.79,
+   "voEnd": 752.13,
+   "expected": 7.74,
+   "start": 743.67,
+   "end": 752.74
+  },
+  {
+   "line": 136,
+   "text": "La próxima vez que pases por Soria y veas ese cerro sobre el Duero, piensa en esto: allí, hace más de dos mil años, unos pocos miles de personas hicieron esperar al imperio más poderoso de su tiempo durante veinte años.",
+   "voStart": 752.86,
+   "voEnd": 766.73,
+   "expected": 11.91,
+   "start": 752.74,
+   "end": 767.58
+  },
+  {
+   "line": 137,
+   "text": "Y ahora cuéntanos tú: ¿has visitado Numancia?",
+   "voStart": 767.7,
+   "voEnd": 770.27,
+   "expected": 3.11,
+   "start": 767.58,
+   "end": 770.63
+  },
+  {
+   "line": 138,
+   "text": "¿Conocías la historia de su cerco?",
+   "voStart": 770.75,
+   "voEnd": 772.26,
+   "expected": 2.26,
+   "start": 770.63,
+   "end": 772.71
+  },
+  {
+   "line": 139,
+   "text": "Te leemos en los comentarios.",
+   "voStart": 772.83,
+   "voEnd": 774.12,
+   "expected": 2.09,
+   "start": 772.71,
+   "end": 775.0
+  },
+  {
+   "line": 140,
+   "text": "Si te ha gustado, suscríbete a Hispania Cotidiana.",
+   "voStart": 775.12,
+   "voEnd": 777.55,
+   "expected": 3.39,
+   "start": 775.0,
+   "end": 777.81
+  },
+  {
+   "line": 141,
+   "text": "En el próximo capítulo de nuestra serie sobre la Hispania romana conoceremos a Trajano, el hispano que llevó a Roma a su máxima grandeza.",
+   "voStart": 777.93,
+   "voEnd": 785.57,
+   "expected": 7.4,
+   "start": 777.81,
+   "end": 785.86
+  },
+  {
+   "line": 142,
+   "text": "Nos vemos allí.",
+   "voStart": 785.98,
+   "voEnd": 786.59,
+   "expected": 1.41,
+   "start": 785.86,
+   "end": 786.8
+  }
+ ]
+}

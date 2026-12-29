@@ -1,0 +1,32 @@
+[
+ {
+  "t": 8.167347,
+  "file": "../../EP001_pilot_constantinopla_1min/audio/sfx/creak.wav",
+  "db": -14
+ },
+ {
+  "t": 19.39551,
+  "file": "../../EP001_pilot_constantinopla_1min/audio/sfx/creak.wav",
+  "db": -16
+ },
+ {
+  "t": 23.25,
+  "file": "../../EP001_pilot_constantinopla_1min/audio/sfx/whoosh.wav",
+  "db": -18
+ },
+ {
+  "t": 38.234286000000004,
+  "file": "../../EP001_pilot_constantinopla_1min/audio/sfx/tick.wav",
+  "db": -16
+ },
+ {
+  "t": 49.671428999999996,
+  "file": "../../EP001_pilot_constantinopla_1min/audio/sfx/ding.wav",
+  "db": -17
+ },
+ {
+  "t": 51.971429,
+  "file": "../../EP001_pilot_constantinopla_1min/audio/sfx/ding.wav",
+  "db": -19
+ }
+]

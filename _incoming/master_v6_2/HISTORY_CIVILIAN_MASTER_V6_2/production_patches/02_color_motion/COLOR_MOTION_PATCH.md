@@ -1,0 +1,6 @@
+# Color & Motion V3 — cooking prototype
+- Preserve approved angular civilian profile, slim body, no chibi.
+- Match character local illumination to source background: warm hearth key light from left, moderate ambient shadow on far side; avoid a uniform yellow cast. Shared restrained RGB grade applied after compositing. Keep skin, linen, ink and leather consistent across layers. Stable fine texture on character, clean outlines, no frame-to-frame noise.
+- Cooking cycle 1.40 s, replacing 2.40 s (about 71% higher cadence). Smooth periodic hand, elbow, upper body and spoon motion; feet planted. Spoon tip follows pot opening. Do not globally accelerate narration or camera; adjust action-specific speed. This is a cooking preset, not a global speed multiplier for every character.
+- Render 1920x1080, 30 fps, BT.709. Source kitchen background is a reused raster; character is a vector prototype, not a fully painted asset. Source background remains soft and contains a small edge graphic. This patch applies to the cooking demo only, not the entire V6.1 library.
+- Run `python render.py` (Pillow, NumPy, OpenCV, CairoSVG, FFmpeg). `--preview` makes still only. Script targets 5 seconds; supplied demo has 136 frames (4.53s) because render was time-limited, and is decodable.

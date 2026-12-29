@@ -1,0 +1,9 @@
+{"seed": 3, "items": [
+ {"type": "sky", "top": "#86AFCF", "bottom": "#F0DDB0", "clouds": 5, "cloud_y": [0.06, 0.26], "seed": 6, "sun": [0.82, 0.2, 0.05], "sun_color": "#FFE7A6"},
+ {"type": "mountains", "y": 0.46, "amp": 0.16, "color": "#8E9DAE", "haze": 0.5, "seed": 2, "blur": 2},
+ {"type": "hills", "y": 0.56, "amp": 0.07, "color": "#B9A46E", "haze": 0.25, "trees": 25, "seed": 4, "blur": 1},
+ {"type": "ground", "y": 0.62, "color": "#C8AE72", "color2": "#AE945C", "seed": 5},
+ {"type": "path", "pts": [[-0.05, 0.86], [0.3, 0.84], [0.6, 0.85], [1.05, 0.83]], "width": 0.11, "color": "#D9C08A"},
+ {"type": "bushes", "y0": 0.66, "y1": 0.75, "n": 10, "color": "#7E8A4E", "seed": 9},
+ {"type": "rocks", "pts": [[0.08, 0.97, 0.05], [0.9, 0.98, 0.06], [0.55, 0.72, 0.02]], "color": "#A39A86"}
+]}

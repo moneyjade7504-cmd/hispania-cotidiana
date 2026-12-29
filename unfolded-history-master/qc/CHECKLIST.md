@@ -1,0 +1,13 @@
+# Quality control gates
+- [ ] Sources support material facts; debated claims labeled; no invented quotes.
+- [ ] Date, names, geography, flags and costume correct; AI reenactment distinct from evidence.
+- [ ] Asset rights and attribution recorded; no copied creator artwork or audio.
+- [ ] Visual identity stable; correct hands, joints, feet; no morph/flicker; transparent assets clean.
+- [ ] Palette and silhouette legible at mobile size; captions ES and readable.
+- [ ] Every scene matches narration; voice/SRT endpoint verified; no unintentional gaps/overlap.
+- [ ] Hook four scenes within 10s where feasible; pacing follows information, no duplicate filler.
+- [ ] Maps verified vector/data based, uncertainty shown; text composited in post.
+- [ ] Batch created before QC/rename/move; IDs and actual paths confirmed; pause for approval.
+- [ ] Audio clear, no clipping or distracting music; licenses checked.
+- [ ] Actual exported file reviewed if render tool present, aspect/fps/duration/sync verified.
+- [ ] Missing capabilities, provisional timing, untested assets and unresolved issues disclosed.

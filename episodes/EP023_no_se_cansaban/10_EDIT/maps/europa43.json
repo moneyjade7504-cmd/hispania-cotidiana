@@ -1,0 +1,7 @@
+{"bbox": [-10.0, 36.0, 17.0, 54.0], "relief": 0.8, "rivers": ["Ebro","Tajo","Tejo","Duero","Rhône","Loire","Seine","Po","Rhine","Meuse","Scheldt"],
+ "labels": [{"text": "MONARQUÍA HISPÁNICA", "lon": -4.0, "lat": 39.6, "size": 26, "style": "region", "spacing": 2}, {"text": "FRANCIA", "lon": 2.4, "lat": 46.8, "size": 40, "style": "region", "spacing": 3},
+  {"text": "Flandes", "lon": 4.4, "lat": 51.9, "size": 22, "style": "region"}, {"text": "Milán", "lon": 9.4, "lat": 45.9, "size": 20, "style": "region"},
+  {"text": "SACRO IMPERIO", "lon": 11.0, "lat": 50.6, "size": 30, "style": "region", "spacing": 2}, {"text": "Mar Mediterráneo", "lon": 5.0, "lat": 38.6, "size": 24, "style": "sea"}],
+ "places": [{"name": "Madrid", "lon": -3.70, "lat": 40.42, "kind": "city"}, {"name": "París", "lon": 2.35, "lat": 48.86, "kind": "city"}, {"name": "Bruselas", "lon": 4.35, "lat": 50.85, "kind": "city"},
+            {"name": "Rocroi", "lon": 4.52, "lat": 49.93, "kind": "battle", "dx": 1}],
+ "title": ["Europa", "1635"], "compass": true}

@@ -1,0 +1,19 @@
+{
+ "seed": 7,
+ "items": [
+  {
+   "type": "interior",
+   "color": "#BCA684",
+   "windows": 2,
+   "floor": 0.7,
+   "table": [
+    0.3,
+    0.7,
+    0.66
+   ],
+   "papers": 6,
+   "tile": "#7a5e44",
+   "tile2": "#5c4532"
+  }
+ ]
+}

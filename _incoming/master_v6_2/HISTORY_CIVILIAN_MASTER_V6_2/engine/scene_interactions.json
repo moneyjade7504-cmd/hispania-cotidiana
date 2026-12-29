@@ -1,0 +1,75 @@
+{
+  "duration": 5,
+  "background": "plaza.jpg",
+  "camera_zoom": 0.06,
+  "camera_anchor_x": 0.5,
+  "camera_anchor_y": 1,
+  "effects": [
+    {
+      "type": "dust",
+      "x": 550,
+      "y": 650
+    }
+  ],
+  "vehicles": [
+    {
+      "x": 220,
+      "y": 620,
+      "speed": 28,
+      "scale": 0.65,
+      "kind": "cargo"
+    }
+  ],
+  "actors": [
+    {
+      "id": "C24",
+      "x": 460,
+      "y": 687,
+      "scale": 1.04,
+      "action": "offer",
+      "expression": "happy"
+    },
+    {
+      "id": "C23",
+      "x": 575,
+      "y": 690,
+      "scale": 1.04,
+      "action": "talk",
+      "direction": -1,
+      "expression": "happy"
+    },
+    {
+      "id": "C04",
+      "x": 720,
+      "y": 690,
+      "scale": 0.98,
+      "action": "read"
+    },
+    {
+      "id": "C17",
+      "x": 815,
+      "y": 632,
+      "scale": 0.74,
+      "action": "work"
+    },
+    {
+      "id": "C35",
+      "x": 265,
+      "y": 704,
+      "scale": 0.94,
+      "speed": 53,
+      "action": "hurry",
+      "phase": 0.5
+    },
+    {
+      "id": "C31",
+      "x": 890,
+      "y": 700,
+      "scale": 0.93,
+      "speed": 20,
+      "action": "stroll",
+      "direction": -1,
+      "phase": 0.1
+    }
+  ]
+}

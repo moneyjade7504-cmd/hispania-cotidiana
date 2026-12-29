@@ -1,0 +1,4 @@
+# V6 validation
+- Loaded 160 IDs and rendered neutral full-body sprites (nonempty alpha); 33 preset modes sampled at 3 times, no exceptions. 32 inherited directional sprites loaded and nonempty. 17 catalog JPEGs generated. Crowd planner placed 12 of 12 requested and rendered a frame. This is functional smoke testing, not anatomical or historical approval of every pose.
+- FFprobe verified DEMO_V6_FINAL.mp4: 1280x720, 24 FPS, 72 frames, 3.0 s, no audio. Preview visually inspected: simplified profile characters on the inherited plaza, some static prop proximity/occlusion remains; no clean art-matched replacement background. No claim of finished natural walk/flight/contact across all presets or dynamic collision avoidance.
+- V6 is procedural previsualization; final artwork needs individual AI assets and per-direction skeletal or frame animation. Catalog-only elements (advanced actions, settings, vehicles, props) are plans, not executable assets.

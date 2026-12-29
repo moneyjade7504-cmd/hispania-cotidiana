@@ -1,0 +1,950 @@
+{
+ "total": 625.08,
+ "lines": [
+  {
+   "line": 1,
+   "text": "Es la noche del 11 de diciembre de 1966.",
+   "voStart": 0.06,
+   "voEnd": 3.86,
+   "expected": 4.59,
+   "start": 0.0,
+   "end": 4.2
+  },
+  {
+   "line": 2,
+   "text": "Faltan pocos minutos para las doce, y por la Calzada de los Misterios camina una familia.",
+   "voStart": 4.32,
+   "voEnd": 9.59,
+   "expected": 5.09,
+   "start": 4.2,
+   "end": 10.0
+  },
+  {
+   "line": 3,
+   "text": "La abuela va adelante, con su rebozo y un ramo de flores.",
+   "voStart": 10.12,
+   "voEnd": 13.85,
+   "expected": 3.53,
+   "start": 10.0,
+   "end": 14.11
+  },
+  {
+   "line": 4,
+   "text": "El papá carga en hombros a un niño vestido de Juan Diego, con su ayate y un bigote pintado.",
+   "voStart": 14.23,
+   "voEnd": 19.55,
+   "expected": 5.04,
+   "start": 14.11,
+   "end": 19.85
+  },
+  {
+   "line": 5,
+   "text": "La mamá cuida una veladora para que el viento no la apague.",
+   "voStart": 19.97,
+   "voEnd": 23.1,
+   "expected": 3.36,
+   "start": 19.85,
+   "end": 23.52
+  },
+  {
+   "line": 6,
+   "text": "Cuando llegan al atrio, ya no cabe nadie.",
+   "voStart": 23.64,
+   "voEnd": 25.94,
+   "expected": 2.86,
+   "start": 23.52,
+   "end": 26.28
+  },
+  {
+   "line": 7,
+   "text": "Miles de personas esperan en silencio, mirando hacia la vieja Basílica de Guadalupe.",
+   "voStart": 26.4,
+   "voEnd": 31.41,
+   "expected": 4.98,
+   "start": 26.28,
+   "end": 31.67
+  },
+  {
+   "line": 8,
+   "text": "Y en cuanto el reloj marca la medianoche, una sola voz sale de todas las gargantas: el pueblo entero empieza a cantarle las mañanitas a la Virgen.",
+   "voStart": 31.79,
+   "voEnd": 40.74,
+   "expected": 7.95,
+   "start": 31.67,
+   "end": 41.2
+  },
+  {
+   "line": 9,
+   "text": "Para muchas familias mexicanas, esa era la noche más importante del año.",
+   "voStart": 41.32,
+   "voEnd": 45.53,
+   "expected": 4.37,
+   "start": 41.2,
+   "end": 45.79
+  },
+  {
+   "line": 10,
+   "text": "La noche de cumplir promesas y de dar gracias.",
+   "voStart": 45.91,
+   "voEnd": 48.58,
+   "expected": 2.8,
+   "start": 45.79,
+   "end": 48.82
+  },
+  {
+   "line": 11,
+   "text": "Y lo más curioso es que casi nadie de los que estaban ahí sabía que, frente a esa misma imagen, cuarenta y cinco años antes, había explotado una bomba.",
+   "voStart": 48.94,
+   "voEnd": 58.02,
+   "expected": 8.4,
+   "start": 48.82,
+   "end": 58.44
+  },
+  {
+   "line": 12,
+   "text": "Esa historia te la vamos a contar más adelante.",
+   "voStart": 58.56,
+   "voEnd": 60.92,
+   "expected": 2.86,
+   "start": 58.44,
+   "end": 61.39
+  },
+  {
+   "line": 13,
+   "text": "Pero antes, una cosa: si en tu familia también se celebraba el 12 de diciembre, si alguna vez te vistieron de Juan Diego o de Marías, o si tus abuelos caminaban a la Villa cada año, suscríbete a España de Antaño y activa la campanita.",
+   "voStart": 61.51,
+   "voEnd": 75.69,
+   "expected": 13.38,
+   "start": 61.39,
+   "end": 75.98
+  },
+  {
+   "line": 14,
+   "text": "Aquí rescatamos cómo vivían nuestras familias, para que esos recuerdos no se pierdan.",
+   "voStart": 76.1,
+   "voEnd": 80.89,
+   "expected": 5.04,
+   "start": 75.98,
+   "end": 81.33
+  },
+  {
+   "line": 15,
+   "text": "Ahora sí, vámonos a la Villa de hace sesenta años.",
+   "voStart": 81.45,
+   "voEnd": 84.81,
+   "expected": 3.25,
+   "start": 81.33,
+   "end": 85.21
+  },
+  {
+   "line": 16,
+   "text": "Para entender por qué millones de personas llegaban cada diciembre al norte de la Ciudad de México, hay que ir mucho más atrás, a 1531.",
+   "voStart": 85.33,
+   "voEnd": 94.49,
+   "expected": 8.9,
+   "start": 85.21,
+   "end": 94.92
+  },
+  {
+   "line": 17,
+   "text": "Según la tradición, entre el 9 y el 12 de diciembre de ese año, la Virgen se le apareció varias veces a un indígena llamado Juan Diego, en el cerro del Tepeyac.",
+   "voStart": 95.04,
+   "voEnd": 104.94,
+   "expected": 9.74,
+   "start": 94.92,
+   "end": 105.26
+  },
+  {
+   "line": 18,
+   "text": "Le pidió que fuera con el obispo, fray Juan de Zumárraga, para que le construyeran un templo en ese lugar.",
+   "voStart": 105.38,
+   "voEnd": 110.99,
+   "expected": 6.1,
+   "start": 105.26,
+   "end": 111.3
+  },
+  {
+   "line": 19,
+   "text": "El obispo pidió una prueba.",
+   "voStart": 111.42,
+   "voEnd": 112.91,
+   "expected": 1.96,
+   "start": 111.3,
+   "end": 113.25
+  },
+  {
+   "line": 20,
+   "text": "Y el 12 de diciembre, Juan Diego subió al cerro, cortó unas rosas que no debían florecer en invierno, las guardó en su tilma y se las llevó al obispo.",
+   "voStart": 113.37,
+   "voEnd": 122.72,
+   "expected": 8.96,
+   "start": 113.25,
+   "end": 123.12
+  },
+  {
+   "line": 21,
+   "text": "Al abrir la tilma, cuenta la tradición, la imagen de la Virgen apareció pintada en la tela.",
+   "voStart": 123.24,
+   "voEnd": 128.6,
+   "expected": 5.43,
+   "start": 123.12,
+   "end": 128.97
+  },
+  {
+   "line": 22,
+   "text": "Desde entonces, el 12 de diciembre se convirtió en la fecha más grande de la fe mexicana.",
+   "voStart": 129.09,
+   "voEnd": 134.43,
+   "expected": 5.71,
+   "start": 128.97,
+   "end": 134.66
+  },
+  {
+   "line": 23,
+   "text": "Y el Tepeyac, en el lugar al que todos querían llegar, aunque fuera una vez en la vida.",
+   "voStart": 134.78,
+   "voEnd": 139.97,
+   "expected": 5.15,
+   "start": 134.66,
+   "end": 140.42
+  },
+  {
+   "line": 24,
+   "text": "En 1966, la Basílica que hoy conocemos, la redonda, la moderna, todavía no existía.",
+   "voStart": 140.54,
+   "voEnd": 147.25,
+   "expected": 7.17,
+   "start": 140.42,
+   "end": 147.48
+  },
+  {
+   "line": 25,
+   "text": "La imagen de la Virgen estaba en la Antigua Basílica, un templo barroco que se había terminado de construir en 1709, hacía más de doscientos cincuenta años.",
+   "voStart": 147.6,
+   "voEnd": 157.39,
+   "expected": 9.97,
+   "start": 147.48,
+   "end": 157.58
+  },
+  {
+   "line": 26,
+   "text": "Era un edificio hermoso, con sus torres y sus cúpulas, pero ya era muy pequeño para tanta gente.",
+   "voStart": 157.7,
+   "voEnd": 163.67,
+   "expected": 5.65,
+   "start": 157.58,
+   "end": 163.95
+  },
+  {
+   "line": 27,
+   "text": "Y había otro problema: el suelo de la zona es blando, y el templo se estaba hundiendo poco a poco.",
+   "voStart": 164.07,
+   "voEnd": 169.85,
+   "expected": 5.65,
+   "start": 163.95,
+   "end": 170.22
+  },
+  {
+   "line": 28,
+   "text": "Aun así, nadie quería perderse la fiesta.",
+   "voStart": 170.34,
+   "voEnd": 173.02,
+   "expected": 2.91,
+   "start": 170.22,
+   "end": 173.35
+  },
+  {
+   "line": 29,
+   "text": "Si no se podía entrar, la gente se quedaba en el atrio, en las escaleras del cerro o en las calles de alrededor, con tal de estar cerca de la Virgen esa noche.",
+   "voStart": 173.47,
+   "voEnd": 182.87,
+   "expected": 8.62,
+   "start": 173.35,
+   "end": 183.26
+  },
+  {
+   "line": 30,
+   "text": "Y para llegar a la Villa había caminos que tenían su propia historia.",
+   "voStart": 183.38,
+   "voEnd": 187.17,
+   "expected": 3.86,
+   "start": 183.26,
+   "end": 187.49
+  },
+  {
+   "line": 31,
+   "text": "El más antiguo era la Calzada de los Misterios.",
+   "voStart": 187.61,
+   "voEnd": 190.55,
+   "expected": 2.86,
+   "start": 187.49,
+   "end": 190.74
+  },
+  {
+   "line": 32,
+   "text": "Ya existía desde antes de la llegada de los españoles, y unía la antigua Tenochtitlan con el Tepeyac.",
+   "voStart": 190.86,
+   "voEnd": 197.05,
+   "expected": 5.65,
+   "start": 190.74,
+   "end": 197.31
+  },
+  {
+   "line": 33,
+   "text": "En 1675 se empezaron a construir a lo largo de ella quince monumentos, uno por cada misterio del Rosario, para que los peregrinos fueran rezando mientras caminaban.",
+   "voStart": 197.43,
+   "voEnd": 208.16,
+   "expected": 10.41,
+   "start": 197.31,
+   "end": 208.53
+  },
+  {
+   "line": 34,
+   "text": "Pero en el siglo diecinueve, cuando se construyó un ferrocarril por esa zona, varios de esos monumentos quedaron muy dañados.",
+   "voStart": 208.65,
+   "voEnd": 215.53,
+   "expected": 7.17,
+   "start": 208.53,
+   "end": 215.704
+  },
+  {
+   "line": 35,
+   "text": "Así que los peregrinos de 1966 caminaban junto a los que quedaban en pie, ocho de los quince originales, algunos ya desgastados por los siglos.",
+   "voStart": 215.82,
+   "voEnd": 225.59,
+   "expected": 9.35,
+   "start": 215.704,
+   "end": 225.98
+  },
+  {
+   "line": 36,
+   "text": "A un lado corría la Calzada de Guadalupe, más ancha, que se había construido a finales del siglo dieciocho.",
+   "voStart": 226.1,
+   "voEnd": 232.39,
+   "expected": 6.21,
+   "start": 225.98,
+   "end": 232.74
+  },
+  {
+   "line": 37,
+   "text": "Por ahí llegaban los camiones, las familias con sus canastas y los grupos de peregrinos con sus estandartes.",
+   "voStart": 232.86,
+   "voEnd": 239.04,
+   "expected": 6.05,
+   "start": 232.74,
+   "end": 239.27
+  },
+  {
+   "line": 38,
+   "text": "Porque no solo llegaban los de la capital.",
+   "voStart": 239.39,
+   "voEnd": 241.51,
+   "expected": 2.63,
+   "start": 239.27,
+   "end": 241.82
+  },
+  {
+   "line": 39,
+   "text": "Llegaban de Puebla, de Hidalgo, del Estado de México, de Michoacán, de Querétaro.",
+   "voStart": 241.94,
+   "voEnd": 247.03,
+   "expected": 5.65,
+   "start": 241.82,
+   "end": 247.32
+  },
+  {
+   "line": 40,
+   "text": "Muchos venían caminando durante días, con cobijas, ollas y la imagen de la Virgen de su pueblo cargada al frente.",
+   "voStart": 247.44,
+   "voEnd": 254.51,
+   "expected": 6.49,
+   "start": 247.32,
+   "end": 254.83
+  },
+  {
+   "line": 41,
+   "text": "Otros llegaban en bicicleta, y algunos recorrían el último tramo de rodillas, para cumplir una manda.",
+   "voStart": 254.95,
+   "voEnd": 260.64,
+   "expected": 6.05,
+   "start": 254.83,
+   "end": 261.01
+  },
+  {
+   "line": 42,
+   "text": "En las casas, los preparativos empezaban desde antes.",
+   "voStart": 261.13,
+   "voEnd": 264.22,
+   "expected": 3.53,
+   "start": 261.01,
+   "end": 264.43
+  },
+  {
+   "line": 43,
+   "text": "Una de las tradiciones más tiernas era vestir a los niños de Juan Diego, y a las niñas de Marías.",
+   "voStart": 264.55,
+   "voEnd": 269.78,
+   "expected": 5.32,
+   "start": 264.43,
+   "end": 270.01
+  },
+  {
+   "line": 44,
+   "text": "A los niños les ponían calzón y camisa de manta, huaraches, un sombrerito de palma y un ayate con la imagen de la Virgen en la espalda.",
+   "voStart": 270.13,
+   "voEnd": 277.81,
+   "expected": 7.33,
+   "start": 270.01,
+   "end": 278.04
+  },
+  {
+   "line": 45,
+   "text": "Y casi siempre, un bigotito pintado.",
+   "voStart": 278.16,
+   "voEnd": 280.48,
+   "expected": 2.69,
+   "start": 278.04,
+   "end": 280.91
+  },
+  {
+   "line": 46,
+   "text": "A las niñas, una falda larga, una blusa bordada, trenzas con listones de colores y, a veces, un rebozo.",
+   "voStart": 281.03,
+   "voEnd": 288.66,
+   "expected": 6.83,
+   "start": 280.91,
+   "end": 289.06
+  },
+  {
+   "line": 47,
+   "text": "Para muchas familias no era solo un disfraz.",
+   "voStart": 289.18,
+   "voEnd": 291.94,
+   "expected": 2.74,
+   "start": 289.06,
+   "end": 292.19
+  },
+  {
+   "line": 48,
+   "text": "Era una promesa.",
+   "voStart": 292.31,
+   "voEnd": 293.41,
+   "expected": 1.46,
+   "start": 292.19,
+   "end": 293.74
+  },
+  {
+   "line": 49,
+   "text": "Se decía que si un hijo nacía bien, o se aliviaba de una enfermedad, los papás se comprometían a llevarlo a la Villa vestido así durante sus primeros siete años, para dar gracias.",
+   "voStart": 293.86,
+   "voEnd": 304.25,
+   "expected": 9.74,
+   "start": 293.74,
+   "end": 304.47
+  },
+  {
+   "line": 50,
+   "text": "Y aunque el niño se cansara, llorara o se durmiera en el camino, la promesa se cumplía.",
+   "voStart": 304.59,
+   "voEnd": 309.9,
+   "expected": 5.21,
+   "start": 304.47,
+   "end": 310.37
+  },
+  {
+   "line": 51,
+   "text": "La noche del 11, mientras unos caminaban hacia la Villa, otros se quedaban en casa frente a la televisión.",
+   "voStart": 310.49,
+   "voEnd": 316.32,
+   "expected": 6.83,
+   "start": 310.37,
+   "end": 316.63
+  },
+  {
+   "line": 52,
+   "text": "En los años sesenta, la tele ya había entrado en muchos hogares, aunque en muchas vecindades todavía había un solo aparato, y los vecinos se juntaban en el cuarto de quien lo tenía.",
+   "voStart": 316.75,
+   "voEnd": 326.56,
+   "expected": 9.85,
+   "start": 316.63,
+   "end": 326.86
+  },
+  {
+   "line": 53,
+   "text": "Y había un programa que nadie quería perderse: las Mañanitas a la Virgen, transmitidas desde la Basílica.",
+   "voStart": 326.98,
+   "voEnd": 333.45,
+   "expected": 6.21,
+   "start": 326.86,
+   "end": 333.75
+  },
+  {
+   "line": 54,
+   "text": "Esta costumbre había nacido casi por casualidad.",
+   "voStart": 333.87,
+   "voEnd": 336.49,
+   "expected": 3.02,
+   "start": 333.75,
+   "end": 336.85
+  },
+  {
+   "line": 55,
+   "text": "Se cuenta que a mediados de los años cincuenta, durante una transmisión desde la Villa, el escritor Rafael Solana improvisó en vivo: anunció que a la medianoche todo el pueblo de México le iba a cantar las mañanitas a la Virgen.",
+   "voStart": 336.97,
+   "voEnd": 350.76,
+   "expected": 12.04,
+   "start": 336.85,
+   "end": 351.13
+  },
+  {
+   "line": 56,
+   "text": "Y así fue.",
+   "voStart": 351.25,
+   "voEnd": 351.97,
+   "expected": 1.12,
+   "start": 351.13,
+   "end": 352.41
+  },
+  {
+   "line": 57,
+   "text": "Desde entonces, cada año, millones de familias cantan a las doce desde sus casas, junto con los que están en el atrio.",
+   "voStart": 352.53,
+   "voEnd": 359.55,
+   "expected": 6.94,
+   "start": 352.41,
+   "end": 360.11
+  },
+  {
+   "line": 58,
+   "text": "En 1966, muchas de esas familias veían la transmisión en blanco y negro, con la imagen algo borrosa, pero con la misma emoción.",
+   "voStart": 360.23,
+   "voEnd": 369.2,
+   "expected": 8.85,
+   "start": 360.11,
+   "end": 369.71
+  },
+  {
+   "line": 59,
+   "text": "Y tú, ¿recuerdas haber visto las mañanitas a la Virgen con tu familia?",
+   "voStart": 369.83,
+   "voEnd": 373.54,
+   "expected": 4.14,
+   "start": 369.71,
+   "end": 373.81
+  },
+  {
+   "line": 60,
+   "text": "¿O te tocó ir a la Villa de niño?",
+   "voStart": 373.93,
+   "voEnd": 375.53,
+   "expected": 2.02,
+   "start": 373.81,
+   "end": 375.94
+  },
+  {
+   "line": 61,
+   "text": "Cuéntanos en los comentarios.",
+   "voStart": 376.06,
+   "voEnd": 377.36,
+   "expected": 2.13,
+   "start": 375.94,
+   "end": 377.85
+  },
+  {
+   "line": 62,
+   "text": "Al amanecer del 12, la Villa era una fiesta.",
+   "voStart": 377.97,
+   "voEnd": 381.11,
+   "expected": 3.64,
+   "start": 377.85,
+   "end": 381.46
+  },
+  {
+   "line": 63,
+   "text": "En el atrio se escuchaban los tambores y los caracoles de los danzantes, con sus penachos de plumas y sus cascabeles en los tobillos.",
+   "voStart": 381.58,
+   "voEnd": 388.86,
+   "expected": 7.11,
+   "start": 381.46,
+   "end": 389.19
+  },
+  {
+   "line": 64,
+   "text": "Bailaban durante horas frente a la Basílica, como una forma de oración.",
+   "voStart": 389.31,
+   "voEnd": 393.16,
+   "expected": 4.31,
+   "start": 389.19,
+   "end": 393.53
+  },
+  {
+   "line": 65,
+   "text": "Alrededor se instalaban puestos de comida.",
+   "voStart": 393.65,
+   "voEnd": 395.9,
+   "expected": 2.74,
+   "start": 393.53,
+   "end": 396.3
+  },
+  {
+   "line": 66,
+   "text": "Había atole, tamales, buñuelos con miel y las famosas gorditas de la Villa, pequeñas y dulces, envueltas en papel de china de colores.",
+   "voStart": 396.42,
+   "voEnd": 405.74,
+   "expected": 8.06,
+   "start": 396.3,
+   "end": 406.0
+  },
+  {
+   "line": 67,
+   "text": "Los niños pedían una bolsita para el camino de regreso.",
+   "voStart": 406.12,
+   "voEnd": 408.94,
+   "expected": 3.25,
+   "start": 406.0,
+   "end": 409.35
+  },
+  {
+   "line": 68,
+   "text": "Y había un recuerdo que casi todas las familias se llevaban: la foto.",
+   "voStart": 409.47,
+   "voEnd": 413.83,
+   "expected": 4.14,
+   "start": 409.35,
+   "end": 414.23
+  },
+  {
+   "line": 69,
+   "text": "Los fotógrafos de la Villa ponían telones pintados con la imagen de la Virgen y de Juan Diego, y a veces un caballito de madera.",
+   "voStart": 414.35,
+   "voEnd": 421.27,
+   "expected": 6.77,
+   "start": 414.23,
+   "end": 421.59
+  },
+  {
+   "line": 70,
+   "text": "Las mamás acomodaban a los niños vestidos de Juan Diego, les arreglaban el bigote, y el fotógrafo decía: «quietecito».",
+   "voStart": 421.71,
+   "voEnd": 428.68,
+   "expected": 7.0,
+   "start": 421.59,
+   "end": 429.04
+  },
+  {
+   "line": 71,
+   "text": "Esas fotos todavía se guardan en muchos álbumes familiares, de un lado y otro de la frontera.",
+   "voStart": 429.16,
+   "voEnd": 434.79,
+   "expected": 5.26,
+   "start": 429.04,
+   "end": 435.55
+  },
+  {
+   "line": 72,
+   "text": "Ahora sí, la historia que te prometimos al principio.",
+   "voStart": 435.67,
+   "voEnd": 438.54,
+   "expected": 3.47,
+   "start": 435.55,
+   "end": 439.02
+  },
+  {
+   "line": 73,
+   "text": "El 14 de noviembre de 1921, en la Antigua Basílica, un hombre se acercó al altar con un ramo de flores, como cualquier otro fiel.",
+   "voStart": 439.14,
+   "voEnd": 447.59,
+   "expected": 9.52,
+   "start": 439.02,
+   "end": 447.91
+  },
+  {
+   "line": 74,
+   "text": "Lo dejó a los pies de la imagen de la Virgen y se fue.",
+   "voStart": 448.03,
+   "voEnd": 450.82,
+   "expected": 2.97,
+   "start": 447.91,
+   "end": 451.17
+  },
+  {
+   "line": 75,
+   "text": "Dentro de las flores había una bomba de dinamita.",
+   "voStart": 451.29,
+   "voEnd": 454.26,
+   "expected": 2.97,
+   "start": 451.17,
+   "end": 454.6
+  },
+  {
+   "line": 76,
+   "text": "Alrededor de las diez y media de la mañana, la bomba explotó.",
+   "voStart": 454.72,
+   "voEnd": 458.23,
+   "expected": 3.75,
+   "start": 454.6,
+   "end": 458.62
+  },
+  {
+   "line": 77,
+   "text": "Dañó las gradas del altar y los candeleros, y causó destrozos en el templo.",
+   "voStart": 458.74,
+   "voEnd": 463.18,
+   "expected": 4.42,
+   "start": 458.62,
+   "end": 463.56
+  },
+  {
+   "line": 78,
+   "text": "Pero la imagen de la Virgen quedó intacta.",
+   "voStart": 463.68,
+   "voEnd": 465.89,
+   "expected": 2.63,
+   "start": 463.56,
+   "end": 466.18
+  },
+  {
+   "line": 79,
+   "text": "Ni siquiera se estrelló el cristal que la protegía.",
+   "voStart": 466.3,
+   "voEnd": 468.61,
+   "expected": 3.08,
+   "start": 466.18,
+   "end": 468.99
+  },
+  {
+   "line": 80,
+   "text": "Frente a la imagen había un crucifijo de metal, y fue ese crucifijo el que recibió el golpe de la explosión.",
+   "voStart": 469.11,
+   "voEnd": 475.19,
+   "expected": 5.88,
+   "start": 468.99,
+   "end": 475.51
+  },
+  {
+   "line": 81,
+   "text": "Quedó doblado, retorcido.",
+   "voStart": 475.63,
+   "voEnd": 477.3,
+   "expected": 2.24,
+   "start": 475.51,
+   "end": 477.71
+  },
+  {
+   "line": 82,
+   "text": "Los fieles lo vieron como un milagro, y desde entonces se le conoce como el Santo Cristo del Atentado.",
+   "voStart": 477.83,
+   "voEnd": 483.54,
+   "expected": 5.65,
+   "start": 477.71,
+   "end": 484.03
+  },
+  {
+   "line": 83,
+   "text": "Para 1966, muchos de los que iban a la Villa ya no conocían esa historia.",
+   "voStart": 484.15,
+   "voEnd": 489.24,
+   "expected": 5.71,
+   "start": 484.03,
+   "end": 489.54
+  },
+  {
+   "line": 84,
+   "text": "Pero el crucifijo retorcido sigue guardado hasta hoy en la Basílica, y cualquiera puede verlo.",
+   "voStart": 489.66,
+   "voEnd": 494.87,
+   "expected": 5.43,
+   "start": 489.54,
+   "end": 495.31
+  },
+  {
+   "line": 85,
+   "text": "Pocos años después de aquel 12 de diciembre de 1966, todo cambió.",
+   "voStart": 495.43,
+   "voEnd": 500.61,
+   "expected": 6.1,
+   "start": 495.31,
+   "end": 500.97
+  },
+  {
+   "line": 86,
+   "text": "Como la Antigua Basílica se seguía hundiendo y ya no cabía la gente, se decidió construir un templo nuevo.",
+   "voStart": 501.09,
+   "voEnd": 507.0,
+   "expected": 5.88,
+   "start": 500.97,
+   "end": 507.43
+  },
+  {
+   "line": 87,
+   "text": "La primera piedra se puso el 12 de diciembre de 1974, y el 12 de octubre de 1976 se inauguró la nueva Basílica, la redonda que conocemos hoy.",
+   "voStart": 507.55,
+   "voEnd": 519.13,
+   "expected": 11.87,
+   "start": 507.43,
+   "end": 519.37
+  },
+  {
+   "line": 88,
+   "text": "Ese mismo día, la imagen de la Virgen fue trasladada al nuevo santuario.",
+   "voStart": 519.49,
+   "voEnd": 523.83,
+   "expected": 4.31,
+   "start": 519.37,
+   "end": 524.17
+  },
+  {
+   "line": 89,
+   "text": "La Antigua Basílica se cerró y pasó muchos años en reparación.",
+   "voStart": 524.29,
+   "voEnd": 528.11,
+   "expected": 3.58,
+   "start": 524.17,
+   "end": 528.37
+  },
+  {
+   "line": 90,
+   "text": "Fue reabierta en 2009, con otro nombre: Templo Expiatorio a Cristo Rey.",
+   "voStart": 528.49,
+   "voEnd": 533.51,
+   "expected": 6.05,
+   "start": 528.37,
+   "end": 533.89
+  },
+  {
+   "line": 91,
+   "text": "Así que aquella noche de 1966 pertenece a una época que ya no existe: la de la vieja Basílica, las mañanitas en blanco y negro y los niños vestidos de Juan Diego posando frente a un telón pintado.",
+   "voStart": 534.01,
+   "voEnd": 546.86,
+   "expected": 11.59,
+   "start": 533.89,
+   "end": 547.26
+  },
+  {
+   "line": 92,
+   "text": "Pero la devoción no se quedó en México.",
+   "voStart": 547.38,
+   "voEnd": 549.46,
+   "expected": 2.46,
+   "start": 547.26,
+   "end": 549.74
+  },
+  {
+   "line": 93,
+   "text": "Viajó con la gente.",
+   "voStart": 549.86,
+   "voEnd": 551.01,
+   "expected": 1.57,
+   "start": 549.74,
+   "end": 551.33
+  },
+  {
+   "line": 94,
+   "text": "En 1931, un grupo de católicos mexicanos que había huido de la persecución religiosa en su país organizó una procesión en honor a la Virgen de Guadalupe en el este de Los Ángeles.",
+   "voStart": 551.45,
+   "voEnd": 562.67,
+   "expected": 10.64,
+   "start": 551.33,
+   "end": 562.826
+  },
+  {
+   "line": 95,
+   "text": "Esa procesión se sigue haciendo cada diciembre, y hoy es la procesión religiosa más antigua de la ciudad.",
+   "voStart": 562.93,
+   "voEnd": 569.4,
+   "expected": 5.88,
+   "start": 562.826,
+   "end": 569.83
+  },
+  {
+   "line": 96,
+   "text": "Cada año reúne a miles de personas, con danzantes y carros adornados con la imagen de la Virgen, igual que en la Villa.",
+   "voStart": 569.95,
+   "voEnd": 577.15,
+   "expected": 6.66,
+   "start": 569.83,
+   "end": 577.42
+  },
+  {
+   "line": 97,
+   "text": "Y así, en parroquias de California, de Texas, de Illinois y de tantos lugares de Estados Unidos, cada 12 de diciembre todavía se cantan las mañanitas a la medianoche.",
+   "voStart": 577.54,
+   "voEnd": 587.67,
+   "expected": 10.19,
+   "start": 577.42,
+   "end": 588.11
+  },
+  {
+   "line": 98,
+   "text": "Muchas cosas cambiaron en sesenta años.",
+   "voStart": 588.23,
+   "voEnd": 590.51,
+   "expected": 2.58,
+   "start": 588.11,
+   "end": 590.73
+  },
+  {
+   "line": 99,
+   "text": "Pero hay algo que sigue igual: la abuela que reza, el niño con su bigotito pintado, y una familia entera que, aunque viva lejos, todavía se acuerda de la Villa.",
+   "voStart": 590.85,
+   "voEnd": 600.7,
+   "expected": 9.41,
+   "start": 590.73,
+   "end": 601.24
+  },
+  {
+   "line": 100,
+   "text": "Ahora queremos escucharte a ti: ¿de dónde es tu familia, y cómo celebraban el 12 de diciembre?",
+   "voStart": 601.36,
+   "voEnd": 606.4,
+   "expected": 6.21,
+   "start": 601.24,
+   "end": 606.72
+  },
+  {
+   "line": 101,
+   "text": "¿Todavía guardas alguna foto vestido de Juan Diego?",
+   "voStart": 606.84,
+   "voEnd": 609.33,
+   "expected": 3.08,
+   "start": 606.72,
+   "end": 609.6
+  },
+  {
+   "line": 102,
+   "text": "Escríbelo en los comentarios.",
+   "voStart": 609.72,
+   "voEnd": 611.15,
+   "expected": 2.13,
+   "start": 609.6,
+   "end": 611.42
+  },
+  {
+   "line": 103,
+   "text": "Si este video te trajo buenos recuerdos, compártelo con tu familia y suscríbete a España de Antaño.",
+   "voStart": 611.54,
+   "voEnd": 617.03,
+   "expected": 5.6,
+   "start": 611.42,
+   "end": 617.21
+  },
+  {
+   "line": 104,
+   "text": "En el próximo video vamos a viajar a Los Ángeles, pero a una muy distinta: cuando todavía era un pueblo mexicano.",
+   "voStart": 617.33,
+   "voEnd": 623.71,
+   "expected": 6.44,
+   "start": 617.21,
+   "end": 624.02
+  },
+  {
+   "line": 105,
+   "text": "Hasta la próxima.",
+   "voStart": 624.14,
+   "voEnd": 624.93,
+   "expected": 1.51,
+   "start": 624.02,
+   "end": 625.08
+  }
+ ]
+}

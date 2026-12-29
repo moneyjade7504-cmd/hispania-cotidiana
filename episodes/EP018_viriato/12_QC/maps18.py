@@ -1,0 +1,13 @@
+import json, subprocess, sys
+ROOT='D:/claude/episodes/EP018_viriato/10_EDIT/'
+L=lambda t,a,b,s,st="region",sp=2: dict(text=t,lon=a,lat=b,size=s,style=st,spacing=sp)
+P=lambda n,a,b,k,**q: dict(name=n,lon=a,lat=b,kind=k,**q)
+maps={"ib18":dict(bbox=[-10,35.6,4,44.2],relief=.9,rivers=["Tajo","Tejo","Guadiana","Guadalquivir","Duero","Douro","Ebro","Júcar"],labels=[L("LUSITANIA",-7.15,39.62,26,sp=1),L("TURDETANIA",-5.0,37.25,22,sp=1),L("CARPETANIA",-3.4,39.95,22,sp=1),L("CELTIBERIA",-2.2,41.4,26,sp=2),L("VETONES",-5.9,40.55,20,sp=1),L("GALAICOS",-8.0,42.6,22,sp=1),L("Océano Atlántico",-11.0,38.0,20,"sea",0),L("Mar Mediterráneo",1.6,38.2,24,"sea",2)],places=[P("Gades",-6.29,36.53,"city"),P("Cartago Nova",-.98,37.6,"city"),P("Tarraco",1.25,41.12,"city"),P("Tucci",-3.97,37.72,"city")],title=["Hispania en tiempos de Viriato","155–139 a. C."],compass=True),
+"med18":dict(bbox=[-10,31,30,46.5],relief=.9,rivers=["Ebro","Rhône","Po","Tajo"],labels=[L("HISPANIA",-4.0,40.2,30,sp=3),L("GALIA",3.2,45.0,28,sp=3),L("ITALIA",11.4,43.6,22,sp=1),L("MACEDONIA",22.4,42.0,20,sp=0),L("ÁFRICA",4.0,33.6,28,sp=3),L("Mar Mediterráneo",18.6,34.4,24,"sea",1),L("Lusitania",-7.4,38.6,18,sp=0)],places=[P("Roma",12.49,41.89,"city"),P("Cartago",10.32,36.85,"battle"),P("Corinto",22.88,37.9,"battle"),P("Pela",22.52,40.66,"city"),P("Cartago Nova",-.98,37.6,"city")],title=["Roma y el Mediterráneo","146 a. C."],compass=True),
+"hoy18":dict(bbox=[-10,35.8,4,44.0],relief=.9,rivers=["Tajo","Tejo","Guadiana","Duero","Douro","Mondego"],labels=[L("PORTUGAL",-8.0,39.75,20,sp=0),L("ESPAÑA",-2.6,39.5,38,sp=4),L("Extremadura",-6.0,39.1,20,sp=0),L("Océano Atlántico",-11.0,38.0,20,"sea",0),L("Mar Mediterráneo",1.8,38.2,24,"sea",2)],places=[P("Lisboa",-9.14,38.72,"city"),P("Madrid",-3.7,40.42,"city"),P("Zamora",-5.74,41.5,"city"),P("Viseu",-7.91,40.86,"city"),P("Sierra de la Estrella",-7.61,40.32,"mount")],title=["Portugal y España","hoy"],compass=True),
+"ang18":dict(bbox=[6,-19,26,-3.5],relief=.9,rivers=["Congo","Cuanza","Kwanza","Cubango"],labels=[L("ANGOLA",17.4,-12.4,44,sp=6),L("Océano Atlántico",8.0,-11.5,26,"sea",2)],places=[P("Luanda",13.23,-8.84,"city")],title=["Angola","1961"],compass=True)}
+pr=[]
+for k,v in maps.items(): json.dump(v,open(f'maps/{k}.json','w',encoding='utf-8'),ensure_ascii=False); pr.append(subprocess.Popen([sys.executable,'-m','engine.geomap',ROOT+f'maps/{k}.json','-o',ROOT+f'maps/{k}.png'],cwd='D:/claude/unfolded-history-studio-v2'))
+print([p.wait() for p in pr])
+from PIL import Image
+im=Image.new('RGB',(1920,1080)); [im.paste(Image.open(f'maps/{k}.png').convert('RGB').resize((960,540)),((i%2)*960,(i//2)*540)) for i,k in enumerate(maps)]; im.save('qc/maps18.jpg')

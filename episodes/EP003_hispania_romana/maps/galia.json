@@ -1,0 +1,11 @@
+{"bbox": [-5.5, 42.0, 9.5, 51.5], "relief": 0.85, "rivers": ["Loire","Seine","Rhône","Garonne","Rhine","Saône","Meuse","Dordogne"],
+ "labels": [
+  {"text": "GALIA", "lon": 2.0, "lat": 46.6, "size": 66, "style": "region", "spacing": 3},
+  {"text": "Océano Atlántico", "lon": -3.6, "lat": 46.2, "size": 30, "style": "sea", "angle": 80},
+  {"text": "Alpes", "lon": 7.2, "lat": 45.9, "size": 22, "style": "range", "angle": -50},
+  {"text": "Pirineos", "lon": 0.8, "lat": 42.65, "size": 22, "style": "range"}],
+ "places": [
+  {"name": "Alesia", "lon": 4.5, "lat": 47.54, "kind": "battle", "dx": 1, "dy": 0},
+  {"name": "Lutecia", "lon": 2.35, "lat": 48.86, "sub": "París", "dx": 1, "dy": 0},
+  {"name": "Massalia", "lon": 5.37, "lat": 43.3, "dx": 1, "dy": 0}],
+ "title": ["La Galia", "58-50 antes de Cristo"], "note": "Costa y ríos actuales"}

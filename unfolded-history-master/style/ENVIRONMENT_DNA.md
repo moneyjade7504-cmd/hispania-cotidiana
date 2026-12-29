@@ -1,0 +1,2 @@
+# Environment DNA
+Three separable layers FG/MG/BG; 3840x2160 source suggested for 1080p pan and zoom. Establishing, medium, close coverage. Distinct researched architecture, materials, clothing, vegetation and terrain. Clear horizon and ground plane, controlled perspective, stable light direction. Do not include baked-in protagonists in reusable BGs. Create environmental alternatives for palaces, markets, ports, roads, interiors, camps and landscapes according to historical era. Use foreground silhouettes sparingly.

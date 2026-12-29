@@ -1,0 +1,55 @@
+{
+  "schema_version": "1.0",
+  "status": "planned",
+  "characters": [
+    {
+      "id": "narrator_01",
+      "name": "Narrador",
+      "fictional": true,
+      "language": "es-ES",
+      "dna": {
+        "head": "oval pear-shaped, round nose, curved eyebrows",
+        "hair": "short dark brown with silver temple",
+        "mustache": "small neatly curled",
+        "costume": "olive waistcoat, ivory shirt, burgundy neck scarf, dark trousers, brown shoes",
+        "height_heads": 3.0
+      },
+      "views": [
+        "front",
+        "three_quarter_left",
+        "three_quarter_right",
+        "profile",
+        "back"
+      ],
+      "expressions": [
+        "neutral",
+        "pleased",
+        "concerned",
+        "skeptical",
+        "startled",
+        "angry",
+        "sad",
+        "smug"
+      ],
+      "visemes": [
+        "REST",
+        "A",
+        "E",
+        "I",
+        "O",
+        "U",
+        "MBP",
+        "F",
+        "L",
+        "OTHER"
+      ],
+      "rig": {
+        "pivot_units": "normalized sprite coordinates",
+        "coordinate_origin": "top_left",
+        "rotation": "clockwise",
+        "parts": []
+      },
+      "references": []
+    }
+  ]
+}

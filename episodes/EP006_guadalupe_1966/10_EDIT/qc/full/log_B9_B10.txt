@@ -1,0 +1,24 @@
+Traceback (most recent call last):
+  File "D:\claude\episodes\EP006_guadalupe_1966\10_EDIT\full.py", line 1420, in main
+    try: rows.append([FUN[i](u * s["D"], s["D"]).resize((480, 270), Image.LANCZOS) for u in (0.15, 0.55, 0.92)])
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\claude\episodes\EP006_guadalupe_1966\10_EDIT\full.py", line 1241, in f
+    img = fn(t, D)
+          ^^^^^^^^
+  File "D:\claude\episodes\EP006_guadalupe_1966\10_EDIT\full.py", line 1123, in B97
+    img = Image.new("RGB", (W, H)); pen = Pen(); church_exterior(pen, t)
+                                                 ^^^^^^^^^^^^^^^
+NameError: name 'church_exterior' is not defined
+Traceback (most recent call last):
+  File "D:\claude\episodes\EP006_guadalupe_1966\10_EDIT\full.py", line 1241, in f
+    img = fn(t, D)
+          ^^^^^^^^
+  File "D:\claude\episodes\EP006_guadalupe_1966\10_EDIT\full.py", line 1172, in B102
+    comment_cards(pen, t, [wt(100, "de dónde") - T0("B102"), wt(101, "Todavía") - T0("B102"), wt(102, "Escríbelo") - T0("B102")], 760, 260, 3)
+  File "D:\claude\episodes\EP006_guadalupe_1966\10_EDIT\places2.py", line 738, in comment_cards
+    u = prog(t, at + i * 0.45, at + i * 0.45 + 0.35)
+                ~~~^~~~~~~~~~
+TypeError: can only concatenate list (not "float") to list
+ERR B97 NameError("name 'church_exterior' is not defined")
+ERR B102 TypeError('can only concatenate list (not "float") to list')
+stills ok 17
